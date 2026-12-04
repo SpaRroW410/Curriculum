@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="455" viewBox="0 0 1000 455" role="img" aria-labelledby="title desc">
+  <title id="title">Swiss-cheese model of error</title>
+  <desc id="desc">Defensive layers each have holes; harm occurs when holes in organisation, environment, checks and the individual line up.</desc>
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2c3e50"/></marker></defs>
+  <polygon points="150,75 260,55 260,285 150,305" fill="#FFE9A8" stroke="#2c3e50" stroke-width="2"/>
+  <ellipse cx="205" cy="155" rx="26" ry="18" fill="#ffffff" stroke="#2c3e50" stroke-width="1.5"/>
+  <ellipse cx="205" cy="95" rx="20" ry="14" fill="#ffffff" stroke="#2c3e50" stroke-width="1.5"/>
+  <ellipse cx="205" cy="245" rx="20" ry="14" fill="#ffffff" stroke="#2c3e50" stroke-width="1.5"/>
+  <polygon points="340,75 450,55 450,285 340,305" fill="#FFE9A8" stroke="#2c3e50" stroke-width="2"/>
+  <ellipse cx="395" cy="155" rx="26" ry="18" fill="#ffffff" stroke="#2c3e50" stroke-width="1.5"/>
+  <ellipse cx="395" cy="215" rx="20" ry="14" fill="#ffffff" stroke="#2c3e50" stroke-width="1.5"/>
+  <ellipse cx="395" cy="260" rx="20" ry="14" fill="#ffffff" stroke="#2c3e50" stroke-width="1.5"/>
+  <polygon points="530,75 640,55 640,285 530,305" fill="#FFE9A8" stroke="#2c3e50" stroke-width="2"/>
+  <ellipse cx="585" cy="155" rx="26" ry="18" fill="#ffffff" stroke="#2c3e50" stroke-width="1.5"/>
+  <ellipse cx="585" cy="90" rx="20" ry="14" fill="#ffffff" stroke="#2c3e50" stroke-width="1.5"/>
+  <ellipse cx="585" cy="225" rx="20" ry="14" fill="#ffffff" stroke="#2c3e50" stroke-width="1.5"/>
+  <polygon points="720,75 830,55 830,285 720,305" fill="#FFE9A8" stroke="#2c3e50" stroke-width="2"/>
+  <ellipse cx="775" cy="155" rx="26" ry="18" fill="#ffffff" stroke="#2c3e50" stroke-width="1.5"/>
+  <ellipse cx="775" cy="235" rx="20" ry="14" fill="#ffffff" stroke="#2c3e50" stroke-width="1.5"/>
+  <ellipse cx="775" cy="270" rx="20" ry="14" fill="#ffffff" stroke="#2c3e50" stroke-width="1.5"/>
+  <line x1="20" y1="155" x2="868" y2="155" stroke="#c0392b" stroke-width="4" marker-end="url(#arr)"/>
+  <text x="20" y="135" text-anchor="start" font-family="Georgia, serif" font-size="21" font-weight="bold" fill="#c0392b">Hazard</text>
+  <rect x="875" y="129" width="115" height="52" rx="8" fill="#FDE8E8" stroke="#2c3e50" stroke-width="1.5"/>
+  <text x="932.5" y="162.7" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#2c3e50">HARM</text>
+  <text x="205" y="340" text-anchor="middle" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#2c3e50">Organisation</text>
+  <text x="205" y="365" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">workload,</text>
+  <text x="205" y="390" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">staffing</text>
+  <text x="395" y="340" text-anchor="middle" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#2c3e50">Environment</text>
+  <text x="395" y="365" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">unlabelled</text>
+  <text x="395" y="390" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">syringes</text>
+  <text x="585" y="340" text-anchor="middle" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#2c3e50">Checks</text>
+  <text x="585" y="365" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">no label</text>
+  <text x="585" y="390" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">check</text>
+  <text x="775" y="340" text-anchor="middle" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#2c3e50">Individual</text>
+  <text x="775" y="365" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">wrong syringe</text>
+  <text x="775" y="390" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">picked up</text>
+  <line x1="150" y1="412" x2="640" y2="412" stroke="#2c3e50" stroke-width="2"/>
+  <text x="395" y="440" text-anchor="middle" font-family="Georgia, serif" font-size="21" font-weight="bold" fill="#2c3e50">Latent conditions (blunt end)</text>
+  <line x1="720" y1="412" x2="830" y2="412" stroke="#2c3e50" stroke-width="2"/>
+  <text x="775" y="440" text-anchor="middle" font-family="Georgia, serif" font-size="21" font-weight="bold" fill="#2c3e50">Active failure</text>
+  <text x="500" y="35" text-anchor="middle" font-family="Georgia, serif" font-size="21" font-style="italic" fill="#333">Each layer of defence has holes; harm occurs when they line up</text>
+</svg>

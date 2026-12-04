@@ -1,0 +1,1509 @@
+---
+title: "AETCOM and Health Laws — Question Bank"
+format:
+  html:
+    toc: true
+    toc-depth: 2
+    page-layout: full
+---
+
+# AETCOM and Health Laws: Question Bank
+
+A written companion to [Chapter 27: AETCOM](aetcom.qmd): the four AETCOM
+small-group sessions (communication; bioethics and consent; disclosure of
+medical errors, module 3.2; fiduciary duty, module 3.5), the four CM20.4
+health-law lectures, and research ethics.
+
+Questions are organised by session. Descriptive questions (long essay,
+short essay, short notes, reasoning, case scenario) are for written
+practice. The in-lecture case scenarios follow, with model answers at the
+end of each section. MCQs (single best answer, multiple correct,
+assertion–reason) are followed by a lettered answer key. Try them before
+checking. The same 103 MCQs appear as interactive Self-Check slides in
+the deck.
+
+**Sources:** NMC *AETCOM* booklet (2018) modules 3.1–3.5 (the module 3.2,
+3.4 and 3.5 cases are paraphrased); the department's teaching plan and
+faculty slides; the Acts, Rules and judgments listed in the chapter's
+references. No textbook question set was supplied, so all questions were
+written for this chapter.
+
+**Assertion–reason options (all A-R items):** a. Both A and R are true,
+and R is the correct explanation of A · b. Both A and R are true, but R is
+NOT the correct explanation of A · c. A is true, R is false · d. A is
+false, R is true.
+
+**Facts checked against current sources (retrieved December 2026):**
+
+- *Epidemic Diseases (Amendment) Act 2020:* some summaries give 6 months –
+  5 years for grievous hurt; the Gazette text says **6 months – 7 years**,
+  which is used here.
+- *Professional conduct:* the NMC 2023 regulations are in abeyance, so the
+  IMC 2002 regulations are cited.
+- *Clinical Establishments Act adoption:* official counts differ (11 states
+  plus UTs in 2018–19; 19 states/UTs on the current MoHFW portal).
+- *V.P. Shantha:* a 2024 reference for reconsideration was declined in
+  November 2024; doctors remain under the CPA.
+- *DPDP Rules 2025:* notified 13–14 November 2025; most duties apply after
+  about 18 months.
+
+------------------------------------------------------------------------
+
+## Session A1: Communication and the Doctor–Patient Relationship
+
+*CM1.9, CM1.10, AETCOM 3.1 · slides and interactive versions: [Chapter 27: AETCOM](aetcom.qmd)*
+
+### Descriptive Questions
+
+**Long Essay**
+
+1. Define communication. Describe the communication process, its types and the barriers to communication in a health setting.
+
+**Short Essay**
+
+2. Describe the Kalamazoo consensus statement on essential elements of communication.
+3. Describe the SPIKES protocol for breaking bad news, with an example.
+4. Describe the models of the doctor–patient relationship.
+
+**Short Notes**
+
+5. Active listening
+6. Group versus mass communication
+7. Teach-back method
+8. NURSE mnemonic
+9. SBAR handover
+
+**Reasoning**
+
+10. Why is premature reassurance considered a communication error?
+11. Why is the deliberative model preferred for most clinical decisions?
+
+**Case Scenario**
+
+12. A 60-year-old woman's family asks you not to tell her that she has advanced cervical cancer.
+
+    a. How will you respond to the family?
+    b. Outline how you would break the news using SPIKES.
+    c. Which ethical principles are involved?
+
+### In-Lecture Case Scenarios (model answers below the MCQ key)
+
+**Case 1: A Rushed OPD Consultation.** In a crowded OPD, **Mrs Lata (52)**, a known diabetic, begins: *"Doctor, I also wanted to ask…"*. The intern, typing the prescription, cuts in: *"Sugar is high. Increase the tablets and come after one month."* She leaves confused. Two weeks later she has **stopped her tablets**, believing they cause "weakness".
+
+1. Which Kalamazoo elements were missed?
+2. What barriers to communication were present?
+3. How would you redo this consultation in five minutes?
+
+**Case 2: The Son Who Says "Don't Tell Him".** **Ramesh (45)**, a farmer, has a biopsy showing **carcinoma of the oesophagus with liver metastases**. In the corridor his son pleads: *"Please don't tell Papa, he will lose hope."* Later Ramesh asks you directly: *"Doctor, what did the report say?"*
+
+1. How will you respond to the son's request?
+2. Apply SPIKES to the conversation with Ramesh.
+3. Which ethical principles are involved?
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. In the SPIKES protocol for breaking bad news, the "E" step involves:
+
+   a. Immediately proposing a treatment plan
+   b. Acknowledging and responding to the patient's emotional reaction before moving on
+   c. Ending the conversation to give the patient privacy
+   d. Asking the patient to sign a consent form
+
+2. Which element of the Kalamazoo consensus runs through the whole encounter rather than being one step in a sequence?
+
+   a. Build the relationship
+   b. Gather information
+   c. Open the discussion
+   d. Provide closure
+
+3. The Szasz–Hollender model best suited to a patient with long-standing type 2 diabetes is:
+
+   a. Mutual participation
+   b. Guidance–cooperation
+   c. Activity–passivity
+   d. Paternalistic
+
+4. An unconscious patient brought to casualty after a road accident is an example of which doctor–patient model?
+
+   a. Deliberative
+   b. Guidance–cooperation
+   c. Mutual participation
+   d. Activity–passivity
+
+5. Which statement is the best example of teach-back?
+
+   a. "To make sure I explained clearly, can you tell me how you will take these tablets?"
+   b. "Any questions?"
+   c. "Do you understand?"
+   d. "Please read the leaflet at home."
+
+6. Compared with group communication, mass communication is characterised by:
+
+   a. Immediate feedback
+   b. Two-way flow
+   c. Messages tailored to each listener
+   d. A large, scattered audience with delayed or absent feedback
+
+7. In the NURSE mnemonic for responding to emotion, "R" stands for:
+
+   a. Respect
+   b. Reassure
+   c. Refer
+   d. Repeat
+
+8. In the Emanuel model in which the doctor helps the patient clarify their own values but does not recommend, the model is:
+
+   a. Paternalistic
+   b. Informative
+   c. Deliberative
+   d. Interpretive
+
+**B. Multiple Correct Answer (MCMA) — select all that apply**
+
+9. Which of the following are techniques of active listening? (select ALL that apply)
+
+   a. Paraphrasing what the patient said
+   b. Reflecting the patient's feelings
+   c. Reassuring early that "it is nothing"
+   d. Summarising and asking "anything else?"
+   e. Using open questions at the start
+
+10. Which of the following are among the seven Kalamazoo essential elements? (select ALL that apply)
+
+    a. Understand the patient's perspective
+    b. Reach agreement on problems and plans
+    c. Prescribe the cheapest drug
+    d. Provide closure
+    e. Share information
+
+**C. Assertion–Reason (A-R)**
+
+11. **Assertion (A):** A child should not be used as an interpreter for a parent's consultation. **Reason (R):** Using a child can distort information and expose the child to inappropriate content.
+
+    a. Both A and R are true, and R is the correct explanation of A
+    b. Both A and R are true, but R is NOT the correct explanation of A
+    c. A is true, R is false
+    d. A is false, R is true
+
+12. **Assertion (A):** Non-verbal communication matters little if the words used are correct. **Reason (R):** When verbal and non-verbal messages conflict, listeners tend to believe the non-verbal message.
+
+    a. Both A and R are true, and R is the correct explanation of A
+    b. Both A and R are true, but R is NOT the correct explanation of A
+    c. A is true, R is false
+    d. A is false, R is true
+
+### Answers
+
+**MCQs:** 1-b, 2-a, 3-a, 4-d, 5-a, 6-d, 7-a, 8-d\
+9-abde, 10-abde, 11-a, 12-d
+
+**Case scenario model answers:**
+
+*Case 1: A Rushed OPD Consultation*
+
+- **Missed:** *open the discussion* (opening statement cut off), *understand the patient's perspective* (her belief about weakness), *share information* with a check of understanding, *reach agreement* and *provide closure*
+- **Barriers:** organisational (time, crowding), non-verbal (eyes on the screen), psychological (her unspoken worry)
+- **Redo:** greet her by name with eye contact; *"What would you like to discuss today?"* and let her finish; ask what she thinks of the tablets
+- Explain in plain words, use **teach-back**, agree a plan she accepts, safety-net ("come back if…") and book a follow-up
+
+*Case 2: The Son Who Says "Don't Tell Him"*
+
+- **The son:** acknowledge his love and fear (NURSE); explain that a competent patient has the **right to know** and that hiding it usually increases anxiety; offer to talk together
+- **S** private room, sit, son present if Ramesh wishes · **P** "What have you understood so far?" · **I** "How much would you like to know?"
+- **K** a warning shot, then small chunks in plain words · **E** silence, empathy · **S** plan: symptom control, nutrition, palliative care, and a follow-up meeting
+- **Principles:** autonomy and truth-telling, balanced with beneficence (pace the information to what he wants to know)
+
+------------------------------------------------------------------------
+
+## Session A2: Bioethics, Informed Consent and Confidentiality
+
+*AETCOM 3.3, 3.4 · slides and interactive versions: [Chapter 27: AETCOM](aetcom.qmd)*
+
+### Descriptive Questions
+
+**Long Essay**
+
+1. Define informed consent. Describe its elements, types and the special situations in which consent is obtained.
+
+**Short Essay**
+
+2. Describe the four principles of biomedical ethics with clinical examples.
+3. Discuss confidentiality and the situations in which it may be breached.
+4. Describe a framework for ethical decision-making with an example.
+
+**Short Notes**
+
+5. Ethics, law and etiquette
+6. Blanket consent
+7. Therapeutic privilege
+8. Privileged communication
+9. Samira Kohli v. Prabha Manchanda
+10. Ethical theories
+
+**Reasoning**
+
+11. Why is a signed consent form not proof of valid consent?
+12. Why may an HIV-positive patient's status be disclosed to the spouse in certain circumstances?
+
+**Case Scenario**
+
+13. A 16-year-old girl requests contraception and asks you not to tell her parents.
+
+    a. Which principles are in tension?
+    b. What does the law require of you?
+    c. How will you counsel her?
+
+### In-Lecture Case Scenarios (model answers below the MCQ key)
+
+**Case 1: Consent for One Operation, Another Performed.** An unmarried woman of **44** signs consent for **diagnostic laparoscopy**. Under anaesthesia the surgeon finds extensive endometriosis. After obtaining her **mother's** consent outside the theatre, he performs a **total hysterectomy with removal of both ovaries**.
+
+1. Was there valid consent for the hysterectomy?
+2. What should the surgeon have done?
+3. Name the relevant Supreme Court judgment.
+
+**Case 2: "Do Not Tell My Wife".** **Ramratan (32)**, a migrant worker, is diagnosed with **pulmonary TB and HIV**. His wife **Danno** is **five months pregnant**. He begs: *"Do not tell my wife. She will leave me and the village will throw us out."* (Adapted from NMC AETCOM module 3.4.)
+
+1. Which duties are in conflict?
+2. May the doctor inform Danno? Under what conditions?
+3. What else must be done for the family?
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. A patient signs a consent form for surgery only because her adult son, present in the room, insists, while she privately expresses reluctance. This consent is:
+
+   a. Valid, since the form is signed
+   b. Valid, because a family member's presence is standard practice
+   c. Not valid, because it lacks genuine voluntariness
+   d. Valid, since the son has legal authority over her care
+
+2. The principle of "first, do no harm" is:
+
+   a. Non-maleficence
+   b. Beneficence
+   c. Autonomy
+   d. Justice
+
+3. Allocating scarce ventilators by medical need rather than by social status applies the principle of:
+
+   a. Autonomy
+   b. Fidelity
+   c. Beneficence
+   d. Justice
+
+4. A patient rolls up her sleeve when the nurse approaches with a BP cuff. This is:
+
+   a. Implied consent
+   b. Express written consent
+   c. Proxy consent
+   d. Blanket consent
+
+5. In Samira Kohli v. Prabha Manchanda (2008), the Supreme Court held that:
+
+   a. Consent of a relative is enough for an adult in surgery
+   b. Passive euthanasia is permitted
+   c. Doctors are outside the Consumer Protection Act
+   d. Consent for diagnostic laparoscopy did not extend to a hysterectomy performed under the same anaesthesia
+
+6. Under Indian law, the minimum age at which a person can give valid consent to a surgical procedure on themselves is:
+
+   a. 12 years
+   b. 14 years
+   c. 16 years
+   d. 18 years
+
+7. Withholding information from a patient because disclosure itself would seriously harm the patient is called:
+
+   a. Therapeutic privilege
+   b. Privileged communication
+   c. Blanket consent
+   d. Res ipsa loquitur
+
+8. A disclosure made in good faith to an authority that has a legal or moral duty to receive it, such as reporting an epileptic bus driver to his employer, is:
+
+   a. Breach of confidentiality
+   b. Therapeutic privilege
+   c. Professional misconduct
+   d. Privileged communication
+
+**B. Multiple Correct Answer (MCMA) — select all that apply**
+
+9. Which of the following justify breaching confidentiality? (select ALL that apply)
+
+   a. A court order
+   b. Notifiable disease reporting
+   c. A sexual offence against a child (POCSO)
+   d. A curious neighbour asks about the patient
+   e. Serious, identifiable risk to a third party
+
+10. Which of the following are components of valid informed consent? (select ALL that apply)
+
+    a. Adequate information, including alternatives
+    b. Decision-making capacity
+    c. Voluntariness
+    d. A promise of cure
+    e. Assessment of the patient's understanding
+
+**C. Assertion–Reason (A-R)**
+
+11. **Assertion (A):** Blanket consent taken at admission for "any procedure the doctor thinks fit" is not valid. **Reason (R):** Consent must be specific to the procedure for which it is given.
+
+    a. Both A and R are true, and R is the correct explanation of A
+    b. Both A and R are true, but R is NOT the correct explanation of A
+    c. A is true, R is false
+    d. A is false, R is true
+
+12. **Assertion (A):** A competent adult woman needs her husband's consent for a tubectomy. **Reason (R):** A competent adult's own informed consent is legally sufficient for a procedure on her body.
+
+    a. Both A and R are true, and R is the correct explanation of A
+    b. Both A and R are true, but R is NOT the correct explanation of A
+    c. A is true, R is false
+    d. A is false, R is true
+
+### Answers
+
+**MCQs:** 1-c, 2-a, 3-d, 4-a, 5-d, 6-d, 7-a, 8-d\
+9-abce, 10-abce, 11-a, 12-d
+
+**Case scenario model answers:**
+
+*Case 1: Consent for One Operation, Another Performed*
+
+- **No.** Consent was **specific** to the diagnostic procedure. The patient was a competent adult and there was **no life-threatening emergency**
+- The **mother cannot consent** for a competent adult daughter
+- **Correct course:** complete the diagnostic procedure, let the patient wake up, discuss the findings and options (including fertility-sparing treatment), then take fresh informed consent
+- ***Samira Kohli v. Dr Prabha Manchanda* (2008):** the extended surgery was held to be without consent, and compensation was awarded. The principle at stake is **autonomy**
+
+*Case 2: "Do Not Tell My Wife"*
+
+- **Conflict:** confidentiality and trust (autonomy) versus the duty to protect an **identifiable third party** at serious risk, and her unborn child
+- **First,** counsel him repeatedly, address his fears of stigma, and offer **assisted or joint disclosure**
+- **If he still refuses:** under the **HIV and AIDS Act 2017**, the provider may inform a partner at significant risk after counselling, his refusal, and telling him of the intention to disclose. Do it in person, with counselling. *Mr X v. Hospital Z* (1998) supports this
+- **Family:** HIV test and **ART for Danno** (prevention of parent-to-child transmission); **TB contact screening** and preventive therapy for household contacts; TB **notification** (a legal duty); **document** everything
+
+------------------------------------------------------------------------
+
+## Session A3: Disclosure of Medical Errors
+
+*AETCOM 3.2 · slides and interactive versions: [Chapter 27: AETCOM](aetcom.qmd)*
+
+### Descriptive Questions
+
+**Long Essay**
+
+1. Define medical error. Classify medical errors and describe the ethical basis and the steps of error disclosure.
+
+**Short Essay**
+
+2. Describe Reason's Swiss-cheese model with an example.
+3. Discuss the barriers to disclosure of medical errors and how a just culture addresses them.
+4. Describe the consequences of non-disclosure of a medical error.
+
+**Short Notes**
+
+5. Near miss
+6. Never events
+7. Just culture
+8. Second victim
+9. WHO Surgical Safety Checklist
+
+**Reasoning**
+
+10. Why should a harmless error be disclosed?
+11. Why is blaming individuals counter-productive for patient safety?
+
+**Case Scenario**
+
+12. A wrong drug is given to a 5-year-old during a busy immunisation session (NMC module 3.2, "Seeking immunity").
+
+    a. Identify the active and latent failures.
+    b. How will you disclose it?
+    c. What system changes will you recommend?
+
+### In-Lecture Case Scenarios (model answers below the MCQ key)
+
+**Case 1: Seeking Immunity.** A doctor in a busy immunisation clinic sees **Madhumita (5)**, a child with asthma who is due for a booster. Short of time, he picks up a **loaded syringe lying in the injection room** and injects her. Minutes later the nurse says that syringe held **gentamicin drawn up for another patient**, Mrs Asif. The mother has noticed nothing and the child looks well. (Adapted from NMC AETCOM module 3.2.)
+
+1. Identify the active failure and the latent conditions.
+2. Should the doctor tell the mother, even though the child seems well?
+3. How should the disclosure be made, and what should change in the clinic?
+
+**Case 2: A Near Miss in the Ward.** On a night shift, a nurse is about to start a blood transfusion when the **bedside check** shows that the unit is labelled for a patient with a **similar name** in the next bed. The transfusion is stopped before it starts.
+
+1. Is this an error? What type of event is it?
+2. Should it be reported? Should the patient be told?
+3. What is the just-culture response?
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. According to the principle of ethical error disclosure, a doctor who makes a minor error that causes no harm should:
+
+   a. Not disclose it, since no harm occurred
+   b. Disclose it, since disclosure is rooted in honesty and transparency, not in harm
+   c. Disclose it only if the patient asks directly
+   d. Document it privately but never inform the patient
+
+2. An error that is detected and corrected before it reaches the patient is a:
+
+   a. Near miss
+   b. Sentinel event
+   c. Adverse event
+   d. No-harm event
+
+3. In Reason's Swiss-cheese model, unlabelled pre-filled syringes kept in a shared tray are an example of:
+
+   a. An active failure
+   b. Contributory negligence
+   c. A never event
+   d. A latent condition
+
+4. Under a just culture, a nurse who skips the label check "to save time" (at-risk behaviour) should be:
+
+   a. Coached
+   b. Consoled only
+   c. Dismissed
+   d. Ignored
+
+5. Which is the FIRST step after a medication error is discovered?
+
+   a. Complete the incident report
+   b. Find out which staff member was responsible
+   c. Inform the hospital lawyer
+   d. Attend to the patient's safety and treatment
+
+6. Wrong-site surgery is classified as a:
+
+   a. Near miss
+   b. Never (sentinel) event
+   c. Therapeutic misadventure
+   d. No-harm event
+
+7. According to WHO (2023), approximately what proportion of patients is harmed in health care?
+
+   a. 1 in 1,000
+   b. 1 in 100
+   c. 1 in 10
+   d. 1 in 3
+
+**B. Multiple Correct Answer (MCMA) — select all that apply**
+
+8. Which of the following belong in a good disclosure conversation? (select ALL that apply)
+
+   a. A plain-language explanation of what happened
+   b. A sincere apology
+   c. Blaming the junior nurse
+   d. The plan for monitoring and treatment
+   e. What will change to prevent recurrence
+
+9. Which are recognised barriers to error disclosure? (select ALL that apply)
+
+   a. Fear of litigation
+   b. Hierarchy that discourages juniors from speaking up
+   c. A non-punitive reporting system
+   d. Lack of training in disclosure
+   e. Shame and fear of losing reputation
+
+**C. Assertion–Reason (A-R)**
+
+10. **Assertion (A):** Near misses should be reported through the incident-reporting system. **Reason (R):** Near misses expose the same system weaknesses as harmful events, without harm to patients.
+
+    a. Both A and R are true, and R is the correct explanation of A
+    b. Both A and R are true, but R is NOT the correct explanation of A
+    c. A is true, R is false
+    d. A is false, R is true
+
+11. **Assertion (A):** The person approach to error is the most effective way to improve patient safety. **Reason (R):** Most errors arise from latent conditions in the system rather than from careless individuals alone.
+
+    a. Both A and R are true, and R is the correct explanation of A
+    b. Both A and R are true, but R is NOT the correct explanation of A
+    c. A is true, R is false
+    d. A is false, R is true
+
+### Answers
+
+**MCQs:** 1-b, 2-a, 3-d, 4-a, 5-d, 6-b, 7-c, 8-abde\
+9-abde, 10-a, 11-d
+
+**Case scenario model answers:**
+
+*Case 1: Seeking Immunity*
+
+- **Active failure:** giving an **unlabelled** syringe without checking the right patient, drug, dose and route. **Latent conditions:** pre-loaded unlabelled syringes, a shared injection room, crowding and time pressure, no checklist
+- **Yes.** Disclosure rests on **honesty** and does not depend on harm. The child needs **observation** (an adult dose may be excessive for her), the booster is still due, and the mother must be able to make informed decisions
+- **How:** at once, by the responsible doctor, in private. Explain plainly, **apologise**, describe the plan (observe, review, reschedule the vaccine), give a contact, **document** it and file an **incident report**
+- **System:** never pre-load unlabelled syringes; label at the time of drawing up; check at the point of care; non-punitive reporting and **root-cause analysis**
+
+*Case 2: A Near Miss in the Ward*
+
+- **Yes, an error, and a near miss:** it was caught **before** reaching the patient
+- **Report it** through the incident system. Near misses reveal the same weak spots as harmful events, at no cost to patients
+- Telling the patient is good practice if the patient saw or may learn of it, though no harm occurred
+- **Just culture:** praise the nurse whose check caught it; treat the mix-up as **human error** (console, do not blame); fix the system with two-person checks, wristbands, barcodes and **alerts for look-alike names**
+
+------------------------------------------------------------------------
+
+## Session A4: Fiduciary Duty and the Physician in Society
+
+*AETCOM 3.5 · slides and interactive versions: [Chapter 27: AETCOM](aetcom.qmd)*
+
+### Descriptive Questions
+
+**Long Essay**
+
+1. Explain fiduciary duty in the doctor–patient relationship. Discuss the balance between a doctor's personal and professional life with reference to NMC module 3.5.
+
+**Short Essay**
+
+2. Describe the attributes of professionalism and the regulations governing professional conduct in India.
+3. Discuss passive euthanasia and living wills in India.
+4. Discuss the ethical principles of public-health interventions with examples.
+
+**Short Notes**
+
+5. Parmanand Katara judgment
+6. Gifts and professional boundaries
+7. Burnout in doctors
+8. Doctors as social agents
+9. Socio-ecological model
+
+**Reasoning**
+
+10. Why is accepting a commission for referrals unethical?
+11. Why is active euthanasia illegal while passive euthanasia is permitted?
+
+**Case Scenario**
+
+12. An exhausted surgeon is called at 1 a.m. to see a snake-bite victim (NMC module 3.5, "Is he a human being or a machine?").
+
+    a. What is the surgeon's duty?
+    b. How should he balance personal and professional obligations?
+    c. What system changes would prevent this dilemma?
+
+### In-Lecture Case Scenarios (model answers below the MCQ key)
+
+**Case 1: Is He a Human Being or a Machine?.** A surgeon has run the only nursing home in a small town for 25 years. Today he has operated on **four patients** and seen **40 in OPD**; the night doctor is absent. At **1 a.m.** relatives bring a man bitten by a **snake**. The board outside says **"Open 24 hours"**; the government hospital is **15 km** away. His wife tells them he is exhausted and they should go elsewhere. Overhearing, the surgeon reaches for his clothes. (Adapted from NMC AETCOM module 3.5.)
+
+1. What is the surgeon's duty in this situation?
+2. Is his wife wrong?
+3. How should the system be organised so that this does not recur?
+
+**Case 2: The TB Patient Who Stopped Treatment.** **Mohan (38)** has **sputum-positive pulmonary TB**. After three weeks he stops treatment: he feels better and cannot lose daily wages. He lives in **one room with five family members**, including a **two-year-old**. He refuses to restart.
+
+1. Which ethical principles are in conflict?
+2. List the steps, from least to most restrictive.
+3. Is compulsory isolation ever justified?
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. The doctor–patient relationship is described as fiduciary because:
+
+   a. It is based on trust, with the doctor bound to act in the patient's best interest
+   b. The patient pays a fee
+   c. It is a written contract
+   d. The doctor is a public servant
+
+2. In Parmanand Katara v. Union of India (1989), the Supreme Court held that:
+
+   a. Doctors may refuse medico-legal cases
+   b. Only government hospitals must treat accident victims
+   c. Every doctor must give immediate medical aid to preserve life without waiting for police formalities
+   d. Consent is not needed in emergencies
+
+3. The professional-conduct regulations currently applicable to doctors in India are the:
+
+   a. NMC RMP (Professional Conduct) Regulations, 2023
+   b. Clinical Establishments Rules, 2012
+   c. Medical Council Act, 1933
+   d. IMC (Professional Conduct, Etiquette and Ethics) Regulations, 2002
+
+4. Under the IMC Regulations 2002, indoor patient records must be maintained for:
+
+   a. 1 year
+   b. 3 years
+   c. 5 years
+   d. 10 years
+
+5. Withdrawing life support from a terminally ill patient in accordance with a valid living will is:
+
+   a. Active euthanasia, illegal
+   b. Passive euthanasia, legal with safeguards
+   c. Physician-assisted suicide, legal
+   d. Murder under BNS
+
+6. After the January 2023 modification, a living will must be attested by:
+
+   a. A notary or gazetted officer, with two witnesses
+   b. A Judicial Magistrate First Class
+   c. The District Collector
+   d. The treating doctor alone
+
+7. A village leader offers you an expensive gold chain after his son recovers. The most appropriate response is to:
+
+   a. Accept it, since care is complete
+   b. Accept and share it with the staff
+   c. Decline politely and suggest a contribution to the health centre's welfare fund
+   d. Ask for cash instead
+
+8. In public-health ethics, the principle that education and support should be tried before coercion is:
+
+   a. Reciprocity
+   b. Solidarity
+   c. Utility
+   d. Least restrictive means
+
+**B. Multiple Correct Answer (MCMA) — select all that apply**
+
+9. Which of the following are components of fiduciary duty? (select ALL that apply)
+
+   a. Loyalty
+   b. Confidentiality
+   c. Candour
+   d. Accepting commissions for referrals
+   e. Non-abandonment
+
+10. Which of the following are legal in India? (select ALL that apply)
+
+    a. Passive euthanasia with safeguards
+    b. Executing a living will
+    c. Active euthanasia
+    d. Physician-assisted suicide
+    e. Palliative care to relieve symptoms
+
+**C. Assertion–Reason (A-R)**
+
+11. **Assertion (A):** A doctor who has been working for 18 hours may decline to see an emergency patient without assessing him. **Reason (R):** Fatigue increases the risk of medical error.
+
+    a. Both A and R are true, and R is the correct explanation of A
+    b. Both A and R are true, but R is NOT the correct explanation of A
+    c. A is true, R is false
+    d. A is false, R is true
+
+12. **Assertion (A):** Compulsory isolation of a TB patient who refuses treatment should be the first step. **Reason (R):** Public-health measures should use the least restrictive means.
+
+    a. Both A and R are true, and R is the correct explanation of A
+    b. Both A and R are true, but R is NOT the correct explanation of A
+    c. A is true, R is false
+    d. A is false, R is true
+
+### Answers
+
+**MCQs:** 1-a, 2-c, 3-d, 4-b, 5-b, 6-a, 7-c, 8-d\
+9-abce, 10-abe, 11-d, 12-d
+
+**Case scenario model answers:**
+
+*Case 1: Is He a Human Being or a Machine?*
+
+- **Duty:** a life-threatening emergency, no alternative nearby and a public promise of 24-hour care create a **fiduciary and legal duty** (*Parmanand Katara*; CEA duty to **stabilise**) to assess, start treatment (airway, anti-snake venom) and arrange safe transfer
+- He should **recognise his fatigue**: focus on essentials, call for help, and avoid elective work
+- **His wife** is right to protect his health, which is also a patient-safety issue, but the patient cannot be turned away **unseen**
+- **System:** a second doctor on call, rosters, a referral link with the government hospital and **108** ambulances, an anti-snake-venom protocol, and **honest signage**. The line is drawn by organising services, not by heroism
+
+*Case 2: The TB Patient Who Stopped Treatment*
+
+- **Conflict:** his **autonomy** versus **harm to others** (family and community), and **justice**; beneficence for Mohan himself
+- **Steps:** understand his reasons (wages, side-effects, stigma) → counselling → **DOT** at convenient times or a family treatment supporter → treat side-effects → **nutrition support** (Ni-kshay Poshan Yojana) → contact screening and **TB preventive therapy** for the child
+- **Isolation** only if he remains infectious, keeps refusing and poses a serious risk, after other steps fail
+- It must be **proportionate**, time-limited, lawful and with **reciprocity** (food, wages, care). Coercion first destroys trust
+
+------------------------------------------------------------------------
+
+## Lecture 1: Clinical Establishments Act and THOTA
+
+*CM20.4.L1 · slides and interactive versions: [Chapter 27: AETCOM](aetcom.qmd)*
+
+### Descriptive Questions
+
+**Long Essay**
+
+1. Describe the salient features of the Transplantation of Human Organs and Tissues Act. Add a note on certification of brain-stem death.
+
+**Short Essay**
+
+2. Describe the Clinical Establishments (Registration and Regulation) Act 2010.
+3. Describe living and deceased organ donation under THOTA.
+
+**Short Notes**
+
+4. Required request
+5. NOTTO
+6. Swap donation
+7. Authorisation Committee
+8. Provisional and permanent registration under CEA
+
+**Reasoning**
+
+9. Why are members of the transplant team excluded from the brain-death Board?
+10. Why does the CEA require establishments to display their rates?
+
+**Case Scenario**
+
+11. A 22-year-old on a ventilator after a road accident is suspected to be brain-dead.
+
+    a. Who will certify brain-stem death?
+    b. How will you approach the family about organ donation?
+    c. What is the role of NOTTO, ROTTO and SOTTO?
+
+### In-Lecture Case Scenarios (model answers below the MCQ key)
+
+**Case 1: A Brain-Dead Road-Accident Victim.** **Arjun (22)** is on a ventilator after a severe head injury in a road accident. The treating team suspects **brain-stem death**. His parents are in the ICU waiting area.
+
+1. Who certifies brain-stem death, and how?
+2. How should organ donation be raised with the parents?
+3. What if they decline?
+
+**Case 2: An Unrelated Kidney Donor.** A wealthy businessman with **end-stage kidney disease** brings his **driver**, a young man from a poor village, as his donor. He says the driver is donating **"out of affection"**. The driver knows little about the operation.
+
+1. Is donation by an unrelated person allowed?
+2. What must the hospital do?
+3. What are the red flags, and the penalty for commercial dealing?
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. Under the Clinical Establishments Act 2010, provisional registration is valid for:
+
+   a. 3 months
+   b. 6 months
+   c. 12 months
+   d. 5 years
+
+2. Which clinical establishments are excluded from the Clinical Establishments Act 2010?
+
+   a. Single-doctor clinics
+   b. AYUSH hospitals
+   c. Establishments run by the armed forces
+   d. Diagnostic laboratories
+
+3. The CEA 2010 applies only in states that adopt it because:
+
+   a. It was passed under Article 252, health being a State subject
+   b. It is a temporary ordinance
+   c. It applies only to Union Territories
+   d. The Supreme Court restricted it
+
+4. The district registering authority under the CEA is chaired by the:
+
+   a. Chief Medical Officer
+   b. District Collector
+   c. District Judge
+   d. Superintendent of Police
+
+5. Under THOTA, the Board certifying brain-stem death consists of:
+
+   a. 2 doctors
+   b. 3 doctors
+   c. 4 doctors
+   d. 5 doctors
+
+6. Under the THOTA Rules 2014, the brain-stem death tests in an adult are repeated after at least:
+
+   a. 1 hour
+   b. 6 hours
+   c. 12 hours
+   d. 24 hours
+
+7. The punishment for commercial dealing in human organs under THOTA (as amended in 2011) is:
+
+   a. Up to 2 years
+   b. Life imprisonment
+   c. Fine only
+   d. 5 to 10 years and a fine of ₹20 lakh to ₹1 crore
+
+8. The 2023 "One Nation, One Policy" changes to organ allocation:
+
+   a. Introduced a domicile requirement
+   b. Removed the upper age limit of 65 for deceased-donor recipients
+   c. Banned swap transplants
+   d. Made registration fees compulsory
+
+**B. Multiple Correct Answer (MCMA) — select all that apply**
+
+9. Under THOTA as amended in 2011, which of the following are "near relatives"? (select ALL that apply)
+
+   a. Grandmother
+   b. Grandson
+   c. Spouse
+   d. Cousin
+   e. Sister
+
+10. Which of the following are duties of a clinical establishment under the CEA? (select ALL that apply)
+
+    a. Display rates of services
+    b. Stabilise an emergency medical condition
+    c. Maintain records
+    d. Advertise success rates
+    e. Meet minimum standards
+
+**C. Assertion–Reason (A-R)**
+
+11. **Assertion (A):** Under THOTA, an unrelated living donor may donate a kidney out of affection or attachment. **Reason (R):** Such a donation requires prior approval of the Authorisation Committee.
+
+    a. Both A and R are true, and R is the correct explanation of A
+    b. Both A and R are true, but R is NOT the correct explanation of A
+    c. A is true, R is false
+    d. A is false, R is true
+
+### Answers
+
+**MCQs:** 1-c, 2-c, 3-a, 4-b, 5-c, 6-b, 7-d, 8-b\
+9-abce, 10-abce, 11-b
+
+**Case scenario model answers:**
+
+*Case 1: A Brain-Dead Road-Accident Victim*
+
+- **Board of four:** the RMP in charge of the hospital, an independent specialist, a neurologist or neurosurgeon (or alternatives), and the treating RMP; **none from the transplant team**
+- Exclude sedatives, hypothermia and metabolic causes; test brain-stem reflexes and **apnoea**, **twice, at least 6 hours apart**
+- **Required request:** after death is certified, the transplant coordinator and doctor ask compassionately, in private, whether Arjun had pledged donation, and explain the option to donate or decline
+- **If they decline,** respect the decision. If they agree, inform the retrieval centre and SOTTO/ROTTO; as a **medico-legal case**, coordinate with police for the post-mortem
+
+*Case 2: An Unrelated Kidney Donor*
+
+- **Allowed** only for reasons of **affection or attachment**, with **prior approval of the Authorisation Committee**
+- **The committee** interviews donor and recipient **separately**, checks documents and evidence of a long relationship, ensures **no payment or coercion**, and confirms informed, voluntary consent
+- **Red flags:** a large economic gap, a recent acquaintance, no evidence of the relationship, a donor unaware of the risks, middlemen
+- **Commercial dealing:** **5–10 years** and a fine of **₹20 lakh – ₹1 crore**; doctors involved face removal from the register
+
+------------------------------------------------------------------------
+
+## Lecture 2: Consumer Protection Act and Medical Negligence
+
+*CM20.4.L2 · slides and interactive versions: [Chapter 27: AETCOM](aetcom.qmd)*
+
+### Descriptive Questions
+
+**Long Essay**
+
+1. Define medical negligence. Describe its essential elements, types, and the measures doctors can take to prevent litigation.
+
+**Short Essay**
+
+2. Describe the Consumer Protection Act 2019 with reference to medical services.
+3. Differentiate civil and criminal negligence. Add a note on the Jacob Mathew guidelines.
+
+**Short Notes**
+
+4. Res ipsa loquitur
+5. Bolam test
+6. V.P. Shantha judgment
+7. Vicarious liability
+8. Consumer commissions
+
+**Reasoning**
+
+9. Why is a failed sterilisation not, by itself, negligence?
+10. Why are good medical records the doctor's best defence?
+
+**Case Scenario**
+
+11. A woman develops pain and fever after a caesarean section; a scan shows a retained swab.
+
+    a. Which forum will hear her complaint?
+    b. Which doctrine applies?
+    c. Who is liable?
+
+### In-Lecture Case Scenarios (model answers below the MCQ key)
+
+**Case 1: A Retained Swab.** Three months after a **caesarean section** in a private hospital, a woman has abdominal pain and fever. A scan shows a **retained gauze swab**. She paid **₹80,000** for the delivery and files a consumer complaint for **₹30 lakh**.
+
+1. Which consumer commission will hear the case?
+2. Which legal doctrine applies?
+3. Who is liable, and how could this have been prevented?
+
+**Case 2: A Failed Sterilisation.** A woman becomes **pregnant 18 months after a tubectomy** at a government camp. She accuses the surgeon of negligence and asks the police to file a criminal case.
+
+1. Is a sterilisation failure, by itself, negligence?
+2. Is a criminal case appropriate?
+3. What remedy does she have?
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. A patient seeking compensation for medical negligence must establish duty of care, breach of that duty, and:
+
+   a. The doctor's financial status
+   b. Resulting damage caused by the breach
+   c. A prior criminal conviction
+   d. A written admission of guilt
+
+2. Medical services were brought under consumer-protection law by:
+
+   a. Indian Medical Association v. V.P. Shantha
+   b. Jacob Mathew v. State of Punjab
+   c. Parmanand Katara v. Union of India
+   d. Kusum Sharma v. Batra Hospital
+
+3. Under the Consumer Protection (Jurisdiction) Rules 2021, a District Commission hears complaints where the value paid for the service is up to:
+
+   a. ₹20 lakh
+   b. ₹50 lakh
+   c. ₹1 crore
+   d. ₹2 crore
+
+4. The limitation period for filing a consumer complaint under CPA 2019 is:
+
+   a. 90 days
+   b. 1 year
+   c. 2 years
+   d. 3 years
+
+5. The test that a doctor is not negligent if they acted in accordance with a practice accepted by a responsible body of medical opinion is the:
+
+   a. Gillick test
+   b. Bolitho test
+   c. Bolam test
+   d. M'Naghten rule
+
+6. Under BNS 2023 s.106(1), death caused by the negligence of a registered medical practitioner while performing a medical procedure is punishable with imprisonment up to:
+
+   a. 6 months
+   b. 2 years
+   c. 5 years
+   d. 7 years
+
+7. A surgical swab left in the abdomen after laparotomy is a classic example of:
+
+   a. Contributory negligence
+   b. Novus actus interveniens
+   c. Therapeutic misadventure
+   d. Res ipsa loquitur
+
+8. In Jacob Mathew v. State of Punjab (2005), the Supreme Court held that a private criminal complaint of medical negligence:
+
+   a. Should lead to immediate arrest
+   b. Must be supported by a credible opinion from another competent doctor
+   c. Can only be filed by the police
+   d. Must be heard by a consumer commission
+
+**B. Multiple Correct Answer (MCMA) — select all that apply**
+
+9. Which of the following are valid defences against a charge of negligence? (select ALL that apply)
+
+   a. The care followed accepted practice
+   b. An error of judgement, not negligence
+   c. Complaint filed after the limitation period
+   d. The doctor was very busy
+   e. No causal link to the damage
+
+10. Under V.P. Shantha, which of the following fall within the CPA? (select ALL that apply)
+
+    a. A private clinic that charges fees
+    b. Free patients in a hospital where some patients pay
+    c. Treatment paid for by an insurer
+    d. A hospital that treats everyone entirely free
+
+**C. Assertion–Reason (A-R)**
+
+11. **Assertion (A):** A known complication that occurs despite proper care is not necessarily negligence. **Reason (R):** The standard of care is reasonable skill and care, not a guarantee of success.
+
+    a. Both A and R are true, and R is the correct explanation of A
+    b. Both A and R are true, but R is NOT the correct explanation of A
+    c. A is true, R is false
+    d. A is false, R is true
+
+12. **Assertion (A):** Criminal negligence requires a higher degree of negligence than civil negligence. **Reason (R):** Criminal liability needs gross negligence or recklessness, proved beyond reasonable doubt.
+
+    a. Both A and R are true, and R is the correct explanation of A
+    b. Both A and R are true, but R is NOT the correct explanation of A
+    c. A is true, R is false
+    d. A is false, R is true
+
+### Answers
+
+**MCQs:** 1-b, 2-a, 3-b, 4-c, 5-c, 6-b, 7-d, 8-b\
+9-abce, 10-abc, 11-a, 12-a
+
+**Case scenario model answers:**
+
+*Case 1: A Retained Swab*
+
+- **District Commission:** jurisdiction depends on the **value paid** for the service (up to ₹50 lakh). The complaint must be filed within **2 years**
+- ***Res ipsa loquitur*:** the facts speak for themselves, so the **burden shifts** to the doctor and hospital. All four Ds are evident
+- **Liability:** the surgeon, and the hospital through **vicarious liability** for its nursing staff (swab count). Honest disclosure and fair settlement are better than a weak defence
+- **Prevention:** swab and instrument counts, the WHO Surgical Safety Checklist, radio-opaque swabs
+
+*Case 2: A Failed Sterilisation*
+
+- **Not by itself.** Every method has a small **known failure rate** (e.g. recanalisation). The Supreme Court held this in *State of Punjab v. Shiv Ram* (2005). Negligence needs proof of a breach of standard care
+- **Consent** should have recorded the failure rate and the advice to report a missed period at once
+- **Criminal case:** no. There is no **gross** negligence, and under ***Jacob Mathew*** a complaint needs a credible opinion from another doctor; arrest is not routine
+- **Remedy:** compensation under the **Family Planning Indemnity Scheme** (no need to prove negligence), and counselling about the option of **MTP**
+
+------------------------------------------------------------------------
+
+## Lecture 3: NMC Act, Epidemic Diseases Act and RPwD Act
+
+*CM20.4.L3 · slides and interactive versions: [Chapter 27: AETCOM](aetcom.qmd)*
+
+### Descriptive Questions
+
+**Long Essay**
+
+1. Describe the salient features of the National Medical Commission Act 2019.
+
+**Short Essay**
+
+2. Describe the Epidemic Diseases Act 1897 and its 2020 amendment.
+3. Describe the salient features of the Rights of Persons with Disabilities Act 2016.
+
+**Short Notes**
+
+4. Ethics and Medical Registration Board
+5. National Exit Test
+6. Benchmark disability
+7. UDID card
+8. Healthcare service personnel under the 2020 amendment
+
+**Reasoning**
+
+9. Why is the Epidemic Diseases Act criticised as outdated?
+10. Why did the RPwD Act expand the list of disabilities?
+
+**Case Scenario**
+
+11. An ANM suffers a fractured wrist when residents attack her during contact tracing in an epidemic.
+
+    a. Does the Epidemic Diseases Act apply?
+    b. What penalties apply?
+    c. How can such incidents be prevented?
+
+### In-Lecture Case Scenarios (model answers below the MCQ key)
+
+**Case 1: Health Workers Attacked During an Outbreak.** During the COVID-19 epidemic, an **ASHA** and an **ANM** doing house-to-house contact tracing are surrounded, abused and pushed by residents. The ANM suffers a **fractured wrist**, and their two-wheeler is smashed.
+
+1. Does the Epidemic Diseases Act protect them?
+2. What penalties apply?
+3. How could such incidents be prevented?
+
+**Case 2: A Child with Thalassaemia.** The parents of **Ravi (8)**, who has **thalassaemia major** and needs monthly transfusions, ask whether he is "disabled" under the law and what help he can get.
+
+1. Is thalassaemia a specified disability?
+2. How is eligibility for benefits decided?
+3. What benefits can he receive?
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. The National Medical Commission was constituted in:
+
+   a. 2017
+   b. 2019
+   c. 2020
+   d. 2023
+
+2. Which of the following is NOT one of the four autonomous boards of the NMC?
+
+   a. Undergraduate Medical Education Board
+   b. Medical Assessment and Rating Board
+   c. Ethics and Medical Registration Board
+   d. Medical Research and Innovation Board
+
+3. The National Medical Register is maintained by the:
+
+   a. EMRB
+   b. PGMEB
+   c. MARB
+   d. UGMEB
+
+4. The Epidemic Diseases Act was first enacted in 1897 to control:
+
+   a. Cholera
+   b. Smallpox
+   c. Bubonic plague
+   d. Influenza
+
+5. Under the Epidemic Diseases (Amendment) Act 2020, causing grievous hurt to a healthcare worker during an epidemic is punishable with:
+
+   a. 3 months to 5 years
+   b. 6 months to 7 years and fine of ₹1–5 lakh
+   c. Fine only
+   d. Up to 1 year
+
+6. Compensation for property damaged during violence against health workers under the 2020 amendment is:
+
+   a. Twice the fair market value
+   b. Equal to market value
+   c. Three times the market value
+   d. Decided by the hospital
+
+7. The RPwD Act 2016 recognises how many specified disabilities?
+
+   a. 7
+   b. 14
+   c. 21
+   d. 25
+
+8. A "benchmark disability" under the RPwD Act means at least:
+
+   a. 20%
+   b. 33%
+   c. 40%
+   d. 50%
+
+**B. Multiple Correct Answer (MCMA) — select all that apply**
+
+9. Which of the following are specified disabilities under the RPwD Act 2016? (select ALL that apply)
+
+   a. Thalassaemia
+   b. Acid-attack victims
+   c. Parkinson's disease
+   d. Diabetes mellitus
+   e. Autism spectrum disorder
+
+10. Which of the following are true of offences under the Epidemic Diseases (Amendment) Act 2020? (select ALL that apply)
+
+    a. They are cognizable
+    b. They are non-bailable
+    c. Investigation must be completed within 30 days
+    d. They apply at all times, not only during epidemics
+    e. ASHAs are protected
+
+**C. Assertion–Reason (A-R)**
+
+11. **Assertion (A):** The RPwD Act reserves at least 4% of government jobs for persons with benchmark disabilities. **Reason (R):** The Act reserves at least 5% of seats in government higher-education institutions.
+
+    a. Both A and R are true, and R is the correct explanation of A
+    b. Both A and R are true, but R is NOT the correct explanation of A
+    c. A is true, R is false
+    d. A is false, R is true
+
+### Answers
+
+**MCQs:** 1-c, 2-d, 3-a, 4-c, 5-b, 6-a, 7-c, 8-c\
+9-abce, 10-abce, 11-b
+
+**Case scenario model answers:**
+
+*Case 1: Health Workers Attacked During an Outbreak*
+
+- **Yes.** ASHAs and ANMs are **healthcare service personnel**, and the incident occurred **during an epidemic**
+- **Fracture = grievous hurt:** 6 months – 7 years and a fine of ₹1–5 lakh. Violence itself: 3 months – 5 years and ₹50,000–2 lakh
+- **The vehicle:** compensation of **twice its fair market value**. Offences are cognizable and non-bailable; investigation within 30 days
+- **Prevention:** engage community and religious leaders, clear risk communication, counter rumours, police support in hotspots
+
+*Case 2: A Child with Thalassaemia*
+
+- **Yes.** **Blood disorders** (haemophilia, thalassaemia, sickle-cell disease) are among the **21 specified disabilities** of the RPwD Act 2016
+- A notified **medical authority** assesses him using the government's assessment guidelines. **Benchmark disability (≥40%)** opens most benefits
+- **UDID card** through the Swavlamban portal
+- **Benefits:** free education (6–18 years) and inclusive schooling, later reservation in higher education (5%) and government jobs (4%), state disability schemes; free transfusion and chelation under state programmes
+
+------------------------------------------------------------------------
+
+## Lecture 4: Other Health Legislation (MHCA, HIV/AIDS Act, DPDP Act)
+
+*CM20.4.L4 · slides and interactive versions: [Chapter 27: AETCOM](aetcom.qmd)*
+
+### Descriptive Questions
+
+**Long Essay**
+
+1. Describe the salient features of the Mental Healthcare Act 2017.
+
+**Short Essay**
+
+2. Describe the HIV and AIDS (Prevention and Control) Act 2017.
+3. Describe the Digital Personal Data Protection Act 2023 and its relevance to health care.
+
+**Short Notes**
+
+4. Advance directive
+5. Section 115 of MHCA
+6. HIV Ombudsman
+7. Data fiduciary
+8. PC-PNDT Act
+9. MTP (Amendment) Act 2021
+
+**Reasoning**
+
+10. Why was attempted suicide decriminalised?
+11. Why should patient reports not be shared on personal messaging apps?
+
+**Case Scenario**
+
+12. An HIV-positive employee is dismissed after his report is circulated in a WhatsApp group.
+
+    a. Which laws are breached?
+    b. What remedies does he have?
+    c. What is good practice in sharing reports?
+
+### In-Lecture Case Scenarios (model answers below the MCQ key)
+
+**Case 1: Attempted Suicide in Casualty.** A **19-year-old student** is brought to casualty after drinking an **organophosphate** insecticide following exam failure. After stabilisation, a constable asks the doctor to help "book him for attempted suicide".
+
+1. What is the legal position on attempted suicide?
+2. What are the doctor's duties?
+3. What care does he need after stabilisation?
+
+**Case 2: Reports on WhatsApp.** To "save time", a private laboratory posts a patient's **HIV-positive report** in a **WhatsApp group** of the referring clinic's staff. It is forwarded, his employer learns of it, and he is **dismissed**.
+
+1. Which laws have been breached?
+2. What remedies does the patient have?
+3. What is good practice for sharing reports?
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. Section 115 of the Mental Healthcare Act 2017 provides that a person who attempts suicide:
+
+   a. Shall be imprisoned for one year
+   b. Must be admitted for 90 days
+   c. Is presumed to be under severe stress and shall not be punished
+   d. Loses the right to consent
+
+2. Under the MHCA 2017, which of the following is prohibited?
+
+   a. ECT with anaesthesia and muscle relaxants
+   b. Advance directives
+   c. Voluntary admission
+   d. ECT without anaesthesia and muscle relaxants
+
+3. A person's written instruction about how they wish to be treated for a future mental illness, under MHCA 2017, is:
+
+   a. A living will under Common Cause
+   b. An advance directive
+   c. A nominated representative
+   d. Supported admission
+
+4. Under the HIV and AIDS Act 2017, complaints of discrimination are heard by the:
+
+   a. State Ombudsman
+   b. District Collector
+   c. Consumer Commission only
+   d. NACO
+
+5. Under the DPDP Act 2023, a hospital that decides why and how patients' personal data are processed is a:
+
+   a. Data principal
+   b. Consent manager
+   c. Data fiduciary
+   d. Data Protection Board
+
+6. The maximum penalty under the DPDP Act for failing to take reasonable security safeguards is:
+
+   a. ₹10 crore
+   b. ₹50 crore
+   c. ₹250 crore
+   d. ₹500 crore
+
+7. Which of the following may personal data be processed for WITHOUT consent under the DPDP Act?
+
+   a. Marketing of a new clinic
+   b. Research by a drug company
+   c. Selling to an insurer
+   d. A medical emergency threatening life
+
+8. The MTP (Amendment) Act 2021 allows termination on the opinion of ONE provider up to:
+
+   a. 12 weeks
+   b. 20 weeks
+   c. 24 weeks
+   d. No limit
+
+**B. Multiple Correct Answer (MCMA) — select all that apply**
+
+9. Which of the following are provisions of the HIV and AIDS (Prevention and Control) Act 2017? (select ALL that apply)
+
+   a. Prohibition of discrimination in employment
+   b. Informed consent for HIV testing
+   c. Compulsory HIV testing before employment
+   d. Confidentiality of HIV status
+   e. An Ombudsman in each state
+
+10. Which of the following are rights or features under the Mental Healthcare Act 2017? (select ALL that apply)
+
+    a. Right to access mental healthcare
+    b. Nominated representative
+    c. Mental Health Review Boards
+    d. Chaining of violent patients
+    e. Insurance cover for mental illness
+
+**C. Assertion–Reason (A-R)**
+
+11. **Assertion (A):** Under the HIV and AIDS Act, a provider may inform a partner at significant risk in certain conditions. **Reason (R):** The Act permits disclosure only after the person is counselled, refuses to tell the partner, and is told of the intention to disclose.
+
+    a. Both A and R are true, and R is the correct explanation of A
+    b. Both A and R are true, but R is NOT the correct explanation of A
+    c. A is true, R is false
+    d. A is false, R is true
+
+### Answers
+
+**MCQs:** 1-c, 2-d, 3-b, 4-a, 5-c, 6-c, 7-d, 8-b\
+9-abde, 10-abce, 11-a
+
+**Case scenario model answers:**
+
+*Case 1: Attempted Suicide in Casualty*
+
+- **MHCA s.115:** a person who attempts suicide is **presumed to be under severe stress** and is not to be punished; the government must provide care and rehabilitation. The **BNS 2023** has no general offence of attempted suicide
+- **Doctor's duties:** treat first; register a **medico-legal case** and inform the police, as for any poisoning; keep confidentiality otherwise
+- **After stabilisation:** suicide-risk assessment and **psychiatric evaluation**, treatment of any depression, safety planning, family support and counselling
+- **Avoid** stigma and blame; arrange follow-up and helplines (Tele-MANAS **14416**)
+
+*Case 2: Reports on WhatsApp*
+
+- **HIV and AIDS Act 2017:** breach of **confidentiality**; his **dismissal is prohibited discrimination**
+- **DPDP Act 2023:** the laboratory, as **data fiduciary**, failed to protect data; breaches must be reported, and penalties reach ₹250 crore as the Rules phase in. Also a breach of **IMC Reg. 2.2** and a **deficiency in service** under the CPA
+- **Remedies:** complaint to the state **HIV Ombudsman** (reinstatement), the consumer commission (compensation), the Medical Council, and the Data Protection Board
+- **Good practice:** a secure portal or encrypted channel, need-to-know access, the patient's consent, no personal messaging groups, de-identified data for discussion
+
+------------------------------------------------------------------------
+
+## Research Ethics
+
+*Misc. L58 · slides and interactive versions: [Chapter 27: AETCOM](aetcom.qmd)*
+
+### Descriptive Questions
+
+**Long Essay**
+
+1. Describe the ethical principles of research involving human participants. Add a note on the composition and functions of an ethics committee.
+
+**Short Essay**
+
+2. Describe the historical milestones in research ethics.
+3. Describe informed consent in research.
+
+**Short Notes**
+
+4. Belmont Report
+5. Declaration of Helsinki
+6. CTRI
+7. Vulnerable participants
+8. Types of ethics review
+9. ICMR general principles
+
+**Reasoning**
+
+10. Why must trials be registered before enrolment?
+11. Why must the ethics committee chairperson come from outside the institution?
+
+**Case Scenario**
+
+12. Investigators propose that a hostel warden sign consent for 300 schoolgirls in a vaccine study.
+
+    a. What is wrong with this plan?
+    b. What is the correct consent process?
+    c. What approvals are needed?
+
+### In-Lecture Case Scenarios (model answers below the MCQ key)
+
+**Case 1: Consent in a School Vaccine Study.** Investigators plan to test a **new vaccine** on **300 girls aged 10–14** in a **tribal residential school**. To save time, they propose that the **hostel warden** sign consent for all of them.
+
+1. What is wrong with this plan?
+2. What is the correct consent process?
+3. What other approvals and safeguards are needed?
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. The Belmont Report's three principles were formulated in direct response to which event?
+
+   a. The Nuremberg trials
+   b. The Tuskegee Syphilis Study
+   c. The Declaration of Helsinki
+   d. The Universal Declaration of Human Rights
+
+2. The Nuremberg Code (1947) states that which of the following is "absolutely essential"?
+
+   a. The voluntary consent of the human subject
+   b. Ethics committee approval
+   c. Placebo control
+   d. Registration of the trial
+
+3. Which Belmont principle is applied through fair selection of research participants?
+
+   a. Respect for persons
+   b. Beneficence
+   c. Justice
+   d. Non-maleficence
+
+4. According to the ICMR 2017 guidelines, the chairperson of an ethics committee should be:
+
+   a. The head of the institution
+   b. A government official
+   c. The principal investigator
+   d. From outside the institution
+
+5. Under ICMR 2017, an ethics committee should have:
+
+   a. 3–5 members
+   b. 7–15 members
+   c. 15–25 members
+   d. At least 25 members
+
+6. Research involving more than minimal risk or vulnerable participants requires:
+
+   a. Exemption from review
+   b. Expedited review
+   c. Full-committee review
+   d. No review
+
+7. Under ICMR guidelines, written assent is obtained from children aged:
+
+   a. 12–18 years
+   b. 7–12 years
+   c. 5–7 years
+   d. Above 18 years
+
+8. Registration of clinical trials in the Clinical Trials Registry – India became mandatory in:
+
+   a. 2005
+   b. 2009
+   c. 2017
+   d. 2019
+
+**B. Multiple Correct Answer (MCMA) — select all that apply**
+
+9. Which of the following must be in a participant information sheet? (select ALL that apply)
+
+   a. Purpose and procedures
+   b. Right to withdraw without penalty
+   c. Compensation for research-related injury
+   d. A guarantee of benefit
+   e. Confidentiality arrangements
+
+10. Which of the following are ICMR 2017 general principles? (select ALL that apply)
+
+    a. Voluntariness
+    b. Non-exploitation
+    c. Risk minimisation
+    d. Profit maximisation
+    e. Environmental protection
+
+**C. Assertion–Reason (A-R)**
+
+11. **Assertion (A):** Audio-video recording of consent is required for vulnerable participants in trials of new chemical entities. **Reason (R):** The NDCT Rules 2019 require additional consent safeguards for vulnerable participants.
+
+    a. Both A and R are true, and R is the correct explanation of A
+    b. Both A and R are true, but R is NOT the correct explanation of A
+    c. A is true, R is false
+    d. A is false, R is true
+
+### Answers
+
+**MCQs:** 1-b, 2-a, 3-c, 4-d, 5-b, 6-c, 7-a, 8-b\
+9-abce, 10-abce, 11-a
+
+**Case scenario model answers:**
+
+*Case 1: Consent in a School Vaccine Study*
+
+- **The warden is not the legally authorised representative.** The girls are **vulnerable** three ways: children, a tribal community, and in a dependent position
+- **Consent:** from **parents or guardians**, in their language, with an impartial witness if they cannot read; **assent** from each girl (oral at 10–12, written at 12–14); freedom to refuse with no penalty
+- **Approvals:** **full-committee** EC review, **CDSCO** approval, **CTRI** registration before enrolment, **audio-video consent** for a new vaccine in vulnerable participants
+- **Safeguards:** serious adverse event reporting, compensation for injury, community engagement. This echoes the **HPV demonstration project** criticised in 2013
