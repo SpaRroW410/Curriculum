@@ -125,6 +125,9 @@ addressing more than one of these components at once — e.g. a message
 raising perceived severity without also raising self-efficacy can simply
 produce anxiety without behaviour change.
 
+**More behaviour-change models** (Maslow, stages of change, 5A/5R/4D,
+socio-ecological model): see [Chapter 27](aetcom.qmd#why-behaviour-change-models-matter).
+
 ---
 
 ## The GATHER Model for Health Counselling {background-color="#E3F2E1"}

@@ -26,10 +26,9 @@ revealjs-plugins:
 
 **Learning Objectives:**
 
-- Communicate effectively (Kalamazoo, SPIKES, teach-back)
+- Communicate effectively (Kalamazoo, SPIKES) and apply behaviour-change models (HBM, stages of change, 5A/5R)
 - Apply the four principles of bioethics; obtain valid informed consent
-- Disclose a medical error (AETCOM 3.2)
-- Explain fiduciary duty and the physician's role in society (AETCOM 3.5)
+- Disclose medical errors (3.2); explain fiduciary duty and the doctor's social role (3.5)
 - Describe the health laws of CM20.4
 - Outline research ethics: ICMR 2017, ethics committees, CTRI
 
@@ -47,7 +46,7 @@ and CM1.10, and the health laws (CM20.4) are four lectures.
 
 | Part | Sessions | Codes |
 |---|---|---|
-| **A. AETCOM (small-group teaching)** | A1 Communication · A2 Bioethics, consent and confidentiality · A3 Disclosure of medical errors · A4 Fiduciary duty and the physician in society | CM1.9, CM1.10, AETCOM 3.1–3.5 |
+| **A. AETCOM (small-group teaching)** | A1 Communication · A2 Behaviour-change and counselling models · A3 Bioethics, consent and confidentiality · A4 Disclosure of medical errors · A5 Fiduciary duty and the physician in society | CM1.9, CM1.10, CM4.2, AETCOM 3.1–3.5 |
 | **B. Health laws (lectures)** | L1 CEA and THOTA · L2 CPA and medical negligence · L3 NMC Act, Epidemic Diseases Act, RPwD Act · L4 MHCA, HIV/AIDS Act, DPDP Act | CM20.4 |
 | **C. Research ethics** | ICMR guidelines, ethics committees, CTRI | Misc. L58 |
 
@@ -57,7 +56,7 @@ Each session ends with **descriptive practice questions** and **Self-Check MCQs*
 
 ## AETCOM Session A1: Communication and the Doctor–Patient Relationship {background-color="#E6EEF5"}
 
-📚 **AETCOM Session 1 of 4** · **CM1.9 · CM1.10 · AETCOM 3.1**
+📚 **AETCOM Session 1 of 5** · **CM1.9 · CM1.10 · AETCOM 3.1**
 
 *The communication process, active listening, the Kalamazoo consensus, models of the doctor–patient relationship and breaking bad news*
 
@@ -240,14 +239,9 @@ Emotions must be addressed before information can be absorbed. The **NURSE** sta
 
 **SPIKES** (Baile and colleagues, 2000) structures the hardest conversation in medicine:
 
-- **S, Setting:** private room, sit down, enough time, phone silenced, family present if the patient wishes
-- **P, Perception:** "What do you understand about your illness so far?"
-- **I, Invitation:** "How much detail would you like me to go into?"
-- **K, Knowledge:** a warning shot ("I'm afraid the news is not good"), then small chunks in plain language
-- **E, Emotions:** respond with empathy (NURSE) and silence before moving on
-- **S, Strategy and Summary:** agree on next steps together; offer a follow-up meeting
+![The SPIKES protocol: Setting, Perception, Invitation, Knowledge, Emotions, Strategy and Summary](../images/aetcom/spikes.svg){.slide-img .nostretch width="900px"}
 
-**Indian context:** families often ask doctors to withhold a diagnosis from the patient ("collusion"). Explore the family's fears, but the **competent patient's right to know** comes first. Ask the patient how they wish information to be shared.
+**Indian context:** families often ask doctors to hide a diagnosis ("collusion"). Explore their fears, but the **competent patient's right to know** comes first.
 
 ---
 
@@ -543,9 +537,688 @@ Which of the following are among the seven Kalamazoo essential elements? (select
 
 ---
 
-## AETCOM Session A2: Bioethics, Informed Consent and Confidentiality {background-color="#E6EEF5"}
+## AETCOM Session A2: Models of Health Behaviour and Counselling {background-color="#E6EEF5"}
 
-📚 **AETCOM Session 2 of 4** · **AETCOM 3.3 · 3.4**
+📚 **AETCOM Session 2 of 5** · **CM1.9 · CM4.2 · AETCOM 3.1**
+
+*Why people do or do not change their health behaviour, and how a doctor can help: Maslow, the Health Belief Model, stages of change, 5A/5R/4D, motivational interviewing, and community-level models*
+
+---
+
+## Why Behaviour-Change Models Matter {background-color="#E3F2E1"}
+
+🟢 **MUST KNOW**
+
+**Knowledge alone rarely changes behaviour** (the KAP gap). A model shows *why* a person is not acting and *which lever to pull*.
+
+| Level | Model | Key idea |
+|---|---|---|
+| **Individual** | Maslow's hierarchy of needs | Basic needs come first |
+| | Health Belief Model | Perceived threat weighed against benefits and barriers |
+| | Transtheoretical Model (stages of change) | Change happens in stages; match the help to the stage |
+| | Theory of Planned Behaviour | Attitude, norms and control shape intention |
+| **Interpersonal** | Social Cognitive Theory | Self-efficacy; learning from role models |
+| **Community** | Diffusion of Innovations | New practices spread through groups of adopters |
+| **Ecological** | Bronfenbrenner; socio-ecological model | Nested levels of influence |
+| **Planning** | PRECEDE–PROCEED | Diagnose before you intervene |
+
+---
+
+## Maslow's Hierarchy of Needs {background-color="#E3F2E1"}
+
+🟢 **MUST KNOW**
+
+![Maslow's hierarchy of needs: physiological, safety, love and belonging, esteem, self-actualisation](../images/aetcom/maslow.svg){.slide-img .nostretch width="880px"}
+
+**Abraham Maslow (1943):** lower **deficiency needs** must be largely met before a person is motivated by higher **growth needs**.
+
+---
+
+## Maslow in Community Practice {background-color="#FFF6DA"}
+
+🟡 **SHOULD KNOW**
+
+- **The patient:** a daily-wage TB patient who is hungry and fears losing work will not prioritise "take your tablets daily". Meet **physiological and safety** needs first: nutrition support (Ni-kshay Poshan Yojana), DOT at convenient times, wage protection.
+- **Disasters:** water, food, shelter and safety first; psychosocial support and rehabilitation later (Chapter 18).
+- **Health-worker motivation:** fair pay and safe working conditions (lower needs), then recognition, training and career growth (esteem, self-actualisation).
+- **The elderly and the disabled:** safety and belonging (loneliness, abuse) are often unmet before medical needs are addressed.
+- **Counselling:** ask what the person needs *now*. Advice that ignores a pressing lower need is rarely followed.
+
+**Limitations:** the order is not rigid. People may pursue higher needs while lower ones are unmet, and collectivist cultures may rank belonging higher.
+
+---
+
+## The Health Belief Model {background-color="#E3F2E1"}
+
+🟢 **MUST KNOW**
+
+![The Health Belief Model: perceived susceptibility and severity create threat; benefits minus barriers, cues to action and self-efficacy determine the likelihood of action](../images/aetcom/hbm.svg){.slide-img .nostretch width="900px"}
+
+Developed in the 1950s by **Hochbaum, Rosenstock and Kegels** (US Public Health Service) to explain why people did not attend **free chest X-ray screening for TB**. See also [Chapter 22](health-education.qmd).
+
+---
+
+## Applying the HBM: Cervical Cancer Screening {background-color="#FFF6DA"}
+
+🟡 **SHOULD KNOW**
+
+| Construct | What the woman believes | What the programme does |
+|---|---|---|
+| **Perceived susceptibility** | "I have no symptoms; it won't happen to me" | Explain risk: HPV, age 30 and above, no symptoms early |
+| **Perceived severity** | "Even if it does, it's minor" | Cervical cancer is the 2nd commonest cancer in Indian women and kills when found late |
+| **Perceived benefits** | "Will a test help?" | VIA finds pre-cancer, which can be treated the same day |
+| **Perceived barriers** | Cost, travel, embarrassment, a male examiner | Free VIA at the Health and Wellness Centre, female ANM, camps nearby |
+| **Cues to action** | — | ASHA visit, SMS reminder, a neighbour's diagnosis, a media campaign |
+| **Self-efficacy** | "I can't go alone" | ASHA accompanies her; explain that the test is quick and simple |
+
+---
+
+## The Transtheoretical Model: Stages of Change {background-color="#E3F2E1"}
+
+🟢 **MUST KNOW**
+
+![Stages of change: precontemplation, contemplation, preparation, action, maintenance, with relapse returning to an earlier stage](../images/aetcom/ttm_stages.svg){.slide-img .nostretch width="880px"}
+
+**Prochaska and DiClemente (1983):** people often cycle through the stages several times before lasting change.
+
+---
+
+## Stage-Matched Intervention {background-color="#E3F2E1"}
+
+🟢 **MUST KNOW**
+
+| Stage | Defining feature (a smoker) | What the doctor does |
+|---|---|---|
+| **Precontemplation** | No intention to change in the next **6 months**: "I enjoy my bidi" | Raise awareness; use the **5R**; do not argue |
+| **Contemplation** | Intends to change within 6 months but is **ambivalent** | Explore pros and cons; **motivational interviewing** |
+| **Preparation** | Intends to act within **30 days**; small steps taken | Set a **quit date**; plan; NRT; teach the **4D** |
+| **Action** | Has changed, for **less than 6 months** | Support, follow-up, manage withdrawal and triggers |
+| **Maintenance** | Change sustained for **more than 6 months** | Prevent relapse; reinforce the gains |
+| **Relapse** | Returns to the old behaviour | Normalise it; re-enter the cycle; it is not failure |
+
+**Termination** (no temptation at all) is rarely reached for addictive behaviours. The model also uses **decisional balance** (pros vs cons) and **self-efficacy**.
+
+---
+
+## Tobacco Cessation: 5A, 5R and 4D {background-color="#E3F2E1"}
+
+🟢 **MUST KNOW**
+
+![Brief tobacco-cessation advice: Ask, Advise, Assess willingness; if willing, Assist and Arrange follow-up; if not, the 5R; the 4D for cravings](../images/aetcom/tobacco_5a5r.svg){.slide-img .nostretch width="900px"}
+
+Every doctor, at every visit. Even **about 3 minutes** of brief advice measurably increases quit rates (WHO).
+
+---
+
+## 5A, 5R and 4D in Detail {background-color="#E3F2E1"}
+
+🟢 **MUST KNOW**
+
+| 5A (willing to quit) | 5R (not yet willing) | 4D (for a craving) |
+|---|---|---|
+| **Ask** about tobacco use at every visit | **Relevance:** link quitting to *his* life ("your child's asthma") | **Delay:** the urge passes in a few minutes |
+| **Advise** every user to quit: clear, strong, personal | **Risks:** short- and long-term, and to the family (second-hand smoke) | **Deep breathing:** slow, deep breaths |
+| **Assess** willingness to quit in the next 30 days | **Rewards:** money saved, better breath, taste, health | **Drink water:** sip slowly |
+| **Assist:** quit date, counselling, NRT or drugs, quitline | **Roadblocks:** withdrawal, weight gain, friends; offer solutions | **Do something else:** walk, chew saunf, call a friend |
+| **Arrange** follow-up (first week, then monthly) | **Repetition:** repeat at every visit | |
+
+**India:** National Tobacco **Quitline 1800-112-356** (printed on every pack) · **mCessation**: give a missed call to **011-22901701** · Tobacco Cessation Centres under the **NTCP** · NRT (gum, patch, lozenge), bupropion, varenicline. *Numbers checked Dec 2026.*
+
+---
+
+## Case Scenario: The Smoker in the OPD {background-color="#FDE8E8"}
+
+🧡 **CASE SCENARIO**
+
+**Ramu (45)**, a farmer, comes with a cough. He has smoked **15 bidis a day for 25 years**. When advised to quit he says: *"Everyone in my village smokes. It helps me work. Maybe later."* Three months later he returns, ready to try, but worries about the **cravings**.
+
+1. Apply the 5A at the first visit. Which stage of change is he in?
+2. He is not ready: how would you use the 5R?
+3. At the second visit, how will you help him quit and cope with cravings?
+
+---
+
+## Case Scenario: The Smoker in the OPD, Discussion {background-color="#FDE8E8"}
+
+🧡 **CASE SCENARIO: DISCUSSION**
+
+- **5A:** *Ask* (15 bidis/day) · *Advise* clearly and personally ("quitting is the best thing for your cough") · *Assess*: not willing now, so **precontemplation** (or early contemplation)
+- **5R:** *Relevance* (his cough, his grandchildren) · *Risks* (TB, COPD, oral cancer, second-hand smoke) · *Rewards* (money saved, breath, appetite) · *Roadblocks* (peers, habit at work) · *Repetition* at every visit
+- **Second visit (preparation):** *Assist*: set a quit date, remove bidis from home, involve his wife, NRT gum if needed, **Quitline 1800-112-356** · *Arrange* follow-up in a week
+- **Cravings, the 4D:** Delay, Deep breathing, Drink water, Do something else (walk, chew saunf). Relapse is common: treat it as a step in the cycle, not failure
+
+---
+
+## Motivational Interviewing {background-color="#FFF6DA"}
+
+🟡 **SHOULD KNOW**
+
+**Miller and Rollnick:** a collaborative conversation that strengthens a person's **own motivation** for change. It suits the **contemplation** stage.
+
+- **Spirit (PACE):** **P**artnership, **A**cceptance, **C**ompassion, **E**vocation (draw out the person's reasons, do not install yours)
+- **Core skills, OARS:** **O**pen questions · **A**ffirmations · **R**eflective listening · **S**ummaries
+- **Principles:** express empathy · develop **discrepancy** between goals and current behaviour · **roll with resistance** (do not argue) · support **self-efficacy**
+- **Listen for "change talk"** ("I want to be there for my children") and reflect it back
+- **FRAMES** brief intervention for alcohol: **F**eedback, **R**esponsibility, **A**dvice, **M**enu of options, **E**mpathy, **S**elf-efficacy
+
+---
+
+## Theory of Planned Behaviour {background-color="#FFF6DA"}
+
+🟡 **SHOULD KNOW**
+
+![Theory of Planned Behaviour: attitude, subjective norm and perceived behavioural control shape intention, which leads to behaviour](../images/aetcom/tpb.svg){.slide-img .nostretch width="880px"}
+
+**Ajzen (1991).** *Example, institutional delivery:* attitude ("hospital is safer"), norm ("my mother-in-law prefers home"), control (transport: **108 ambulance**, **JSY** incentive).
+
+---
+
+## Social Cognitive Theory {background-color="#FFF6DA"}
+
+🟡 **SHOULD KNOW**
+
+**Albert Bandura (1986).** Behaviour is learned in a social setting.
+
+| Concept | Meaning | Example |
+|---|---|---|
+| **Reciprocal determinism** | Person, behaviour and environment influence each other | A tobacco-free school changes pupils, who change their homes |
+| **Self-efficacy** | Confidence in one's ability to act | A mother who has practised ORS preparation once believes she can do it |
+| **Observational learning** | Learning by watching role models | Peer educators; an ASHA who uses a toilet herself |
+| **Outcome expectations** | Expected results of the behaviour | "If I breastfeed exclusively, my baby will have fewer infections" |
+| **Reinforcement** | Rewards that strengthen behaviour | Praise, incentives, visible results |
+
+**Practice:** demonstrate, let people **practise**, give feedback; use credible **role models** from the same community.
+
+---
+
+## Bronfenbrenner's Ecological Systems Theory {background-color="#E3F2E1"}
+
+🟢 **MUST KNOW**
+
+![Bronfenbrenner's ecological systems: microsystem, mesosystem, exosystem, macrosystem and chronosystem around the individual](../images/aetcom/bronfenbrenner.svg){.slide-img .nostretch width="880px"}
+
+**Urie Bronfenbrenner (1979):** a child develops within **nested systems** of influence.
+
+---
+
+## The Socio-Ecological Model {background-color="#E3F2E1"}
+
+🟢 **MUST KNOW**
+
+**McLeroy and colleagues (1988)** adapted Bronfenbrenner for health promotion. Act at **every level**.
+
+| Level | Influences | Example: tobacco control |
+|---|---|---|
+| **Intrapersonal** | Knowledge, attitudes, skills, self-efficacy | Counselling with 5A/5R; NRT |
+| **Interpersonal** | Family, friends, peers | Involve the spouse; peer support groups |
+| **Institutional / organisational** | Schools, workplaces, health facilities | Tobacco-free schools and workplaces; cessation clinic |
+| **Community** | Norms, leaders, media | Panchayat resolutions; religious leaders; local media |
+| **Public policy** | Laws, taxes, programmes | **COTPA**, pictorial warnings, higher taxes, NTCP |
+
+**Lesson:** individual counselling works best when the levels around the person support the same change.
+
+---
+
+## The Socio-Ecological Model: Vaccine Hesitancy {background-color="#FFF6DA"}
+
+🟡 **SHOULD KNOW**
+
+![The socio-ecological model applied to vaccine hesitancy: individual, interpersonal, community and policy levels](../images/aetcom/socio_ecological.svg){.slide-img .nostretch width="860px"}
+
+Hesitancy is rarely only "ignorance": act at every level, not only with the mother.
+
+---
+
+## Case Scenario: A Mother Who Delays Measles Vaccination {background-color="#FDE8E8"}
+
+🧡 **CASE SCENARIO**
+
+**Salma (24)** has a 10-month-old daughter who is due for **MR-1 vaccine**. She says a neighbour's child had **fever after a vaccine**, her mother-in-law says *"vaccines are not needed if the child is healthy"*, and the session site is **4 km** away on a working day.
+
+1. Analyse her hesitancy using the Health Belief Model.
+2. Which stage of change is she in?
+3. Plan an intervention at each socio-ecological level.
+
+---
+
+## Case Scenario: A Mother Who Delays Measles Vaccination, Discussion {background-color="#FDE8E8"}
+
+🧡 **CASE SCENARIO: DISCUSSION**
+
+- **HBM:** low perceived **susceptibility** and **severity** of measles; strong perceived **barriers** (fear of side-effects, distance, lost wages); no **cue to action**; low **self-efficacy** without family support
+- **Stage:** contemplation, since she is ambivalent rather than refusing. Use **motivational interviewing**: listen, reflect her worry, give honest facts about mild fever
+- **Individual:** explain measles risks and that fever is mild and short · **Interpersonal:** counsel the mother-in-law; a satisfied mother as role model · **Community:** ASHA due-list reminder, religious leader's support, an outreach session nearer her home
+- **Policy:** free vaccine under UIP, U-WIN reminders, flexible session timings, Mission Indradhanush catch-up
+
+---
+
+## Diffusion of Innovations {background-color="#FFF6DA"}
+
+🟡 **SHOULD KNOW**
+
+![Rogers' adopter categories on a bell curve: innovators 2.5%, early adopters 13.5%, early majority 34%, late majority 34%, laggards 16%](../images/aetcom/diffusion_curve.svg){.slide-img .nostretch width="880px"}
+
+**Everett Rogers (1962).** Adoption is faster when an innovation has **relative advantage, compatibility, low complexity, trialability and observability**. Win over **early adopters and opinion leaders** (e.g. for ORS, contraception, toilets).
+
+---
+
+## PRECEDE–PROCEED Planning Model {background-color="#E8E4F3"}
+
+🟣 **MAY KNOW**
+
+**Green and Kreuter:** begin with the desired outcome and work backwards ("diagnose before you treat").
+
+| Phase | Question |
+|---|---|
+| **1. Social assessment** | What does the community see as its quality-of-life problems? |
+| **2. Epidemiological assessment** | Which health problems, behaviours and environmental factors cause them? |
+| **3. Educational and ecological assessment** | Which **predisposing** (knowledge, beliefs), **enabling** (skills, services, cost) and **reinforcing** (family, peer, provider feedback) factors drive the behaviour? |
+| **4. Administrative and policy assessment** | What resources, policies and organisation are needed? |
+| **5–8. PROCEED** | Implementation → process evaluation → impact evaluation → outcome evaluation |
+
+---
+
+## Consultation and Communication Models at a Glance {background-color="#E8E4F3"}
+
+🟣 **MAY KNOW**
+
+| Model | Components | Use |
+|---|---|---|
+| **Calgary–Cambridge guide** (Kurtz and Silverman, 1996) | Initiate · gather information · examine · explain and plan · close; structure and relationship throughout | Teaching the whole consultation |
+| **BATHE** | **B**ackground, **A**ffect, **T**rouble, **H**andling, **E**mpathy | A quick psychosocial check in a busy OPD |
+| **LEARN** (Berlin and Fowkes, 1983) | **L**isten, **E**xplain, **A**cknowledge, **R**ecommend, **N**egotiate | Cross-cultural care |
+| **SMCR** (Berlo) / Shannon–Weaver | Source, message, channel, receiver; noise | The communication process ([Chapter 22](health-education.qmd)) |
+| **GATHER** | Greet, Ask, Tell, Help, Explain, Return | Family-planning and HIV counselling |
+| **SPIKES** | Setting, Perception, Invitation, Knowledge, Emotions, Strategy | Breaking bad news (Session A1) |
+| **Biopsychosocial model** (Engel, 1977) | Biological, psychological and social causes together | Versus the biomedical model ([Chapter 2](../foundations/concept-health-disease.qmd)) |
+
+---
+
+## Practice Questions: Descriptive (Session A2: Behaviour Models) {background-color="#FFF6DA"}
+
+**For written practice — work through these on paper; no auto-check for this slide.**
+
+**Long Essay**
+
+1. Describe the Health Belief Model and the Transtheoretical Model, with their application to a community health problem.
+
+**Short Essay**
+
+2. Describe Maslow's hierarchy of needs and its application in community medicine.
+3. Describe the 5A and 5R approach to tobacco cessation.
+4. Describe the socio-ecological model with reference to Bronfenbrenner's ecological systems theory.
+5. Describe the Diffusion of Innovations theory with examples.
+
+**Short Notes**
+
+6. 4D for tobacco craving
+
+---
+
+## Practice Questions: Descriptive (Session A2: Behaviour Models, part 2) {background-color="#FFF6DA"}
+
+**Short Notes**
+
+7. Motivational interviewing (OARS)
+8. Theory of Planned Behaviour
+9. Social Cognitive Theory
+10. PRECEDE–PROCEED model
+11. SPIKES protocol
+
+**Reasoning**
+
+12. Why does health education alone often fail to change behaviour?
+
+---
+
+## Practice Questions: Descriptive (Session A2: Behaviour Models, part 3) {background-color="#FFF6DA"}
+
+**Reasoning**
+
+13. Why should a hungry TB patient's nutrition be addressed before adherence counselling?
+
+**Case Scenario**
+
+14. A 30-year-old woman has not gone for cervical screening despite three ASHA visits.
+    a. Analyse her behaviour using the Health Belief Model.
+    b. Which stage of change is she in?
+    c. Plan interventions at each socio-ecological level.
+
+---
+
+## Self-Check: Question 13 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 13
+
+According to Maslow, which need is at the base of the hierarchy?
+
+- [Physiological needs such as food, water and sleep]{.correct data-explanation="The base is physiological needs, then safety, love/belonging, esteem, and self-actualisation at the apex."}
+- Esteem
+- Self-actualisation
+- Love and belonging
+:::
+
+---
+
+## Self-Check: Question 14 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 14
+
+Which is the correct order of Maslow's hierarchy from the base upwards?
+
+- Safety → physiological → esteem → belonging → self-actualisation
+- Esteem → safety → physiological → belonging → self-actualisation
+- Physiological → belonging → safety → self-actualisation → esteem
+- [Physiological → safety → love/belonging → esteem → self-actualisation]{.correct data-explanation="Physiological, safety, love and belonging, esteem, self-actualisation."}
+:::
+
+---
+
+## Self-Check: Question 15 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 15
+
+A woman says, "No one in my family has had cervical cancer, so I won't get it." In the Health Belief Model this reflects low perceived:
+
+- [Susceptibility]{.correct data-explanation="Perceived susceptibility is a person&#x27;s belief about their own risk of getting the condition."}
+- Severity
+- Benefits
+- Self-efficacy
+:::
+
+---
+
+## Self-Check: Question 16 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 16
+
+An SMS reminder from the health centre to attend screening is, in the Health Belief Model, a:
+
+- Perceived benefit
+- Modifying factor
+- Perceived barrier
+- [Cue to action]{.correct data-explanation="Cues to action are triggers (reminders, media, a friend&#x27;s illness) that prompt the decision to act."}
+:::
+
+---
+
+## Self-Check: Question 17 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 17
+
+The Health Belief Model was first developed to explain poor uptake of:
+
+- [Free chest X-ray screening for tuberculosis]{.correct data-explanation="Hochbaum, Rosenstock and Kegels developed it in the 1950s at the US Public Health Service to explain why people did not attend free TB X-ray screening."}
+- Polio vaccination in India
+- Family planning in Bangladesh
+- Antenatal care in Africa
+:::
+
+---
+
+## Self-Check: Question 18 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 18
+
+A smoker says, "I know I should quit, and I might in the next few months, but I really enjoy it." His stage of change is:
+
+- Precontemplation
+- Action
+- Preparation
+- [Contemplation]{.correct data-explanation="Contemplation: intends to change within 6 months but is ambivalent. Motivational interviewing suits this stage."}
+:::
+
+---
+
+## Self-Check: Question 19 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 19
+
+In the Transtheoretical Model, the maintenance stage begins when the new behaviour has been sustained for more than:
+
+- 1 week
+- 1 month
+- [6 months]{.correct data-explanation="Action is under 6 months; maintenance is beyond 6 months."}
+- 5 years
+:::
+
+---
+
+## Self-Check: Question 20 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 20
+
+The 5R approach is used for a tobacco user who:
+
+- [Is not yet willing to quit]{.correct data-explanation="The 5R (Relevance, Risks, Rewards, Roadblocks, Repetition) are motivational steps for those not yet ready; the 5A Assist step is for those willing to quit."}
+- Has quit in the last month
+- Is willing to quit now
+- Has never used tobacco
+:::
+
+---
+
+## Self-Check: Question 21 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 21
+
+India's toll-free National Tobacco Quitline number is:
+
+- 104
+- 108
+- [1800-112-356]{.correct data-explanation="1800-112-356 is printed on tobacco packs. 104 is a health helpline, 108 the ambulance, 14416 Tele-MANAS."}
+- 14416
+:::
+
+---
+
+## Self-Check: Question 22 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 22
+
+In Rogers' Diffusion of Innovations, early adopters form about:
+
+- 2.5%
+- [13.5%]{.correct data-explanation="Innovators 2.5%, early adopters 13.5%, early majority 34%, late majority 34%, laggards 16%."}
+- 34%
+- 16%
+:::
+
+---
+
+## Self-Check: Question 23 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 23
+
+In motivational interviewing, the "A" in OARS stands for:
+
+- Advice
+- Arrangement
+- Assessment
+- [Affirmations]{.correct data-explanation="OARS: Open questions, Affirmations, Reflective listening, Summaries."}
+:::
+
+---
+
+## Self-Check: Question 24 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 24
+
+A pregnant woman says, "My mother-in-law expects me to deliver at home." In the Theory of Planned Behaviour this is a:
+
+- [Subjective norm]{.correct data-explanation="Subjective norm is the perceived social pressure from important others to perform or not perform the behaviour."}
+- Perceived behavioural control
+- Attitude
+- Cue to action
+:::
+
+---
+
+## Self-Check: Question 25 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 25
+
+In Bronfenbrenner's theory, a parent's workplace leave policy that affects a child's immunisation visits belongs to the:
+
+- Microsystem
+- Mesosystem
+- Chronosystem
+- [Exosystem]{.correct data-explanation="The exosystem includes settings the child is not part of that still affect the child, such as a parent&#x27;s workplace or local health services."}
+:::
+
+---
+
+## Self-Check: Question 26 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 26
+
+In the PRECEDE–PROCEED model, predisposing, enabling and reinforcing factors are identified in the:
+
+- [Educational and ecological assessment]{.correct data-explanation="Phase 3, educational and ecological assessment, sorts the factors behind the behaviour."}
+- Epidemiological assessment
+- Social assessment
+- Outcome evaluation
+:::
+
+---
+
+## Self-Check: Question 27 {background-color="#FDE8E8"}
+
+🧡 **QUESTION (select ALL that apply)**
+
+::: {.quiz-question .quiz-multiple}
+### Question 27
+
+Which of the following are among the 4D for coping with a tobacco craving? (select ALL that apply)
+
+- [Delay]{.correct data-explanation="The 4D are Delay, Deep breathing, Drink water and Do something else."}
+- [Deep breathing]{.correct}
+- [Drink water]{.correct}
+- Deny the craving exists
+- [Do something else]{.correct}
+:::
+
+---
+
+## Self-Check: Question 28 {background-color="#FDE8E8"}
+
+🧡 **QUESTION (select ALL that apply)**
+
+::: {.quiz-question .quiz-multiple}
+### Question 28
+
+Which of the following are steps of the 5A approach? (select ALL that apply)
+
+- [Ask]{.correct data-explanation="Ask, Advise, Assess, Assist, Arrange. Admonishing or blaming is not part of it."}
+- [Advise]{.correct}
+- Admonish
+- [Assist]{.correct}
+- [Arrange follow-up]{.correct}
+:::
+
+---
+
+## Self-Check: Question 29 {background-color="#FDE8E8"}
+
+🧡 **QUESTION (select ALL that apply)**
+
+::: {.quiz-question .quiz-multiple}
+### Question 29
+
+Which of the following are constructs of the Health Belief Model? (select ALL that apply)
+
+- [Perceived susceptibility]{.correct data-explanation="Subjective norm belongs to the Theory of Planned Behaviour."}
+- [Perceived barriers]{.correct}
+- Subjective norm
+- [Cues to action]{.correct}
+- [Self-efficacy]{.correct}
+:::
+
+---
+
+## Self-Check: Question 30 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 30
+
+**Assertion (A):** Relapse is considered a normal part of the stages-of-change model.
+
+**Reason (R):** Most people cycle through the stages several times before lasting change.
+
+- [Both A and R are true, and R is the correct explanation of A]{.correct data-explanation="Both true; the reason explains why relapse is treated as part of the process, not failure."}
+- Both A and R are true, but R is NOT the correct explanation of A
+- A is true, R is false
+- A is false, R is true
+:::
+
+---
+
+## Self-Check: Question 31 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 31
+
+**Assertion (A):** Health education that only gives information often fails to change behaviour.
+
+**Reason (R):** Behaviour is shaped by beliefs, norms, skills and the environment, not by knowledge alone.
+
+- [Both A and R are true, and R is the correct explanation of A]{.correct data-explanation="Both true; the reason explains the KAP gap."}
+- Both A and R are true, but R is NOT the correct explanation of A
+- A is true, R is false
+- A is false, R is true
+:::
+
+---
+
+## AETCOM Session A3: Bioethics, Informed Consent and Confidentiality {background-color="#E6EEF5"}
+
+📚 **AETCOM Session 3 of 5** · **AETCOM 3.3 · 3.4**
 
 *Ethics, law and etiquette; the four principles; valid informed consent; confidentiality and its limits; ethical dilemmas*
 
@@ -750,7 +1423,7 @@ A structured sequence for a genuine dilemma, rather than intuition alone:
 
 ---
 
-## Practice Questions: Descriptive (Session A2: Bioethics and Consent) {background-color="#FFF6DA"}
+## Practice Questions: Descriptive (Session A3: Bioethics and Consent) {background-color="#FFF6DA"}
 
 **For written practice — work through these on paper; no auto-check for this slide.**
 
@@ -771,7 +1444,7 @@ A structured sequence for a genuine dilemma, rather than intuition alone:
 
 ---
 
-## Practice Questions: Descriptive (Session A2: Bioethics and Consent, part 2) {background-color="#FFF6DA"}
+## Practice Questions: Descriptive (Session A3: Bioethics and Consent, part 2) {background-color="#FFF6DA"}
 
 **Short Notes**
 
@@ -787,7 +1460,7 @@ A structured sequence for a genuine dilemma, rather than intuition alone:
 
 ---
 
-## Practice Questions: Descriptive (Session A2: Bioethics and Consent, part 3) {background-color="#FFF6DA"}
+## Practice Questions: Descriptive (Session A3: Bioethics and Consent, part 3) {background-color="#FFF6DA"}
 
 **Case Scenario**
 
@@ -798,12 +1471,12 @@ A structured sequence for a genuine dilemma, rather than intuition alone:
 
 ---
 
-## Self-Check: Question 13 {background-color="#FDE8E8"}
+## Self-Check: Question 32 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 13
+### Question 32
 
 A patient signs a consent form for surgery only because her adult son, present in the room, insists, while she privately expresses reluctance. This consent is:
 
@@ -815,46 +1488,46 @@ A patient signs a consent form for surgery only because her adult son, present i
 
 ---
 
-## Self-Check: Question 14 {background-color="#FDE8E8"}
+## Self-Check: Question 33 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 14
+### Question 33
 
 The principle of "first, do no harm" is:
 
-- [Non-maleficence]{.correct data-explanation="Primum non nocere is non-maleficence: avoid causing harm, e.g. no antibiotics for a viral cold."}
-- Beneficence
 - Autonomy
+- Beneficence
 - Justice
+- [Non-maleficence]{.correct data-explanation="Primum non nocere is non-maleficence: avoid causing harm, e.g. no antibiotics for a viral cold."}
 :::
 
 ---
 
-## Self-Check: Question 15 {background-color="#FDE8E8"}
+## Self-Check: Question 34 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 15
+### Question 34
 
 Allocating scarce ventilators by medical need rather than by social status applies the principle of:
 
 - Autonomy
-- Fidelity
-- Beneficence
 - [Justice]{.correct data-explanation="Justice concerns fair distribution of benefits and burdens."}
+- Beneficence
+- Fidelity
 :::
 
 ---
 
-## Self-Check: Question 16 {background-color="#FDE8E8"}
+## Self-Check: Question 35 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 16
+### Question 35
 
 A patient rolls up her sleeve when the nurse approaches with a BP cuff. This is:
 
@@ -866,12 +1539,12 @@ A patient rolls up her sleeve when the nurse approaches with a BP cuff. This is:
 
 ---
 
-## Self-Check: Question 17 {background-color="#FDE8E8"}
+## Self-Check: Question 36 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 17
+### Question 36
 
 In Samira Kohli v. Prabha Manchanda (2008), the Supreme Court held that:
 
@@ -883,12 +1556,12 @@ In Samira Kohli v. Prabha Manchanda (2008), the Supreme Court held that:
 
 ---
 
-## Self-Check: Question 18 {background-color="#FDE8E8"}
+## Self-Check: Question 37 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 18
+### Question 37
 
 Under Indian law, the minimum age at which a person can give valid consent to a surgical procedure on themselves is:
 
@@ -900,12 +1573,12 @@ Under Indian law, the minimum age at which a person can give valid consent to a 
 
 ---
 
-## Self-Check: Question 19 {background-color="#FDE8E8"}
+## Self-Check: Question 38 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 19
+### Question 38
 
 Withholding information from a patient because disclosure itself would seriously harm the patient is called:
 
@@ -917,29 +1590,29 @@ Withholding information from a patient because disclosure itself would seriously
 
 ---
 
-## Self-Check: Question 20 {background-color="#FDE8E8"}
+## Self-Check: Question 39 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 20
+### Question 39
 
 A disclosure made in good faith to an authority that has a legal or moral duty to receive it, such as reporting an epileptic bus driver to his employer, is:
 
 - Breach of confidentiality
-- Therapeutic privilege
-- Professional misconduct
 - [Privileged communication]{.correct data-explanation="Privileged communication is protected disclosure to a person with a duty to receive it, in the public interest."}
+- Professional misconduct
+- Therapeutic privilege
 :::
 
 ---
 
-## Self-Check: Question 21 {background-color="#FDE8E8"}
+## Self-Check: Question 40 {background-color="#FDE8E8"}
 
 🧡 **QUESTION (select ALL that apply)**
 
 ::: {.quiz-question .quiz-multiple}
-### Question 21
+### Question 40
 
 Which of the following justify breaching confidentiality? (select ALL that apply)
 
@@ -952,12 +1625,12 @@ Which of the following justify breaching confidentiality? (select ALL that apply
 
 ---
 
-## Self-Check: Question 22 {background-color="#FDE8E8"}
+## Self-Check: Question 41 {background-color="#FDE8E8"}
 
 🧡 **QUESTION (select ALL that apply)**
 
 ::: {.quiz-question .quiz-multiple}
-### Question 22
+### Question 41
 
 Which of the following are components of valid informed consent? (select ALL that apply)
 
@@ -970,12 +1643,12 @@ Which of the following are components of valid informed consent? (select ALL tha
 
 ---
 
-## Self-Check: Question 23 {background-color="#FDE8E8"}
+## Self-Check: Question 42 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 23
+### Question 42
 
 **Assertion (A):** Blanket consent taken at admission for "any procedure the doctor thinks fit" is not valid.
 
@@ -989,12 +1662,12 @@ Which of the following are components of valid informed consent? (select ALL tha
 
 ---
 
-## Self-Check: Question 24 {background-color="#FDE8E8"}
+## Self-Check: Question 43 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 24
+### Question 43
 
 **Assertion (A):** A competent adult woman needs her husband's consent for a tubectomy.
 
@@ -1008,9 +1681,9 @@ Which of the following are components of valid informed consent? (select ALL tha
 
 ---
 
-## AETCOM Session A3: Disclosure of Medical Errors {background-color="#E6EEF5"}
+## AETCOM Session A4: Disclosure of Medical Errors {background-color="#E6EEF5"}
 
-📚 **AETCOM Session 3 of 4** · **AETCOM 3.2** (Case studies in bioethics)
+📚 **AETCOM Session 4 of 5** · **AETCOM 3.2** (Case studies in bioethics)
 
 *"Demonstrate an understanding of the implications and the appropriate procedure and response to be followed in the event of medical errors."* (NMC AETCOM module 3.2, level SH)
 
@@ -1152,7 +1825,7 @@ On a night shift, a nurse is about to start a blood transfusion when the **bedsi
 
 ---
 
-## Practice Questions: Descriptive (Session A3: Medical Errors) {background-color="#FFF6DA"}
+## Practice Questions: Descriptive (Session A4: Medical Errors) {background-color="#FFF6DA"}
 
 **For written practice — work through these on paper; no auto-check for this slide.**
 
@@ -1173,7 +1846,7 @@ On a night shift, a nurse is about to start a blood transfusion when the **bedsi
 
 ---
 
-## Practice Questions: Descriptive (Session A3: Medical Errors, part 2) {background-color="#FFF6DA"}
+## Practice Questions: Descriptive (Session A4: Medical Errors, part 2) {background-color="#FFF6DA"}
 
 **Short Notes**
 
@@ -1188,7 +1861,7 @@ On a night shift, a nurse is about to start a blood transfusion when the **bedsi
 
 ---
 
-## Practice Questions: Descriptive (Session A3: Medical Errors, part 3) {background-color="#FFF6DA"}
+## Practice Questions: Descriptive (Session A4: Medical Errors, part 3) {background-color="#FFF6DA"}
 
 **Case Scenario**
 
@@ -1199,12 +1872,12 @@ On a night shift, a nurse is about to start a blood transfusion when the **bedsi
 
 ---
 
-## Self-Check: Question 25 {background-color="#FDE8E8"}
+## Self-Check: Question 44 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 25
+### Question 44
 
 According to the principle of ethical error disclosure, a doctor who makes a minor error that causes no harm should:
 
@@ -1216,29 +1889,29 @@ According to the principle of ethical error disclosure, a doctor who makes a min
 
 ---
 
-## Self-Check: Question 26 {background-color="#FDE8E8"}
+## Self-Check: Question 45 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 26
+### Question 45
 
 An error that is detected and corrected before it reaches the patient is a:
 
-- [Near miss]{.correct data-explanation="A near miss is caught before reaching the patient. It should still be reported."}
 - Sentinel event
 - Adverse event
+- [Near miss]{.correct data-explanation="A near miss is caught before reaching the patient. It should still be reported."}
 - No-harm event
 :::
 
 ---
 
-## Self-Check: Question 27 {background-color="#FDE8E8"}
+## Self-Check: Question 46 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 27
+### Question 46
 
 In Reason's Swiss-cheese model, unlabelled pre-filled syringes kept in a shared tray are an example of:
 
@@ -1250,63 +1923,63 @@ In Reason's Swiss-cheese model, unlabelled pre-filled syringes kept in a shared 
 
 ---
 
-## Self-Check: Question 28 {background-color="#FDE8E8"}
+## Self-Check: Question 47 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 28
+### Question 47
 
 Under a just culture, a nurse who skips the label check "to save time" (at-risk behaviour) should be:
 
-- [Coached]{.correct data-explanation="Just culture: console human error, coach at-risk behaviour, sanction reckless behaviour."}
-- Consoled only
 - Dismissed
+- Consoled only
+- [Coached]{.correct data-explanation="Just culture: console human error, coach at-risk behaviour, sanction reckless behaviour."}
 - Ignored
 :::
 
 ---
 
-## Self-Check: Question 29 {background-color="#FDE8E8"}
+## Self-Check: Question 48 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 29
+### Question 48
 
 Which is the FIRST step after a medication error is discovered?
 
 - Complete the incident report
-- Find out which staff member was responsible
-- Inform the hospital lawyer
 - [Attend to the patient's safety and treatment]{.correct data-explanation="The patient comes first: assess, treat and monitor. Disclosure, documentation and reporting follow promptly."}
+- Inform the hospital lawyer
+- Find out which staff member was responsible
 :::
 
 ---
 
-## Self-Check: Question 30 {background-color="#FDE8E8"}
+## Self-Check: Question 49 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 30
+### Question 49
 
 Wrong-site surgery is classified as a:
 
-- Near miss
 - [Never (sentinel) event]{.correct data-explanation="Never events are serious and wholly preventable: wrong-site surgery, retained swab, ABO-incompatible transfusion."}
+- Near miss
 - Therapeutic misadventure
 - No-harm event
 :::
 
 ---
 
-## Self-Check: Question 31 {background-color="#FDE8E8"}
+## Self-Check: Question 50 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 31
+### Question 50
 
 According to WHO (2023), approximately what proportion of patients is harmed in health care?
 
@@ -1318,12 +1991,12 @@ According to WHO (2023), approximately what proportion of patients is harmed in 
 
 ---
 
-## Self-Check: Question 32 {background-color="#FDE8E8"}
+## Self-Check: Question 51 {background-color="#FDE8E8"}
 
 🧡 **QUESTION (select ALL that apply)**
 
 ::: {.quiz-question .quiz-multiple}
-### Question 32
+### Question 51
 
 Which of the following belong in a good disclosure conversation? (select ALL that apply)
 
@@ -1336,12 +2009,12 @@ Which of the following belong in a good disclosure conversation? (select ALL tha
 
 ---
 
-## Self-Check: Question 33 {background-color="#FDE8E8"}
+## Self-Check: Question 52 {background-color="#FDE8E8"}
 
 🧡 **QUESTION (select ALL that apply)**
 
 ::: {.quiz-question .quiz-multiple}
-### Question 33
+### Question 52
 
 Which are recognised barriers to error disclosure? (select ALL that apply)
 
@@ -1354,12 +2027,12 @@ Which are recognised barriers to error disclosure? (select ALL that apply)
 
 ---
 
-## Self-Check: Question 34 {background-color="#FDE8E8"}
+## Self-Check: Question 53 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 34
+### Question 53
 
 **Assertion (A):** Near misses should be reported through the incident-reporting system.
 
@@ -1373,12 +2046,12 @@ Which are recognised barriers to error disclosure? (select ALL that apply)
 
 ---
 
-## Self-Check: Question 35 {background-color="#FDE8E8"}
+## Self-Check: Question 54 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 35
+### Question 54
 
 **Assertion (A):** The person approach to error is the most effective way to improve patient safety.
 
@@ -1392,9 +2065,9 @@ Which are recognised barriers to error disclosure? (select ALL that apply)
 
 ---
 
-## AETCOM Session A4: Fiduciary Duty and the Physician in Society {background-color="#E6EEF5"}
+## AETCOM Session A5: Fiduciary Duty and the Physician in Society {background-color="#E6EEF5"}
 
-📚 **AETCOM Session 4 of 4** · **AETCOM 3.5** (Case studies in bioethics)
+📚 **AETCOM Session 5 of 5** · **AETCOM 3.5** (Case studies in bioethics)
 
 *Medico-legal, socio-cultural, professional and ethical issues in the physician–patient relationship, including fiduciary duty, and the physician's role and responsibility to society and the community*
 
@@ -1574,17 +2247,7 @@ Public-health measures may restrict individual liberty. They are ethical only if
 
 ---
 
-## The Socio-Ecological Model: Vaccine Hesitancy {background-color="#E8E4F3"}
-
-🟣 **MAY KNOW**
-
-![The socio-ecological model applied to vaccine hesitancy: individual, interpersonal, community and policy levels](../images/aetcom/socio_ecological.svg){.slide-img .nostretch width="860px"}
-
-Behaviour is shaped at **several levels** (McLeroy, 1988); act at every level, not only with the mother.
-
----
-
-## Practice Questions: Descriptive (Session A4: Fiduciary Duty) {background-color="#FFF6DA"}
+## Practice Questions: Descriptive (Session A5: Fiduciary Duty) {background-color="#FFF6DA"}
 
 **For written practice — work through these on paper; no auto-check for this slide.**
 
@@ -1605,13 +2268,13 @@ Behaviour is shaped at **several levels** (McLeroy, 1988); act at every level, n
 
 ---
 
-## Practice Questions: Descriptive (Session A4: Fiduciary Duty, part 2) {background-color="#FFF6DA"}
+## Practice Questions: Descriptive (Session A5: Fiduciary Duty, part 2) {background-color="#FFF6DA"}
 
 **Short Notes**
 
 7. Burnout in doctors
 8. Doctors as social agents
-9. Socio-ecological model
+9. Public-health ethics
 
 **Reasoning**
 
@@ -1620,7 +2283,7 @@ Behaviour is shaped at **several levels** (McLeroy, 1988); act at every level, n
 
 ---
 
-## Practice Questions: Descriptive (Session A4: Fiduciary Duty, part 3) {background-color="#FFF6DA"}
+## Practice Questions: Descriptive (Session A5: Fiduciary Duty, part 3) {background-color="#FFF6DA"}
 
 **Case Scenario**
 
@@ -1631,63 +2294,63 @@ Behaviour is shaped at **several levels** (McLeroy, 1988); act at every level, n
 
 ---
 
-## Self-Check: Question 36 {background-color="#FDE8E8"}
+## Self-Check: Question 55 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 36
+### Question 55
 
 The doctor–patient relationship is described as fiduciary because:
 
-- [It is based on trust, with the doctor bound to act in the patient's best interest]{.correct data-explanation="A fiduciary holds knowledge and power over a vulnerable party and must act loyally in that party&#x27;s interest."}
 - The patient pays a fee
-- It is a written contract
 - The doctor is a public servant
+- It is a written contract
+- [It is based on trust, with the doctor bound to act in the patient's best interest]{.correct data-explanation="A fiduciary holds knowledge and power over a vulnerable party and must act loyally in that party&#x27;s interest."}
 :::
 
 ---
 
-## Self-Check: Question 37 {background-color="#FDE8E8"}
+## Self-Check: Question 56 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 37
+### Question 56
 
 In Parmanand Katara v. Union of India (1989), the Supreme Court held that:
 
 - Doctors may refuse medico-legal cases
-- Only government hospitals must treat accident victims
 - [Every doctor must give immediate medical aid to preserve life without waiting for police formalities]{.correct data-explanation="The duty to preserve life is paramount for every doctor, government or private."}
+- Only government hospitals must treat accident victims
 - Consent is not needed in emergencies
 :::
 
 ---
 
-## Self-Check: Question 38 {background-color="#FDE8E8"}
+## Self-Check: Question 57 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 38
+### Question 57
 
 The professional-conduct regulations currently applicable to doctors in India are the:
 
-- NMC RMP (Professional Conduct) Regulations, 2023
-- Clinical Establishments Rules, 2012
-- Medical Council Act, 1933
 - [IMC (Professional Conduct, Etiquette and Ethics) Regulations, 2002]{.correct data-explanation="The 2023 NMC regulations were notified on 2 August 2023 and held in abeyance on 23 August 2023, so the 2002 regulations continue to apply."}
+- NMC RMP (Professional Conduct) Regulations, 2023
+- Medical Council Act, 1933
+- Clinical Establishments Rules, 2012
 :::
 
 ---
 
-## Self-Check: Question 39 {background-color="#FDE8E8"}
+## Self-Check: Question 58 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 39
+### Question 58
 
 Under the IMC Regulations 2002, indoor patient records must be maintained for:
 
@@ -1699,80 +2362,80 @@ Under the IMC Regulations 2002, indoor patient records must be maintained for:
 
 ---
 
-## Self-Check: Question 40 {background-color="#FDE8E8"}
+## Self-Check: Question 59 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 40
+### Question 59
 
 Withdrawing life support from a terminally ill patient in accordance with a valid living will is:
 
 - Active euthanasia, illegal
-- [Passive euthanasia, legal with safeguards]{.correct data-explanation="Common Cause (2018) recognised living wills and passive euthanasia; the procedure was simplified in January 2023."}
 - Physician-assisted suicide, legal
+- [Passive euthanasia, legal with safeguards]{.correct data-explanation="Common Cause (2018) recognised living wills and passive euthanasia; the procedure was simplified in January 2023."}
 - Murder under BNS
 :::
 
 ---
 
-## Self-Check: Question 41 {background-color="#FDE8E8"}
+## Self-Check: Question 60 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 41
+### Question 60
 
 After the January 2023 modification, a living will must be attested by:
 
-- [A notary or gazetted officer, with two witnesses]{.correct data-explanation="The magistrate&#x27;s countersignature was dropped; two witnesses and a notary or gazetted officer now suffice, and the magistrate is only informed of decisions."}
 - A Judicial Magistrate First Class
-- The District Collector
 - The treating doctor alone
+- The District Collector
+- [A notary or gazetted officer, with two witnesses]{.correct data-explanation="The magistrate&#x27;s countersignature was dropped; two witnesses and a notary or gazetted officer now suffice, and the magistrate is only informed of decisions."}
 :::
 
 ---
 
-## Self-Check: Question 42 {background-color="#FDE8E8"}
+## Self-Check: Question 61 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 42
+### Question 61
 
 A village leader offers you an expensive gold chain after his son recovers. The most appropriate response is to:
 
 - Accept it, since care is complete
-- Accept and share it with the staff
 - [Decline politely and suggest a contribution to the health centre's welfare fund]{.correct data-explanation="Expensive gifts compromise boundaries; a token gift may be accepted, but costly ones should be declined graciously or redirected."}
+- Accept and share it with the staff
 - Ask for cash instead
 :::
 
 ---
 
-## Self-Check: Question 43 {background-color="#FDE8E8"}
+## Self-Check: Question 62 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 43
+### Question 62
 
 In public-health ethics, the principle that education and support should be tried before coercion is:
 
-- Reciprocity
-- Solidarity
-- Utility
 - [Least restrictive means]{.correct data-explanation="Use the least restrictive means that will achieve the public-health goal."}
+- Reciprocity
+- Utility
+- Solidarity
 :::
 
 ---
 
-## Self-Check: Question 44 {background-color="#FDE8E8"}
+## Self-Check: Question 63 {background-color="#FDE8E8"}
 
 🧡 **QUESTION (select ALL that apply)**
 
 ::: {.quiz-question .quiz-multiple}
-### Question 44
+### Question 63
 
 Which of the following are components of fiduciary duty? (select ALL that apply)
 
@@ -1785,12 +2448,12 @@ Which of the following are components of fiduciary duty? (select ALL that apply)
 
 ---
 
-## Self-Check: Question 45 {background-color="#FDE8E8"}
+## Self-Check: Question 64 {background-color="#FDE8E8"}
 
 🧡 **QUESTION (select ALL that apply)**
 
 ::: {.quiz-question .quiz-multiple}
-### Question 45
+### Question 64
 
 Which of the following are legal in India? (select ALL that apply)
 
@@ -1803,12 +2466,12 @@ Which of the following are legal in India? (select ALL that apply)
 
 ---
 
-## Self-Check: Question 46 {background-color="#FDE8E8"}
+## Self-Check: Question 65 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 46
+### Question 65
 
 **Assertion (A):** A doctor who has been working for 18 hours may decline to see an emergency patient without assessing him.
 
@@ -1822,12 +2485,12 @@ Which of the following are legal in India? (select ALL that apply)
 
 ---
 
-## Self-Check: Question 47 {background-color="#FDE8E8"}
+## Self-Check: Question 66 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 47
+### Question 66
 
 **Assertion (A):** Compulsory isolation of a TB patient who refuses treatment should be the first step.
 
@@ -2026,12 +2689,12 @@ A wealthy businessman with **end-stage kidney disease** brings his **driver**, a
 
 ---
 
-## Self-Check: Question 48 {background-color="#FDE8E8"}
+## Self-Check: Question 67 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 48
+### Question 67
 
 Under the Clinical Establishments Act 2010, provisional registration is valid for:
 
@@ -2043,12 +2706,12 @@ Under the Clinical Establishments Act 2010, provisional registration is valid fo
 
 ---
 
-## Self-Check: Question 49 {background-color="#FDE8E8"}
+## Self-Check: Question 68 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 49
+### Question 68
 
 Which clinical establishments are excluded from the Clinical Establishments Act 2010?
 
@@ -2060,29 +2723,29 @@ Which clinical establishments are excluded from the Clinical Establishments Act 
 
 ---
 
-## Self-Check: Question 50 {background-color="#FDE8E8"}
+## Self-Check: Question 69 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 50
+### Question 69
 
 The CEA 2010 applies only in states that adopt it because:
 
-- [It was passed under Article 252, health being a State subject]{.correct data-explanation="Parliament legislated under Article 252 on the request of some states; others must adopt it by resolution."}
+- The Supreme Court restricted it
 - It is a temporary ordinance
 - It applies only to Union Territories
-- The Supreme Court restricted it
+- [It was passed under Article 252, health being a State subject]{.correct data-explanation="Parliament legislated under Article 252 on the request of some states; others must adopt it by resolution."}
 :::
 
 ---
 
-## Self-Check: Question 51 {background-color="#FDE8E8"}
+## Self-Check: Question 70 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 51
+### Question 70
 
 The district registering authority under the CEA is chaired by the:
 
@@ -2094,12 +2757,12 @@ The district registering authority under the CEA is chaired by the:
 
 ---
 
-## Self-Check: Question 52 {background-color="#FDE8E8"}
+## Self-Check: Question 71 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 52
+### Question 71
 
 Under THOTA, the Board certifying brain-stem death consists of:
 
@@ -2111,12 +2774,12 @@ Under THOTA, the Board certifying brain-stem death consists of:
 
 ---
 
-## Self-Check: Question 53 {background-color="#FDE8E8"}
+## Self-Check: Question 72 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 53
+### Question 72
 
 Under the THOTA Rules 2014, the brain-stem death tests in an adult are repeated after at least:
 
@@ -2128,46 +2791,46 @@ Under the THOTA Rules 2014, the brain-stem death tests in an adult are repeated 
 
 ---
 
-## Self-Check: Question 54 {background-color="#FDE8E8"}
+## Self-Check: Question 73 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 54
+### Question 73
 
 The punishment for commercial dealing in human organs under THOTA (as amended in 2011) is:
 
-- Up to 2 years
-- Life imprisonment
-- Fine only
 - [5 to 10 years and a fine of ₹20 lakh to ₹1 crore]{.correct data-explanation="The 2011 amendment raised penalties for commercial dealings to 5–10 years and ₹20 lakh–₹1 crore."}
+- Up to 2 years
+- Fine only
+- Life imprisonment
 :::
 
 ---
 
-## Self-Check: Question 55 {background-color="#FDE8E8"}
+## Self-Check: Question 74 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 55
+### Question 74
 
 The 2023 "One Nation, One Policy" changes to organ allocation:
 
 - Introduced a domicile requirement
-- [Removed the upper age limit of 65 for deceased-donor recipients]{.correct data-explanation="They removed the domicile requirement and the 65-year age cap, and waived registration fees."}
 - Banned swap transplants
+- [Removed the upper age limit of 65 for deceased-donor recipients]{.correct data-explanation="They removed the domicile requirement and the 65-year age cap, and waived registration fees."}
 - Made registration fees compulsory
 :::
 
 ---
 
-## Self-Check: Question 56 {background-color="#FDE8E8"}
+## Self-Check: Question 75 {background-color="#FDE8E8"}
 
 🧡 **QUESTION (select ALL that apply)**
 
 ::: {.quiz-question .quiz-multiple}
-### Question 56
+### Question 75
 
 Under THOTA as amended in 2011, which of the following are "near relatives"? (select ALL that apply)
 
@@ -2180,12 +2843,12 @@ Under THOTA as amended in 2011, which of the following are "near relatives"? (se
 
 ---
 
-## Self-Check: Question 57 {background-color="#FDE8E8"}
+## Self-Check: Question 76 {background-color="#FDE8E8"}
 
 🧡 **QUESTION (select ALL that apply)**
 
 ::: {.quiz-question .quiz-multiple}
-### Question 57
+### Question 76
 
 Which of the following are duties of a clinical establishment under the CEA? (select ALL that apply)
 
@@ -2198,12 +2861,12 @@ Which of the following are duties of a clinical establishment under the CEA? (se
 
 ---
 
-## Self-Check: Question 58 {background-color="#FDE8E8"}
+## Self-Check: Question 77 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 58
+### Question 77
 
 **Assertion (A):** Under THOTA, an unrelated living donor may donate a kidney out of affection or attachment.
 
@@ -2407,12 +3070,12 @@ A woman becomes **pregnant 18 months after a tubectomy** at a government camp. S
 
 ---
 
-## Self-Check: Question 59 {background-color="#FDE8E8"}
+## Self-Check: Question 78 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 59
+### Question 78
 
 A patient seeking compensation for medical negligence must establish duty of care, breach of that duty, and:
 
@@ -2424,29 +3087,29 @@ A patient seeking compensation for medical negligence must establish duty of car
 
 ---
 
-## Self-Check: Question 60 {background-color="#FDE8E8"}
+## Self-Check: Question 79 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 60
+### Question 79
 
 Medical services were brought under consumer-protection law by:
 
-- [Indian Medical Association v. V.P. Shantha]{.correct data-explanation="V.P. Shantha (1995). A 2024 attempt to refer it for reconsideration was declined in November 2024, so it stands."}
 - Jacob Mathew v. State of Punjab
-- Parmanand Katara v. Union of India
 - Kusum Sharma v. Batra Hospital
+- Parmanand Katara v. Union of India
+- [Indian Medical Association v. V.P. Shantha]{.correct data-explanation="V.P. Shantha (1995). A 2024 attempt to refer it for reconsideration was declined in November 2024, so it stands."}
 :::
 
 ---
 
-## Self-Check: Question 61 {background-color="#FDE8E8"}
+## Self-Check: Question 80 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 61
+### Question 80
 
 Under the Consumer Protection (Jurisdiction) Rules 2021, a District Commission hears complaints where the value paid for the service is up to:
 
@@ -2458,12 +3121,12 @@ Under the Consumer Protection (Jurisdiction) Rules 2021, a District Commission h
 
 ---
 
-## Self-Check: Question 62 {background-color="#FDE8E8"}
+## Self-Check: Question 81 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 62
+### Question 81
 
 The limitation period for filing a consumer complaint under CPA 2019 is:
 
@@ -2475,29 +3138,29 @@ The limitation period for filing a consumer complaint under CPA 2019 is:
 
 ---
 
-## Self-Check: Question 63 {background-color="#FDE8E8"}
+## Self-Check: Question 82 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 63
+### Question 82
 
 The test that a doctor is not negligent if they acted in accordance with a practice accepted by a responsible body of medical opinion is the:
 
-- Gillick test
-- Bolitho test
 - [Bolam test]{.correct data-explanation="Bolam v. Friern Hospital (1957); Bolitho (1997) added that the practice must be logically defensible."}
+- Bolitho test
+- Gillick test
 - M'Naghten rule
 :::
 
 ---
 
-## Self-Check: Question 64 {background-color="#FDE8E8"}
+## Self-Check: Question 83 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 64
+### Question 83
 
 Under BNS 2023 s.106(1), death caused by the negligence of a registered medical practitioner while performing a medical procedure is punishable with imprisonment up to:
 
@@ -2509,46 +3172,46 @@ Under BNS 2023 s.106(1), death caused by the negligence of a registered medical 
 
 ---
 
-## Self-Check: Question 65 {background-color="#FDE8E8"}
+## Self-Check: Question 84 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 65
+### Question 84
 
 A surgical swab left in the abdomen after laparotomy is a classic example of:
 
 - Contributory negligence
-- Novus actus interveniens
-- Therapeutic misadventure
 - [Res ipsa loquitur]{.correct data-explanation="The thing speaks for itself, shifting the burden of proof to the doctor."}
+- Therapeutic misadventure
+- Novus actus interveniens
 :::
 
 ---
 
-## Self-Check: Question 66 {background-color="#FDE8E8"}
+## Self-Check: Question 85 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 66
+### Question 85
 
 In Jacob Mathew v. State of Punjab (2005), the Supreme Court held that a private criminal complaint of medical negligence:
 
 - Should lead to immediate arrest
-- [Must be supported by a credible opinion from another competent doctor]{.correct data-explanation="Criminal liability needs gross negligence; complaints need a credible medical opinion and arrest is not routine."}
 - Can only be filed by the police
+- [Must be supported by a credible opinion from another competent doctor]{.correct data-explanation="Criminal liability needs gross negligence; complaints need a credible medical opinion and arrest is not routine."}
 - Must be heard by a consumer commission
 :::
 
 ---
 
-## Self-Check: Question 67 {background-color="#FDE8E8"}
+## Self-Check: Question 86 {background-color="#FDE8E8"}
 
 🧡 **QUESTION (select ALL that apply)**
 
 ::: {.quiz-question .quiz-multiple}
-### Question 67
+### Question 86
 
 Which of the following are valid defences against a charge of negligence? (select ALL that apply)
 
@@ -2561,12 +3224,12 @@ Which of the following are valid defences against a charge of negligence? (selec
 
 ---
 
-## Self-Check: Question 68 {background-color="#FDE8E8"}
+## Self-Check: Question 87 {background-color="#FDE8E8"}
 
 🧡 **QUESTION (select ALL that apply)**
 
 ::: {.quiz-question .quiz-multiple}
-### Question 68
+### Question 87
 
 Under V.P. Shantha, which of the following fall within the CPA? (select ALL that apply)
 
@@ -2578,12 +3241,12 @@ Under V.P. Shantha, which of the following fall within the CPA? (select ALL that
 
 ---
 
-## Self-Check: Question 69 {background-color="#FDE8E8"}
+## Self-Check: Question 88 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 69
+### Question 88
 
 **Assertion (A):** A known complication that occurs despite proper care is not necessarily negligence.
 
@@ -2597,12 +3260,12 @@ Under V.P. Shantha, which of the following fall within the CPA? (select ALL that
 
 ---
 
-## Self-Check: Question 70 {background-color="#FDE8E8"}
+## Self-Check: Question 89 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 70
+### Question 89
 
 **Assertion (A):** Criminal negligence requires a higher degree of negligence than civil negligence.
 
@@ -2812,12 +3475,12 @@ The parents of **Ravi (8)**, who has **thalassaemia major** and needs monthly tr
 
 ---
 
-## Self-Check: Question 71 {background-color="#FDE8E8"}
+## Self-Check: Question 90 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 71
+### Question 90
 
 The National Medical Commission was constituted in:
 
@@ -2829,12 +3492,12 @@ The National Medical Commission was constituted in:
 
 ---
 
-## Self-Check: Question 72 {background-color="#FDE8E8"}
+## Self-Check: Question 91 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 72
+### Question 91
 
 Which of the following is NOT one of the four autonomous boards of the NMC?
 
@@ -2846,29 +3509,29 @@ Which of the following is NOT one of the four autonomous boards of the NMC?
 
 ---
 
-## Self-Check: Question 73 {background-color="#FDE8E8"}
+## Self-Check: Question 92 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 73
+### Question 92
 
 The National Medical Register is maintained by the:
 
-- [EMRB]{.correct data-explanation="The Ethics and Medical Registration Board maintains the register and regulates professional conduct."}
+- UGMEB
 - PGMEB
 - MARB
-- UGMEB
+- [EMRB]{.correct data-explanation="The Ethics and Medical Registration Board maintains the register and regulates professional conduct."}
 :::
 
 ---
 
-## Self-Check: Question 74 {background-color="#FDE8E8"}
+## Self-Check: Question 93 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 74
+### Question 93
 
 The Epidemic Diseases Act was first enacted in 1897 to control:
 
@@ -2880,12 +3543,12 @@ The Epidemic Diseases Act was first enacted in 1897 to control:
 
 ---
 
-## Self-Check: Question 75 {background-color="#FDE8E8"}
+## Self-Check: Question 94 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 75
+### Question 94
 
 Under the Epidemic Diseases (Amendment) Act 2020, causing grievous hurt to a healthcare worker during an epidemic is punishable with:
 
@@ -2897,12 +3560,12 @@ Under the Epidemic Diseases (Amendment) Act 2020, causing grievous hurt to a hea
 
 ---
 
-## Self-Check: Question 76 {background-color="#FDE8E8"}
+## Self-Check: Question 95 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 76
+### Question 95
 
 Compensation for property damaged during violence against health workers under the 2020 amendment is:
 
@@ -2914,12 +3577,12 @@ Compensation for property damaged during violence against health workers under t
 
 ---
 
-## Self-Check: Question 77 {background-color="#FDE8E8"}
+## Self-Check: Question 96 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 77
+### Question 96
 
 The RPwD Act 2016 recognises how many specified disabilities?
 
@@ -2931,12 +3594,12 @@ The RPwD Act 2016 recognises how many specified disabilities?
 
 ---
 
-## Self-Check: Question 78 {background-color="#FDE8E8"}
+## Self-Check: Question 97 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 78
+### Question 97
 
 A "benchmark disability" under the RPwD Act means at least:
 
@@ -2948,12 +3611,12 @@ A "benchmark disability" under the RPwD Act means at least:
 
 ---
 
-## Self-Check: Question 79 {background-color="#FDE8E8"}
+## Self-Check: Question 98 {background-color="#FDE8E8"}
 
 🧡 **QUESTION (select ALL that apply)**
 
 ::: {.quiz-question .quiz-multiple}
-### Question 79
+### Question 98
 
 Which of the following are specified disabilities under the RPwD Act 2016? (select ALL that apply)
 
@@ -2966,12 +3629,12 @@ Which of the following are specified disabilities under the RPwD Act 2016? (sele
 
 ---
 
-## Self-Check: Question 80 {background-color="#FDE8E8"}
+## Self-Check: Question 99 {background-color="#FDE8E8"}
 
 🧡 **QUESTION (select ALL that apply)**
 
 ::: {.quiz-question .quiz-multiple}
-### Question 80
+### Question 99
 
 Which of the following are true of offences under the Epidemic Diseases (Amendment) Act 2020? (select ALL that apply)
 
@@ -2984,12 +3647,12 @@ Which of the following are true of offences under the Epidemic Diseases (Amendme
 
 ---
 
-## Self-Check: Question 81 {background-color="#FDE8E8"}
+## Self-Check: Question 100 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 81
+### Question 100
 
 **Assertion (A):** The RPwD Act reserves at least 4% of government jobs for persons with benchmark disabilities.
 
@@ -3177,97 +3840,97 @@ To "save time", a private laboratory posts a patient's **HIV-positive report** i
 
 ---
 
-## Self-Check: Question 82 {background-color="#FDE8E8"}
+## Self-Check: Question 101 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 82
+### Question 101
 
 Section 115 of the Mental Healthcare Act 2017 provides that a person who attempts suicide:
 
 - Shall be imprisoned for one year
-- Must be admitted for 90 days
 - [Is presumed to be under severe stress and shall not be punished]{.correct data-explanation="Attempted suicide is effectively decriminalised; the government must provide care and rehabilitation."}
+- Must be admitted for 90 days
 - Loses the right to consent
 :::
 
 ---
 
-## Self-Check: Question 83 {background-color="#FDE8E8"}
+## Self-Check: Question 102 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 83
+### Question 102
 
 Under the MHCA 2017, which of the following is prohibited?
 
-- ECT with anaesthesia and muscle relaxants
-- Advance directives
-- Voluntary admission
 - [ECT without anaesthesia and muscle relaxants]{.correct data-explanation="Unmodified ECT, sterilisation as treatment and chaining are prohibited."}
+- ECT with anaesthesia and muscle relaxants
+- Voluntary admission
+- Advance directives
 :::
 
 ---
 
-## Self-Check: Question 84 {background-color="#FDE8E8"}
+## Self-Check: Question 103 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 84
+### Question 103
 
 A person's written instruction about how they wish to be treated for a future mental illness, under MHCA 2017, is:
 
 - A living will under Common Cause
-- [An advance directive]{.correct data-explanation="Section 5 of the MHCA allows an advance directive."}
 - A nominated representative
+- [An advance directive]{.correct data-explanation="Section 5 of the MHCA allows an advance directive."}
 - Supported admission
 :::
 
 ---
 
-## Self-Check: Question 85 {background-color="#FDE8E8"}
+## Self-Check: Question 104 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 85
+### Question 104
 
 Under the HIV and AIDS Act 2017, complaints of discrimination are heard by the:
 
-- [State Ombudsman]{.correct data-explanation="Each state appoints an Ombudsman under the Act."}
 - District Collector
-- Consumer Commission only
 - NACO
+- Consumer Commission only
+- [State Ombudsman]{.correct data-explanation="Each state appoints an Ombudsman under the Act."}
 :::
 
 ---
 
-## Self-Check: Question 86 {background-color="#FDE8E8"}
+## Self-Check: Question 105 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 86
+### Question 105
 
 Under the DPDP Act 2023, a hospital that decides why and how patients' personal data are processed is a:
 
 - Data principal
-- Consent manager
 - [Data fiduciary]{.correct data-explanation="The patient is the data principal; the hospital is the data fiduciary."}
+- Consent manager
 - Data Protection Board
 :::
 
 ---
 
-## Self-Check: Question 87 {background-color="#FDE8E8"}
+## Self-Check: Question 106 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 87
+### Question 106
 
 The maximum penalty under the DPDP Act for failing to take reasonable security safeguards is:
 
@@ -3279,46 +3942,46 @@ The maximum penalty under the DPDP Act for failing to take reasonable security s
 
 ---
 
-## Self-Check: Question 88 {background-color="#FDE8E8"}
+## Self-Check: Question 107 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 88
+### Question 107
 
 Which of the following may personal data be processed for WITHOUT consent under the DPDP Act?
 
-- Marketing of a new clinic
-- Research by a drug company
-- Selling to an insurer
 - [A medical emergency threatening life]{.correct data-explanation="Legitimate uses under s.7 include medical emergencies, epidemics and disasters."}
+- Marketing of a new clinic
+- Selling to an insurer
+- Research by a drug company
 :::
 
 ---
 
-## Self-Check: Question 89 {background-color="#FDE8E8"}
+## Self-Check: Question 108 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 89
+### Question 108
 
 The MTP (Amendment) Act 2021 allows termination on the opinion of ONE provider up to:
 
 - 12 weeks
-- [20 weeks]{.correct data-explanation="One provider up to 20 weeks; two providers for 20–24 weeks in special categories; a medical board beyond 24 weeks for substantial foetal anomalies."}
 - 24 weeks
+- [20 weeks]{.correct data-explanation="One provider up to 20 weeks; two providers for 20–24 weeks in special categories; a medical board beyond 24 weeks for substantial foetal anomalies."}
 - No limit
 :::
 
 ---
 
-## Self-Check: Question 90 {background-color="#FDE8E8"}
+## Self-Check: Question 109 {background-color="#FDE8E8"}
 
 🧡 **QUESTION (select ALL that apply)**
 
 ::: {.quiz-question .quiz-multiple}
-### Question 90
+### Question 109
 
 Which of the following are provisions of the HIV and AIDS (Prevention and Control) Act 2017? (select ALL that apply)
 
@@ -3331,12 +3994,12 @@ Which of the following are provisions of the HIV and AIDS (Prevention and Contro
 
 ---
 
-## Self-Check: Question 91 {background-color="#FDE8E8"}
+## Self-Check: Question 110 {background-color="#FDE8E8"}
 
 🧡 **QUESTION (select ALL that apply)**
 
 ::: {.quiz-question .quiz-multiple}
-### Question 91
+### Question 110
 
 Which of the following are rights or features under the Mental Healthcare Act 2017? (select ALL that apply)
 
@@ -3349,12 +4012,12 @@ Which of the following are rights or features under the Mental Healthcare Act 20
 
 ---
 
-## Self-Check: Question 92 {background-color="#FDE8E8"}
+## Self-Check: Question 111 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 92
+### Question 111
 
 **Assertion (A):** Under the HIV and AIDS Act, a provider may inform a partner at significant risk in certain conditions.
 
@@ -3559,12 +4222,12 @@ Investigators plan to test a **new vaccine** on **300 girls aged 10–14** in a 
 
 ---
 
-## Self-Check: Question 93 {background-color="#FDE8E8"}
+## Self-Check: Question 112 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 93
+### Question 112
 
 The Belmont Report's three principles were formulated in direct response to which event?
 
@@ -3576,29 +4239,29 @@ The Belmont Report's three principles were formulated in direct response to whic
 
 ---
 
-## Self-Check: Question 94 {background-color="#FDE8E8"}
+## Self-Check: Question 113 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 94
+### Question 113
 
 The Nuremberg Code (1947) states that which of the following is "absolutely essential"?
 
-- [The voluntary consent of the human subject]{.correct data-explanation="Voluntary consent was the first and central principle of the Nuremberg Code."}
 - Ethics committee approval
-- Placebo control
 - Registration of the trial
+- Placebo control
+- [The voluntary consent of the human subject]{.correct data-explanation="Voluntary consent was the first and central principle of the Nuremberg Code."}
 :::
 
 ---
 
-## Self-Check: Question 95 {background-color="#FDE8E8"}
+## Self-Check: Question 114 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 95
+### Question 114
 
 Which Belmont principle is applied through fair selection of research participants?
 
@@ -3610,80 +4273,80 @@ Which Belmont principle is applied through fair selection of research participan
 
 ---
 
-## Self-Check: Question 96 {background-color="#FDE8E8"}
+## Self-Check: Question 115 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 96
+### Question 115
 
 According to the ICMR 2017 guidelines, the chairperson of an ethics committee should be:
 
 - The head of the institution
-- A government official
-- The principal investigator
 - [From outside the institution]{.correct data-explanation="The chairperson must be non-affiliated; the member secretary is from the institution."}
+- The principal investigator
+- A government official
 :::
 
 ---
 
-## Self-Check: Question 97 {background-color="#FDE8E8"}
+## Self-Check: Question 116 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 97
+### Question 116
 
 Under ICMR 2017, an ethics committee should have:
 
-- 3–5 members
 - [7–15 members]{.correct data-explanation="7–15 members, multidisciplinary, with at least half non-affiliated."}
+- 3–5 members
 - 15–25 members
 - At least 25 members
 :::
 
 ---
 
-## Self-Check: Question 98 {background-color="#FDE8E8"}
+## Self-Check: Question 117 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 98
+### Question 117
 
 Research involving more than minimal risk or vulnerable participants requires:
 
 - Exemption from review
 - Expedited review
-- [Full-committee review]{.correct data-explanation="Full-committee review is needed for more-than-minimal risk, vulnerable populations and clinical trials."}
 - No review
+- [Full-committee review]{.correct data-explanation="Full-committee review is needed for more-than-minimal risk, vulnerable populations and clinical trials."}
 :::
 
 ---
 
-## Self-Check: Question 99 {background-color="#FDE8E8"}
+## Self-Check: Question 118 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 99
+### Question 118
 
 Under ICMR guidelines, written assent is obtained from children aged:
 
-- [12–18 years]{.correct data-explanation="Oral assent from 7–12 years, written assent from 12–18 years, plus parental consent."}
 - 7–12 years
+- [12–18 years]{.correct data-explanation="Oral assent from 7–12 years, written assent from 12–18 years, plus parental consent."}
 - 5–7 years
 - Above 18 years
 :::
 
 ---
 
-## Self-Check: Question 100 {background-color="#FDE8E8"}
+## Self-Check: Question 119 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 100
+### Question 119
 
 Registration of clinical trials in the Clinical Trials Registry – India became mandatory in:
 
@@ -3695,12 +4358,12 @@ Registration of clinical trials in the Clinical Trials Registry – India became
 
 ---
 
-## Self-Check: Question 101 {background-color="#FDE8E8"}
+## Self-Check: Question 120 {background-color="#FDE8E8"}
 
 🧡 **QUESTION (select ALL that apply)**
 
 ::: {.quiz-question .quiz-multiple}
-### Question 101
+### Question 120
 
 Which of the following must be in a participant information sheet? (select ALL that apply)
 
@@ -3713,12 +4376,12 @@ Which of the following must be in a participant information sheet? (select ALL t
 
 ---
 
-## Self-Check: Question 102 {background-color="#FDE8E8"}
+## Self-Check: Question 121 {background-color="#FDE8E8"}
 
 🧡 **QUESTION (select ALL that apply)**
 
 ::: {.quiz-question .quiz-multiple}
-### Question 102
+### Question 121
 
 Which of the following are ICMR 2017 general principles? (select ALL that apply)
 
@@ -3731,12 +4394,12 @@ Which of the following are ICMR 2017 general principles? (select ALL that apply)
 
 ---
 
-## Self-Check: Question 103 {background-color="#FDE8E8"}
+## Self-Check: Question 122 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 103
+### Question 122
 
 **Assertion (A):** Audio-video recording of consent is required for vulnerable participants in trials of new chemical entities.
 

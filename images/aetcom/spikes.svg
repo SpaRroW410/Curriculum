@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="305" viewBox="0 0 1000 305" role="img" aria-labelledby="title desc">
+  <title id="title">SPIKES protocol for breaking bad news</title>
+  <desc id="desc">Setting, Perception, Invitation, Knowledge, Emotions, Strategy and summary, each with its key action.</desc>
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2c3e50"/></marker></defs>
+  <rect x="20" y="15" width="152" height="85" rx="8" fill="#FDE8E8" stroke="#2c3e50" stroke-width="1.5"/>
+  <text x="96.0" y="52" text-anchor="middle" font-family="Georgia, serif" font-size="30" font-weight="bold" fill="#2c3e50">S</text>
+  <text x="96.0" y="85" text-anchor="middle" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#2c3e50">Setting</text>
+  <rect x="20" y="108" width="152" height="125" rx="8" fill="#ffffff" stroke="#2c3e50" stroke-width="1.5"/>
+  <text x="96.0" y="152.5" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">Private room,</text>
+  <text x="96.0" y="177.5" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">sit down,</text>
+  <text x="96.0" y="202.5" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">enough time</text>
+  <rect x="182" y="15" width="152" height="85" rx="8" fill="#FDE8E8" stroke="#2c3e50" stroke-width="1.5"/>
+  <text x="258.0" y="52" text-anchor="middle" font-family="Georgia, serif" font-size="30" font-weight="bold" fill="#2c3e50">P</text>
+  <text x="258.0" y="85" text-anchor="middle" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#2c3e50">Perception</text>
+  <rect x="182" y="108" width="152" height="125" rx="8" fill="#ffffff" stroke="#2c3e50" stroke-width="1.5"/>
+  <text x="258.0" y="152.5" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">"What do you</text>
+  <text x="258.0" y="177.5" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">understand</text>
+  <text x="258.0" y="202.5" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">so far?"</text>
+  <rect x="344" y="15" width="152" height="85" rx="8" fill="#FDE8E8" stroke="#2c3e50" stroke-width="1.5"/>
+  <text x="420.0" y="52" text-anchor="middle" font-family="Georgia, serif" font-size="30" font-weight="bold" fill="#2c3e50">I</text>
+  <text x="420.0" y="85" text-anchor="middle" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#2c3e50">Invitation</text>
+  <rect x="344" y="108" width="152" height="125" rx="8" fill="#ffffff" stroke="#2c3e50" stroke-width="1.5"/>
+  <text x="420.0" y="152.5" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">"How much</text>
+  <text x="420.0" y="177.5" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">would you</text>
+  <text x="420.0" y="202.5" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">like to know?"</text>
+  <rect x="506" y="15" width="152" height="85" rx="8" fill="#FDE8E8" stroke="#2c3e50" stroke-width="1.5"/>
+  <text x="582.0" y="52" text-anchor="middle" font-family="Georgia, serif" font-size="30" font-weight="bold" fill="#2c3e50">K</text>
+  <text x="582.0" y="85" text-anchor="middle" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#2c3e50">Knowledge</text>
+  <rect x="506" y="108" width="152" height="125" rx="8" fill="#ffffff" stroke="#2c3e50" stroke-width="1.5"/>
+  <text x="582.0" y="152.5" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">Warning shot,</text>
+  <text x="582.0" y="177.5" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">small chunks,</text>
+  <text x="582.0" y="202.5" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">plain words</text>
+  <rect x="668" y="15" width="152" height="85" rx="8" fill="#FDE8E8" stroke="#2c3e50" stroke-width="1.5"/>
+  <text x="744.0" y="52" text-anchor="middle" font-family="Georgia, serif" font-size="30" font-weight="bold" fill="#2c3e50">E</text>
+  <text x="744.0" y="85" text-anchor="middle" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#2c3e50">Emotions</text>
+  <rect x="668" y="108" width="152" height="125" rx="8" fill="#ffffff" stroke="#2c3e50" stroke-width="1.5"/>
+  <text x="744.0" y="152.5" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">Empathy,</text>
+  <text x="744.0" y="177.5" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">silence,</text>
+  <text x="744.0" y="202.5" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">NURSE</text>
+  <rect x="830" y="15" width="152" height="85" rx="8" fill="#FDE8E8" stroke="#2c3e50" stroke-width="1.5"/>
+  <text x="906.0" y="52" text-anchor="middle" font-family="Georgia, serif" font-size="30" font-weight="bold" fill="#2c3e50">S</text>
+  <text x="906.0" y="85" text-anchor="middle" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#2c3e50">Strategy</text>
+  <rect x="830" y="108" width="152" height="125" rx="8" fill="#ffffff" stroke="#2c3e50" stroke-width="1.5"/>
+  <text x="906.0" y="152.5" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">Summarise,</text>
+  <text x="906.0" y="177.5" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">agree a plan,</text>
+  <text x="906.0" y="202.5" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">follow up</text>
+  <line x1="30" y1="262" x2="970" y2="262" stroke="#2c3e50" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="30" y="292" text-anchor="start" font-family="Georgia, serif" font-size="20" font-style="italic" fill="#333">Before the news</text>
+  <text x="500" y="292" text-anchor="middle" font-family="Georgia, serif" font-size="20" font-style="italic" fill="#333">Delivering it</text>
+  <text x="970" y="292" text-anchor="end" font-family="Georgia, serif" font-size="20" font-style="italic" fill="#333">After the news</text>
+</svg>

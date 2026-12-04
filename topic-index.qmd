@@ -70,6 +70,10 @@ India's flagship health assurance scheme and its two pillars.\
 ---
 
 ## B
+**Behaviour-Change Models (Overview)**\
+Individual, interpersonal, community, ecological and planning models.\
+[Ch 27 – Why Behaviour-Change Models Matter](global/aetcom.qmd#why-behaviour-change-models-matter)
+
 **Belmont Report and Declaration of Helsinki**\
 Respect for persons, beneficence, justice; Helsinki revised 2024.\
 [Ch 27 – Belmont and Helsinki: Core Principles](global/aetcom.qmd#belmont-and-helsinki-core-principles)
@@ -99,6 +103,12 @@ WHO definition, leading causes (cataract), and NPCBVI.\
 **Brain-Stem Death**\
 Board of four doctors; tests twice, at least 6 hours apart.\
 [Ch 27 – Brain-Stem Death Certification](global/aetcom.qmd#brain-stem-death-certification)
+
+**Bronfenbrenner and the Socio-Ecological Model**\
+Micro-, meso-, exo-, macro-, chronosystem; McLeroy's five levels.\
+[Ch 27 – Bronfenbrenner's Ecological Systems Theory](global/aetcom.qmd#bronfenbrenners-ecological-systems-theory) ·
+[Ch 27 – The Socio-Ecological Model](global/aetcom.qmd#the-socio-ecological-model) ·
+[Ch 27 – The Socio-Ecological Model: Vaccine Hesitancy](global/aetcom.qmd#the-socio-ecological-model-vaccine-hesitancy)
 
 ---
 
@@ -177,6 +187,9 @@ Exceptions: law, third-party risk, public safety.\
 Participant flow in a randomized trial.\
 [Ch 4 – The CONSORT Flow Diagram](foundations/epidemiologic-methods.qmd#the-consort-flow-diagram)
 
+**Consultation Models (Calgary–Cambridge, BATHE, LEARN)**\
+[Ch 27 – Consultation and Communication Models at a Glance](global/aetcom.qmd#consultation-and-communication-models-at-a-glance)
+
 **Consumer Protection Act, 2019**\
 V.P. Shantha; District/State/National Commissions.\
 [Ch 27 – Consumer Protection Act, 2019: Key Terms](global/aetcom.qmd#consumer-protection-act-2019-key-terms) ·
@@ -216,6 +229,10 @@ Clinical spectrum, warning signs, DHF/DSS, and diagnosis.\
 Burden, risk factors, WHO diagnostic criteria.\
 [NCD Mod 1 – Definition, Types, and Burden](diseases/ncd/module1_diabetes.qmd#definition-types-and-burden) ·
 [NCD Mod 1 – Screening and Diagnosis](diseases/ncd/module1_diabetes.qmd#screening-and-diagnosis)
+
+**Diffusion of Innovations**\
+Rogers' adopter categories.\
+[Ch 27 – Diffusion of Innovations](global/aetcom.qmd#diffusion-of-innovations)
 
 **Digital Personal Data Protection Act, 2023**\
 Data principal, data fiduciary, consent; Rules 2025.\
@@ -332,7 +349,9 @@ Host/agent/environment crossed against pre-event/event/post-event.\
 [Ch 25 – Health and Wellness Centres: The Community Health Officer](global/community-health.qmd#health-and-wellness-centres-the-community-health-officer)
 
 **Health Belief Model**\
-[Ch 22 – The Health Belief Model](global/health-education.qmd#the-health-belief-model)
+[Ch 22 – The Health Belief Model](global/health-education.qmd#the-health-belief-model) ·
+[Ch 27 – The Health Belief Model](global/aetcom.qmd#the-health-belief-model) ·
+[Ch 27 – Applying the HBM: Cervical Cancer Screening](global/aetcom.qmd#applying-the-hbm-cervical-cancer-screening)
 
 **Heat-Related Illness**\
 Heat cramps, heat exhaustion, heat stroke, and Heat Action Plans.\
@@ -524,6 +543,11 @@ Life cycle, clinical types, diagnosis, treatment, NVBDCP.\
 [Ch 9 – Marasmus](diseases/nutrition.qmd#protein-energy-malnutrition-marasmus) ·
 [Ch 9 – Kwashiorkor](diseases/nutrition.qmd#protein-energy-malnutrition-kwashiorkor)
 
+**Maslow's Hierarchy of Needs**\
+Physiological, safety, belonging, esteem, self-actualisation.\
+[Ch 27 – Maslow's Hierarchy of Needs](global/aetcom.qmd#maslows-hierarchy-of-needs) ·
+[Ch 27 – Maslow in Community Practice](global/aetcom.qmd#maslow-in-community-practice)
+
 **Mass Drug Administration (MDA)**\
 [CD Mod 12 – Elimination of Lymphatic Filariasis (ELF)](diseases/cd/module12_filaria_kalaazar.qmd#elimination-of-lymphatic-filariasis-elf)
 
@@ -570,6 +594,10 @@ Programme monitoring vs disease surveillance; evaluation.\
 
 **Mortality Rates (Crude, Specific, Case Fatality, PMR)**\
 [Ch 3 – Mortality Rates: Crude, Specific, and Case Fatality](foundations/principles-epidemiology.qmd#mortality-rates-crude-specific-and-case-fatality)
+
+**Motivational Interviewing**\
+PACE spirit, OARS skills, FRAMES.\
+[Ch 27 – Motivational Interviewing](global/aetcom.qmd#motivational-interviewing)
 
 **MTP Act (Medical Termination of Pregnancy)**\
 Gestational limits, indications, consent.\
@@ -683,6 +711,10 @@ WHO bite categories and the role of rabies immunoglobulin.\
 **Population Strategy vs. High-Risk Strategy**\
 [Ch 7 – Population Strategy vs. High-Risk Strategy](diseases/ncd.qmd#population-strategy-vs.-high-risk-strategy)
 
+**PRECEDE–PROCEED Model**\
+Predisposing, enabling and reinforcing factors.\
+[Ch 27 – PRECEDE–PROCEED Planning Model](global/aetcom.qmd#precedeproceed-planning-model)
+
 **Predictive Values / Sensitivity and Specificity**\
 [Ch 5 – Sensitivity and Specificity](foundations/screening.qmd#sensitivity-and-specificity) ·
 [Ch 5 – Predictive Values](foundations/screening.qmd#predictive-values)
@@ -777,6 +809,10 @@ Combining screening tests to raise specificity or sensitivity.\
 First aid, Anti-Snake Venom, and NAPSE.\
 [Ch 19 – Snakebite Envenoming](environment/occupational-health.qmd#snakebite-envenoming)
 
+**Social Cognitive Theory**\
+Bandura: self-efficacy, observational learning.\
+[Ch 27 – Social Cognitive Theory](global/aetcom.qmd#social-cognitive-theory)
+
 **Social Gradient of Health**\
 [Ch 1 – The Social Gradient of Health](foundations/man-and-medicine.qmd#the-social-gradient-of-health)
 
@@ -826,6 +862,20 @@ Treating by symptom cluster rather than lab confirmation.\
 ---
 
 ## T
+**Theory of Planned Behaviour**\
+Attitude, subjective norm, perceived behavioural control.\
+[Ch 27 – Theory of Planned Behaviour](global/aetcom.qmd#theory-of-planned-behaviour)
+
+**Tobacco Cessation: 5A, 5R and 4D**\
+Brief advice; quitline 1800-112-356.\
+[Ch 27 – Tobacco Cessation: 5A, 5R and 4D](global/aetcom.qmd#tobacco-cessation-5a-5r-and-4d) ·
+[Ch 27 – 5A, 5R and 4D in Detail](global/aetcom.qmd#a-5r-and-4d-in-detail)
+
+**Transtheoretical Model (Stages of Change)**\
+Precontemplation to maintenance; stage-matched help.\
+[Ch 27 – The Transtheoretical Model: Stages of Change](global/aetcom.qmd#the-transtheoretical-model-stages-of-change) ·
+[Ch 27 – Stage-Matched Intervention](global/aetcom.qmd#stage-matched-intervention)
+
 
 **t-test**\
 Paired vs. unpaired; compares means of continuous data.\
