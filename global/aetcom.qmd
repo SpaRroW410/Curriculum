@@ -554,11 +554,12 @@ Which of the following are among the seven Kalamazoo essential elements? (select
 | Level | Model | Key idea |
 |---|---|---|
 | **Individual** | Maslow's hierarchy of needs | Basic needs come first |
-| | Health Belief Model | Perceived threat weighed against benefits and barriers |
-| | Transtheoretical Model (stages of change) | Change happens in stages; match the help to the stage |
-| | Theory of Planned Behaviour | Attitude, norms and control shape intention |
+| | Health Belief Model | Threat weighed against benefits and barriers |
+| | Transtheoretical Model | Change in stages; match help to the stage |
+| | Theory of Planned Behaviour | Attitude, norms, control → intention |
+| | COM-B | Capability + opportunity + motivation |
 | **Interpersonal** | Social Cognitive Theory | Self-efficacy; learning from role models |
-| **Community** | Diffusion of Innovations | New practices spread through groups of adopters |
+| **Community** | Diffusion of Innovations | Ideas spread through adopter groups |
 | **Ecological** | Bronfenbrenner; socio-ecological model | Nested levels of influence |
 | **Planning** | PRECEDE–PROCEED | Diagnose before you intervene |
 
@@ -585,6 +586,16 @@ Which of the following are among the seven Kalamazoo essential elements? (select
 - **Counselling:** ask what the person needs *now*. Advice that ignores a pressing lower need is rarely followed.
 
 **Limitations:** the order is not rigid. People may pursue higher needs while lower ones are unmet, and collectivist cultures may rank belonging higher.
+
+---
+
+## The PERMA Model of Well-Being {background-color="#FFF6DA"}
+
+🟡 **SHOULD KNOW**
+
+![PERMA: Positive emotion, Engagement, Relationships, Meaning, Accomplishment as five pillars of well-being](../images/aetcom/perma.svg){.slide-img .nostretch width="880px"}
+
+**Seligman (2011):** Maslow lists needs to be *met*; PERMA, blocks of flourishing to be *grown*. Uses: **doctors' burnout** (A5), mental-health promotion, elderly care.
 
 ---
 
@@ -731,6 +742,35 @@ Every doctor, at every visit. Even **about 3 minutes** of brief advice measurabl
 
 ---
 
+## The COM-B Model {background-color="#FFF6DA"}
+
+🟡 **SHOULD KNOW**
+
+![COM-B: capability, opportunity and motivation together produce behaviour, and behaviour feeds back on them](../images/aetcom/comb.svg){.slide-img .nostretch width="880px"}
+
+**Michie and colleagues (2011).** *Handwashing:* capability (knowing how), opportunity (soap at the sink, a family norm), motivation (disgust, habit).
+
+---
+
+## The Behaviour Change Wheel {background-color="#FFF6DA"}
+
+🟡 **SHOULD KNOW**
+
+COM-B sits at the hub of the **Behaviour Change Wheel**: diagnose what is missing, then choose the intervention.
+
+| Missing component | Intervention functions that fit |
+|---|---|
+| **Psychological capability** | Education, training, enablement |
+| **Physical capability** | Training, enablement |
+| **Physical opportunity** | Environmental restructuring, restriction, enablement |
+| **Social opportunity** | Restriction, environmental restructuring, modelling, enablement |
+| **Reflective motivation** | Education, persuasion, incentivisation, coercion |
+| **Automatic motivation** | Persuasion, incentivisation, coercion, environmental restructuring, modelling, enablement |
+
+**9 intervention functions** (above) are delivered through **7 policy categories:** communication/marketing, guidelines, fiscal measures, regulation, legislation, environmental/social planning, service provision. *Tobacco in India:* COTPA (legislation), taxes (fiscal), pictorial warnings (communication), quitline (service provision).
+
+---
+
 ## Bronfenbrenner's Ecological Systems Theory {background-color="#E3F2E1"}
 
 🟢 **MUST KNOW**
@@ -864,22 +904,28 @@ Hesitancy is rarely only "ignorance": act at every level, not only with the moth
 9. Social Cognitive Theory
 10. PRECEDE–PROCEED model
 11. SPIKES protocol
-
-**Reasoning**
-
-12. Why does health education alone often fail to change behaviour?
+12. PERMA model
 
 ---
 
 ## Practice Questions: Descriptive (Session A2: Behaviour Models, part 3) {background-color="#FFF6DA"}
 
+**Short Notes**
+
+13. COM-B model
+
 **Reasoning**
 
-13. Why should a hungry TB patient's nutrition be addressed before adherence counselling?
+14. Why does health education alone often fail to change behaviour?
+15. Why should a hungry TB patient's nutrition be addressed before adherence counselling?
+
+---
+
+## Practice Questions: Descriptive (Session A2: Behaviour Models, part 4) {background-color="#FFF6DA"}
 
 **Case Scenario**
 
-14. A 30-year-old woman has not gone for cervical screening despite three ASHA visits.
+16. A 30-year-old woman has not gone for cervical screening despite three ASHA visits.
     a. Analyse her behaviour using the Health Belief Model.
     b. Which stage of change is she in?
     c. Plan interventions at each socio-ecological level.
@@ -1216,6 +1262,94 @@ Which of the following are constructs of the Health Belief Model? (select ALL th
 
 ---
 
+## Self-Check: Question 32 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 32
+
+In Seligman's PERMA model of well-being, "M" stands for:
+
+- Motivation
+- Mastery
+- Mindfulness
+- [Meaning]{.correct data-explanation="PERMA: Positive emotion, Engagement, Relationships, Meaning, Accomplishment."}
+:::
+
+---
+
+## Self-Check: Question 33 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 33
+
+The PERMA model of well-being was proposed by:
+
+- Abraham Maslow
+- [Martin Seligman]{.correct data-explanation="Martin Seligman (2011), a founder of positive psychology."}
+- Albert Bandura
+- Susan Michie
+:::
+
+---
+
+## Self-Check: Question 34 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 34
+
+Under COM-B, a family that knows handwashing prevents diarrhoea but has no soap or water near the toilet lacks:
+
+- [Physical opportunity]{.correct data-explanation="Physical opportunity covers the environment: time, resources, access. Installing a handwashing station (environmental restructuring) addresses it."}
+- Psychological capability
+- Reflective motivation
+- Social opportunity
+:::
+
+---
+
+## Self-Check: Question 35 {background-color="#FDE8E8"}
+
+🧡 **QUESTION (select ALL that apply)**
+
+::: {.quiz-question .quiz-multiple}
+### Question 35
+
+Which of the following are components of the COM-B model? (select ALL that apply)
+
+- [Capability]{.correct data-explanation="Capability, Opportunity and Motivation produce Behaviour. Perceived severity belongs to the Health Belief Model."}
+- [Opportunity]{.correct}
+- [Motivation]{.correct}
+- Perceived severity
+- [Behaviour]{.correct}
+:::
+
+---
+
+## Self-Check: Question 36 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 36
+
+**Assertion (A):** Health education alone may not change behaviour when soap and water are unavailable.
+
+**Reason (R):** In the Behaviour Change Wheel, education targets capability and motivation but not physical opportunity.
+
+- [Both A and R are true, and R is the correct explanation of A]{.correct data-explanation="Both true; when physical opportunity is missing, environmental restructuring or enablement is needed."}
+- Both A and R are true, but R is NOT the correct explanation of A
+- A is true, R is false
+- A is false, R is true
+:::
+
+---
+
 ## AETCOM Session A3: Bioethics, Informed Consent and Confidentiality {background-color="#E6EEF5"}
 
 📚 **AETCOM Session 3 of 5** · **AETCOM 3.3 · 3.4**
@@ -1471,12 +1605,12 @@ A structured sequence for a genuine dilemma, rather than intuition alone:
 
 ---
 
-## Self-Check: Question 32 {background-color="#FDE8E8"}
+## Self-Check: Question 37 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 32
+### Question 37
 
 A patient signs a consent form for surgery only because her adult son, present in the room, insists, while she privately expresses reluctance. This consent is:
 
@@ -1488,12 +1622,12 @@ A patient signs a consent form for surgery only because her adult son, present i
 
 ---
 
-## Self-Check: Question 33 {background-color="#FDE8E8"}
+## Self-Check: Question 38 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 33
+### Question 38
 
 The principle of "first, do no harm" is:
 
@@ -1505,12 +1639,12 @@ The principle of "first, do no harm" is:
 
 ---
 
-## Self-Check: Question 34 {background-color="#FDE8E8"}
+## Self-Check: Question 39 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 34
+### Question 39
 
 Allocating scarce ventilators by medical need rather than by social status applies the principle of:
 
@@ -1522,12 +1656,12 @@ Allocating scarce ventilators by medical need rather than by social status appli
 
 ---
 
-## Self-Check: Question 35 {background-color="#FDE8E8"}
+## Self-Check: Question 40 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 35
+### Question 40
 
 A patient rolls up her sleeve when the nurse approaches with a BP cuff. This is:
 
@@ -1539,29 +1673,29 @@ A patient rolls up her sleeve when the nurse approaches with a BP cuff. This is:
 
 ---
 
-## Self-Check: Question 36 {background-color="#FDE8E8"}
+## Self-Check: Question 41 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 36
+### Question 41
 
 In Samira Kohli v. Prabha Manchanda (2008), the Supreme Court held that:
 
 - Consent of a relative is enough for an adult in surgery
-- Passive euthanasia is permitted
 - Doctors are outside the Consumer Protection Act
 - [Consent for diagnostic laparoscopy did not extend to a hysterectomy performed under the same anaesthesia]{.correct data-explanation="Consent is procedure-specific. Without an emergency, an additional procedure needs fresh consent from the competent patient."}
+- Passive euthanasia is permitted
 :::
 
 ---
 
-## Self-Check: Question 37 {background-color="#FDE8E8"}
+## Self-Check: Question 42 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 37
+### Question 42
 
 Under Indian law, the minimum age at which a person can give valid consent to a surgical procedure on themselves is:
 
@@ -1573,29 +1707,29 @@ Under Indian law, the minimum age at which a person can give valid consent to a 
 
 ---
 
-## Self-Check: Question 38 {background-color="#FDE8E8"}
+## Self-Check: Question 43 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 38
+### Question 43
 
 Withholding information from a patient because disclosure itself would seriously harm the patient is called:
 
-- [Therapeutic privilege]{.correct data-explanation="Therapeutic privilege is a narrow exception to disclosure and must not be used to avoid difficult conversations."}
+- Res ipsa loquitur
 - Privileged communication
 - Blanket consent
-- Res ipsa loquitur
+- [Therapeutic privilege]{.correct data-explanation="Therapeutic privilege is a narrow exception to disclosure and must not be used to avoid difficult conversations."}
 :::
 
 ---
 
-## Self-Check: Question 39 {background-color="#FDE8E8"}
+## Self-Check: Question 44 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 39
+### Question 44
 
 A disclosure made in good faith to an authority that has a legal or moral duty to receive it, such as reporting an epileptic bus driver to his employer, is:
 
@@ -1607,12 +1741,12 @@ A disclosure made in good faith to an authority that has a legal or moral duty t
 
 ---
 
-## Self-Check: Question 40 {background-color="#FDE8E8"}
+## Self-Check: Question 45 {background-color="#FDE8E8"}
 
 🧡 **QUESTION (select ALL that apply)**
 
 ::: {.quiz-question .quiz-multiple}
-### Question 40
+### Question 45
 
 Which of the following justify breaching confidentiality? (select ALL that apply)
 
@@ -1625,12 +1759,12 @@ Which of the following justify breaching confidentiality? (select ALL that apply
 
 ---
 
-## Self-Check: Question 41 {background-color="#FDE8E8"}
+## Self-Check: Question 46 {background-color="#FDE8E8"}
 
 🧡 **QUESTION (select ALL that apply)**
 
 ::: {.quiz-question .quiz-multiple}
-### Question 41
+### Question 46
 
 Which of the following are components of valid informed consent? (select ALL that apply)
 
@@ -1643,12 +1777,12 @@ Which of the following are components of valid informed consent? (select ALL tha
 
 ---
 
-## Self-Check: Question 42 {background-color="#FDE8E8"}
+## Self-Check: Question 47 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 42
+### Question 47
 
 **Assertion (A):** Blanket consent taken at admission for "any procedure the doctor thinks fit" is not valid.
 
@@ -1662,12 +1796,12 @@ Which of the following are components of valid informed consent? (select ALL tha
 
 ---
 
-## Self-Check: Question 43 {background-color="#FDE8E8"}
+## Self-Check: Question 48 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 43
+### Question 48
 
 **Assertion (A):** A competent adult woman needs her husband's consent for a tubectomy.
 
@@ -1872,12 +2006,12 @@ On a night shift, a nurse is about to start a blood transfusion when the **bedsi
 
 ---
 
-## Self-Check: Question 44 {background-color="#FDE8E8"}
+## Self-Check: Question 49 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 44
+### Question 49
 
 According to the principle of ethical error disclosure, a doctor who makes a minor error that causes no harm should:
 
@@ -1889,63 +2023,63 @@ According to the principle of ethical error disclosure, a doctor who makes a min
 
 ---
 
-## Self-Check: Question 45 {background-color="#FDE8E8"}
+## Self-Check: Question 50 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 45
+### Question 50
 
 An error that is detected and corrected before it reaches the patient is a:
 
+- [Near miss]{.correct data-explanation="A near miss is caught before reaching the patient. It should still be reported."}
 - Sentinel event
 - Adverse event
-- [Near miss]{.correct data-explanation="A near miss is caught before reaching the patient. It should still be reported."}
 - No-harm event
 :::
 
 ---
 
-## Self-Check: Question 46 {background-color="#FDE8E8"}
+## Self-Check: Question 51 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 46
+### Question 51
 
 In Reason's Swiss-cheese model, unlabelled pre-filled syringes kept in a shared tray are an example of:
 
 - An active failure
-- Contributory negligence
 - A never event
 - [A latent condition]{.correct data-explanation="Latent conditions are system weaknesses (blunt end) that lie dormant until an active failure at the sharp end lines up with them."}
+- Contributory negligence
 :::
 
 ---
 
-## Self-Check: Question 47 {background-color="#FDE8E8"}
+## Self-Check: Question 52 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 47
+### Question 52
 
 Under a just culture, a nurse who skips the label check "to save time" (at-risk behaviour) should be:
 
 - Dismissed
 - Consoled only
-- [Coached]{.correct data-explanation="Just culture: console human error, coach at-risk behaviour, sanction reckless behaviour."}
 - Ignored
+- [Coached]{.correct data-explanation="Just culture: console human error, coach at-risk behaviour, sanction reckless behaviour."}
 :::
 
 ---
 
-## Self-Check: Question 48 {background-color="#FDE8E8"}
+## Self-Check: Question 53 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 48
+### Question 53
 
 Which is the FIRST step after a medication error is discovered?
 
@@ -1957,12 +2091,12 @@ Which is the FIRST step after a medication error is discovered?
 
 ---
 
-## Self-Check: Question 49 {background-color="#FDE8E8"}
+## Self-Check: Question 54 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 49
+### Question 54
 
 Wrong-site surgery is classified as a:
 
@@ -1974,12 +2108,12 @@ Wrong-site surgery is classified as a:
 
 ---
 
-## Self-Check: Question 50 {background-color="#FDE8E8"}
+## Self-Check: Question 55 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 50
+### Question 55
 
 According to WHO (2023), approximately what proportion of patients is harmed in health care?
 
@@ -1991,12 +2125,12 @@ According to WHO (2023), approximately what proportion of patients is harmed in 
 
 ---
 
-## Self-Check: Question 51 {background-color="#FDE8E8"}
+## Self-Check: Question 56 {background-color="#FDE8E8"}
 
 🧡 **QUESTION (select ALL that apply)**
 
 ::: {.quiz-question .quiz-multiple}
-### Question 51
+### Question 56
 
 Which of the following belong in a good disclosure conversation? (select ALL that apply)
 
@@ -2009,12 +2143,12 @@ Which of the following belong in a good disclosure conversation? (select ALL tha
 
 ---
 
-## Self-Check: Question 52 {background-color="#FDE8E8"}
+## Self-Check: Question 57 {background-color="#FDE8E8"}
 
 🧡 **QUESTION (select ALL that apply)**
 
 ::: {.quiz-question .quiz-multiple}
-### Question 52
+### Question 57
 
 Which are recognised barriers to error disclosure? (select ALL that apply)
 
@@ -2027,12 +2161,12 @@ Which are recognised barriers to error disclosure? (select ALL that apply)
 
 ---
 
-## Self-Check: Question 53 {background-color="#FDE8E8"}
+## Self-Check: Question 58 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 53
+### Question 58
 
 **Assertion (A):** Near misses should be reported through the incident-reporting system.
 
@@ -2046,12 +2180,12 @@ Which are recognised barriers to error disclosure? (select ALL that apply)
 
 ---
 
-## Self-Check: Question 54 {background-color="#FDE8E8"}
+## Self-Check: Question 59 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 54
+### Question 59
 
 **Assertion (A):** The person approach to error is the most effective way to improve patient safety.
 
@@ -2294,91 +2428,6 @@ Public-health measures may restrict individual liberty. They are ethical only if
 
 ---
 
-## Self-Check: Question 55 {background-color="#FDE8E8"}
-
-🧡 **QUESTION**
-
-::: {.quiz-question}
-### Question 55
-
-The doctor–patient relationship is described as fiduciary because:
-
-- The patient pays a fee
-- The doctor is a public servant
-- It is a written contract
-- [It is based on trust, with the doctor bound to act in the patient's best interest]{.correct data-explanation="A fiduciary holds knowledge and power over a vulnerable party and must act loyally in that party&#x27;s interest."}
-:::
-
----
-
-## Self-Check: Question 56 {background-color="#FDE8E8"}
-
-🧡 **QUESTION**
-
-::: {.quiz-question}
-### Question 56
-
-In Parmanand Katara v. Union of India (1989), the Supreme Court held that:
-
-- Doctors may refuse medico-legal cases
-- [Every doctor must give immediate medical aid to preserve life without waiting for police formalities]{.correct data-explanation="The duty to preserve life is paramount for every doctor, government or private."}
-- Only government hospitals must treat accident victims
-- Consent is not needed in emergencies
-:::
-
----
-
-## Self-Check: Question 57 {background-color="#FDE8E8"}
-
-🧡 **QUESTION**
-
-::: {.quiz-question}
-### Question 57
-
-The professional-conduct regulations currently applicable to doctors in India are the:
-
-- [IMC (Professional Conduct, Etiquette and Ethics) Regulations, 2002]{.correct data-explanation="The 2023 NMC regulations were notified on 2 August 2023 and held in abeyance on 23 August 2023, so the 2002 regulations continue to apply."}
-- NMC RMP (Professional Conduct) Regulations, 2023
-- Medical Council Act, 1933
-- Clinical Establishments Rules, 2012
-:::
-
----
-
-## Self-Check: Question 58 {background-color="#FDE8E8"}
-
-🧡 **QUESTION**
-
-::: {.quiz-question}
-### Question 58
-
-Under the IMC Regulations 2002, indoor patient records must be maintained for:
-
-- 1 year
-- [3 years]{.correct data-explanation="Reg. 1.3: maintain indoor records for 3 years and supply copies within 72 hours of a request."}
-- 5 years
-- 10 years
-:::
-
----
-
-## Self-Check: Question 59 {background-color="#FDE8E8"}
-
-🧡 **QUESTION**
-
-::: {.quiz-question}
-### Question 59
-
-Withdrawing life support from a terminally ill patient in accordance with a valid living will is:
-
-- Active euthanasia, illegal
-- Physician-assisted suicide, legal
-- [Passive euthanasia, legal with safeguards]{.correct data-explanation="Common Cause (2018) recognised living wills and passive euthanasia; the procedure was simplified in January 2023."}
-- Murder under BNS
-:::
-
----
-
 ## Self-Check: Question 60 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
@@ -2386,12 +2435,12 @@ Withdrawing life support from a terminally ill patient in accordance with a vali
 ::: {.quiz-question}
 ### Question 60
 
-After the January 2023 modification, a living will must be attested by:
+The doctor–patient relationship is described as fiduciary because:
 
-- A Judicial Magistrate First Class
-- The treating doctor alone
-- The District Collector
-- [A notary or gazetted officer, with two witnesses]{.correct data-explanation="The magistrate&#x27;s countersignature was dropped; two witnesses and a notary or gazetted officer now suffice, and the magistrate is only informed of decisions."}
+- The patient pays a fee
+- It is a written contract
+- [It is based on trust, with the doctor bound to act in the patient's best interest]{.correct data-explanation="A fiduciary holds knowledge and power over a vulnerable party and must act loyally in that party&#x27;s interest."}
+- The doctor is a public servant
 :::
 
 ---
@@ -2403,12 +2452,12 @@ After the January 2023 modification, a living will must be attested by:
 ::: {.quiz-question}
 ### Question 61
 
-A village leader offers you an expensive gold chain after his son recovers. The most appropriate response is to:
+In Parmanand Katara v. Union of India (1989), the Supreme Court held that:
 
-- Accept it, since care is complete
-- [Decline politely and suggest a contribution to the health centre's welfare fund]{.correct data-explanation="Expensive gifts compromise boundaries; a token gift may be accepted, but costly ones should be declined graciously or redirected."}
-- Accept and share it with the staff
-- Ask for cash instead
+- Doctors may refuse medico-legal cases
+- Consent is not needed in emergencies
+- Only government hospitals must treat accident victims
+- [Every doctor must give immediate medical aid to preserve life without waiting for police formalities]{.correct data-explanation="The duty to preserve life is paramount for every doctor, government or private."}
 :::
 
 ---
@@ -2420,22 +2469,107 @@ A village leader offers you an expensive gold chain after his son recovers. The 
 ::: {.quiz-question}
 ### Question 62
 
-In public-health ethics, the principle that education and support should be tried before coercion is:
+The professional-conduct regulations currently applicable to doctors in India are the:
 
-- [Least restrictive means]{.correct data-explanation="Use the least restrictive means that will achieve the public-health goal."}
-- Reciprocity
-- Utility
-- Solidarity
+- NMC RMP (Professional Conduct) Regulations, 2023
+- [IMC (Professional Conduct, Etiquette and Ethics) Regulations, 2002]{.correct data-explanation="The 2023 NMC regulations were notified on 2 August 2023 and held in abeyance on 23 August 2023, so the 2002 regulations continue to apply."}
+- Medical Council Act, 1933
+- Clinical Establishments Rules, 2012
 :::
 
 ---
 
 ## Self-Check: Question 63 {background-color="#FDE8E8"}
 
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 63
+
+Under the IMC Regulations 2002, indoor patient records must be maintained for:
+
+- 1 year
+- [3 years]{.correct data-explanation="Reg. 1.3: maintain indoor records for 3 years and supply copies within 72 hours of a request."}
+- 5 years
+- 10 years
+:::
+
+---
+
+## Self-Check: Question 64 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 64
+
+Withdrawing life support from a terminally ill patient in accordance with a valid living will is:
+
+- [Passive euthanasia, legal with safeguards]{.correct data-explanation="Common Cause (2018) recognised living wills and passive euthanasia; the procedure was simplified in January 2023."}
+- Active euthanasia, illegal
+- Physician-assisted suicide, legal
+- Murder under BNS
+:::
+
+---
+
+## Self-Check: Question 65 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 65
+
+After the January 2023 modification, a living will must be attested by:
+
+- A Judicial Magistrate First Class
+- The District Collector
+- [A notary or gazetted officer, with two witnesses]{.correct data-explanation="The magistrate&#x27;s countersignature was dropped; two witnesses and a notary or gazetted officer now suffice, and the magistrate is only informed of decisions."}
+- The treating doctor alone
+:::
+
+---
+
+## Self-Check: Question 66 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 66
+
+A village leader offers you an expensive gold chain after his son recovers. The most appropriate response is to:
+
+- Accept it, since care is complete
+- Ask for cash instead
+- Accept and share it with the staff
+- [Decline politely and suggest a contribution to the health centre's welfare fund]{.correct data-explanation="Expensive gifts compromise boundaries; a token gift may be accepted, but costly ones should be declined graciously or redirected."}
+:::
+
+---
+
+## Self-Check: Question 67 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 67
+
+In public-health ethics, the principle that education and support should be tried before coercion is:
+
+- Reciprocity
+- [Least restrictive means]{.correct data-explanation="Use the least restrictive means that will achieve the public-health goal."}
+- Utility
+- Solidarity
+:::
+
+---
+
+## Self-Check: Question 68 {background-color="#FDE8E8"}
+
 🧡 **QUESTION (select ALL that apply)**
 
 ::: {.quiz-question .quiz-multiple}
-### Question 63
+### Question 68
 
 Which of the following are components of fiduciary duty? (select ALL that apply)
 
@@ -2448,12 +2582,12 @@ Which of the following are components of fiduciary duty? (select ALL that apply)
 
 ---
 
-## Self-Check: Question 64 {background-color="#FDE8E8"}
+## Self-Check: Question 69 {background-color="#FDE8E8"}
 
 🧡 **QUESTION (select ALL that apply)**
 
 ::: {.quiz-question .quiz-multiple}
-### Question 64
+### Question 69
 
 Which of the following are legal in India? (select ALL that apply)
 
@@ -2466,12 +2600,12 @@ Which of the following are legal in India? (select ALL that apply)
 
 ---
 
-## Self-Check: Question 65 {background-color="#FDE8E8"}
+## Self-Check: Question 70 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 65
+### Question 70
 
 **Assertion (A):** A doctor who has been working for 18 hours may decline to see an emergency patient without assessing him.
 
@@ -2485,12 +2619,12 @@ Which of the following are legal in India? (select ALL that apply)
 
 ---
 
-## Self-Check: Question 66 {background-color="#FDE8E8"}
+## Self-Check: Question 71 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 66
+### Question 71
 
 **Assertion (A):** Compulsory isolation of a TB patient who refuses treatment should be the first step.
 
@@ -2689,12 +2823,12 @@ A wealthy businessman with **end-stage kidney disease** brings his **driver**, a
 
 ---
 
-## Self-Check: Question 67 {background-color="#FDE8E8"}
+## Self-Check: Question 72 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 67
+### Question 72
 
 Under the Clinical Establishments Act 2010, provisional registration is valid for:
 
@@ -2706,12 +2840,12 @@ Under the Clinical Establishments Act 2010, provisional registration is valid fo
 
 ---
 
-## Self-Check: Question 68 {background-color="#FDE8E8"}
+## Self-Check: Question 73 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 68
+### Question 73
 
 Which clinical establishments are excluded from the Clinical Establishments Act 2010?
 
@@ -2723,46 +2857,46 @@ Which clinical establishments are excluded from the Clinical Establishments Act 
 
 ---
 
-## Self-Check: Question 69 {background-color="#FDE8E8"}
+## Self-Check: Question 74 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 69
+### Question 74
 
 The CEA 2010 applies only in states that adopt it because:
 
-- The Supreme Court restricted it
+- [It was passed under Article 252, health being a State subject]{.correct data-explanation="Parliament legislated under Article 252 on the request of some states; others must adopt it by resolution."}
 - It is a temporary ordinance
 - It applies only to Union Territories
-- [It was passed under Article 252, health being a State subject]{.correct data-explanation="Parliament legislated under Article 252 on the request of some states; others must adopt it by resolution."}
+- The Supreme Court restricted it
 :::
 
 ---
 
-## Self-Check: Question 70 {background-color="#FDE8E8"}
+## Self-Check: Question 75 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 70
+### Question 75
 
 The district registering authority under the CEA is chaired by the:
 
 - Chief Medical Officer
-- [District Collector]{.correct data-explanation="The District Registering Authority is headed by the District Collector, with the district health officer as convener."}
-- District Judge
 - Superintendent of Police
+- District Judge
+- [District Collector]{.correct data-explanation="The District Registering Authority is headed by the District Collector, with the district health officer as convener."}
 :::
 
 ---
 
-## Self-Check: Question 71 {background-color="#FDE8E8"}
+## Self-Check: Question 76 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 71
+### Question 76
 
 Under THOTA, the Board certifying brain-stem death consists of:
 
@@ -2774,12 +2908,12 @@ Under THOTA, the Board certifying brain-stem death consists of:
 
 ---
 
-## Self-Check: Question 72 {background-color="#FDE8E8"}
+## Self-Check: Question 77 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 72
+### Question 77
 
 Under the THOTA Rules 2014, the brain-stem death tests in an adult are repeated after at least:
 
@@ -2791,46 +2925,46 @@ Under the THOTA Rules 2014, the brain-stem death tests in an adult are repeated 
 
 ---
 
-## Self-Check: Question 73 {background-color="#FDE8E8"}
+## Self-Check: Question 78 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 73
+### Question 78
 
 The punishment for commercial dealing in human organs under THOTA (as amended in 2011) is:
 
-- [5 to 10 years and a fine of ₹20 lakh to ₹1 crore]{.correct data-explanation="The 2011 amendment raised penalties for commercial dealings to 5–10 years and ₹20 lakh–₹1 crore."}
 - Up to 2 years
+- [5 to 10 years and a fine of ₹20 lakh to ₹1 crore]{.correct data-explanation="The 2011 amendment raised penalties for commercial dealings to 5–10 years and ₹20 lakh–₹1 crore."}
 - Fine only
 - Life imprisonment
 :::
 
 ---
 
-## Self-Check: Question 74 {background-color="#FDE8E8"}
+## Self-Check: Question 79 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 74
+### Question 79
 
 The 2023 "One Nation, One Policy" changes to organ allocation:
 
+- [Removed the upper age limit of 65 for deceased-donor recipients]{.correct data-explanation="They removed the domicile requirement and the 65-year age cap, and waived registration fees."}
 - Introduced a domicile requirement
 - Banned swap transplants
-- [Removed the upper age limit of 65 for deceased-donor recipients]{.correct data-explanation="They removed the domicile requirement and the 65-year age cap, and waived registration fees."}
 - Made registration fees compulsory
 :::
 
 ---
 
-## Self-Check: Question 75 {background-color="#FDE8E8"}
+## Self-Check: Question 80 {background-color="#FDE8E8"}
 
 🧡 **QUESTION (select ALL that apply)**
 
 ::: {.quiz-question .quiz-multiple}
-### Question 75
+### Question 80
 
 Under THOTA as amended in 2011, which of the following are "near relatives"? (select ALL that apply)
 
@@ -2843,12 +2977,12 @@ Under THOTA as amended in 2011, which of the following are "near relatives"? (se
 
 ---
 
-## Self-Check: Question 76 {background-color="#FDE8E8"}
+## Self-Check: Question 81 {background-color="#FDE8E8"}
 
 🧡 **QUESTION (select ALL that apply)**
 
 ::: {.quiz-question .quiz-multiple}
-### Question 76
+### Question 81
 
 Which of the following are duties of a clinical establishment under the CEA? (select ALL that apply)
 
@@ -2861,12 +2995,12 @@ Which of the following are duties of a clinical establishment under the CEA? (se
 
 ---
 
-## Self-Check: Question 77 {background-color="#FDE8E8"}
+## Self-Check: Question 82 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 77
+### Question 82
 
 **Assertion (A):** Under THOTA, an unrelated living donor may donate a kidney out of affection or attachment.
 
@@ -3070,12 +3204,12 @@ A woman becomes **pregnant 18 months after a tubectomy** at a government camp. S
 
 ---
 
-## Self-Check: Question 78 {background-color="#FDE8E8"}
+## Self-Check: Question 83 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 78
+### Question 83
 
 A patient seeking compensation for medical negligence must establish duty of care, breach of that duty, and:
 
@@ -3087,91 +3221,6 @@ A patient seeking compensation for medical negligence must establish duty of car
 
 ---
 
-## Self-Check: Question 79 {background-color="#FDE8E8"}
-
-🧡 **QUESTION**
-
-::: {.quiz-question}
-### Question 79
-
-Medical services were brought under consumer-protection law by:
-
-- Jacob Mathew v. State of Punjab
-- Kusum Sharma v. Batra Hospital
-- Parmanand Katara v. Union of India
-- [Indian Medical Association v. V.P. Shantha]{.correct data-explanation="V.P. Shantha (1995). A 2024 attempt to refer it for reconsideration was declined in November 2024, so it stands."}
-:::
-
----
-
-## Self-Check: Question 80 {background-color="#FDE8E8"}
-
-🧡 **QUESTION**
-
-::: {.quiz-question}
-### Question 80
-
-Under the Consumer Protection (Jurisdiction) Rules 2021, a District Commission hears complaints where the value paid for the service is up to:
-
-- ₹20 lakh
-- [₹50 lakh]{.correct data-explanation="District up to ₹50 lakh; State above ₹50 lakh up to ₹2 crore; National above ₹2 crore."}
-- ₹1 crore
-- ₹2 crore
-:::
-
----
-
-## Self-Check: Question 81 {background-color="#FDE8E8"}
-
-🧡 **QUESTION**
-
-::: {.quiz-question}
-### Question 81
-
-The limitation period for filing a consumer complaint under CPA 2019 is:
-
-- 90 days
-- 1 year
-- [2 years]{.correct data-explanation="Section 69: within 2 years from the date the cause of action arises."}
-- 3 years
-:::
-
----
-
-## Self-Check: Question 82 {background-color="#FDE8E8"}
-
-🧡 **QUESTION**
-
-::: {.quiz-question}
-### Question 82
-
-The test that a doctor is not negligent if they acted in accordance with a practice accepted by a responsible body of medical opinion is the:
-
-- [Bolam test]{.correct data-explanation="Bolam v. Friern Hospital (1957); Bolitho (1997) added that the practice must be logically defensible."}
-- Bolitho test
-- Gillick test
-- M'Naghten rule
-:::
-
----
-
-## Self-Check: Question 83 {background-color="#FDE8E8"}
-
-🧡 **QUESTION**
-
-::: {.quiz-question}
-### Question 83
-
-Under BNS 2023 s.106(1), death caused by the negligence of a registered medical practitioner while performing a medical procedure is punishable with imprisonment up to:
-
-- 6 months
-- [2 years]{.correct data-explanation="Up to 2 years and fine for an RMP during a medical procedure, against up to 5 years for others."}
-- 5 years
-- 7 years
-:::
-
----
-
 ## Self-Check: Question 84 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
@@ -3179,12 +3228,12 @@ Under BNS 2023 s.106(1), death caused by the negligence of a registered medical 
 ::: {.quiz-question}
 ### Question 84
 
-A surgical swab left in the abdomen after laparotomy is a classic example of:
+Medical services were brought under consumer-protection law by:
 
-- Contributory negligence
-- [Res ipsa loquitur]{.correct data-explanation="The thing speaks for itself, shifting the burden of proof to the doctor."}
-- Therapeutic misadventure
-- Novus actus interveniens
+- Jacob Mathew v. State of Punjab
+- Parmanand Katara v. Union of India
+- [Indian Medical Association v. V.P. Shantha]{.correct data-explanation="V.P. Shantha (1995). A 2024 attempt to refer it for reconsideration was declined in November 2024, so it stands."}
+- Kusum Sharma v. Batra Hospital
 :::
 
 ---
@@ -3196,22 +3245,107 @@ A surgical swab left in the abdomen after laparotomy is a classic example of:
 ::: {.quiz-question}
 ### Question 85
 
-In Jacob Mathew v. State of Punjab (2005), the Supreme Court held that a private criminal complaint of medical negligence:
+Under the Consumer Protection (Jurisdiction) Rules 2021, a District Commission hears complaints where the value paid for the service is up to:
 
-- Should lead to immediate arrest
-- Can only be filed by the police
-- [Must be supported by a credible opinion from another competent doctor]{.correct data-explanation="Criminal liability needs gross negligence; complaints need a credible medical opinion and arrest is not routine."}
-- Must be heard by a consumer commission
+- ₹20 lakh
+- [₹50 lakh]{.correct data-explanation="District up to ₹50 lakh; State above ₹50 lakh up to ₹2 crore; National above ₹2 crore."}
+- ₹1 crore
+- ₹2 crore
 :::
 
 ---
 
 ## Self-Check: Question 86 {background-color="#FDE8E8"}
 
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 86
+
+The limitation period for filing a consumer complaint under CPA 2019 is:
+
+- 90 days
+- 1 year
+- [2 years]{.correct data-explanation="Section 69: within 2 years from the date the cause of action arises."}
+- 3 years
+:::
+
+---
+
+## Self-Check: Question 87 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 87
+
+The test that a doctor is not negligent if they acted in accordance with a practice accepted by a responsible body of medical opinion is the:
+
+- M'Naghten rule
+- Bolitho test
+- Gillick test
+- [Bolam test]{.correct data-explanation="Bolam v. Friern Hospital (1957); Bolitho (1997) added that the practice must be logically defensible."}
+:::
+
+---
+
+## Self-Check: Question 88 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 88
+
+Under BNS 2023 s.106(1), death caused by the negligence of a registered medical practitioner while performing a medical procedure is punishable with imprisonment up to:
+
+- 6 months
+- [2 years]{.correct data-explanation="Up to 2 years and fine for an RMP during a medical procedure, against up to 5 years for others."}
+- 5 years
+- 7 years
+:::
+
+---
+
+## Self-Check: Question 89 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 89
+
+A surgical swab left in the abdomen after laparotomy is a classic example of:
+
+- Contributory negligence
+- [Res ipsa loquitur]{.correct data-explanation="The thing speaks for itself, shifting the burden of proof to the doctor."}
+- Therapeutic misadventure
+- Novus actus interveniens
+:::
+
+---
+
+## Self-Check: Question 90 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 90
+
+In Jacob Mathew v. State of Punjab (2005), the Supreme Court held that a private criminal complaint of medical negligence:
+
+- [Must be supported by a credible opinion from another competent doctor]{.correct data-explanation="Criminal liability needs gross negligence; complaints need a credible medical opinion and arrest is not routine."}
+- Should lead to immediate arrest
+- Can only be filed by the police
+- Must be heard by a consumer commission
+:::
+
+---
+
+## Self-Check: Question 91 {background-color="#FDE8E8"}
+
 🧡 **QUESTION (select ALL that apply)**
 
 ::: {.quiz-question .quiz-multiple}
-### Question 86
+### Question 91
 
 Which of the following are valid defences against a charge of negligence? (select ALL that apply)
 
@@ -3224,12 +3358,12 @@ Which of the following are valid defences against a charge of negligence? (selec
 
 ---
 
-## Self-Check: Question 87 {background-color="#FDE8E8"}
+## Self-Check: Question 92 {background-color="#FDE8E8"}
 
 🧡 **QUESTION (select ALL that apply)**
 
 ::: {.quiz-question .quiz-multiple}
-### Question 87
+### Question 92
 
 Under V.P. Shantha, which of the following fall within the CPA? (select ALL that apply)
 
@@ -3241,12 +3375,12 @@ Under V.P. Shantha, which of the following fall within the CPA? (select ALL that
 
 ---
 
-## Self-Check: Question 88 {background-color="#FDE8E8"}
+## Self-Check: Question 93 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 88
+### Question 93
 
 **Assertion (A):** A known complication that occurs despite proper care is not necessarily negligence.
 
@@ -3260,12 +3394,12 @@ Under V.P. Shantha, which of the following fall within the CPA? (select ALL that
 
 ---
 
-## Self-Check: Question 89 {background-color="#FDE8E8"}
+## Self-Check: Question 94 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 89
+### Question 94
 
 **Assertion (A):** Criminal negligence requires a higher degree of negligence than civil negligence.
 
@@ -3475,12 +3609,12 @@ The parents of **Ravi (8)**, who has **thalassaemia major** and needs monthly tr
 
 ---
 
-## Self-Check: Question 90 {background-color="#FDE8E8"}
+## Self-Check: Question 95 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 90
+### Question 95
 
 The National Medical Commission was constituted in:
 
@@ -3492,12 +3626,12 @@ The National Medical Commission was constituted in:
 
 ---
 
-## Self-Check: Question 91 {background-color="#FDE8E8"}
+## Self-Check: Question 96 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 91
+### Question 96
 
 Which of the following is NOT one of the four autonomous boards of the NMC?
 
@@ -3509,29 +3643,29 @@ Which of the following is NOT one of the four autonomous boards of the NMC?
 
 ---
 
-## Self-Check: Question 92 {background-color="#FDE8E8"}
+## Self-Check: Question 97 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 92
+### Question 97
 
 The National Medical Register is maintained by the:
 
 - UGMEB
 - PGMEB
-- MARB
 - [EMRB]{.correct data-explanation="The Ethics and Medical Registration Board maintains the register and regulates professional conduct."}
+- MARB
 :::
 
 ---
 
-## Self-Check: Question 93 {background-color="#FDE8E8"}
+## Self-Check: Question 98 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 93
+### Question 98
 
 The Epidemic Diseases Act was first enacted in 1897 to control:
 
@@ -3543,12 +3677,12 @@ The Epidemic Diseases Act was first enacted in 1897 to control:
 
 ---
 
-## Self-Check: Question 94 {background-color="#FDE8E8"}
+## Self-Check: Question 99 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 94
+### Question 99
 
 Under the Epidemic Diseases (Amendment) Act 2020, causing grievous hurt to a healthcare worker during an epidemic is punishable with:
 
@@ -3560,12 +3694,12 @@ Under the Epidemic Diseases (Amendment) Act 2020, causing grievous hurt to a hea
 
 ---
 
-## Self-Check: Question 95 {background-color="#FDE8E8"}
+## Self-Check: Question 100 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 95
+### Question 100
 
 Compensation for property damaged during violence against health workers under the 2020 amendment is:
 
@@ -3577,12 +3711,12 @@ Compensation for property damaged during violence against health workers under t
 
 ---
 
-## Self-Check: Question 96 {background-color="#FDE8E8"}
+## Self-Check: Question 101 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 96
+### Question 101
 
 The RPwD Act 2016 recognises how many specified disabilities?
 
@@ -3594,12 +3728,12 @@ The RPwD Act 2016 recognises how many specified disabilities?
 
 ---
 
-## Self-Check: Question 97 {background-color="#FDE8E8"}
+## Self-Check: Question 102 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 97
+### Question 102
 
 A "benchmark disability" under the RPwD Act means at least:
 
@@ -3611,12 +3745,12 @@ A "benchmark disability" under the RPwD Act means at least:
 
 ---
 
-## Self-Check: Question 98 {background-color="#FDE8E8"}
+## Self-Check: Question 103 {background-color="#FDE8E8"}
 
 🧡 **QUESTION (select ALL that apply)**
 
 ::: {.quiz-question .quiz-multiple}
-### Question 98
+### Question 103
 
 Which of the following are specified disabilities under the RPwD Act 2016? (select ALL that apply)
 
@@ -3629,12 +3763,12 @@ Which of the following are specified disabilities under the RPwD Act 2016? (sele
 
 ---
 
-## Self-Check: Question 99 {background-color="#FDE8E8"}
+## Self-Check: Question 104 {background-color="#FDE8E8"}
 
 🧡 **QUESTION (select ALL that apply)**
 
 ::: {.quiz-question .quiz-multiple}
-### Question 99
+### Question 104
 
 Which of the following are true of offences under the Epidemic Diseases (Amendment) Act 2020? (select ALL that apply)
 
@@ -3647,12 +3781,12 @@ Which of the following are true of offences under the Epidemic Diseases (Amendme
 
 ---
 
-## Self-Check: Question 100 {background-color="#FDE8E8"}
+## Self-Check: Question 105 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 100
+### Question 105
 
 **Assertion (A):** The RPwD Act reserves at least 4% of government jobs for persons with benchmark disabilities.
 
@@ -3840,91 +3974,6 @@ To "save time", a private laboratory posts a patient's **HIV-positive report** i
 
 ---
 
-## Self-Check: Question 101 {background-color="#FDE8E8"}
-
-🧡 **QUESTION**
-
-::: {.quiz-question}
-### Question 101
-
-Section 115 of the Mental Healthcare Act 2017 provides that a person who attempts suicide:
-
-- Shall be imprisoned for one year
-- [Is presumed to be under severe stress and shall not be punished]{.correct data-explanation="Attempted suicide is effectively decriminalised; the government must provide care and rehabilitation."}
-- Must be admitted for 90 days
-- Loses the right to consent
-:::
-
----
-
-## Self-Check: Question 102 {background-color="#FDE8E8"}
-
-🧡 **QUESTION**
-
-::: {.quiz-question}
-### Question 102
-
-Under the MHCA 2017, which of the following is prohibited?
-
-- [ECT without anaesthesia and muscle relaxants]{.correct data-explanation="Unmodified ECT, sterilisation as treatment and chaining are prohibited."}
-- ECT with anaesthesia and muscle relaxants
-- Voluntary admission
-- Advance directives
-:::
-
----
-
-## Self-Check: Question 103 {background-color="#FDE8E8"}
-
-🧡 **QUESTION**
-
-::: {.quiz-question}
-### Question 103
-
-A person's written instruction about how they wish to be treated for a future mental illness, under MHCA 2017, is:
-
-- A living will under Common Cause
-- A nominated representative
-- [An advance directive]{.correct data-explanation="Section 5 of the MHCA allows an advance directive."}
-- Supported admission
-:::
-
----
-
-## Self-Check: Question 104 {background-color="#FDE8E8"}
-
-🧡 **QUESTION**
-
-::: {.quiz-question}
-### Question 104
-
-Under the HIV and AIDS Act 2017, complaints of discrimination are heard by the:
-
-- District Collector
-- NACO
-- Consumer Commission only
-- [State Ombudsman]{.correct data-explanation="Each state appoints an Ombudsman under the Act."}
-:::
-
----
-
-## Self-Check: Question 105 {background-color="#FDE8E8"}
-
-🧡 **QUESTION**
-
-::: {.quiz-question}
-### Question 105
-
-Under the DPDP Act 2023, a hospital that decides why and how patients' personal data are processed is a:
-
-- Data principal
-- [Data fiduciary]{.correct data-explanation="The patient is the data principal; the hospital is the data fiduciary."}
-- Consent manager
-- Data Protection Board
-:::
-
----
-
 ## Self-Check: Question 106 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
@@ -3932,12 +3981,12 @@ Under the DPDP Act 2023, a hospital that decides why and how patients' personal 
 ::: {.quiz-question}
 ### Question 106
 
-The maximum penalty under the DPDP Act for failing to take reasonable security safeguards is:
+Section 115 of the Mental Healthcare Act 2017 provides that a person who attempts suicide:
 
-- ₹10 crore
-- ₹50 crore
-- [₹250 crore]{.correct data-explanation="Up to ₹250 crore."}
-- ₹500 crore
+- Shall be imprisoned for one year
+- Loses the right to consent
+- Must be admitted for 90 days
+- [Is presumed to be under severe stress and shall not be punished]{.correct data-explanation="Attempted suicide is effectively decriminalised; the government must provide care and rehabilitation."}
 :::
 
 ---
@@ -3949,12 +3998,12 @@ The maximum penalty under the DPDP Act for failing to take reasonable security s
 ::: {.quiz-question}
 ### Question 107
 
-Which of the following may personal data be processed for WITHOUT consent under the DPDP Act?
+Under the MHCA 2017, which of the following is prohibited?
 
-- [A medical emergency threatening life]{.correct data-explanation="Legitimate uses under s.7 include medical emergencies, epidemics and disasters."}
-- Marketing of a new clinic
-- Selling to an insurer
-- Research by a drug company
+- ECT with anaesthesia and muscle relaxants
+- [ECT without anaesthesia and muscle relaxants]{.correct data-explanation="Unmodified ECT, sterilisation as treatment and chaining are prohibited."}
+- Voluntary admission
+- Advance directives
 :::
 
 ---
@@ -3966,22 +4015,107 @@ Which of the following may personal data be processed for WITHOUT consent under 
 ::: {.quiz-question}
 ### Question 108
 
-The MTP (Amendment) Act 2021 allows termination on the opinion of ONE provider up to:
+A person's written instruction about how they wish to be treated for a future mental illness, under MHCA 2017, is:
 
-- 12 weeks
-- 24 weeks
-- [20 weeks]{.correct data-explanation="One provider up to 20 weeks; two providers for 20–24 weeks in special categories; a medical board beyond 24 weeks for substantial foetal anomalies."}
-- No limit
+- [An advance directive]{.correct data-explanation="Section 5 of the MHCA allows an advance directive."}
+- A living will under Common Cause
+- A nominated representative
+- Supported admission
 :::
 
 ---
 
 ## Self-Check: Question 109 {background-color="#FDE8E8"}
 
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 109
+
+Under the HIV and AIDS Act 2017, complaints of discrimination are heard by the:
+
+- District Collector
+- Consumer Commission only
+- [State Ombudsman]{.correct data-explanation="Each state appoints an Ombudsman under the Act."}
+- NACO
+:::
+
+---
+
+## Self-Check: Question 110 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 110
+
+Under the DPDP Act 2023, a hospital that decides why and how patients' personal data are processed is a:
+
+- Data principal
+- Data Protection Board
+- Consent manager
+- [Data fiduciary]{.correct data-explanation="The patient is the data principal; the hospital is the data fiduciary."}
+:::
+
+---
+
+## Self-Check: Question 111 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 111
+
+The maximum penalty under the DPDP Act for failing to take reasonable security safeguards is:
+
+- ₹10 crore
+- ₹50 crore
+- [₹250 crore]{.correct data-explanation="Up to ₹250 crore."}
+- ₹500 crore
+:::
+
+---
+
+## Self-Check: Question 112 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 112
+
+Which of the following may personal data be processed for WITHOUT consent under the DPDP Act?
+
+- Marketing of a new clinic
+- [A medical emergency threatening life]{.correct data-explanation="Legitimate uses under s.7 include medical emergencies, epidemics and disasters."}
+- Selling to an insurer
+- Research by a drug company
+:::
+
+---
+
+## Self-Check: Question 113 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 113
+
+The MTP (Amendment) Act 2021 allows termination on the opinion of ONE provider up to:
+
+- [20 weeks]{.correct data-explanation="One provider up to 20 weeks; two providers for 20–24 weeks in special categories; a medical board beyond 24 weeks for substantial foetal anomalies."}
+- 12 weeks
+- 24 weeks
+- No limit
+:::
+
+---
+
+## Self-Check: Question 114 {background-color="#FDE8E8"}
+
 🧡 **QUESTION (select ALL that apply)**
 
 ::: {.quiz-question .quiz-multiple}
-### Question 109
+### Question 114
 
 Which of the following are provisions of the HIV and AIDS (Prevention and Control) Act 2017? (select ALL that apply)
 
@@ -3994,12 +4128,12 @@ Which of the following are provisions of the HIV and AIDS (Prevention and Contro
 
 ---
 
-## Self-Check: Question 110 {background-color="#FDE8E8"}
+## Self-Check: Question 115 {background-color="#FDE8E8"}
 
 🧡 **QUESTION (select ALL that apply)**
 
 ::: {.quiz-question .quiz-multiple}
-### Question 110
+### Question 115
 
 Which of the following are rights or features under the Mental Healthcare Act 2017? (select ALL that apply)
 
@@ -4012,12 +4146,12 @@ Which of the following are rights or features under the Mental Healthcare Act 20
 
 ---
 
-## Self-Check: Question 111 {background-color="#FDE8E8"}
+## Self-Check: Question 116 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 111
+### Question 116
 
 **Assertion (A):** Under the HIV and AIDS Act, a provider may inform a partner at significant risk in certain conditions.
 
@@ -4222,12 +4356,12 @@ Investigators plan to test a **new vaccine** on **300 girls aged 10–14** in a 
 
 ---
 
-## Self-Check: Question 112 {background-color="#FDE8E8"}
+## Self-Check: Question 117 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 112
+### Question 117
 
 The Belmont Report's three principles were formulated in direct response to which event?
 
@@ -4239,91 +4373,6 @@ The Belmont Report's three principles were formulated in direct response to whic
 
 ---
 
-## Self-Check: Question 113 {background-color="#FDE8E8"}
-
-🧡 **QUESTION**
-
-::: {.quiz-question}
-### Question 113
-
-The Nuremberg Code (1947) states that which of the following is "absolutely essential"?
-
-- Ethics committee approval
-- Registration of the trial
-- Placebo control
-- [The voluntary consent of the human subject]{.correct data-explanation="Voluntary consent was the first and central principle of the Nuremberg Code."}
-:::
-
----
-
-## Self-Check: Question 114 {background-color="#FDE8E8"}
-
-🧡 **QUESTION**
-
-::: {.quiz-question}
-### Question 114
-
-Which Belmont principle is applied through fair selection of research participants?
-
-- Respect for persons
-- Beneficence
-- [Justice]{.correct data-explanation="Justice is applied as fair selection: burdens and benefits of research shared fairly."}
-- Non-maleficence
-:::
-
----
-
-## Self-Check: Question 115 {background-color="#FDE8E8"}
-
-🧡 **QUESTION**
-
-::: {.quiz-question}
-### Question 115
-
-According to the ICMR 2017 guidelines, the chairperson of an ethics committee should be:
-
-- The head of the institution
-- [From outside the institution]{.correct data-explanation="The chairperson must be non-affiliated; the member secretary is from the institution."}
-- The principal investigator
-- A government official
-:::
-
----
-
-## Self-Check: Question 116 {background-color="#FDE8E8"}
-
-🧡 **QUESTION**
-
-::: {.quiz-question}
-### Question 116
-
-Under ICMR 2017, an ethics committee should have:
-
-- [7–15 members]{.correct data-explanation="7–15 members, multidisciplinary, with at least half non-affiliated."}
-- 3–5 members
-- 15–25 members
-- At least 25 members
-:::
-
----
-
-## Self-Check: Question 117 {background-color="#FDE8E8"}
-
-🧡 **QUESTION**
-
-::: {.quiz-question}
-### Question 117
-
-Research involving more than minimal risk or vulnerable participants requires:
-
-- Exemption from review
-- Expedited review
-- No review
-- [Full-committee review]{.correct data-explanation="Full-committee review is needed for more-than-minimal risk, vulnerable populations and clinical trials."}
-:::
-
----
-
 ## Self-Check: Question 118 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
@@ -4331,12 +4380,12 @@ Research involving more than minimal risk or vulnerable participants requires:
 ::: {.quiz-question}
 ### Question 118
 
-Under ICMR guidelines, written assent is obtained from children aged:
+The Nuremberg Code (1947) states that which of the following is "absolutely essential"?
 
-- 7–12 years
-- [12–18 years]{.correct data-explanation="Oral assent from 7–12 years, written assent from 12–18 years, plus parental consent."}
-- 5–7 years
-- Above 18 years
+- Ethics committee approval
+- Placebo control
+- [The voluntary consent of the human subject]{.correct data-explanation="Voluntary consent was the first and central principle of the Nuremberg Code."}
+- Registration of the trial
 :::
 
 ---
@@ -4348,6 +4397,91 @@ Under ICMR guidelines, written assent is obtained from children aged:
 ::: {.quiz-question}
 ### Question 119
 
+Which Belmont principle is applied through fair selection of research participants?
+
+- Respect for persons
+- Beneficence
+- Non-maleficence
+- [Justice]{.correct data-explanation="Justice is applied as fair selection: burdens and benefits of research shared fairly."}
+:::
+
+---
+
+## Self-Check: Question 120 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 120
+
+According to the ICMR 2017 guidelines, the chairperson of an ethics committee should be:
+
+- The head of the institution
+- [From outside the institution]{.correct data-explanation="The chairperson must be non-affiliated; the member secretary is from the institution."}
+- The principal investigator
+- A government official
+:::
+
+---
+
+## Self-Check: Question 121 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 121
+
+Under ICMR 2017, an ethics committee should have:
+
+- [7–15 members]{.correct data-explanation="7–15 members, multidisciplinary, with at least half non-affiliated."}
+- 3–5 members
+- 15–25 members
+- At least 25 members
+:::
+
+---
+
+## Self-Check: Question 122 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 122
+
+Research involving more than minimal risk or vulnerable participants requires:
+
+- Exemption from review
+- Expedited review
+- [Full-committee review]{.correct data-explanation="Full-committee review is needed for more-than-minimal risk, vulnerable populations and clinical trials."}
+- No review
+:::
+
+---
+
+## Self-Check: Question 123 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 123
+
+Under ICMR guidelines, written assent is obtained from children aged:
+
+- 7–12 years
+- Above 18 years
+- 5–7 years
+- [12–18 years]{.correct data-explanation="Oral assent from 7–12 years, written assent from 12–18 years, plus parental consent."}
+:::
+
+---
+
+## Self-Check: Question 124 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 124
+
 Registration of clinical trials in the Clinical Trials Registry – India became mandatory in:
 
 - 2005
@@ -4358,12 +4492,12 @@ Registration of clinical trials in the Clinical Trials Registry – India became
 
 ---
 
-## Self-Check: Question 120 {background-color="#FDE8E8"}
+## Self-Check: Question 125 {background-color="#FDE8E8"}
 
 🧡 **QUESTION (select ALL that apply)**
 
 ::: {.quiz-question .quiz-multiple}
-### Question 120
+### Question 125
 
 Which of the following must be in a participant information sheet? (select ALL that apply)
 
@@ -4376,12 +4510,12 @@ Which of the following must be in a participant information sheet? (select ALL t
 
 ---
 
-## Self-Check: Question 121 {background-color="#FDE8E8"}
+## Self-Check: Question 126 {background-color="#FDE8E8"}
 
 🧡 **QUESTION (select ALL that apply)**
 
 ::: {.quiz-question .quiz-multiple}
-### Question 121
+### Question 126
 
 Which of the following are ICMR 2017 general principles? (select ALL that apply)
 
@@ -4394,12 +4528,12 @@ Which of the following are ICMR 2017 general principles? (select ALL that apply)
 
 ---
 
-## Self-Check: Question 122 {background-color="#FDE8E8"}
+## Self-Check: Question 127 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
 
 ::: {.quiz-question}
-### Question 122
+### Question 127
 
 **Assertion (A):** Audio-video recording of consent is required for vulnerable participants in trials of new chemical entities.
 

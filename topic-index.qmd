@@ -162,6 +162,11 @@ Mandatory prospective registration since 2009; NDCT Rules 2019.\
 Vaccine storage at +2 to +8 °C, VVM, and adverse events following immunization.\
 [Ch 6 – Cold Chain and AEFI](diseases/communicable-diseases.qmd#cold-chain-and-aefi)
 
+**COM-B Model and Behaviour Change Wheel**\
+Capability, opportunity, motivation; nine intervention functions.\
+[Ch 27 – The COM-B Model](global/aetcom.qmd#the-com-b-model) ·
+[Ch 27 – The Behaviour Change Wheel](global/aetcom.qmd#the-behaviour-change-wheel)
+
 **Communication: Process, Types and Barriers**\
 [Ch 27 – Communication: Process and Types](global/aetcom.qmd#communication-process-and-types) ·
 [Ch 27 – Group versus Mass Communication](global/aetcom.qmd#group-versus-mass-communication) ·
@@ -692,6 +697,10 @@ Near relatives, Authorisation Committee, swap donation, NOTTO.\
 **Palliative Care**\
 Not limited to end-of-life care; community-based delivery.\
 [Ch 14 – Palliative Care](programs/preventive-medicine.qmd#palliative-care)
+
+**PERMA Model of Well-Being**\
+Seligman: positive emotion, engagement, relationships, meaning, accomplishment.\
+[Ch 27 – The PERMA Model of Well-Being](global/aetcom.qmd#the-perma-model-of-well-being)
 
 **PHC (Primary Health Centre)**\
 Evolution (Bhore → Mudaliar → Alma-Ata) and functions.\

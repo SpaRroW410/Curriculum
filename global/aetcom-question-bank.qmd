@@ -20,7 +20,7 @@ short essay, short notes, reasoning, case scenario) are for written
 practice. The in-lecture case scenarios follow, with model answers at the
 end of each section. MCQs (single best answer, multiple correct,
 assertion–reason) are followed by a lettered answer key. Try them before
-checking. The same 122 MCQs appear as interactive Self-Check slides in
+checking. The same 127 MCQs appear as interactive Self-Check slides in
 the deck.
 
 **Sources:** NMC *AETCOM* booklet (2018) modules 3.1–3.5 (the module 3.2,
@@ -243,15 +243,17 @@ false, R is true.
 9. Social Cognitive Theory
 10. PRECEDE–PROCEED model
 11. SPIKES protocol
+12. PERMA model
+13. COM-B model
 
 **Reasoning**
 
-12. Why does health education alone often fail to change behaviour?
-13. Why should a hungry TB patient's nutrition be addressed before adherence counselling?
+14. Why does health education alone often fail to change behaviour?
+15. Why should a hungry TB patient's nutrition be addressed before adherence counselling?
 
 **Case Scenario**
 
-14. A 30-year-old woman has not gone for cervical screening despite three ASHA visits.
+16. A 30-year-old woman has not gone for cervical screening despite three ASHA visits.
 
     a. Analyse her behaviour using the Health Belief Model.
     b. Which stage of change is she in?
@@ -373,9 +375,30 @@ false, R is true.
     c. Social assessment
     d. Outcome evaluation
 
+15. In Seligman's PERMA model of well-being, "M" stands for:
+
+    a. Motivation
+    b. Mastery
+    c. Mindfulness
+    d. Meaning
+
+16. The PERMA model of well-being was proposed by:
+
+    a. Abraham Maslow
+    b. Martin Seligman
+    c. Albert Bandura
+    d. Susan Michie
+
+17. Under COM-B, a family that knows handwashing prevents diarrhoea but has no soap or water near the toilet lacks:
+
+    a. Physical opportunity
+    b. Psychological capability
+    c. Reflective motivation
+    d. Social opportunity
+
 **B. Multiple Correct Answer (MCMA) — select all that apply**
 
-15. Which of the following are among the 4D for coping with a tobacco craving? (select ALL that apply)
+18. Which of the following are among the 4D for coping with a tobacco craving? (select ALL that apply)
 
     a. Delay
     b. Deep breathing
@@ -383,7 +406,7 @@ false, R is true.
     d. Deny the craving exists
     e. Do something else
 
-16. Which of the following are steps of the 5A approach? (select ALL that apply)
+19. Which of the following are steps of the 5A approach? (select ALL that apply)
 
     a. Ask
     b. Advise
@@ -391,7 +414,7 @@ false, R is true.
     d. Assist
     e. Arrange follow-up
 
-17. Which of the following are constructs of the Health Belief Model? (select ALL that apply)
+20. Which of the following are constructs of the Health Belief Model? (select ALL that apply)
 
     a. Perceived susceptibility
     b. Perceived barriers
@@ -399,16 +422,31 @@ false, R is true.
     d. Cues to action
     e. Self-efficacy
 
+21. Which of the following are components of the COM-B model? (select ALL that apply)
+
+    a. Capability
+    b. Opportunity
+    c. Motivation
+    d. Perceived severity
+    e. Behaviour
+
 **C. Assertion–Reason (A-R)**
 
-18. **Assertion (A):** Relapse is considered a normal part of the stages-of-change model. **Reason (R):** Most people cycle through the stages several times before lasting change.
+22. **Assertion (A):** Relapse is considered a normal part of the stages-of-change model. **Reason (R):** Most people cycle through the stages several times before lasting change.
 
     a. Both A and R are true, and R is the correct explanation of A
     b. Both A and R are true, but R is NOT the correct explanation of A
     c. A is true, R is false
     d. A is false, R is true
 
-19. **Assertion (A):** Health education that only gives information often fails to change behaviour. **Reason (R):** Behaviour is shaped by beliefs, norms, skills and the environment, not by knowledge alone.
+23. **Assertion (A):** Health education that only gives information often fails to change behaviour. **Reason (R):** Behaviour is shaped by beliefs, norms, skills and the environment, not by knowledge alone.
+
+    a. Both A and R are true, and R is the correct explanation of A
+    b. Both A and R are true, but R is NOT the correct explanation of A
+    c. A is true, R is false
+    d. A is false, R is true
+
+24. **Assertion (A):** Health education alone may not change behaviour when soap and water are unavailable. **Reason (R):** In the Behaviour Change Wheel, education targets capability and motivation but not physical opportunity.
 
     a. Both A and R are true, and R is the correct explanation of A
     b. Both A and R are true, but R is NOT the correct explanation of A
@@ -418,8 +456,8 @@ false, R is true.
 ### Answers
 
 **MCQs:** 1-a, 2-d, 3-a, 4-d, 5-a, 6-d, 7-c, 8-a\
-9-c, 10-b, 11-d, 12-a, 13-d, 14-a, 15-abce, 16-abde\
-17-abde, 18-a, 19-a
+9-c, 10-b, 11-d, 12-a, 13-d, 14-a, 15-d, 16-b\
+17-a, 18-abce, 19-abde, 20-abde, 21-abce, 22-a, 23-a, 24-a
 
 **Case scenario model answers:**
 
@@ -526,9 +564,9 @@ false, R is true.
 5. In Samira Kohli v. Prabha Manchanda (2008), the Supreme Court held that:
 
    a. Consent of a relative is enough for an adult in surgery
-   b. Passive euthanasia is permitted
-   c. Doctors are outside the Consumer Protection Act
-   d. Consent for diagnostic laparoscopy did not extend to a hysterectomy performed under the same anaesthesia
+   b. Doctors are outside the Consumer Protection Act
+   c. Consent for diagnostic laparoscopy did not extend to a hysterectomy performed under the same anaesthesia
+   d. Passive euthanasia is permitted
 
 6. Under Indian law, the minimum age at which a person can give valid consent to a surgical procedure on themselves is:
 
@@ -539,10 +577,10 @@ false, R is true.
 
 7. Withholding information from a patient because disclosure itself would seriously harm the patient is called:
 
-   a. Therapeutic privilege
+   a. Res ipsa loquitur
    b. Privileged communication
    c. Blanket consent
-   d. Res ipsa loquitur
+   d. Therapeutic privilege
 
 8. A disclosure made in good faith to an authority that has a legal or moral duty to receive it, such as reporting an epileptic bus driver to his employer, is:
 
@@ -587,7 +625,7 @@ false, R is true.
 
 ### Answers
 
-**MCQs:** 1-c, 2-d, 3-b, 4-a, 5-d, 6-d, 7-a, 8-b\
+**MCQs:** 1-c, 2-d, 3-b, 4-a, 5-c, 6-d, 7-d, 8-b\
 9-abce, 10-abce, 11-a, 12-d
 
 **Case scenario model answers:**
@@ -672,24 +710,24 @@ false, R is true.
 
 2. An error that is detected and corrected before it reaches the patient is a:
 
-   a. Sentinel event
-   b. Adverse event
-   c. Near miss
+   a. Near miss
+   b. Sentinel event
+   c. Adverse event
    d. No-harm event
 
 3. In Reason's Swiss-cheese model, unlabelled pre-filled syringes kept in a shared tray are an example of:
 
    a. An active failure
-   b. Contributory negligence
-   c. A never event
-   d. A latent condition
+   b. A never event
+   c. A latent condition
+   d. Contributory negligence
 
 4. Under a just culture, a nurse who skips the label check "to save time" (at-risk behaviour) should be:
 
    a. Dismissed
    b. Consoled only
-   c. Coached
-   d. Ignored
+   c. Ignored
+   d. Coached
 
 5. Which is the FIRST step after a medication error is discovered?
 
@@ -748,7 +786,7 @@ false, R is true.
 
 ### Answers
 
-**MCQs:** 1-b, 2-c, 3-d, 4-c, 5-b, 6-a, 7-c, 8-abde\
+**MCQs:** 1-b, 2-a, 3-c, 4-d, 5-b, 6-a, 7-c, 8-abde\
 9-abde, 10-a, 11-d
 
 **Case scenario model answers:**
@@ -827,21 +865,21 @@ false, R is true.
 1. The doctor–patient relationship is described as fiduciary because:
 
    a. The patient pays a fee
-   b. The doctor is a public servant
-   c. It is a written contract
-   d. It is based on trust, with the doctor bound to act in the patient's best interest
+   b. It is a written contract
+   c. It is based on trust, with the doctor bound to act in the patient's best interest
+   d. The doctor is a public servant
 
 2. In Parmanand Katara v. Union of India (1989), the Supreme Court held that:
 
    a. Doctors may refuse medico-legal cases
-   b. Every doctor must give immediate medical aid to preserve life without waiting for police formalities
+   b. Consent is not needed in emergencies
    c. Only government hospitals must treat accident victims
-   d. Consent is not needed in emergencies
+   d. Every doctor must give immediate medical aid to preserve life without waiting for police formalities
 
 3. The professional-conduct regulations currently applicable to doctors in India are the:
 
-   a. IMC (Professional Conduct, Etiquette and Ethics) Regulations, 2002
-   b. NMC RMP (Professional Conduct) Regulations, 2023
+   a. NMC RMP (Professional Conduct) Regulations, 2023
+   b. IMC (Professional Conduct, Etiquette and Ethics) Regulations, 2002
    c. Medical Council Act, 1933
    d. Clinical Establishments Rules, 2012
 
@@ -854,29 +892,29 @@ false, R is true.
 
 5. Withdrawing life support from a terminally ill patient in accordance with a valid living will is:
 
-   a. Active euthanasia, illegal
-   b. Physician-assisted suicide, legal
-   c. Passive euthanasia, legal with safeguards
+   a. Passive euthanasia, legal with safeguards
+   b. Active euthanasia, illegal
+   c. Physician-assisted suicide, legal
    d. Murder under BNS
 
 6. After the January 2023 modification, a living will must be attested by:
 
    a. A Judicial Magistrate First Class
-   b. The treating doctor alone
-   c. The District Collector
-   d. A notary or gazetted officer, with two witnesses
+   b. The District Collector
+   c. A notary or gazetted officer, with two witnesses
+   d. The treating doctor alone
 
 7. A village leader offers you an expensive gold chain after his son recovers. The most appropriate response is to:
 
    a. Accept it, since care is complete
-   b. Decline politely and suggest a contribution to the health centre's welfare fund
+   b. Ask for cash instead
    c. Accept and share it with the staff
-   d. Ask for cash instead
+   d. Decline politely and suggest a contribution to the health centre's welfare fund
 
 8. In public-health ethics, the principle that education and support should be tried before coercion is:
 
-   a. Least restrictive means
-   b. Reciprocity
+   a. Reciprocity
+   b. Least restrictive means
    c. Utility
    d. Solidarity
 
@@ -916,7 +954,7 @@ false, R is true.
 
 ### Answers
 
-**MCQs:** 1-d, 2-b, 3-a, 4-b, 5-c, 6-d, 7-b, 8-a\
+**MCQs:** 1-c, 2-d, 3-b, 4-b, 5-a, 6-c, 7-d, 8-b\
 9-abce, 10-abe, 11-d, 12-d
 
 **Case scenario model answers:**
@@ -1007,17 +1045,17 @@ false, R is true.
 
 3. The CEA 2010 applies only in states that adopt it because:
 
-   a. The Supreme Court restricted it
+   a. It was passed under Article 252, health being a State subject
    b. It is a temporary ordinance
    c. It applies only to Union Territories
-   d. It was passed under Article 252, health being a State subject
+   d. The Supreme Court restricted it
 
 4. The district registering authority under the CEA is chaired by the:
 
    a. Chief Medical Officer
-   b. District Collector
+   b. Superintendent of Police
    c. District Judge
-   d. Superintendent of Police
+   d. District Collector
 
 5. Under THOTA, the Board certifying brain-stem death consists of:
 
@@ -1035,16 +1073,16 @@ false, R is true.
 
 7. The punishment for commercial dealing in human organs under THOTA (as amended in 2011) is:
 
-   a. 5 to 10 years and a fine of ₹20 lakh to ₹1 crore
-   b. Up to 2 years
+   a. Up to 2 years
+   b. 5 to 10 years and a fine of ₹20 lakh to ₹1 crore
    c. Fine only
    d. Life imprisonment
 
 8. The 2023 "One Nation, One Policy" changes to organ allocation:
 
-   a. Introduced a domicile requirement
-   b. Banned swap transplants
-   c. Removed the upper age limit of 65 for deceased-donor recipients
+   a. Removed the upper age limit of 65 for deceased-donor recipients
+   b. Introduced a domicile requirement
+   c. Banned swap transplants
    d. Made registration fees compulsory
 
 **B. Multiple Correct Answer (MCMA) — select all that apply**
@@ -1076,7 +1114,7 @@ false, R is true.
 
 ### Answers
 
-**MCQs:** 1-c, 2-c, 3-d, 4-b, 5-c, 6-b, 7-a, 8-c\
+**MCQs:** 1-c, 2-c, 3-a, 4-d, 5-c, 6-b, 7-b, 8-a\
 9-abce, 10-abce, 11-b
 
 **Case scenario model answers:**
@@ -1161,9 +1199,9 @@ false, R is true.
 2. Medical services were brought under consumer-protection law by:
 
    a. Jacob Mathew v. State of Punjab
-   b. Kusum Sharma v. Batra Hospital
-   c. Parmanand Katara v. Union of India
-   d. Indian Medical Association v. V.P. Shantha
+   b. Parmanand Katara v. Union of India
+   c. Indian Medical Association v. V.P. Shantha
+   d. Kusum Sharma v. Batra Hospital
 
 3. Under the Consumer Protection (Jurisdiction) Rules 2021, a District Commission hears complaints where the value paid for the service is up to:
 
@@ -1181,10 +1219,10 @@ false, R is true.
 
 5. The test that a doctor is not negligent if they acted in accordance with a practice accepted by a responsible body of medical opinion is the:
 
-   a. Bolam test
+   a. M'Naghten rule
    b. Bolitho test
    c. Gillick test
-   d. M'Naghten rule
+   d. Bolam test
 
 6. Under BNS 2023 s.106(1), death caused by the negligence of a registered medical practitioner while performing a medical procedure is punishable with imprisonment up to:
 
@@ -1202,9 +1240,9 @@ false, R is true.
 
 8. In Jacob Mathew v. State of Punjab (2005), the Supreme Court held that a private criminal complaint of medical negligence:
 
-   a. Should lead to immediate arrest
-   b. Can only be filed by the police
-   c. Must be supported by a credible opinion from another competent doctor
+   a. Must be supported by a credible opinion from another competent doctor
+   b. Should lead to immediate arrest
+   c. Can only be filed by the police
    d. Must be heard by a consumer commission
 
 **B. Multiple Correct Answer (MCMA) — select all that apply**
@@ -1242,7 +1280,7 @@ false, R is true.
 
 ### Answers
 
-**MCQs:** 1-b, 2-d, 3-b, 4-c, 5-a, 6-b, 7-b, 8-c\
+**MCQs:** 1-b, 2-c, 3-b, 4-c, 5-d, 6-b, 7-b, 8-a\
 9-abce, 10-abc, 11-a, 12-a
 
 **Case scenario model answers:**
@@ -1335,8 +1373,8 @@ false, R is true.
 
    a. UGMEB
    b. PGMEB
-   c. MARB
-   d. EMRB
+   c. EMRB
+   d. MARB
 
 4. The Epidemic Diseases Act was first enacted in 1897 to control:
 
@@ -1402,7 +1440,7 @@ false, R is true.
 
 ### Answers
 
-**MCQs:** 1-c, 2-d, 3-d, 4-c, 5-b, 6-a, 7-c, 8-c\
+**MCQs:** 1-c, 2-d, 3-c, 4-c, 5-b, 6-a, 7-c, 8-c\
 9-abce, 10-abce, 11-b
 
 **Case scenario model answers:**
@@ -1481,37 +1519,37 @@ false, R is true.
 1. Section 115 of the Mental Healthcare Act 2017 provides that a person who attempts suicide:
 
    a. Shall be imprisoned for one year
-   b. Is presumed to be under severe stress and shall not be punished
+   b. Loses the right to consent
    c. Must be admitted for 90 days
-   d. Loses the right to consent
+   d. Is presumed to be under severe stress and shall not be punished
 
 2. Under the MHCA 2017, which of the following is prohibited?
 
-   a. ECT without anaesthesia and muscle relaxants
-   b. ECT with anaesthesia and muscle relaxants
+   a. ECT with anaesthesia and muscle relaxants
+   b. ECT without anaesthesia and muscle relaxants
    c. Voluntary admission
    d. Advance directives
 
 3. A person's written instruction about how they wish to be treated for a future mental illness, under MHCA 2017, is:
 
-   a. A living will under Common Cause
-   b. A nominated representative
-   c. An advance directive
+   a. An advance directive
+   b. A living will under Common Cause
+   c. A nominated representative
    d. Supported admission
 
 4. Under the HIV and AIDS Act 2017, complaints of discrimination are heard by the:
 
    a. District Collector
-   b. NACO
-   c. Consumer Commission only
-   d. State Ombudsman
+   b. Consumer Commission only
+   c. State Ombudsman
+   d. NACO
 
 5. Under the DPDP Act 2023, a hospital that decides why and how patients' personal data are processed is a:
 
    a. Data principal
-   b. Data fiduciary
+   b. Data Protection Board
    c. Consent manager
-   d. Data Protection Board
+   d. Data fiduciary
 
 6. The maximum penalty under the DPDP Act for failing to take reasonable security safeguards is:
 
@@ -1522,16 +1560,16 @@ false, R is true.
 
 7. Which of the following may personal data be processed for WITHOUT consent under the DPDP Act?
 
-   a. A medical emergency threatening life
-   b. Marketing of a new clinic
+   a. Marketing of a new clinic
+   b. A medical emergency threatening life
    c. Selling to an insurer
    d. Research by a drug company
 
 8. The MTP (Amendment) Act 2021 allows termination on the opinion of ONE provider up to:
 
-   a. 12 weeks
-   b. 24 weeks
-   c. 20 weeks
+   a. 20 weeks
+   b. 12 weeks
+   c. 24 weeks
    d. No limit
 
 **B. Multiple Correct Answer (MCMA) — select all that apply**
@@ -1563,7 +1601,7 @@ false, R is true.
 
 ### Answers
 
-**MCQs:** 1-b, 2-a, 3-c, 4-d, 5-b, 6-c, 7-a, 8-c\
+**MCQs:** 1-d, 2-b, 3-a, 4-c, 5-d, 6-c, 7-b, 8-a\
 9-abde, 10-abce, 11-a
 
 **Case scenario model answers:**
@@ -1643,16 +1681,16 @@ false, R is true.
 2. The Nuremberg Code (1947) states that which of the following is "absolutely essential"?
 
    a. Ethics committee approval
-   b. Registration of the trial
-   c. Placebo control
-   d. The voluntary consent of the human subject
+   b. Placebo control
+   c. The voluntary consent of the human subject
+   d. Registration of the trial
 
 3. Which Belmont principle is applied through fair selection of research participants?
 
    a. Respect for persons
    b. Beneficence
-   c. Justice
-   d. Non-maleficence
+   c. Non-maleficence
+   d. Justice
 
 4. According to the ICMR 2017 guidelines, the chairperson of an ethics committee should be:
 
@@ -1672,15 +1710,15 @@ false, R is true.
 
    a. Exemption from review
    b. Expedited review
-   c. No review
-   d. Full-committee review
+   c. Full-committee review
+   d. No review
 
 7. Under ICMR guidelines, written assent is obtained from children aged:
 
    a. 7–12 years
-   b. 12–18 years
+   b. Above 18 years
    c. 5–7 years
-   d. Above 18 years
+   d. 12–18 years
 
 8. Registration of clinical trials in the Clinical Trials Registry – India became mandatory in:
 
@@ -1718,7 +1756,7 @@ false, R is true.
 
 ### Answers
 
-**MCQs:** 1-b, 2-d, 3-c, 4-b, 5-a, 6-d, 7-b, 8-b\
+**MCQs:** 1-b, 2-c, 3-d, 4-b, 5-a, 6-c, 7-d, 8-b\
 9-abce, 10-abce, 11-a
 
 **Case scenario model answers:**
