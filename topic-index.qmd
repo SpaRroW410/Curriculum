@@ -29,6 +29,14 @@ Inventory-management classification by consumption value (ABC) and
 criticality (VED).\
 [Ch 8 – Inventory Management](diseases/essential-medicines.qmd#inventory-management)
 
+**Active Listening**\
+Attending, open questions, paraphrasing, reflecting feelings, summarising.\
+[Ch 27 – Active Listening](global/aetcom.qmd#active-listening)
+
+**AETCOM (Attitude, Ethics and Communication)**\
+Modules 3.1–3.5, CM1.9, CM1.10 and CM20.4.\
+[Ch 27 – How This Chapter Is Organised](global/aetcom.qmd#how-this-chapter-is-organised)
+
 **Agent Properties (Infectivity, Pathogenicity, Virulence)**\
 Virulence is measured by the case fatality rate.\
 [Ch 6 – Agent Properties](diseases/communicable-diseases.qmd#agent-properties-infectivity-pathogenicity-virulence)
@@ -62,6 +70,14 @@ India's flagship health assurance scheme and its two pillars.\
 ---
 
 ## B
+**Behaviour-Change Models (Overview)**\
+Individual, interpersonal, community, ecological and planning models.\
+[Ch 27 – Why Behaviour-Change Models Matter](global/aetcom.qmd#why-behaviour-change-models-matter)
+
+**Belmont Report and Declaration of Helsinki**\
+Respect for persons, beneficence, justice; Helsinki revised 2024.\
+[Ch 27 – Belmont and Helsinki: Core Principles](global/aetcom.qmd#belmont-and-helsinki-core-principles)
+
 
 **BG Prasad Classification**\
 Socioeconomic scale based solely on per capita monthly family income.\
@@ -83,6 +99,16 @@ WHO definition, leading causes (cataract), and NPCBVI.\
 
 **Bradford Hill Criteria of Causation**\
 [Ch 2 – Bradford Hill Criteria of Causation](foundations/concept-health-disease.qmd#bradford-hill-criteria-of-causation)
+
+**Brain-Stem Death**\
+Board of four doctors; tests twice, at least 6 hours apart.\
+[Ch 27 – Brain-Stem Death Certification](global/aetcom.qmd#brain-stem-death-certification)
+
+**Bronfenbrenner and the Socio-Ecological Model**\
+Micro-, meso-, exo-, macro-, chronosystem; McLeroy's five levels.\
+[Ch 27 – Bronfenbrenner's Ecological Systems Theory](global/aetcom.qmd#bronfenbrenners-ecological-systems-theory) ·
+[Ch 27 – The Socio-Ecological Model](global/aetcom.qmd#the-socio-ecological-model) ·
+[Ch 27 – The Socio-Ecological Model: Vaccine Hesitancy](global/aetcom.qmd#the-socio-ecological-model-vaccine-hesitancy)
 
 ---
 
@@ -120,6 +146,15 @@ Distinguished clinically from dengue by severe arthralgia.\
 Down's, Klinefelter's, Turner's, XYY.\
 [Ch 20 – Chromosomal Disorders](environment/genetics.qmd#chromosomal-disorders)
 
+**Clinical Establishments Act, 2010**\
+Registration, minimum standards, display of rates, emergency stabilisation.\
+[Ch 27 – Clinical Establishments Act, 2010: Purpose and Scope](global/aetcom.qmd#clinical-establishments-act-2010-purpose-and-scope) ·
+[Ch 27 – CEA: Registration, Standards and Duties](global/aetcom.qmd#cea-registration-standards-and-duties)
+
+**Clinical Trials Registry – India (CTRI)**\
+Mandatory prospective registration since 2009; NDCT Rules 2019.\
+[Ch 27 – Clinical Trial Regulation and CTRI](global/aetcom.qmd#clinical-trial-regulation-and-ctri)
+
 **Cohort Study**\
 [Ch 4 – Cohort Study](foundations/epidemiologic-methods.qmd#cohort-study)
 
@@ -127,20 +162,38 @@ Down's, Klinefelter's, Turner's, XYY.\
 Vaccine storage at +2 to +8 °C, VVM, and adverse events following immunization.\
 [Ch 6 – Cold Chain and AEFI](diseases/communicable-diseases.qmd#cold-chain-and-aefi)
 
+**Communication: Process, Types and Barriers**\
+[Ch 27 – Communication: Process and Types](global/aetcom.qmd#communication-process-and-types) ·
+[Ch 27 – Group versus Mass Communication](global/aetcom.qmd#group-versus-mass-communication) ·
+[Ch 27 – Barriers to Communication](global/aetcom.qmd#barriers-to-communication)
+
 **Community Health Centre (CHC) / First Referral Unit (FRU)**\
 [Ch 25 – Community Health Centre: FRU vs. Non-FRU](global/community-health.qmd#community-health-centre-fru-vs.-non-fru)
 
 **Community-Based Rehabilitation (CBR) / Disability**\
 Impairment-disability-handicap sequence and the RPwD Act.\
-[Ch 25 – Disability and Community-Based Rehabilitation](global/community-health.qmd#disability-and-community-based-rehabilitation)
+[Ch 25 – Disability and Community-Based Rehabilitation](global/community-health.qmd#disability-and-community-based-rehabilitation) ·
+[Ch 27 – Rights of Persons with Disabilities Act, 2016](global/aetcom.qmd#rights-of-persons-with-disabilities-act-2016)
 
 **Concepts of Health: Four Models**\
 Biomedical, ecological, psychosocial, holistic.\
 [Ch 2 – Concepts of Health: Four Models](foundations/concept-health-disease.qmd#concepts-of-health-four-models)
 
+**Confidentiality and Privileged Communication**\
+Exceptions: law, third-party risk, public safety.\
+[Ch 27 – Confidentiality and Privileged Communication](global/aetcom.qmd#confidentiality-and-privileged-communication)
+
 **CONSORT Flow Diagram**\
 Participant flow in a randomized trial.\
 [Ch 4 – The CONSORT Flow Diagram](foundations/epidemiologic-methods.qmd#the-consort-flow-diagram)
+
+**Consultation Models (Calgary–Cambridge, BATHE, LEARN)**\
+[Ch 27 – Consultation and Communication Models at a Glance](global/aetcom.qmd#consultation-and-communication-models-at-a-glance)
+
+**Consumer Protection Act, 2019**\
+V.P. Shantha; District/State/National Commissions.\
+[Ch 27 – Consumer Protection Act, 2019: Key Terms](global/aetcom.qmd#consumer-protection-act-2019-key-terms) ·
+[Ch 27 – Consumer Commissions: Three Tiers](global/aetcom.qmd#consumer-commissions-three-tiers)
 
 **Coronary Heart Disease vs. Rheumatic Heart Disease**\
 [NCD Mod 7 – Coronary Heart Disease vs. Rheumatic Heart Disease](diseases/ncd/module7_other_ncds.qmd#coronary-heart-disease-vs.-rheumatic-heart-disease)
@@ -177,13 +230,31 @@ Burden, risk factors, WHO diagnostic criteria.\
 [NCD Mod 1 – Definition, Types, and Burden](diseases/ncd/module1_diabetes.qmd#definition-types-and-burden) ·
 [NCD Mod 1 – Screening and Diagnosis](diseases/ncd/module1_diabetes.qmd#screening-and-diagnosis)
 
+**Diffusion of Innovations**\
+Rogers' adopter categories.\
+[Ch 27 – Diffusion of Innovations](global/aetcom.qmd#diffusion-of-innovations)
+
+**Digital Personal Data Protection Act, 2023**\
+Data principal, data fiduciary, consent; Rules 2025.\
+[Ch 27 – DPDP Act, 2023 and Rules, 2025](global/aetcom.qmd#digital-personal-data-protection-act-2023-and-rules-2025)
+
 **Disaster Management Cycle**\
 [Ch 18 – The Disaster Management Cycle](environment/disaster-management.qmd#the-disaster-management-cycle)
+
+**Disclosure of Medical Errors**\
+AETCOM module 3.2.\
+[Ch 27 – Medical Errors: Definitions and Types](global/aetcom.qmd#medical-errors-definitions-and-types) ·
+[Ch 27 – Disclosure of Medical Errors: Why It Matters](global/aetcom.qmd#disclosure-of-medical-errors-why-it-matters) ·
+[Ch 27 – How to Disclose: A Stepwise Approach](global/aetcom.qmd#how-to-disclose-a-stepwise-approach)
 
 **Disinfection (Concurrent, Terminal, Precurrent)**\
 Types of disinfection and the agents used.\
 [Ch 6 – Disinfection: Definitions and Types](diseases/communicable-diseases.qmd#disinfection-definitions-and-types) ·
 [Ch 6 – Disinfection: Agents and Uses](diseases/communicable-diseases.qmd#disinfection-agents-and-uses)
+
+**Doctor–Patient Relationship Models**\
+Szasz–Hollender; Emanuel and Emanuel.\
+[Ch 27 – Models of the Doctor–Patient Relationship](global/aetcom.qmd#models-of-the-doctorpatient-relationship)
 
 ---
 
@@ -195,6 +266,11 @@ Types of disinfection and the agents used.\
 **Epidemic Curve**\
 Common-source (single and continuous) vs propagated epidemics.\
 [Ch 3 – Epidemics and the Epidemic Curve](foundations/principles-epidemiology.qmd#epidemics-and-the-epidemic-curve)
+
+**Epidemic Diseases Act, 1897**\
+Amended 2020 to protect healthcare service personnel.\
+[Ch 27 – Epidemic Diseases Act, 1897](global/aetcom.qmd#epidemic-diseases-act-1897) ·
+[Ch 27 – Epidemic Diseases (Amendment) Act, 2020](global/aetcom.qmd#epidemic-diseases-amendment-act-2020)
 
 **Epidemic, Endemic, Sporadic, and Pandemic**\
 Classification of disease occurrence, plus zoonoses.\
@@ -211,8 +287,16 @@ Asking questions and making comparisons: from observation to intervention.\
 [Ch 8 – What Are Essential Medicines?](diseases/essential-medicines.qmd#what-are-essential-medicines) ·
 [Ch 8 – India's National List of Essential Medicines (NLEM)](diseases/essential-medicines.qmd#indias-national-list-of-essential-medicines-nlem)
 
+**Ethics Committee**\
+Composition (ICMR 2017) and exempt, expedited or full review.\
+[Ch 27 – Ethics Committees: Composition and Review](global/aetcom.qmd#ethics-committees-composition-and-review)
+
 **Eugenics**\
 [Ch 20 – Eugenics: History and Ethics](environment/genetics.qmd#eugenics-history-and-ethics)
+
+**Euthanasia and Living Will**\
+Aruna Shanbaug, Common Cause (2018; modified 2023).\
+[Ch 27 – End-of-Life Care, Euthanasia and Living Wills](global/aetcom.qmd#end-of-life-care-euthanasia-and-living-wills)
 
 **Evolution of International Health Organizations**\
 Sanitary Conferences → PASB → OIHP → League of Nations → UNRRA → WHO.\
@@ -221,6 +305,11 @@ Sanitary Conferences → PASB → OIHP → League of Nations → UNRRA → WHO.\
 ---
 
 ## F
+**Fiduciary Duty**\
+AETCOM module 3.5.\
+[Ch 27 – Fiduciary Duty: The Doctor as Trustee](global/aetcom.qmd#fiduciary-duty-the-doctor-as-trustee) ·
+[Ch 27 – Duty of Care and Emergencies](global/aetcom.qmd#duty-of-care-and-emergencies)
+
 
 **The Factories Act, 1948**\
 [Ch 19 – The Factories Act, 1948](environment/occupational-health.qmd#the-factories-act-1948)
@@ -260,7 +349,9 @@ Host/agent/environment crossed against pre-event/event/post-event.\
 [Ch 25 – Health and Wellness Centres: The Community Health Officer](global/community-health.qmd#health-and-wellness-centres-the-community-health-officer)
 
 **Health Belief Model**\
-[Ch 22 – The Health Belief Model](global/health-education.qmd#the-health-belief-model)
+[Ch 22 – The Health Belief Model](global/health-education.qmd#the-health-belief-model) ·
+[Ch 27 – The Health Belief Model](global/aetcom.qmd#the-health-belief-model) ·
+[Ch 27 – Applying the HBM: Cervical Cancer Screening](global/aetcom.qmd#applying-the-hbm-cervical-cancer-screening)
 
 **Heat-Related Illness**\
 Heat cramps, heat exhaustion, heat stroke, and Heat Action Plans.\
@@ -281,7 +372,8 @@ From expert opinion to systematic reviews.\
 **HIV/AIDS and NACP**\
 Transmission, ART/PMTCT, and India's National AIDS Control Programme.\
 [CD Mod 8 – Transmission and Natural History](diseases/cd/module8_hiv_stis.qmd#transmission-and-natural-history) ·
-[CD Mod 8 – India's National AIDS Control Programme (NACP)](diseases/cd/module8_hiv_stis.qmd#indias-national-aids-control-programme-nacp)
+[CD Mod 8 – India's National AIDS Control Programme (NACP)](diseases/cd/module8_hiv_stis.qmd#indias-national-aids-control-programme-nacp) ·
+[Ch 27 – HIV and AIDS (Prevention and Control) Act, 2017](global/aetcom.qmd#hiv-and-aids-prevention-and-control-act-2017)
 
 **HPV Vaccination**\
 [NCD Mod 4 – HPV Vaccination and Cervical Cancer Prevention](diseases/ncd/module4_cancer.qmd#hpv-vaccination-and-cervical-cancer-prevention)
@@ -302,6 +394,10 @@ Site/room standards, overcrowding indicators.\
 
 **Iceberg Phenomenon**\
 [Ch 2 – The Iceberg Phenomenon](foundations/concept-health-disease.qmd#the-iceberg-phenomenon)
+
+**ICMR National Ethical Guidelines, 2017**\
+Twelve general principles of research ethics.\
+[Ch 27 – ICMR National Ethical Guidelines, 2017](global/aetcom.qmd#icmr-national-ethical-guidelines-2017)
 
 **IDSP / IHIP**\
 India's disease surveillance programme and its digital platform (S, P, L forms).\
@@ -327,7 +423,11 @@ Innate vs acquired; active vs passive; natural vs artificial.\
 
 **Informed Consent**\
 Mental capacity, disclosure, voluntariness, comprehension.\
-[Ch 27 – Informed Consent](global/aetcom.qmd#informed-consent)
+[Ch 27 – Informed Consent](global/aetcom.qmd#informed-consent) ·
+[Ch 27 – Elements of Informed Consent](global/aetcom.qmd#elements-of-informed-consent) ·
+[Ch 27 – Types of Consent](global/aetcom.qmd#types-of-consent) ·
+[Ch 27 – Special Situations in Consent](global/aetcom.qmd#special-situations-in-consent) ·
+[Ch 27 – Informed Consent in Research](global/aetcom.qmd#informed-consent-in-research)
 
 **Intention-to-Treat Analysis**\
 ITT vs per-protocol; allocation concealment.\
@@ -360,6 +460,10 @@ Culex-borne, pig/bird reservoir; vaccine available.\
 **John Snow / Broad Street Pump**\
 [Ch 3 – John Snow and the Broad Street Pump](foundations/principles-epidemiology.qmd#john-snow-and-the-broad-street-pump)
 
+**Just Culture**\
+Console human error, coach at-risk behaviour, sanction recklessness.\
+[Ch 27 – Barriers to Disclosure and a Just Culture](global/aetcom.qmd#barriers-to-disclosure-and-a-just-culture)
+
 ---
 
 ## K
@@ -367,6 +471,11 @@ Culex-borne, pig/bird reservoir; vaccine available.\
 **Kala-azar (Visceral Leishmaniasis)**\
 Sandfly-borne, rK39 diagnosis, and the National Elimination Programme.\
 [CD Mod 12 – Kala-azar (Visceral Leishmaniasis)](diseases/cd/module12_filaria_kalaazar.qmd#kala-azar-visceral-leishmaniasis)
+
+**Kalamazoo Consensus**\
+Seven essential elements of communication (AETCOM 3.1).\
+[Ch 27 – The Kalamazoo Consensus: Seven Essential Elements](global/aetcom.qmd#the-kalamazoo-consensus-seven-essential-elements) ·
+[Ch 27 – Using the Kalamazoo Elements in a Consultation](global/aetcom.qmd#using-the-kalamazoo-elements-in-a-consultation)
 
 **Koch's Postulates**\
 [Ch 2 – Koch's Postulates](foundations/concept-health-disease.qmd#kochs-postulates)
@@ -434,6 +543,11 @@ Life cycle, clinical types, diagnosis, treatment, NVBDCP.\
 [Ch 9 – Marasmus](diseases/nutrition.qmd#protein-energy-malnutrition-marasmus) ·
 [Ch 9 – Kwashiorkor](diseases/nutrition.qmd#protein-energy-malnutrition-kwashiorkor)
 
+**Maslow's Hierarchy of Needs**\
+Physiological, safety, belonging, esteem, self-actualisation.\
+[Ch 27 – Maslow's Hierarchy of Needs](global/aetcom.qmd#maslows-hierarchy-of-needs) ·
+[Ch 27 – Maslow in Community Practice](global/aetcom.qmd#maslow-in-community-practice)
+
 **Mass Drug Administration (MDA)**\
 [CD Mod 12 – Elimination of Lymphatic Filariasis (ELF)](diseases/cd/module12_filaria_kalaazar.qmd#elimination-of-lymphatic-filariasis-elf)
 
@@ -453,11 +567,19 @@ Mean, median, and mode.\
 Range, standard deviation, variance, coefficient of variation.\
 [Ch 29 – Measures of Dispersion](foundations/biostatistics.qmd#measures-of-dispersion)
 
+**Medical Negligence**\
+Four Ds, Bolam test, Jacob Mathew, BNS s.106(1), res ipsa loquitur.\
+[Ch 27 – Medical Negligence: Definition and Elements](global/aetcom.qmd#medical-negligence-definition-and-elements) ·
+[Ch 27 – Civil and Criminal Negligence](global/aetcom.qmd#civil-and-criminal-negligence) ·
+[Ch 27 – Res Ipsa Loquitur and Defences](global/aetcom.qmd#res-ipsa-loquitur-and-defences) ·
+[Ch 27 – Preventing Litigation](global/aetcom.qmd#preventing-litigation)
+
 **Menstrual Hygiene Management (MHM)**\
 [Ch 28 – Menstrual Hygiene Management: A Worked Case Study](global/health-talks.qmd#menstrual-hygiene-management-a-worked-case-study)
 
 **Mental Healthcare Act, 2017**\
-[Ch 10 – Mental Healthcare Act, 2017](diseases/mental-health.qmd#mental-healthcare-act-2017)
+[Ch 10 – Mental Healthcare Act, 2017](diseases/mental-health.qmd#mental-healthcare-act-2017) ·
+[Ch 27 – Mental Healthcare Act, 2017](global/aetcom.qmd#mental-healthcare-act-2017)
 
 **Meta-Analysis and Systematic Review**\
 Forest plot, funnel plot, publication bias.\
@@ -472,6 +594,10 @@ Programme monitoring vs disease surveillance; evaluation.\
 
 **Mortality Rates (Crude, Specific, Case Fatality, PMR)**\
 [Ch 3 – Mortality Rates: Crude, Specific, and Case Fatality](foundations/principles-epidemiology.qmd#mortality-rates-crude-specific-and-case-fatality)
+
+**Motivational Interviewing**\
+PACE spirit, OARS skills, FRAMES.\
+[Ch 27 – Motivational Interviewing](global/aetcom.qmd#motivational-interviewing)
 
 **MTP Act (Medical Termination of Pregnancy)**\
 Gestational limits, indications, consent.\
@@ -500,6 +626,11 @@ PBCR vs. HBCR.\
 
 **National Family Health Survey (NFHS)**\
 [Ch 21 – National Family Health Survey (NFHS)](global/health-information.qmd#national-family-health-survey-nfhs)
+
+**National Medical Commission Act, 2019**\
+Four autonomous boards, NExT, National Medical Register.\
+[Ch 27 – National Medical Commission Act, 2019](global/aetcom.qmd#national-medical-commission-act-2019) ·
+[Ch 27 – NMC: Functions](global/aetcom.qmd#nmc-functions)
 
 **Natural History of Disease**\
 [Ch 2 – Natural History of Disease](foundations/concept-health-disease.qmd#natural-history-of-disease)
@@ -544,6 +675,12 @@ Skin, lung, bladder, leukaemia by exposure.\
 Reuse of opened multi-dose vials for up to 28 days.\
 [Ch 6 – Open Vial Policy and the UIP Schedule](diseases/communicable-diseases.qmd#open-vial-policy-and-the-uip-schedule)
 
+**Organ Transplantation (THOTA)**\
+Near relatives, Authorisation Committee, swap donation, NOTTO.\
+[Ch 27 – THOTA: Evolution of the Law](global/aetcom.qmd#thota-evolution-of-the-law) ·
+[Ch 27 – Living and Deceased Organ Donation](global/aetcom.qmd#living-and-deceased-organ-donation) ·
+[Ch 27 – Required Request, Penalties and Ethics](global/aetcom.qmd#required-request-penalties-and-ethics)
+
 **Outbreak Investigation**\
 [Ch 6 – Outbreak Investigation: The 10 Steps](diseases/communicable-diseases.qmd#outbreak-investigation-the-10-steps) ·
 [Water Mod 7 – Case Study: Outbreak Investigation](environment/env_health/water/module7_surveillance.qmd#case-study-outbreak-investigation)
@@ -574,9 +711,22 @@ WHO bite categories and the role of rabies immunoglobulin.\
 **Population Strategy vs. High-Risk Strategy**\
 [Ch 7 – Population Strategy vs. High-Risk Strategy](diseases/ncd.qmd#population-strategy-vs.-high-risk-strategy)
 
+**PRECEDE–PROCEED Model**\
+Predisposing, enabling and reinforcing factors.\
+[Ch 27 – PRECEDE–PROCEED Planning Model](global/aetcom.qmd#precedeproceed-planning-model)
+
 **Predictive Values / Sensitivity and Specificity**\
 [Ch 5 – Sensitivity and Specificity](foundations/screening.qmd#sensitivity-and-specificity) ·
 [Ch 5 – Predictive Values](foundations/screening.qmd#predictive-values)
+
+**Professionalism**\
+IMC Regulations 2002; gifts and boundaries.\
+[Ch 27 – Professionalism](global/aetcom.qmd#professionalism) ·
+[Ch 27 – Professional Boundaries and Gifts](global/aetcom.qmd#professional-boundaries-and-gifts)
+
+**Public-Health Ethics**\
+Necessity, proportionality, least restrictive means, reciprocity.\
+[Ch 27 – Public-Health Ethics: Liberty versus the Common Good](global/aetcom.qmd#public-health-ethics-liberty-versus-the-common-good)
 
 ---
 
@@ -600,6 +750,16 @@ Sources, units, biological effects, protection.\
 **Record Linkage**\
 Linking one person's health events; health information system.\
 [Ch 3 – Record Linkage and the Health Information System](foundations/principles-epidemiology.qmd#record-linkage-and-the-health-information-system)
+
+**Research Ethics: History**\
+Nuremberg Code, Tuskegee, Belmont, Helsinki.\
+[Ch 27 – Milestones in Research Ethics](global/aetcom.qmd#milestones-in-research-ethics) ·
+[Ch 27 – Lessons from Abuse: Nuremberg and Tuskegee](global/aetcom.qmd#lessons-from-abuse-nuremberg-and-tuskegee)
+
+**Rights of Persons with Disabilities Act, 2016**\
+21 specified disabilities; benchmark disability ≥40%.\
+[Ch 27 – Rights of Persons with Disabilities Act, 2016](global/aetcom.qmd#rights-of-persons-with-disabilities-act-2016) ·
+[Ch 27 – RPwD Act: Key Provisions](global/aetcom.qmd#rpwd-act-key-provisions)
 
 **Road Traffic Injuries**\
 The Golden Hour and major risk factors.\
@@ -649,6 +809,10 @@ Combining screening tests to raise specificity or sensitivity.\
 First aid, Anti-Snake Venom, and NAPSE.\
 [Ch 19 – Snakebite Envenoming](environment/occupational-health.qmd#snakebite-envenoming)
 
+**Social Cognitive Theory**\
+Bandura: self-efficacy, observational learning.\
+[Ch 27 – Social Cognitive Theory](global/aetcom.qmd#social-cognitive-theory)
+
 **Social Gradient of Health**\
 [Ch 1 – The Social Gradient of Health](foundations/man-and-medicine.qmd#the-social-gradient-of-health)
 
@@ -658,7 +822,8 @@ Census, civil registration, SRS, NFHS, IDSP, hospital records, CBHI.\
 
 **SPIKES Protocol**\
 Six-step framework for breaking bad news.\
-[Ch 27 – Breaking Bad News: The SPIKES Protocol](global/aetcom.qmd#breaking-bad-news-the-spikes-protocol)
+[Ch 27 – Breaking Bad News: The SPIKES Protocol](global/aetcom.qmd#breaking-bad-news-the-spikes-protocol) ·
+[Ch 27 – Responding to Emotions: NURSE](global/aetcom.qmd#responding-to-emotions-nurse)
 
 **SSF vs. RSF (Slow Sand vs. Rapid Sand Filtration)**\
 [Water Mod 5 – SSF vs RSF: Detailed Comparison](environment/env_health/water/module5_water_treatment.qmd#ssf-vs-rsf-detailed-comparison)
@@ -686,6 +851,10 @@ Definition; passive, active, sentinel and syndromic surveillance.\
 **Surveillance (Water Quality)**\
 [Water Mod 7 – The 11-Point Surveillance Framework](environment/env_health/water/module7_surveillance.qmd#the-11-point-surveillance-framework)
 
+**Swiss-Cheese Model**\
+Latent conditions and active failures (Reason).\
+[Ch 27 – Why Errors Happen: The Swiss-Cheese Model](global/aetcom.qmd#why-errors-happen-the-swiss-cheese-model)
+
 **Syndromic Management (STIs)**\
 Treating by symptom cluster rather than lab confirmation.\
 [CD Mod 8 – Sexually Transmitted Infections: Syndromic Management](diseases/cd/module8_hiv_stis.qmd#sexually-transmitted-infections-syndromic-management)
@@ -693,6 +862,20 @@ Treating by symptom cluster rather than lab confirmation.\
 ---
 
 ## T
+**Theory of Planned Behaviour**\
+Attitude, subjective norm, perceived behavioural control.\
+[Ch 27 – Theory of Planned Behaviour](global/aetcom.qmd#theory-of-planned-behaviour)
+
+**Tobacco Cessation: 5A, 5R and 4D**\
+Brief advice; quitline 1800-112-356.\
+[Ch 27 – Tobacco Cessation: 5A, 5R and 4D](global/aetcom.qmd#tobacco-cessation-5a-5r-and-4d) ·
+[Ch 27 – 5A, 5R and 4D in Detail](global/aetcom.qmd#a-5r-and-4d-in-detail)
+
+**Transtheoretical Model (Stages of Change)**\
+Precontemplation to maintenance; stage-matched help.\
+[Ch 27 – The Transtheoretical Model: Stages of Change](global/aetcom.qmd#the-transtheoretical-model-stages-of-change) ·
+[Ch 27 – Stage-Matched Intervention](global/aetcom.qmd#stage-matched-intervention)
+
 
 **t-test**\
 Paired vs. unpaired; compares means of continuous data.\
@@ -751,6 +934,9 @@ Healthcare management, disease process, public health and clinical practice.\
 
 **Vertical vs. Horizontal Programme Design**\
 [Ch 11 – Vertical vs. Horizontal Programme Design](programs/health-programmes.qmd#vertical-vs.-horizontal-programme-design)
+
+**Violence Against Doctors**\
+[Ch 27 – Violence Against Doctors](global/aetcom.qmd#violence-against-doctors)
 
 ---
 

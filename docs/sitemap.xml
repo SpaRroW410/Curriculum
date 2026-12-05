@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>index.qmd/topic-index.html</loc>
-    <lastmod>2026-10-28T18:03:13.510Z</lastmod>
+    <lastmod>2026-12-04T21:57:31.750Z</lastmod>
   </url>
   <url>
     <loc>index.qmd/programs/preventive-medicine.html</loc>
@@ -30,11 +30,11 @@
   </url>
   <url>
     <loc>index.qmd/global/health-education.html</loc>
-    <lastmod>2026-09-23T05:51:45.431Z</lastmod>
+    <lastmod>2026-12-04T21:57:26.023Z</lastmod>
   </url>
   <url>
     <loc>index.qmd/global/aetcom.html</loc>
-    <lastmod>2026-09-23T06:02:12.935Z</lastmod>
+    <lastmod>2026-12-04T21:55:41.702Z</lastmod>
   </url>
   <url>
     <loc>index.qmd/foundations/principles-epidemiology.html</loc>
@@ -266,7 +266,7 @@
   </url>
   <url>
     <loc>index.qmd/intro.html</loc>
-    <lastmod>2026-10-28T16:48:55.101Z</lastmod>
+    <lastmod>2026-12-04T20:46:38.273Z</lastmod>
   </url>
   <url>
     <loc>index.qmd/programs/demography.html</loc>
@@ -291,5 +291,9 @@
   <url>
     <loc>index.qmd/foundations/epidemiology-question-bank.html</loc>
     <lastmod>2026-11-04T06:19:57.713Z</lastmod>
+  </url>
+  <url>
+    <loc>index.qmd/global/aetcom-question-bank.html</loc>
+    <lastmod>2026-12-04T21:57:31.767Z</lastmod>
   </url>
 </urlset>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="375" viewBox="0 0 1000 375" role="img" aria-labelledby="title desc">
+  <title id="title">Theory of Planned Behaviour</title>
+  <desc id="desc">Attitude, subjective norm and perceived behavioural control lead to intention, which leads to behaviour; perceived control can also act directly on behaviour.</desc>
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2c3e50"/></marker></defs>
+  <rect x="15" y="15" width="340" height="95" rx="8" fill="#E3F2E1" stroke="#2c3e50" stroke-width="1.5"/>
+  <text x="185.0" y="56.7" text-anchor="middle" font-family="Georgia, serif" font-size="21" fill="#333">Attitude</text>
+  <text x="185.0" y="83.0" text-anchor="middle" font-family="Georgia, serif" font-size="21" fill="#333">"Is it good for me?"</text>
+  <line x1="357" y1="62" x2="443" y2="175" stroke="#2c3e50" stroke-width="2.2" marker-end="url(#arr)"/>
+  <rect x="15" y="135" width="340" height="95" rx="8" fill="#FFF6DA" stroke="#2c3e50" stroke-width="1.5"/>
+  <text x="185.0" y="176.7" text-anchor="middle" font-family="Georgia, serif" font-size="21" fill="#333">Subjective norm</text>
+  <text x="185.0" y="203.0" text-anchor="middle" font-family="Georgia, serif" font-size="21" fill="#333">"What do others expect?"</text>
+  <line x1="357" y1="182" x2="443" y2="175" stroke="#2c3e50" stroke-width="2.2" marker-end="url(#arr)"/>
+  <rect x="15" y="255" width="340" height="95" rx="8" fill="#E8E4F3" stroke="#2c3e50" stroke-width="1.5"/>
+  <text x="185.0" y="296.7" text-anchor="middle" font-family="Georgia, serif" font-size="21" fill="#333">Perceived behavioural</text>
+  <text x="185.0" y="323.0" text-anchor="middle" font-family="Georgia, serif" font-size="21" fill="#333">control: "Can I do it?"</text>
+  <line x1="357" y1="302" x2="443" y2="175" stroke="#2c3e50" stroke-width="2.2" marker-end="url(#arr)"/>
+  <rect x="445" y="130" width="210" height="90" rx="8" fill="#FDE8E8" stroke="#2c3e50" stroke-width="1.5"/>
+  <text x="550.0" y="183.1" text-anchor="middle" font-family="Georgia, serif" font-size="23" font-weight="bold" fill="#2c3e50">INTENTION</text>
+  <line x1="657" y1="175" x2="723" y2="175" stroke="#2c3e50" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="725" y="130" width="260" height="90" rx="8" fill="#E6EEF5" stroke="#2c3e50" stroke-width="1.5"/>
+  <text x="855.0" y="183.1" text-anchor="middle" font-family="Georgia, serif" font-size="23" font-weight="bold" fill="#2c3e50">BEHAVIOUR</text>
+  <path d="M 357 290 C 600 360, 830 330, 855 222" fill="none" stroke="#2c3e50" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="640" y="352" text-anchor="middle" font-family="Georgia, serif" font-size="20" font-style="italic" fill="#333">control can also act directly</text>
+</svg>

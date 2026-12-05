@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="410" viewBox="0 0 1000 410" role="img" aria-labelledby="title desc">
+  <title id="title">Ethics committee review pathway</title>
+  <desc id="desc">After screening, protocols get exempt, expedited or full-committee review by level of risk, then a decision and continuing review.</desc>
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2c3e50"/></marker></defs>
+  <rect x="300" y="10" width="400" height="52" rx="8" fill="#E6EEF5" stroke="#2c3e50" stroke-width="1.5"/>
+  <text x="500.0" y="43.7" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#2c3e50">Protocol submitted to EC</text>
+  <line x1="500" y1="64" x2="500" y2="92" stroke="#2c3e50" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="300" y="94" width="400" height="52" rx="8" fill="#ffffff" stroke="#2c3e50" stroke-width="1.5"/>
+  <text x="500.0" y="127.3" text-anchor="middle" font-family="Georgia, serif" font-size="21" fill="#333">Member secretary screens</text>
+  <line x1="500" y1="148" x2="170" y2="178" stroke="#2c3e50" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="15" y="180" width="310" height="50" rx="8" fill="#E3F2E1" stroke="#2c3e50" stroke-width="1.5"/>
+  <text x="170.0" y="213.1" text-anchor="middle" font-family="Georgia, serif" font-size="23" font-weight="bold" fill="#2c3e50">Exempt</text>
+  <rect x="15" y="234" width="310" height="100" rx="8" fill="#ffffff" stroke="#2c3e50" stroke-width="1.5"/>
+  <text x="170.0" y="266.0" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">Less than minimal risk:</text>
+  <text x="170.0" y="291.0" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">anonymised records,</text>
+  <text x="170.0" y="316.0" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">public data</text>
+  <line x1="500" y1="148" x2="500" y2="178" stroke="#2c3e50" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="345" y="180" width="310" height="50" rx="8" fill="#FFF6DA" stroke="#2c3e50" stroke-width="1.5"/>
+  <text x="500.0" y="213.1" text-anchor="middle" font-family="Georgia, serif" font-size="23" font-weight="bold" fill="#2c3e50">Expedited</text>
+  <rect x="345" y="234" width="310" height="100" rx="8" fill="#ffffff" stroke="#2c3e50" stroke-width="1.5"/>
+  <text x="500.0" y="266.0" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">Minimal risk:</text>
+  <text x="500.0" y="291.0" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">minor amendments,</text>
+  <text x="500.0" y="316.0" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">non-sensitive surveys</text>
+  <line x1="500" y1="148" x2="830" y2="178" stroke="#2c3e50" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="675" y="180" width="310" height="50" rx="8" fill="#FDE8E8" stroke="#2c3e50" stroke-width="1.5"/>
+  <text x="830.0" y="213.1" text-anchor="middle" font-family="Georgia, serif" font-size="23" font-weight="bold" fill="#2c3e50">Full committee</text>
+  <rect x="675" y="234" width="310" height="100" rx="8" fill="#ffffff" stroke="#2c3e50" stroke-width="1.5"/>
+  <text x="830.0" y="266.0" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">More than minimal risk:</text>
+  <text x="830.0" y="291.0" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">vulnerable groups,</text>
+  <text x="830.0" y="316.0" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">clinical trials</text>
+  <rect x="15" y="350" width="970" height="52" rx="8" fill="#E8E4F3" stroke="#2c3e50" stroke-width="1.5"/>
+  <text x="500.0" y="383.4" text-anchor="middle" font-family="Georgia, serif" font-size="21" fill="#333">Decision: approve · modify · reject  →  continuing review, SAE reports</text>
+</svg>
