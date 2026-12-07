@@ -770,7 +770,7 @@ For emergency post-flood response, which filtration is better?
 
 ### Problem Village Scenario
 
-**Context:** Village with 5,000 people, 66 mg/L fluoride (extremely high)
+**Context:** Village with 5,000 people, fluoride 3.5 mg/L (more than twice the 1.5 mg/L guideline)
 
 **Health Impact:**
 - High prevalence of dental fluorosis
@@ -857,7 +857,7 @@ For emergency post-flood response, which filtration is better?
 
 **Long Answer Question**
 
-3. A region has simultaneous problems: fluoride (66 mg/L), arsenic (20 μg/L), and waterborne disease outbreaks. Design a comprehensive public health intervention addressing all three.
+3. A region has simultaneous problems: fluoride (3.5 mg/L), arsenic (20 μg/L), and waterborne disease outbreaks. Design a comprehensive public health intervention addressing all three.
 
 ---
 

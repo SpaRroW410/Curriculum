@@ -402,7 +402,7 @@ Purified Water
 ### Operational Complexity
 
 **Regular Backwashing:**
-- Required every 5-15 days
+- Required every 24-72 hours (when head loss rises or turbidity breaks through)
 - Reverses water flow through sand
 - Removes trapped particles
 - Duration: 10-20 minutes
@@ -439,7 +439,7 @@ Purified Water
 | **Sand Size** | 0.2-0.4 mm | 0.4-0.7 mm |
 | **Pre-treatment** | None | Coagulation required |
 | **Filtration Time** | 24-72 hours | 2-8 hours |
-| **Backwashing** | Not needed | Every 5-15 days |
+| **Backwashing** | Not needed | Every 24-72 hours |
 | **Pathogen Removal** | 90-99% | 95-98% |
 | **Chemical Use** | None | Coagulants needed |
 | **Energy Required** | Nil (gravity) | Pumps required |
@@ -679,7 +679,7 @@ Purified Water
 - ✓ Scalable (household to municipality)
 
 **Limitations:**
-- ✗ Does NOT affect: HIV, Polio, Shigella, Salmonella, Cryptosporidium at normal doses
+- ✗ Not reliable against protozoan cysts (Cryptosporidium, Giardia) and helminth eggs at normal doses; less effective in turbid water
 - ✗ Forms disinfection by-products (DBPs)
 - ✗ Taste & odor (chlorine smell)
 - ✗ Requires careful dosing
@@ -788,7 +788,7 @@ Purified Water
 | **Ozonation** | High | No | Fast | Highest | Large urban only |
 | **SODIS** | Very low | No | Slow | Medium*** | Poorest communities |
 
-*Does not affect certain pathogens (HIV, Polio)
+*Not reliable against protozoan cysts (e.g. Cryptosporidium) or helminth eggs
 **Ineffective if water turbid
 ***Ineffective against protozoa
 

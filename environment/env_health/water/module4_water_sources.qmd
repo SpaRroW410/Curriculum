@@ -271,6 +271,12 @@ Impounding reservoirs provide large, reliable supply with natural sedimentation 
 ❌ "Mountain streams are always pure water"  
 ✅ Contamination possible even without nearby humans due to wild animals
 
+---
+
+## Impounding Reservoirs: Protection Measures
+
+### Keeping the Catchment Clean
+
 **Protection Measures:**
 
 1. **Fencing**: Prevent animal access to reservoir
@@ -411,6 +417,12 @@ Self-purification was adequate when populations were small and pollution loads m
 | **Dry season** | Clearer but contaminated from use |
 | **All seasons** | Aquatic vegetation (older tanks) |
 
+---
+
+## Tanks, Ponds, and Lakes: Contamination and Health Impact
+
+### Why Village Tanks Cause Disease
+
 **Unlimited Contamination Possibilities:**
 
 - **Washing**: Clothes, cooking vessels, animals
@@ -509,6 +521,15 @@ Groundwater was traditionally considered "safe" due to natural filtration. Howev
 | **Construction** | Dug manually or with simple equipment | Machine-drilled (requires specialized equipment) |
 | **Yield** | Limited (may dry in summer) | High, constant supply |
 | **Water quality** | Liable to pollution (surface infiltration) | Safer (natural filtration through deep soil layers) |
+
+---
+
+## Wells: Shallow vs. Deep, Continued
+
+### Comparison
+
+| Characteristic | **Shallow Wells** | **Deep Wells** |
+|---------------|------------------|---------------|
 | **Hardness** | Moderately hard | Very hard (high mineral dissolution) |
 | **Contamination risk** | **High** (latrines, septic tanks, drains nearby) | Low (if properly sealed) |
 | **Prevalence in India** | Common in rural areas | Urban areas, large municipalities |

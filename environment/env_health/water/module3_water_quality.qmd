@@ -117,6 +117,12 @@ Define standards for countries to develop national regulations ensuring safe dri
 - **2011**: Vol. 1 & II of 3rd edition ⭐ (current standard)
 - **2017**: Updated addendum
 
+---
+
+## WHO Guidelines: Principle and Four Aspects
+
+### Framework for National Standards
+
 **Key Principle:**
 
 Standards must consider local environmental, social, economic, and cultural contexts—not one-size-fits-all.
@@ -172,6 +178,13 @@ Turbidity is critical—particles shield bacteria from chlorine disinfection. St
 | **Hydrogen sulphide** | <0.05 | Rotten egg odor |
 | **Iron** | <0.3 | Stains laundry, metallic taste |
 | **Sodium** | <200 | Salty taste |
+
+---
+
+### B. Inorganic Constituents (Acceptability), Continued
+
+| Constituent | Limit (mg/L) | Effect |
+|-------------|-------------|--------|
 | **Sulphate** | <250 | Laxative effect at high levels |
 | **Total Dissolved Solids (TDS)** | <500 (acceptable), <1000 (permissible) | Affects taste |
 | **Zinc** | <3 | Metallic taste |
@@ -257,11 +270,33 @@ The 1993 Milwaukee Cryptosporidium outbreak (400,000 ill, 100 deaths) occurred d
 | **Barium (Ba)** | 0.7 | 700 | Hypertension, cardiovascular effects |
 | **Boron (B)** | 2.4 | 2400 | Developmental/reproductive toxicity |
 | **Cadmium (Cd)** | 0.003 | 3 | **Kidney damage, bone disease (itai-itai)** |
+
+**(P) = Provisional guideline (higher uncertainty)**
+
+---
+
+## III. Chemical Aspects - Inorganic Constituents (2 of 3)
+
+### Health-Significant Inorganic Chemicals
+
+| Constituent | Guideline (mg/L) | Guideline (µg/L) | Health Effect |
+|-------------|-----------------|-----------------|---------------|
 | **Chromium (Cr)** | 0.05 (P) | 50 | Allergic dermatitis, possibly carcinogenic |
 | **Copper (Cu)** | 2 | 2000 | Gastrointestinal distress, liver damage (Wilson's disease) |
 | **Fluoride (F)** | 1.5 | 1500 | **Dental/skeletal fluorosis** >1.5; caries protection ~1.0 |
 | **Lead (Pb)** | 0.01 | 10 | **Neurotoxicity (children), developmental delays** |
 | **Manganese (Mn)** | 0.4 (P) | 400 | Neurotoxicity (Parkinson-like symptoms) |
+
+**(P) = Provisional guideline (higher uncertainty)**
+
+---
+
+## III. Chemical Aspects - Inorganic Constituents (3 of 3)
+
+### Health-Significant Inorganic Chemicals
+
+| Constituent | Guideline (mg/L) | Guideline (µg/L) | Health Effect |
+|-------------|-----------------|-----------------|---------------|
 | **Mercury (Hg)** | 0.006 | 6 | **Neurotoxicity, kidney damage** |
 | **Molybdenum (Mo)** | 0.07 | 70 | Gout-like symptoms |
 | **Nickel (Ni)** | 0.07 | 70 | Allergic reactions, possible carcinogen |
@@ -282,8 +317,6 @@ Arsenic is the #1 chemical contaminant of concern globally. Chronic exposure cau
 
 ### Chlorinated Alkanes and Ethenes
 
-**Volatile Organic Compounds (VOCs) in Water:**
-
 | Organic Compound | Guideline Value (µg/L) | Source | Health Effect |
 |------------------|----------------------|--------|---------------|
 | **Chlorinated Alkanes** |  |  |  |
@@ -293,11 +326,29 @@ Arsenic is the #1 chemical contaminant of concern globally. Chronic exposure cau
 | Vinyl chloride | 0.5 | PVC manufacturing, landfill leachate | **Liver angiosarcoma (rare cancer)** |
 | 1,1-Dichloroethane | 30 | Industrial solvent | Liver, kidney toxicity |
 | 1,2-Dichloroethene | 50 | Chemical intermediate | Central nervous system depression |
+
+---
+
+## Organic Constituents: Aromatic Hydrocarbons
+
+### Benzene, Toluene, Xylenes and PAHs
+
+| Organic Compound | Guideline Value (µg/L) | Source | Health Effect |
+|------------------|----------------------|--------|---------------|
 | **Aromatic Hydrocarbons** |  |  |  |
 | Benzene | 10 | Gasoline, industrial emissions | **Leukemia, bone marrow depression** |
 | Toluene | 700 | Gasoline, paints, adhesives | Neurological effects, developmental toxicity |
 | Xylenes | 500 | Industrial solvent, gasoline | Neurological, liver, kidney effects |
 | Ethylbenzene | 300 | Gasoline, paints | Liver, kidney toxicity, possible carcinogen |
+
+---
+
+## Organic Constituents: Aromatic Hydrocarbons (contd.)
+
+### Styrene, Benzo[a]pyrene and Key Concerns
+
+| Organic Compound | Guideline Value (µg/L) | Source | Health Effect |
+|------------------|----------------------|--------|---------------|
 | Styrene | 20 | Plastics manufacturing | Neurological effects, possible carcinogen |
 | Benzo[a]pyrene (PAH) | 0.7 | Incomplete combustion, coal tar | **Potent carcinogen** |
 
@@ -318,8 +369,6 @@ Vinyl chloride (0.5 µg/L limit) is one of the strictest guidelines because it c
 
 ### Guideline Values for Agricultural Contaminants
 
-**Common Pesticide Residues:**
-
 | Pesticide | Guideline (µg/L) | Type | Health Effect |
 |-----------|-----------------|------|---------------|
 | **Aldrin/Dieldrin** | 0.03 | Organochlorine insecticide (banned) | **Carcinogenic, endocrine disruptor** |
@@ -327,6 +376,15 @@ Vinyl chloride (0.5 µg/L limit) is one of the strictest guidelines because it c
 | **DDT** | 2 | Organochlorine insecticide (banned in many countries) | **Endocrine disruptor, carcinogenic** |
 | **2,4-D** | 30 | Herbicide (broadleaf weed killer) | Kidney, liver effects |
 | **Heptachlor + heptachlor epoxide** | 0.03 | Organochlorine insecticide | **Carcinogenic, neurotoxic** |
+
+---
+
+## Pesticides in Drinking Water (contd.)
+
+### Guideline Values for Agricultural Contaminants
+
+| Pesticide | Guideline (µg/L) | Type | Health Effect |
+|-----------|-----------------|------|---------------|
 | **Hexachlorobenzene** | 1 | Fungicide (banned) | Liver damage, porphyria cutanea tarda |
 | **Lindane (γ-HCH)** | 2 | Organochlorine insecticide | Neurological effects, carcinogenic |
 | **Methoxychlor** | 20 | Organochlorine insecticide | Endocrine disruptor |
@@ -363,6 +421,12 @@ Polycyclic aromatic hydrocarbons formed during incomplete combustion of organic 
 - Indeno[1,2,3-cd]pyrene
 - Dibenz[a,h]anthracene
 
+---
+
+## PAHs: WHO Recommendations for Control
+
+### Reducing Coal-Tar Contamination
+
 **WHO Recommendations for PAH Control:**
 
 1. **Turbidity Reduction**: PAHs adsorb to suspended particles. Reducing turbidity removes PAHs.
@@ -397,6 +461,12 @@ Cannot test every chemical on humans ethically. Must extrapolate from animal stu
 - Similar to TDI but used for food additives and pesticides (intentional additions)
 - TDI used for contaminants (unintentional)
 
+---
+
+## Health-Risk Assessment Framework, Continued
+
+### NOAEL and LOAEL
+
 **3. No-Observed-Adverse-Effect Level (NOAEL)**
 
 - Highest dose in animal studies where NO adverse effects detected
@@ -429,6 +499,12 @@ Account for uncertainties when extrapolating from animal studies to human popula
 | **Intraspecies variation** | 1 - 10 | Humans vary (children, elderly, sick more sensitive) |
 | **Adequacy of studies** | 1 - 10 | Short-term study → lifetime exposure extrapolation |
 | **Nature/severity of effect** | 1 - 10 | Severe effects (cancer) require more caution |
+
+---
+
+## Uncertainty Factors: Total and Typical Values
+
+### Combining the Factors
 
 **Total UF Calculation:**
 
@@ -497,6 +573,14 @@ TDI <- NOAEL / UF
 TDI <- 0.3 / 100
 TDI <- 0.003 mg/kg bw/day
 ```
+
+---
+
+## Worked Example: Arsenic, Step 2
+
+### Calculating the Guideline Value
+
+**Recap:** TDI = 0.003 mg/kg bw/day; bw = 60 kg; P = 0.1; C = 2 L/day
 
 **Step 2: Calculate Guideline Value**
 
@@ -589,6 +673,15 @@ There's no "safe" dose for stochastic effects (cancer)—risk exists at any expo
 | Lead | Inorganic | 0.01 mg/L | Neurodevelopmental delays | WHO 2011 |
 | Fluoride | Inorganic | 1.5 mg/L | Dental/skeletal fluorosis | WHO 2011 |
 | Nitrate | Inorganic | 50 mg/L | Methemoglobinemia (infants) | WHO 2011 |
+
+---
+
+## WHO Guideline Value Derivation Summary, Continued {.smaller}
+
+### Organic and Radiological Parameters
+
+| Parameter | Category | Guideline | Primary Health Effect | Source |
+|---|---|---|---|---|
 | Benzene | Organic | 10 µg/L | Leukemia | WHO 2011 |
 | Benzo[a]pyrene | PAH | 0.7 µg/L | Cancer | WHO 2011 |
 | Gross Alpha | Radiological | 0.5 Bq/L | Radiation-induced cancer | WHO 2011 |

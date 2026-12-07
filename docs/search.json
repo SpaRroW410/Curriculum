@@ -4571,7 +4571,7 @@
     "href": "environment/env_health/water/module6_pollution_diseases.html#case-study-fluorosis-mitigation",
     "title": "Water Pollution & Diseases",
     "section": "Case Study: Fluorosis Mitigation",
-    "text": "Case Study: Fluorosis Mitigation\nProblem Village Scenario\nContext: Village with 5,000 people, 66 mg/L fluoride (extremely high)\nHealth Impact: - High prevalence of dental fluorosis - Some skeletal fluorosis in elderly - Public health concern\nSolutions: 1. Well switching: Find uncontaminated wells (if available) 2. Defluorination: Alum precipitation, activated alumina, RO 3. Dietary: Limited tea consumption (high fluoride source) 4. Health education: Awareness of risk, mitigation strategies\nCost-Benefit: - Well switching: Cheapest if alternative exists - RO: Most effective, requires electricity - Community-level: Shared treatment system most sustainable",
+    "text": "Case Study: Fluorosis Mitigation\nProblem Village Scenario\nContext: Village with 5,000 people, fluoride 3.5 mg/L (more than twice the 1.5 mg/L guideline)\nHealth Impact: - High prevalence of dental fluorosis - Some skeletal fluorosis in elderly - Public health concern\nSolutions: 1. Well switching: Find uncontaminated wells (if available) 2. Defluorination: Alum precipitation, activated alumina, RO 3. Dietary: Limited tea consumption (high fluoride source) 4. Health education: Awareness of risk, mitigation strategies\nCost-Benefit: - Well switching: Cheapest if alternative exists - RO: Most effective, requires electricity - Community-level: Shared treatment system most sustainable",
     "crumbs": [
       "Contents",
       "Environment, Systems & Emergencies",
@@ -4767,7 +4767,7 @@
     "href": "environment/env_health/water/module4_water_sources.html#impounding-reservoirs-contamination-sources",
     "title": "Module 4: Water Sources & Characteristics",
     "section": "Impounding Reservoirs: Contamination Sources",
-    "text": "Impounding Reservoirs: Contamination Sources\nProtecting the Catchment Area\nSources of Pollution:\n\nHuman habitations: Sewage, garbage disposal\nAnimal keeping/grazing: Fecal contamination, urine\nAgriculture: Pesticides, fertilizers in runoff\nWild animals: Even without human activity, wildlife can contaminate\n\nMyth vs. Reality:\n❌ “Mountain streams are always pure water”\n✅ Contamination possible even without nearby humans due to wild animals\nProtection Measures:\n\nFencing: Prevent animal access to reservoir\nLand use restrictions: No habitation/grazing in catchment\nVegetation management: Forest cover prevents soil erosion\nRegular inspection: Monitor for encroachments\nTreatment: Even protected reservoirs benefit from filtration/disinfection\n\n\nThe catchment area is the “production zone” for reservoir water. Mumbai’s reservoirs have protected catchments spanning thousands of square kilometers with strict regulations. Despite this, wildlife (monkeys, deer, birds) can contaminate water, necessitating treatment. The myth of “pure mountain water” has caused outbreaks when untreated stream water is consumed.",
+    "text": "Impounding Reservoirs: Contamination Sources\nProtecting the Catchment Area\nSources of Pollution:\n\nHuman habitations: Sewage, garbage disposal\nAnimal keeping/grazing: Fecal contamination, urine\nAgriculture: Pesticides, fertilizers in runoff\nWild animals: Even without human activity, wildlife can contaminate\n\nMyth vs. Reality:\n❌ “Mountain streams are always pure water”\n✅ Contamination possible even without nearby humans due to wild animals",
     "crumbs": [
       "Contents",
       "Environment, Systems & Emergencies",
@@ -4823,7 +4823,7 @@
     "href": "environment/env_health/water/module4_water_sources.html#tanks-ponds-and-lakes",
     "title": "Module 4: Water Sources & Characteristics",
     "section": "Tanks, Ponds, and Lakes",
-    "text": "Tanks, Ponds, and Lakes\nVillage Water Sources\nDescription: - Large excavations storing surface water - Common in rural India (Tamil Nadu, Karnataka, Andhra Pradesh) - Fed by rainwater runoff and streams\nWater Quality:\n\n\n\nSeason\nCharacteristics\n\n\n\n\nPost-monsoon\nHighly turbid, full of silt and colloidal matter\n\n\nDry season\nClearer but contaminated from use\n\n\nAll seasons\nAquatic vegetation (older tanks)\n\n\n\nUnlimited Contamination Possibilities:\n\nWashing: Clothes, cooking vessels, animals\nBathing/swimming: Humans, livestock\nDefecation: Around tank edges → washed in by rains\nOpen access: No barriers to people or animals\nStagnation: Ideal for vector breeding (mosquitoes)\n\nHealth Impact:\nMajor cause of waterborne disease outbreaks, especially in children. Responsible for incalculable cases of diarrhea, dysentery, cholera, and typhoid.\n\nTank water is often consumed without any treatment—not even boiling. Cultural practices (washing clothes, ritual bathing) are deeply rooted, making behavioral change difficult. Children swim in tanks (guinea worm transmission). During droughts, contamination concentrates as water levels drop. Tank improvement programs (fencing, filtration) have limited success without community engagement.",
+    "text": "Tanks, Ponds, and Lakes\nVillage Water Sources\nDescription: - Large excavations storing surface water - Common in rural India (Tamil Nadu, Karnataka, Andhra Pradesh) - Fed by rainwater runoff and streams\nWater Quality:\n\n\n\nSeason\nCharacteristics\n\n\n\n\nPost-monsoon\nHighly turbid, full of silt and colloidal matter\n\n\nDry season\nClearer but contaminated from use\n\n\nAll seasons\nAquatic vegetation (older tanks)",
     "crumbs": [
       "Contents",
       "Environment, Systems & Emergencies",
@@ -4865,7 +4865,7 @@
     "href": "environment/env_health/water/module4_water_sources.html#wells-shallow-vs.-deep",
     "title": "Module 4: Water Sources & Characteristics",
     "section": "Wells: Shallow vs. Deep",
-    "text": "Wells: Shallow vs. Deep\nComparison\n\n\n\n\n\n\n\n\nCharacteristic\nShallow Wells\nDeep Wells\n\n\n\n\nWater source\nSubsoil water (above 1st impervious layer)\nConfined aquifer (below 1st impervious layer)\n\n\nDepth\nTypically &lt;20 meters\nOften &gt;50-100 meters\n\n\nConstruction\nDug manually or with simple equipment\nMachine-drilled (requires specialized equipment)\n\n\nYield\nLimited (may dry in summer)\nHigh, constant supply\n\n\nWater quality\nLiable to pollution (surface infiltration)\nSafer (natural filtration through deep soil layers)\n\n\nHardness\nModerately hard\nVery hard (high mineral dissolution)\n\n\nContamination risk\nHigh (latrines, septic tanks, drains nearby)\nLow (if properly sealed)\n\n\nPrevalence in India\nCommon in rural areas\nUrban areas, large municipalities\n\n\nCost\nLow capital, low maintenance\nHigh capital, moderate maintenance\n\n\n\nKey Insight:\nShallow wells are dangerous if nearby contamination sources exist (50-foot rule often insufficient in India).\n\nThe 50-foot (15m) minimum distance between wells and latrines is based on soil percolation studies. However, in sandy/fractured rock, contaminants can travel much farther. Shallow wells in India often fail bacterial tests due to proximity to inadequate sanitation. Deep wells (tube wells) have revolutionized rural water supply but raise sustainability concerns due to aquifer depletion.",
+    "text": "Wells: Shallow vs. Deep\nComparison\n\n\n\n\n\n\n\n\nCharacteristic\nShallow Wells\nDeep Wells\n\n\n\n\nWater source\nSubsoil water (above 1st impervious layer)\nConfined aquifer (below 1st impervious layer)\n\n\nDepth\nTypically &lt;20 meters\nOften &gt;50-100 meters\n\n\nConstruction\nDug manually or with simple equipment\nMachine-drilled (requires specialized equipment)\n\n\nYield\nLimited (may dry in summer)\nHigh, constant supply\n\n\nWater quality\nLiable to pollution (surface infiltration)\nSafer (natural filtration through deep soil layers)",
     "crumbs": [
       "Contents",
       "Environment, Systems & Emergencies",
@@ -12381,7 +12381,7 @@
     "href": "environment/env_health/water/module3_water_quality.html#who-guidelines-for-drinking-water-quality",
     "title": "Module 3: Water Quality Standards & Criteria",
     "section": "WHO Guidelines for Drinking Water Quality",
-    "text": "WHO Guidelines for Drinking Water Quality\nOverview and Evolution\nPurpose:\nDefine standards for countries to develop national regulations ensuring safe drinking water supplies.\nPublication History:\n\n1984: First edition published\n1993: Vol. 1 of 2nd edition\n1996: Vol. 2 of 2nd edition\n2011: Vol. 1 & II of 3rd edition ⭐ (current standard)\n2017: Updated addendum\n\nKey Principle:\nStandards must consider local environmental, social, economic, and cultural contexts—not one-size-fits-all.\nFour Aspects of Water Quality:\n\nAcceptability aspects (Physical + Inorganic)\nMicrobiological aspects\nChemical aspects (Inorganic + Organic + Pesticides)\nRadiological aspects\n\n\nThe WHO guidelines are recommendations, not mandatory regulations. Each country adapts them based on local conditions, resources, and priorities. India’s standards (IS 10500) largely align with WHO but have some variations based on endemic conditions (e.g., fluoride).",
+    "text": "WHO Guidelines for Drinking Water Quality\nOverview and Evolution\nPurpose:\nDefine standards for countries to develop national regulations ensuring safe drinking water supplies.\nPublication History:\n\n1984: First edition published\n1993: Vol. 1 of 2nd edition\n1996: Vol. 2 of 2nd edition\n2011: Vol. 1 & II of 3rd edition ⭐ (current standard)\n2017: Updated addendum",
     "crumbs": [
       "Contents",
       "Environment, Systems & Emergencies",
@@ -12423,7 +12423,7 @@
     "href": "environment/env_health/water/module3_water_quality.html#iii.-chemical-aspects---inorganic-constituents",
     "title": "Module 3: Water Quality Standards & Criteria",
     "section": "III. Chemical Aspects - Inorganic Constituents",
-    "text": "III. Chemical Aspects - Inorganic Constituents\nHealth-Significant Inorganic Chemicals\nHeavy Metals and Toxic Elements:\n\n\n\n\n\n\n\n\n\nConstituent\nGuideline (mg/L)\nGuideline (µg/L)\nHealth Effect\n\n\n\n\nAntimony (Sb)\n0.02 (P)\n20\nGastrointestinal disorders\n\n\nArsenic (As)\n0.01 (P)\n10\nCancer (skin, lung, bladder), cardiovascular disease\n\n\nBarium (Ba)\n0.7\n700\nHypertension, cardiovascular effects\n\n\nBoron (B)\n2.4\n2400\nDevelopmental/reproductive toxicity\n\n\nCadmium (Cd)\n0.003\n3\nKidney damage, bone disease (itai-itai)\n\n\nChromium (Cr)\n0.05 (P)\n50\nAllergic dermatitis, possibly carcinogenic\n\n\nCopper (Cu)\n2\n2000\nGastrointestinal distress, liver damage (Wilson’s disease)\n\n\nFluoride (F)\n1.5\n1500\nDental/skeletal fluorosis &gt;1.5; caries protection ~1.0\n\n\nLead (Pb)\n0.01\n10\nNeurotoxicity (children), developmental delays\n\n\nManganese (Mn)\n0.4 (P)\n400\nNeurotoxicity (Parkinson-like symptoms)\n\n\nMercury (Hg)\n0.006\n6\nNeurotoxicity, kidney damage\n\n\nMolybdenum (Mo)\n0.07\n70\nGout-like symptoms\n\n\nNickel (Ni)\n0.07\n70\nAllergic reactions, possible carcinogen\n\n\nNitrate (NO₃⁻)\n50\n50,000\nMethemoglobinemia (blue baby syndrome) in infants\n\n\nNitrite (NO₂⁻)\n3 (P)\n3000\nMore toxic than nitrate; same effect\n\n\nSelenium (Se)\n0.04\n40\nSelenosis (hair/nail loss), neurological effects\n\n\n\n(P) = Provisional guideline (higher uncertainty)\n\nArsenic is the #1 chemical contaminant of concern globally. Chronic exposure causes arsenicosis with skin lesions, hyperpigmentation, and cancers. Bangladesh and West Bengal face severe arsenic contamination. India’s permissible limit is 0.01 mg/L (WHO), but 0.05 mg/L in areas without alternatives (IS 10500).",
+    "text": "III. Chemical Aspects - Inorganic Constituents\nHealth-Significant Inorganic Chemicals\nHeavy Metals and Toxic Elements:\n\n\n\n\n\n\n\n\n\nConstituent\nGuideline (mg/L)\nGuideline (µg/L)\nHealth Effect\n\n\n\n\nAntimony (Sb)\n0.02 (P)\n20\nGastrointestinal disorders\n\n\nArsenic (As)\n0.01 (P)\n10\nCancer (skin, lung, bladder), cardiovascular disease\n\n\nBarium (Ba)\n0.7\n700\nHypertension, cardiovascular effects\n\n\nBoron (B)\n2.4\n2400\nDevelopmental/reproductive toxicity\n\n\nCadmium (Cd)\n0.003\n3\nKidney damage, bone disease (itai-itai)\n\n\n\n(P) = Provisional guideline (higher uncertainty)",
     "crumbs": [
       "Contents",
       "Environment, Systems & Emergencies",
@@ -12437,7 +12437,7 @@
     "href": "environment/env_health/water/module3_water_quality.html#organic-constituents-of-health-concern",
     "title": "Module 3: Water Quality Standards & Criteria",
     "section": "Organic Constituents of Health Concern",
-    "text": "Organic Constituents of Health Concern\nChlorinated Alkanes and Ethenes\nVolatile Organic Compounds (VOCs) in Water:\n\n\n\n\n\n\n\n\n\nOrganic Compound\nGuideline Value (µg/L)\nSource\nHealth Effect\n\n\n\n\nChlorinated Alkanes\n\n\n\n\n\nCarbon tetrachloride\n2\nIndustrial solvent, refrigerant\nLiver cancer, kidney damage\n\n\nDichloromethane\n20\nPaint stripper, degreaser\nCarcinogenic (animal studies)\n\n\nChlorinated Ethenes\n\n\n\n\n\nVinyl chloride\n0.5\nPVC manufacturing, landfill leachate\nLiver angiosarcoma (rare cancer)\n\n\n1,1-Dichloroethane\n30\nIndustrial solvent\nLiver, kidney toxicity\n\n\n1,2-Dichloroethene\n50\nChemical intermediate\nCentral nervous system depression\n\n\nAromatic Hydrocarbons\n\n\n\n\n\nBenzene\n10\nGasoline, industrial emissions\nLeukemia, bone marrow depression\n\n\nToluene\n700\nGasoline, paints, adhesives\nNeurological effects, developmental toxicity\n\n\nXylenes\n500\nIndustrial solvent, gasoline\nNeurological, liver, kidney effects\n\n\nEthylbenzene\n300\nGasoline, paints\nLiver, kidney toxicity, possible carcinogen\n\n\nStyrene\n20\nPlastics manufacturing\nNeurological effects, possible carcinogen\n\n\nBenzo[a]pyrene (PAH)\n0.7\nIncomplete combustion, coal tar\nPotent carcinogen\n\n\n\nKey Concerns:\n\nPersistent in environment\nLipophilic (accumulate in fatty tissues)\nMany are carcinogenic or mutagenic\nEnter water via industrial discharge, landfill leachate, gasoline spills\n\n\nVinyl chloride (0.5 µg/L limit) is one of the strictest guidelines because it causes liver angiosarcoma even at very low doses. Benzene (10 µg/L) is a known human carcinogen causing leukemia. These compounds rarely occur naturally—their presence always indicates industrial contamination.",
+    "text": "Organic Constituents of Health Concern\nChlorinated Alkanes and Ethenes\n\n\n\n\n\n\n\n\n\nOrganic Compound\nGuideline Value (µg/L)\nSource\nHealth Effect\n\n\n\n\nChlorinated Alkanes\n\n\n\n\n\nCarbon tetrachloride\n2\nIndustrial solvent, refrigerant\nLiver cancer, kidney damage\n\n\nDichloromethane\n20\nPaint stripper, degreaser\nCarcinogenic (animal studies)\n\n\nChlorinated Ethenes\n\n\n\n\n\nVinyl chloride\n0.5\nPVC manufacturing, landfill leachate\nLiver angiosarcoma (rare cancer)\n\n\n1,1-Dichloroethane\n30\nIndustrial solvent\nLiver, kidney toxicity\n\n\n1,2-Dichloroethene\n50\nChemical intermediate\nCentral nervous system depression",
     "crumbs": [
       "Contents",
       "Environment, Systems & Emergencies",
@@ -12451,7 +12451,7 @@
     "href": "environment/env_health/water/module3_water_quality.html#pesticides-in-drinking-water",
     "title": "Module 3: Water Quality Standards & Criteria",
     "section": "Pesticides in Drinking Water",
-    "text": "Pesticides in Drinking Water\nGuideline Values for Agricultural Contaminants\nCommon Pesticide Residues:\n\n\n\n\n\n\n\n\n\nPesticide\nGuideline (µg/L)\nType\nHealth Effect\n\n\n\n\nAldrin/Dieldrin\n0.03\nOrganochlorine insecticide (banned)\nCarcinogenic, endocrine disruptor\n\n\nChlordane\n0.2\nOrganochlorine insecticide (banned)\nLiver damage, carcinogenic\n\n\nDDT\n2\nOrganochlorine insecticide (banned in many countries)\nEndocrine disruptor, carcinogenic\n\n\n2,4-D\n30\nHerbicide (broadleaf weed killer)\nKidney, liver effects\n\n\nHeptachlor + heptachlor epoxide\n0.03\nOrganochlorine insecticide\nCarcinogenic, neurotoxic\n\n\nHexachlorobenzene\n1\nFungicide (banned)\nLiver damage, porphyria cutanea tarda\n\n\nLindane (γ-HCH)\n2\nOrganochlorine insecticide\nNeurological effects, carcinogenic\n\n\nMethoxychlor\n20\nOrganochlorine insecticide\nEndocrine disruptor\n\n\nPentachlorophenol\n9\nWood preservative\nCarcinogenic, immunotoxic\n\n\n\nOrganophosphates (not listed but important):\n\nChlorpyrifos, Malathion, Parathion\nAcetylcholinesterase inhibitors (neurotoxic)\nGenerally less persistent than organochlorines\n\n\nMost organochlorine pesticides (DDT, Aldrin, Dieldrin, Chlordane) are banned or restricted due to persistence, bioaccumulation, and toxicity. However, they remain in soil and water decades after application. India banned DDT for agriculture (1989) but allowed it for malaria control until 2020. Monitoring is critical as old stocks may still contaminate water.",
+    "text": "Pesticides in Drinking Water\nGuideline Values for Agricultural Contaminants\n\n\n\n\n\n\n\n\n\nPesticide\nGuideline (µg/L)\nType\nHealth Effect\n\n\n\n\nAldrin/Dieldrin\n0.03\nOrganochlorine insecticide (banned)\nCarcinogenic, endocrine disruptor\n\n\nChlordane\n0.2\nOrganochlorine insecticide (banned)\nLiver damage, carcinogenic\n\n\nDDT\n2\nOrganochlorine insecticide (banned in many countries)\nEndocrine disruptor, carcinogenic\n\n\n2,4-D\n30\nHerbicide (broadleaf weed killer)\nKidney, liver effects\n\n\nHeptachlor + heptachlor epoxide\n0.03\nOrganochlorine insecticide\nCarcinogenic, neurotoxic",
     "crumbs": [
       "Contents",
       "Environment, Systems & Emergencies",
@@ -12465,7 +12465,7 @@
     "href": "environment/env_health/water/module3_water_quality.html#polynuclear-aromatic-hydrocarbons-pahs",
     "title": "Module 3: Water Quality Standards & Criteria",
     "section": "Polynuclear Aromatic Hydrocarbons (PAHs)",
-    "text": "Polynuclear Aromatic Hydrocarbons (PAHs)\nCoal-Tar Contamination and Cancer Risk\nWhat are PAHs?\nPolycyclic aromatic hydrocarbons formed during incomplete combustion of organic materials: - Coal, oil, wood, garbage burning - Vehicle exhaust - Industrial processes - Cigarette smoke\nMajor PAHs in Water:\n\nBenzo[a]pyrene (BaP): Most potent carcinogen, guideline = 0.7 µg/L\nBenzo[b]fluoranthene, Benzo[k]fluoranthene\nIndeno[1,2,3-cd]pyrene\nDibenz[a,h]anthracene\n\nWHO Recommendations for PAH Control:\n\nTurbidity Reduction: PAHs adsorb to suspended particles. Reducing turbidity removes PAHs.\nBan Coal-Tar Materials: Discontinue use of coal-tar-based materials for pipe lining and storage tank coatings—major contamination source.\nSource Identification: When PAH contamination detected, identify specific compounds and sources, as carcinogenic potential varies.\n\n\nThe 1970s-80s saw widespread PAH contamination from coal-tar pipe linings in U.S. and Europe. Decades later, elevated cancer rates appeared. WHO recommends removing old coal-tar pipes. In India, some old municipal systems still have coal-tar linings, requiring monitoring.",
+    "text": "Polynuclear Aromatic Hydrocarbons (PAHs)\nCoal-Tar Contamination and Cancer Risk\nWhat are PAHs?\nPolycyclic aromatic hydrocarbons formed during incomplete combustion of organic materials: - Coal, oil, wood, garbage burning - Vehicle exhaust - Industrial processes - Cigarette smoke\nMajor PAHs in Water:\n\nBenzo[a]pyrene (BaP): Most potent carcinogen, guideline = 0.7 µg/L\nBenzo[b]fluoranthene, Benzo[k]fluoranthene\nIndeno[1,2,3-cd]pyrene\nDibenz[a,h]anthracene",
     "crumbs": [
       "Contents",
       "Environment, Systems & Emergencies",
@@ -12479,7 +12479,7 @@
     "href": "environment/env_health/water/module3_water_quality.html#health-risk-assessment-framework",
     "title": "Module 3: Water Quality Standards & Criteria",
     "section": "Health-Risk Assessment Framework",
-    "text": "Health-Risk Assessment Framework\nUnderstanding TDI, ADI, NOAEL, LOAEL\nWhy Risk Assessment?\nCannot test every chemical on humans ethically. Must extrapolate from animal studies to establish safe limits.\nKey Concepts:\n1. Tolerable Daily Intake (TDI)\n\nMaximum amount of a substance a person can consume daily over a lifetime without appreciable health risk\nExpressed as mg/kg body weight/day\n\n2. Acceptable Daily Intake (ADI)\n\nSimilar to TDI but used for food additives and pesticides (intentional additions)\nTDI used for contaminants (unintentional)\n\n3. No-Observed-Adverse-Effect Level (NOAEL)\n\nHighest dose in animal studies where NO adverse effects detected\nBasis for deriving TDI\n\n4. Lowest-Observed-Adverse-Effect Level (LOAEL)\n\nLowest dose in animal studies where adverse effects ARE detected\nUsed when NOAEL data unavailable (with additional uncertainty factor)\n\n\nExample: Arsenic NOAEL study on rats might find 0.3 mg/kg bw/day causes no tumors. But humans may be more sensitive, so we apply uncertainty factors (typically 100-1000) to derive a safe TDI. This conservative approach protects public health given scientific uncertainties.",
+    "text": "Health-Risk Assessment Framework\nUnderstanding TDI, ADI, NOAEL, LOAEL\nWhy Risk Assessment?\nCannot test every chemical on humans ethically. Must extrapolate from animal studies to establish safe limits.\nKey Concepts:\n1. Tolerable Daily Intake (TDI)\n\nMaximum amount of a substance a person can consume daily over a lifetime without appreciable health risk\nExpressed as mg/kg body weight/day\n\n2. Acceptable Daily Intake (ADI)\n\nSimilar to TDI but used for food additives and pesticides (intentional additions)\nTDI used for contaminants (unintentional)",
     "crumbs": [
       "Contents",
       "Environment, Systems & Emergencies",
@@ -12493,7 +12493,7 @@
     "href": "environment/env_health/water/module3_water_quality.html#uncertainty-factors-uf",
     "title": "Module 3: Water Quality Standards & Criteria",
     "section": "Uncertainty Factors (UF)",
-    "text": "Uncertainty Factors (UF)\nAccounting for Variability and Unknowns\nPurpose:\nAccount for uncertainties when extrapolating from animal studies to human populations.\nFour Sources of Uncertainty:\n\n\n\n\n\n\n\n\nSource\nUncertainty Factor Range\nRationale\n\n\n\n\nInterspecies variation\n1 - 10\nAnimals may respond differently than humans\n\n\nIntraspecies variation\n1 - 10\nHumans vary (children, elderly, sick more sensitive)\n\n\nAdequacy of studies\n1 - 10\nShort-term study → lifetime exposure extrapolation\n\n\nNature/severity of effect\n1 - 10\nSevere effects (cancer) require more caution\n\n\n\nTotal UF Calculation:\nUF (total) = UF₁ × UF₂ × UF₃ × UF₄\nTypical Values:\n\n100: Standard for well-studied chemicals (10 × 10: interspecies × intraspecies)\n1000: Additional factor when using LOAEL instead of NOAEL\n10,000: Maximum; higher values make TDI too imprecise (guideline becomes “provisional”)\n\n\nExample: Arsenic uses UF=100 (10 interspecies × 10 intraspecies) because we have good human epidemiological data. Lead uses higher UF because children are especially vulnerable (neurodevelopment). The WHO expert panel determines UF by consensus, reviewing all available evidence.",
+    "text": "Uncertainty Factors (UF)\nAccounting for Variability and Unknowns\nPurpose:\nAccount for uncertainties when extrapolating from animal studies to human populations.\nFour Sources of Uncertainty:\n\n\n\n\n\n\n\n\nSource\nUncertainty Factor Range\nRationale\n\n\n\n\nInterspecies variation\n1 - 10\nAnimals may respond differently than humans\n\n\nIntraspecies variation\n1 - 10\nHumans vary (children, elderly, sick more sensitive)\n\n\nAdequacy of studies\n1 - 10\nShort-term study → lifetime exposure extrapolation\n\n\nNature/severity of effect\n1 - 10\nSevere effects (cancer) require more caution",
     "crumbs": [
       "Contents",
       "Environment, Systems & Emergencies",
@@ -12521,7 +12521,7 @@
     "href": "environment/env_health/water/module3_water_quality.html#worked-example-arsenic-guideline-value",
     "title": "Module 3: Water Quality Standards & Criteria",
     "section": "Worked Example: Arsenic Guideline Value",
-    "text": "Worked Example: Arsenic Guideline Value\nApplying the TDI Approach\nGiven Data:\n\nNOAEL (from animal studies) = 0.3 mg/kg bw/day\nUncertainty Factor (UF) = 100 (10 interspecies × 10 intraspecies)\nAllocation to water (P) = 0.1 (10%)\nBody weight (bw) = 60 kg (adult)\nWater consumption (C) = 2 L/day\n\nStep 1: Calculate TDI\nTDI &lt;- NOAEL / UF\nTDI &lt;- 0.3 / 100\nTDI &lt;- 0.003 mg/kg bw/day\nStep 2: Calculate Guideline Value\nGV &lt;- (TDI * bw * P) / C\nGV &lt;- (0.003 * 60 * 0.1) / 2\nGV &lt;- 0.018 / 2\nGV &lt;- 0.009 mg/L = 9 µg/L\nWHO Guideline: 0.01 mg/L (10 µg/L) — rounded for practical monitoring\n\nWHO’s arsenic guideline (10 µg/L) is based on epidemiological studies in Bangladesh, Taiwan, and Chile showing skin lesions and cancers. The calculation here is simplified; actual derivation considered multiple studies, exposure routes, and cancer risk models. Some countries (Bangladesh) use 50 µg/L as an interim target due to widespread natural contamination.",
+    "text": "Worked Example: Arsenic Guideline Value\nApplying the TDI Approach\nGiven Data:\n\nNOAEL (from animal studies) = 0.3 mg/kg bw/day\nUncertainty Factor (UF) = 100 (10 interspecies × 10 intraspecies)\nAllocation to water (P) = 0.1 (10%)\nBody weight (bw) = 60 kg (adult)\nWater consumption (C) = 2 L/day\n\nStep 1: Calculate TDI\nTDI &lt;- NOAEL / UF\nTDI &lt;- 0.3 / 100\nTDI &lt;- 0.003 mg/kg bw/day",
     "crumbs": [
       "Contents",
       "Environment, Systems & Emergencies",
@@ -12563,7 +12563,7 @@
     "href": "environment/env_health/water/module3_water_quality.html#who-guideline-value-derivation-summary",
     "title": "Module 3: Water Quality Standards & Criteria",
     "section": "WHO Guideline Value Derivation Summary",
-    "text": "WHO Guideline Value Derivation Summary\nComprehensive Table\n\nSelected WHO Guidelines for Drinking Water Quality\n\n\n\n\n\n\n\n\n\nParameter\nCategory\nGuideline\nPrimary Health Effect\nSource\n\n\n\n\nArsenic\nInorganic\n0.01 mg/L\nCancer (skin, lung, bladder)\nWHO 2011\n\n\nLead\nInorganic\n0.01 mg/L\nNeurodevelopmental delays\nWHO 2011\n\n\nFluoride\nInorganic\n1.5 mg/L\nDental/skeletal fluorosis\nWHO 2011\n\n\nNitrate\nInorganic\n50 mg/L\nMethemoglobinemia (infants)\nWHO 2011\n\n\nBenzene\nOrganic\n10 µg/L\nLeukemia\nWHO 2011\n\n\nBenzo[a]pyrene\nPAH\n0.7 µg/L\nCancer\nWHO 2011\n\n\nGross Alpha\nRadiological\n0.5 Bq/L\nRadiation-induced cancer\nWHO 2011\n\n\nGross Beta\nRadiological\n1.0 Bq/L\nRadiation-induced cancer\nWHO 2011\n\n\n\nFull list includes 100+ parameters. This table shows high-priority contaminants.",
+    "text": "WHO Guideline Value Derivation Summary\nComprehensive Table\n\n\n\n\n\n\n\n\n\n\nParameter\nCategory\nGuideline\nPrimary Health Effect\nSource\n\n\n\n\nArsenic\nInorganic\n0.01 mg/L\nCancer (skin, lung, bladder)\nWHO 2011\n\n\nLead\nInorganic\n0.01 mg/L\nNeurodevelopmental delays\nWHO 2011\n\n\nFluoride\nInorganic\n1.5 mg/L\nDental/skeletal fluorosis\nWHO 2011\n\n\nNitrate\nInorganic\n50 mg/L\nMethemoglobinemia (infants)\nWHO 2011",
     "crumbs": [
       "Contents",
       "Environment, Systems & Emergencies",
@@ -12941,7 +12941,7 @@
     "href": "environment/env_health/water/module5_water_treatment.html#rsf-maintenance-demands",
     "title": "Water Treatment Purification",
     "section": "RSF: Maintenance Demands",
-    "text": "RSF: Maintenance Demands\nOperational Complexity\nRegular Backwashing: - Required every 5-15 days - Reverses water flow through sand - Removes trapped particles - Duration: 10-20 minutes - Energy intensive (requires pumps)\nChemical Management: - Coagulants must be monitored - Dosage adjusted based on water quality - Additional cost for chemicals - Trained operators needed\nTroubleshooting: - Filter runs clogged → backwash - Poor water quality → adjust coagulant - Increased turbidity → check pre-treatment",
+    "text": "RSF: Maintenance Demands\nOperational Complexity\nRegular Backwashing: - Required every 24-72 hours (when head loss rises or turbidity breaks through) - Reverses water flow through sand - Removes trapped particles - Duration: 10-20 minutes - Energy intensive (requires pumps)\nChemical Management: - Coagulants must be monitored - Dosage adjusted based on water quality - Additional cost for chemicals - Trained operators needed\nTroubleshooting: - Filter runs clogged → backwash - Poor water quality → adjust coagulant - Increased turbidity → check pre-treatment",
     "crumbs": [
       "Contents",
       "Environment, Systems & Emergencies",
@@ -12969,7 +12969,7 @@
     "href": "environment/env_health/water/module5_water_treatment.html#ssf-vs-rsf-detailed-comparison",
     "title": "Water Treatment Purification",
     "section": "SSF vs RSF: Detailed Comparison",
-    "text": "SSF vs RSF: Detailed Comparison\nParameter Analysis\n\n\n\nParameter\nSSF\nRSF\n\n\n\n\nFlow Rate\n0.1-0.4 m/hr\n5-15 m/hr\n\n\nSand Size\n0.2-0.4 mm\n0.4-0.7 mm\n\n\nPre-treatment\nNone\nCoagulation required\n\n\nFiltration Time\n24-72 hours\n2-8 hours\n\n\nBackwashing\nNot needed\nEvery 5-15 days\n\n\nPathogen Removal\n90-99%\n95-98%\n\n\nChemical Use\nNone\nCoagulants needed\n\n\nEnergy Required\nNil (gravity)\nPumps required\n\n\nLand Area\nLarge\nCompact\n\n\nMaintenance\nLow/simple\nFrequent/complex\n\n\nLifespan\n10-20 years\n8-15 years",
+    "text": "SSF vs RSF: Detailed Comparison\nParameter Analysis\n\n\n\nParameter\nSSF\nRSF\n\n\n\n\nFlow Rate\n0.1-0.4 m/hr\n5-15 m/hr\n\n\nSand Size\n0.2-0.4 mm\n0.4-0.7 mm\n\n\nPre-treatment\nNone\nCoagulation required\n\n\nFiltration Time\n24-72 hours\n2-8 hours\n\n\nBackwashing\nNot needed\nEvery 24-72 hours\n\n\nPathogen Removal\n90-99%\n95-98%\n\n\nChemical Use\nNone\nCoagulants needed\n\n\nEnergy Required\nNil (gravity)\nPumps required\n\n\nLand Area\nLarge\nCompact\n\n\nMaintenance\nLow/simple\nFrequent/complex\n\n\nLifespan\n10-20 years\n8-15 years",
     "crumbs": [
       "Contents",
       "Environment, Systems & Emergencies",
@@ -13123,7 +13123,7 @@
     "href": "environment/env_health/water/module5_water_treatment.html#disinfection-method-2-chlorination",
     "title": "Water Treatment Purification",
     "section": "Disinfection Method 2: Chlorination",
-    "text": "Disinfection Method 2: Chlorination\nChemical Disinfection - Most Widely Used\nForms of Chlorine: - Bleaching powder - Chlorine tablets/solution - Sodium hypochlorite - High test hypochlorite (HTH)\nTypical Dosage: - Residual chlorine: 0.3-0.5 mg/L - Contact time: 30 minutes minimum - Adjusted based on water quality\nAdvantages: - ✓ Most widely used globally - ✓ Cost-effective - ✓ Provides residual protection - ✓ Effective against bacteria & viruses - ✓ Scalable (household to municipality)\nLimitations: - ✗ Does NOT affect: HIV, Polio, Shigella, Salmonella, Cryptosporidium at normal doses - ✗ Forms disinfection by-products (DBPs) - ✗ Taste & odor (chlorine smell) - ✗ Requires careful dosing",
+    "text": "Disinfection Method 2: Chlorination\nChemical Disinfection - Most Widely Used\nForms of Chlorine: - Bleaching powder - Chlorine tablets/solution - Sodium hypochlorite - High test hypochlorite (HTH)\nTypical Dosage: - Residual chlorine: 0.3-0.5 mg/L - Contact time: 30 minutes minimum - Adjusted based on water quality\nAdvantages: - ✓ Most widely used globally - ✓ Cost-effective - ✓ Provides residual protection - ✓ Effective against bacteria & viruses - ✓ Scalable (household to municipality)\nLimitations: - ✗ Not reliable against protozoan cysts (Cryptosporidium, Giardia) and helminth eggs at normal doses; less effective in turbid water - ✗ Forms disinfection by-products (DBPs) - ✗ Taste & odor (chlorine smell) - ✗ Requires careful dosing",
     "crumbs": [
       "Contents",
       "Environment, Systems & Emergencies",
@@ -13179,7 +13179,7 @@
     "href": "environment/env_health/water/module5_water_treatment.html#disinfection-comparison-table",
     "title": "Water Treatment Purification",
     "section": "Disinfection Comparison Table",
-    "text": "Disinfection Comparison Table\nWhen to Use Each Method\n\n\n\nMethod\nCost\nResidual\nSpeed\nEffectiveness\nBest Use\n\n\n\n\nBoiling\nLow\nNo\nFast\nVery high\nEmergency, household\n\n\nChlorination\nLow\nYes\nFast\nHigh*\nMunicipal, community\n\n\nUV\nMedium\nNo\nFast\nHigh**\nSmall community, household\n\n\nOzonation\nHigh\nNo\nFast\nHighest\nLarge urban only\n\n\nSODIS\nVery low\nNo\nSlow\nMedium***\nPoorest communities\n\n\n\nDoes not affect certain pathogens (HIV, Polio) Ineffective if water turbid Ineffective against protozoa",
+    "text": "Disinfection Comparison Table\nWhen to Use Each Method\n\n\n\nMethod\nCost\nResidual\nSpeed\nEffectiveness\nBest Use\n\n\n\n\nBoiling\nLow\nNo\nFast\nVery high\nEmergency, household\n\n\nChlorination\nLow\nYes\nFast\nHigh*\nMunicipal, community\n\n\nUV\nMedium\nNo\nFast\nHigh**\nSmall community, household\n\n\nOzonation\nHigh\nNo\nFast\nHighest\nLarge urban only\n\n\nSODIS\nVery low\nNo\nSlow\nMedium***\nPoorest communities\n\n\n\nNot reliable against protozoan cysts (e.g. Cryptosporidium) or helminth eggs Ineffective if water turbid Ineffective against protozoa",
     "crumbs": [
       "Contents",
       "Environment, Systems & Emergencies",
@@ -29823,7 +29823,7 @@
     "href": "environment/env_health/water/module6_pollution_diseases.html#practice-questions-descriptive-module-6",
     "title": "Water Pollution & Diseases",
     "section": "Practice Questions: Descriptive (Module 6)",
-    "text": "Practice Questions: Descriptive (Module 6)\nFor written practice — work through these on paper; no auto-check for this slide.\nShort Answer Questions\n\nExplain how fecal streptococci differ from coliforms in contamination assessment\nDescribe the mechanism of methaemoglobinaemia from high nitrate water\n\nLong Answer Question\n\nA region has simultaneous problems: fluoride (66 mg/L), arsenic (20 μg/L), and waterborne disease outbreaks. Design a comprehensive public health intervention addressing all three.",
+    "text": "Practice Questions: Descriptive (Module 6)\nFor written practice — work through these on paper; no auto-check for this slide.\nShort Answer Questions\n\nExplain how fecal streptococci differ from coliforms in contamination assessment\nDescribe the mechanism of methaemoglobinaemia from high nitrate water\n\nLong Answer Question\n\nA region has simultaneous problems: fluoride (3.5 mg/L), arsenic (20 μg/L), and waterborne disease outbreaks. Design a comprehensive public health intervention addressing all three.",
     "crumbs": [
       "Contents",
       "Environment, Systems & Emergencies",
@@ -30362,6 +30362,216 @@
       "Environment and Health",
       "Water and Health",
       "Treatment"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module3_water_quality.html#who-guidelines-principle-and-four-aspects",
+    "href": "environment/env_health/water/module3_water_quality.html#who-guidelines-principle-and-four-aspects",
+    "title": "Module 3: Water Quality Standards & Criteria",
+    "section": "WHO Guidelines: Principle and Four Aspects",
+    "text": "WHO Guidelines: Principle and Four Aspects\nFramework for National Standards\nKey Principle:\nStandards must consider local environmental, social, economic, and cultural contexts—not one-size-fits-all.\nFour Aspects of Water Quality:\n\nAcceptability aspects (Physical + Inorganic)\nMicrobiological aspects\nChemical aspects (Inorganic + Organic + Pesticides)\nRadiological aspects\n\n\nThe WHO guidelines are recommendations, not mandatory regulations. Each country adapts them based on local conditions, resources, and priorities. India’s standards (IS 10500) largely align with WHO but have some variations based on endemic conditions (e.g., fluoride).",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Water Quality Standards"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module3_water_quality.html#iii.-chemical-aspects---inorganic-constituents-continued",
+    "href": "environment/env_health/water/module3_water_quality.html#iii.-chemical-aspects---inorganic-constituents-continued",
+    "title": "Module 3: Water Quality Standards & Criteria",
+    "section": "III. Chemical Aspects - Inorganic Constituents, Continued",
+    "text": "III. Chemical Aspects - Inorganic Constituents, Continued\nHealth-Significant Inorganic Chemicals\n\n\n\n\n\n\n\n\n\nConstituent\nGuideline (mg/L)\nGuideline (µg/L)\nHealth Effect\n\n\n\n\nLead (Pb)\n0.01\n10\nNeurotoxicity (children), developmental delays\n\n\nManganese (Mn)\n0.4 (P)\n400\nNeurotoxicity (Parkinson-like symptoms)\n\n\nMercury (Hg)\n0.006\n6\nNeurotoxicity, kidney damage\n\n\nMolybdenum (Mo)\n0.07\n70\nGout-like symptoms\n\n\nNickel (Ni)\n0.07\n70\nAllergic reactions, possible carcinogen\n\n\nNitrate (NO₃⁻)\n50\n50,000\nMethemoglobinemia (blue baby syndrome) in infants\n\n\nNitrite (NO₂⁻)\n3 (P)\n3000\nMore toxic than nitrate; same effect\n\n\nSelenium (Se)\n0.04\n40\nSelenosis (hair/nail loss), neurological effects\n\n\n\n(P) = Provisional guideline (higher uncertainty)\n\nArsenic is the #1 chemical contaminant of concern globally. Chronic exposure causes arsenicosis with skin lesions, hyperpigmentation, and cancers. Bangladesh and West Bengal face severe arsenic contamination. India’s permissible limit is 0.01 mg/L (WHO), but 0.05 mg/L in areas without alternatives (IS 10500).",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Water Quality Standards"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module3_water_quality.html#organic-constituents-aromatic-hydrocarbons",
+    "href": "environment/env_health/water/module3_water_quality.html#organic-constituents-aromatic-hydrocarbons",
+    "title": "Module 3: Water Quality Standards & Criteria",
+    "section": "Organic Constituents: Aromatic Hydrocarbons",
+    "text": "Organic Constituents: Aromatic Hydrocarbons\nBenzene, Toluene, Xylenes and PAHs\n\n\n\n\n\n\n\n\n\nOrganic Compound\nGuideline Value (µg/L)\nSource\nHealth Effect\n\n\n\n\nAromatic Hydrocarbons\n\n\n\n\n\nBenzene\n10\nGasoline, industrial emissions\nLeukemia, bone marrow depression\n\n\nToluene\n700\nGasoline, paints, adhesives\nNeurological effects, developmental toxicity\n\n\nXylenes\n500\nIndustrial solvent, gasoline\nNeurological, liver, kidney effects\n\n\nEthylbenzene\n300\nGasoline, paints\nLiver, kidney toxicity, possible carcinogen",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Water Quality Standards"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module3_water_quality.html#pesticides-in-drinking-water-contd.",
+    "href": "environment/env_health/water/module3_water_quality.html#pesticides-in-drinking-water-contd.",
+    "title": "Module 3: Water Quality Standards & Criteria",
+    "section": "Pesticides in Drinking Water (contd.)",
+    "text": "Pesticides in Drinking Water (contd.)\nGuideline Values for Agricultural Contaminants\n\n\n\n\n\n\n\n\n\nPesticide\nGuideline (µg/L)\nType\nHealth Effect\n\n\n\n\nHexachlorobenzene\n1\nFungicide (banned)\nLiver damage, porphyria cutanea tarda\n\n\nLindane (γ-HCH)\n2\nOrganochlorine insecticide\nNeurological effects, carcinogenic\n\n\nMethoxychlor\n20\nOrganochlorine insecticide\nEndocrine disruptor\n\n\nPentachlorophenol\n9\nWood preservative\nCarcinogenic, immunotoxic\n\n\n\nOrganophosphates (not listed but important):\n\nChlorpyrifos, Malathion, Parathion\nAcetylcholinesterase inhibitors (neurotoxic)\nGenerally less persistent than organochlorines\n\n\nMost organochlorine pesticides (DDT, Aldrin, Dieldrin, Chlordane) are banned or restricted due to persistence, bioaccumulation, and toxicity. However, they remain in soil and water decades after application. India banned DDT for agriculture (1989) but allowed it for malaria control until 2020. Monitoring is critical as old stocks may still contaminate water.",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Water Quality Standards"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module3_water_quality.html#pahs-who-recommendations-for-control",
+    "href": "environment/env_health/water/module3_water_quality.html#pahs-who-recommendations-for-control",
+    "title": "Module 3: Water Quality Standards & Criteria",
+    "section": "PAHs: WHO Recommendations for Control",
+    "text": "PAHs: WHO Recommendations for Control\nReducing Coal-Tar Contamination\nWHO Recommendations for PAH Control:\n\nTurbidity Reduction: PAHs adsorb to suspended particles. Reducing turbidity removes PAHs.\nBan Coal-Tar Materials: Discontinue use of coal-tar-based materials for pipe lining and storage tank coatings—major contamination source.\nSource Identification: When PAH contamination detected, identify specific compounds and sources, as carcinogenic potential varies.\n\n\nThe 1970s-80s saw widespread PAH contamination from coal-tar pipe linings in U.S. and Europe. Decades later, elevated cancer rates appeared. WHO recommends removing old coal-tar pipes. In India, some old municipal systems still have coal-tar linings, requiring monitoring.",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Water Quality Standards"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module3_water_quality.html#health-risk-assessment-framework-continued",
+    "href": "environment/env_health/water/module3_water_quality.html#health-risk-assessment-framework-continued",
+    "title": "Module 3: Water Quality Standards & Criteria",
+    "section": "Health-Risk Assessment Framework, Continued",
+    "text": "Health-Risk Assessment Framework, Continued\nNOAEL and LOAEL\n3. No-Observed-Adverse-Effect Level (NOAEL)\n\nHighest dose in animal studies where NO adverse effects detected\nBasis for deriving TDI\n\n4. Lowest-Observed-Adverse-Effect Level (LOAEL)\n\nLowest dose in animal studies where adverse effects ARE detected\nUsed when NOAEL data unavailable (with additional uncertainty factor)\n\n\nExample: Arsenic NOAEL study on rats might find 0.3 mg/kg bw/day causes no tumors. But humans may be more sensitive, so we apply uncertainty factors (typically 100-1000) to derive a safe TDI. This conservative approach protects public health given scientific uncertainties.",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Water Quality Standards"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module3_water_quality.html#uncertainty-factors-total-and-typical-values",
+    "href": "environment/env_health/water/module3_water_quality.html#uncertainty-factors-total-and-typical-values",
+    "title": "Module 3: Water Quality Standards & Criteria",
+    "section": "Uncertainty Factors: Total and Typical Values",
+    "text": "Uncertainty Factors: Total and Typical Values\nCombining the Factors\nTotal UF Calculation:\nUF (total) = UF₁ × UF₂ × UF₃ × UF₄\nTypical Values:\n\n100: Standard for well-studied chemicals (10 × 10: interspecies × intraspecies)\n1000: Additional factor when using LOAEL instead of NOAEL\n10,000: Maximum; higher values make TDI too imprecise (guideline becomes “provisional”)\n\n\nExample: Arsenic uses UF=100 (10 interspecies × 10 intraspecies) because we have good human epidemiological data. Lead uses higher UF because children are especially vulnerable (neurodevelopment). The WHO expert panel determines UF by consensus, reviewing all available evidence.",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Water Quality Standards"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module3_water_quality.html#worked-example-arsenic-step-2",
+    "href": "environment/env_health/water/module3_water_quality.html#worked-example-arsenic-step-2",
+    "title": "Module 3: Water Quality Standards & Criteria",
+    "section": "Worked Example: Arsenic, Step 2",
+    "text": "Worked Example: Arsenic, Step 2\nCalculating the Guideline Value\nRecap: TDI = 0.003 mg/kg bw/day; bw = 60 kg; P = 0.1; C = 2 L/day\nStep 2: Calculate Guideline Value\nGV &lt;- (TDI * bw * P) / C\nGV &lt;- (0.003 * 60 * 0.1) / 2\nGV &lt;- 0.018 / 2\nGV &lt;- 0.009 mg/L = 9 µg/L\nWHO Guideline: 0.01 mg/L (10 µg/L) — rounded for practical monitoring\n\nWHO’s arsenic guideline (10 µg/L) is based on epidemiological studies in Bangladesh, Taiwan, and Chile showing skin lesions and cancers. The calculation here is simplified; actual derivation considered multiple studies, exposure routes, and cancer risk models. Some countries (Bangladesh) use 50 µg/L as an interim target due to widespread natural contamination.",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Water Quality Standards"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module3_water_quality.html#who-guideline-value-derivation-summary-continued",
+    "href": "environment/env_health/water/module3_water_quality.html#who-guideline-value-derivation-summary-continued",
+    "title": "Module 3: Water Quality Standards & Criteria",
+    "section": "WHO Guideline Value Derivation Summary, Continued",
+    "text": "WHO Guideline Value Derivation Summary, Continued\nOrganic and Radiological Parameters\n\nSelected WHO Guidelines for Drinking Water Quality\n\n\n\n\n\n\n\n\n\nParameter\nCategory\nGuideline\nPrimary Health Effect\nSource\n\n\n\n\nBenzene\nOrganic\n10 µg/L\nLeukemia\nWHO 2011\n\n\nBenzo[a]pyrene\nPAH\n0.7 µg/L\nCancer\nWHO 2011\n\n\nGross Alpha\nRadiological\n0.5 Bq/L\nRadiation-induced cancer\nWHO 2011\n\n\nGross Beta\nRadiological\n1.0 Bq/L\nRadiation-induced cancer\nWHO 2011\n\n\n\nFull list includes 100+ parameters. This table shows high-priority contaminants.",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Water Quality Standards"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module4_water_sources.html#impounding-reservoirs-protection-measures",
+    "href": "environment/env_health/water/module4_water_sources.html#impounding-reservoirs-protection-measures",
+    "title": "Module 4: Water Sources & Characteristics",
+    "section": "Impounding Reservoirs: Protection Measures",
+    "text": "Impounding Reservoirs: Protection Measures\nKeeping the Catchment Clean\nProtection Measures:\n\nFencing: Prevent animal access to reservoir\nLand use restrictions: No habitation/grazing in catchment\nVegetation management: Forest cover prevents soil erosion\nRegular inspection: Monitor for encroachments\nTreatment: Even protected reservoirs benefit from filtration/disinfection\n\n\nThe catchment area is the “production zone” for reservoir water. Mumbai’s reservoirs have protected catchments spanning thousands of square kilometers with strict regulations. Despite this, wildlife (monkeys, deer, birds) can contaminate water, necessitating treatment. The myth of “pure mountain water” has caused outbreaks when untreated stream water is consumed.",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Water Sources"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module4_water_sources.html#tanks-ponds-and-lakes-contamination-and-health-impact",
+    "href": "environment/env_health/water/module4_water_sources.html#tanks-ponds-and-lakes-contamination-and-health-impact",
+    "title": "Module 4: Water Sources & Characteristics",
+    "section": "Tanks, Ponds, and Lakes: Contamination and Health Impact",
+    "text": "Tanks, Ponds, and Lakes: Contamination and Health Impact\nWhy Village Tanks Cause Disease\nUnlimited Contamination Possibilities:\n\nWashing: Clothes, cooking vessels, animals\nBathing/swimming: Humans, livestock\nDefecation: Around tank edges → washed in by rains\nOpen access: No barriers to people or animals\nStagnation: Ideal for vector breeding (mosquitoes)\n\nHealth Impact:\nMajor cause of waterborne disease outbreaks, especially in children. Responsible for incalculable cases of diarrhea, dysentery, cholera, and typhoid.\n\nTank water is often consumed without any treatment—not even boiling. Cultural practices (washing clothes, ritual bathing) are deeply rooted, making behavioral change difficult. Children swim in tanks (guinea worm transmission). During droughts, contamination concentrates as water levels drop. Tank improvement programs (fencing, filtration) have limited success without community engagement.",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Water Sources"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module4_water_sources.html#wells-shallow-vs.-deep-continued",
+    "href": "environment/env_health/water/module4_water_sources.html#wells-shallow-vs.-deep-continued",
+    "title": "Module 4: Water Sources & Characteristics",
+    "section": "Wells: Shallow vs. Deep, Continued",
+    "text": "Wells: Shallow vs. Deep, Continued\nComparison\n\n\n\n\n\n\n\n\nCharacteristic\nShallow Wells\nDeep Wells\n\n\n\n\nHardness\nModerately hard\nVery hard (high mineral dissolution)\n\n\nContamination risk\nHigh (latrines, septic tanks, drains nearby)\nLow (if properly sealed)\n\n\nPrevalence in India\nCommon in rural areas\nUrban areas, large municipalities\n\n\nCost\nLow capital, low maintenance\nHigh capital, moderate maintenance\n\n\n\nKey Insight:\nShallow wells are dangerous if nearby contamination sources exist (50-foot rule often insufficient in India).\n\nThe 50-foot (15m) minimum distance between wells and latrines is based on soil percolation studies. However, in sandy/fractured rock, contaminants can travel much farther. Shallow wells in India often fail bacterial tests due to proximity to inadequate sanitation. Deep wells (tube wells) have revolutionized rural water supply but raise sustainability concerns due to aquifer depletion.",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Water Sources"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module3_water_quality.html#iii.-chemical-aspects---inorganic-constituents-2-of-3",
+    "href": "environment/env_health/water/module3_water_quality.html#iii.-chemical-aspects---inorganic-constituents-2-of-3",
+    "title": "Module 3: Water Quality Standards & Criteria",
+    "section": "III. Chemical Aspects - Inorganic Constituents (2 of 3)",
+    "text": "III. Chemical Aspects - Inorganic Constituents (2 of 3)\nHealth-Significant Inorganic Chemicals\n\n\n\n\n\n\n\n\n\nConstituent\nGuideline (mg/L)\nGuideline (µg/L)\nHealth Effect\n\n\n\n\nChromium (Cr)\n0.05 (P)\n50\nAllergic dermatitis, possibly carcinogenic\n\n\nCopper (Cu)\n2\n2000\nGastrointestinal distress, liver damage (Wilson’s disease)\n\n\nFluoride (F)\n1.5\n1500\nDental/skeletal fluorosis &gt;1.5; caries protection ~1.0\n\n\nLead (Pb)\n0.01\n10\nNeurotoxicity (children), developmental delays\n\n\nManganese (Mn)\n0.4 (P)\n400\nNeurotoxicity (Parkinson-like symptoms)\n\n\n\n(P) = Provisional guideline (higher uncertainty)",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Water Quality Standards"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module3_water_quality.html#iii.-chemical-aspects---inorganic-constituents-3-of-3",
+    "href": "environment/env_health/water/module3_water_quality.html#iii.-chemical-aspects---inorganic-constituents-3-of-3",
+    "title": "Module 3: Water Quality Standards & Criteria",
+    "section": "III. Chemical Aspects - Inorganic Constituents (3 of 3)",
+    "text": "III. Chemical Aspects - Inorganic Constituents (3 of 3)\nHealth-Significant Inorganic Chemicals\n\n\n\n\n\n\n\n\n\nConstituent\nGuideline (mg/L)\nGuideline (µg/L)\nHealth Effect\n\n\n\n\nMercury (Hg)\n0.006\n6\nNeurotoxicity, kidney damage\n\n\nMolybdenum (Mo)\n0.07\n70\nGout-like symptoms\n\n\nNickel (Ni)\n0.07\n70\nAllergic reactions, possible carcinogen\n\n\nNitrate (NO₃⁻)\n50\n50,000\nMethemoglobinemia (blue baby syndrome) in infants\n\n\nNitrite (NO₂⁻)\n3 (P)\n3000\nMore toxic than nitrate; same effect\n\n\nSelenium (Se)\n0.04\n40\nSelenosis (hair/nail loss), neurological effects\n\n\n\n(P) = Provisional guideline (higher uncertainty)\n\nArsenic is the #1 chemical contaminant of concern globally. Chronic exposure causes arsenicosis with skin lesions, hyperpigmentation, and cancers. Bangladesh and West Bengal face severe arsenic contamination. India’s permissible limit is 0.01 mg/L (WHO), but 0.05 mg/L in areas without alternatives (IS 10500).",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Water Quality Standards"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module3_water_quality.html#organic-constituents-aromatic-hydrocarbons-contd.",
+    "href": "environment/env_health/water/module3_water_quality.html#organic-constituents-aromatic-hydrocarbons-contd.",
+    "title": "Module 3: Water Quality Standards & Criteria",
+    "section": "Organic Constituents: Aromatic Hydrocarbons (contd.)",
+    "text": "Organic Constituents: Aromatic Hydrocarbons (contd.)\nStyrene, Benzo[a]pyrene and Key Concerns\n\n\n\n\n\n\n\n\n\nOrganic Compound\nGuideline Value (µg/L)\nSource\nHealth Effect\n\n\n\n\nStyrene\n20\nPlastics manufacturing\nNeurological effects, possible carcinogen\n\n\nBenzo[a]pyrene (PAH)\n0.7\nIncomplete combustion, coal tar\nPotent carcinogen\n\n\n\nKey Concerns:\n\nPersistent in environment\nLipophilic (accumulate in fatty tissues)\nMany are carcinogenic or mutagenic\nEnter water via industrial discharge, landfill leachate, gasoline spills\n\n\nVinyl chloride (0.5 µg/L limit) is one of the strictest guidelines because it causes liver angiosarcoma even at very low doses. Benzene (10 µg/L) is a known human carcinogen causing leukemia. These compounds rarely occur naturally—their presence always indicates industrial contamination.",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Water Quality Standards"
     ]
   }
 ]
