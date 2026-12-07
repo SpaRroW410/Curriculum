@@ -8,11 +8,12 @@ format:
     theme: dark
     transition: slide
     center: true
-    footer: "[← Previous](module4_water_sources.html) | [Top](#home) | [Contents](../../../intro.html) | Module 3/8 | [Next →](module6_pollution_diseases.html)"
+    footer: "[← Previous](module4_water_sources.html) | [Top](#home) | [Contents](../../../intro.html) | Module 5/8 | [Next →](module6_pollution_diseases.html)"
     width: 1200
     height: 720
 echo: false
 revealjs-plugins:
+  - parmsam/quiz
   - local/autosize
 ---
 
@@ -58,39 +59,42 @@ Storage & Sedimentation | SSF & RSF | Household Filtration | Solar Systems | Dis
 
 ---
 
-## Assessment: Previous Module {.quiz}
+::: {.quiz-question}
+### Review of Module 4: Question 1 (Water Quality)
 
-### Question 1: Water Quality
-**Which of the following is NOT a characteristic of deep wells?**
+Which of the following is NOT a characteristic of deep wells?
 
-- [ ] Taps water below first impervious layer
-- [ ] Provides constant supply
-- [x] Highly liable to seasonal pollution
-- [ ] Furnishes safest water
-
----
-
-## Assessment: Previous Module {.quiz}
-
-### Question 2: Water Sources
-**Spring water becomes contaminated through:**
-
-- [x] Inadequate protective structures
-- [ ] Natural purity only
-- [ ] Depth alone
-- [ ] Rainwater mixing
+- Taps water below first impervious layer
+- Provides constant supply
+- [Highly liable to seasonal pollution]{.correct data-explanation="Deep wells tap water below the first impervious layer, give a constant supply and the safest water. They are far less liable to seasonal pollution than shallow wells, so &#x27;highly liable to seasonal pollution&#x27; is the feature that does NOT apply."}
+- Furnishes safest water
+:::
 
 ---
 
-## Assessment: Previous Module {.quiz}
+::: {.quiz-question}
+### Review of Module 4: Question 2 (Water Sources)
 
-### Question 3: Sanitary Wells
-**A sanitary well lining should extend at least _____ meters above ground:**
+Spring water becomes contaminated through:
 
-- [ ] 0.5 meters
-- [x] 0.6-0.9 meters (60-90 cm)
-- [ ] 1.5 meters
-- [ ] 2 meters
+- [Inadequate protective structures]{.correct data-explanation="Spring water is clean at its source. It becomes contaminated when protective structures (spring box, catchment protection) are inadequate."}
+- Natural purity only
+- Depth alone
+- Rainwater mixing
+:::
+
+---
+
+::: {.quiz-question}
+### Review of Module 4: Question 3 (Sanitary Wells)
+
+A sanitary well lining should extend at least \_\_\_\_\_ meters above ground:
+
+- 0.5 meters
+- [0.6-0.9 meters (60-90 cm)]{.correct data-explanation="A sanitary well&#x27;s lining extends 60–90 cm above ground and is finished with a parapet wall of at least 70 cm, to keep surface water and dirt out."}
+- 1.5 meters
+- 2 meters
+:::
 
 ---
 
@@ -240,7 +244,7 @@ Safe Drinking Water
 
 ### Operating Characteristics
 
-**Flow Rate:** 0.1-0.4 mm/hour (very slow)
+**Flow Rate:** 0.1-0.4 m/hour (very slow)
 
 **Sand Specifications:**
 - Grain size: 0.2-0.4 mm (fine sand)
@@ -343,13 +347,11 @@ Purified Water
 
 ---
 
-## SSF Demonstration {.center}
+## SSF Diagram {.center}
 
-### Visual Learning: How SSF Works
+### How a Slow Sand Filter Works
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/uXKbW1FPgpA" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-video-player; gyroscope; picture-in-picture" allowfullscreen></iframe>
-
-**Video:** Slow Sand Filter Process & Schmutzdecke Formation
+![Slow sand filter: supernatant water, schmutzdecke, fine sand, gravel and under-drain](../../../images/water/ssf_filter.svg){.slide-img .nostretch width="880px"}
 
 ---
 
@@ -357,7 +359,7 @@ Purified Water
 
 ### Operating Characteristics
 
-**Flow Rate:** 5-15 mm/hour (much faster than SSF)
+**Flow Rate:** 5-15 m/hour (much faster than SSF)
 
 **Sand Specifications:**
 - Grain size: 0.4-0.7 mm (coarser than SSF)
@@ -419,13 +421,11 @@ Purified Water
 
 ---
 
-## RSF Demonstration {.center}
+## RSF Diagram {.center}
 
-### Visual Learning: Rapid Sand Filter
+### Rapid Sand Filter: Treatment Train and Backwashing
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/cSRqkFmqWrw" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-video-player; gyroscope; picture-in-picture" allowfullscreen></iframe>
-
-**Video:** Rapid Sand Filter Operation & Backwashing
+![Rapid sand filter treatment train with downward filtration and upward backwash](../../../images/water/rsf_filter.svg){.slide-img .nostretch width="880px"}
 
 ---
 
@@ -435,7 +435,7 @@ Purified Water
 
 | Parameter | SSF | RSF |
 |-----------|-----|-----|
-| **Flow Rate** | 0.1-0.4 mm/hr | 5-15 mm/hr |
+| **Flow Rate** | 0.1-0.4 m/hr | 5-15 m/hr |
 | **Sand Size** | 0.2-0.4 mm | 0.4-0.7 mm |
 | **Pre-treatment** | None | Coagulation required |
 | **Filtration Time** | 24-72 hours | 2-8 hours |
@@ -584,7 +584,7 @@ Purified Water
 **Solar Disinfection (SODIS):**
 - UV-A radiation + heat
 - Clear PET bottle in sunlight
-- Minimum exposure: 30 minutes optimal
+- Exposure: at least 6 hours of full sun (2 days if cloudy)
 - Effective against bacteria, some viruses
 - NOT effective against: Cryptosporidium, Ascaris
 
@@ -606,13 +606,11 @@ Purified Water
 
 ---
 
-## SODIS Demonstration {.center}
+## SODIS Diagram {.center}
 
 ### Solar Disinfection Process
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/c-Oob-4nKqk" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-video-player; gyroscope; picture-in-picture" allowfullscreen></iframe>
-
-**Video:** Solar Water Disinfection (SODIS) Method
+![SODIS: clear PET bottles in full sunlight for at least six hours](../../../images/water/sodis.svg){.slide-img .nostretch width="880px"}
 
 ---
 
@@ -752,10 +750,10 @@ Purified Water
 **Requirements:**
 - Clear PET plastic bottles
 - Sunlight exposure
-- Minimum 30 minutes (longer on cloudy days)
+- At least 6 hours in full sun (2 days if more than half cloudy)
 
 **Process:**
-- UV-A radiation + heat (60-65°C)
+- UV-A radiation + heat (warming above about 45°C adds to the effect)
 - Kills bacteria & viruses
 - Some viral inactivation
 
@@ -948,24 +946,138 @@ SAFE DRINKING WATER
 
 ---
 
-## End of Module 5 {.center}
+## Practice Questions: Descriptive (Module 5)
 
-### Assessment Questions Coming
+**For written practice — work through these on paper; no auto-check for this slide.**
 
-**You will now be assessed on:**
+**Short Answer Questions**
 
-1. Storage & sedimentation principles
-2. SSF vs RSF comparison
-3. Household filtration systems
-4. Disinfection methods
-5. Treatment selection criteria
-
-**Short Answer Questions (2):**
 1. Describe the role of schmutzdecke in slow sand filtration
 2. Compare advantages/disadvantages of household RO vs boiling
 
-**Long Answer Question (1):**
-Design a water treatment system for a rural village of 5,000 people with limited resources and a shallow borehole source. Justify your technology choices.
+**Long Answer Question**
+
+3. Design a water treatment system for a rural village of 5,000 people with limited resources and a shallow borehole source. Justify your technology choices.
+
+---
+
+::: {.quiz-question}
+### Self-Check: Question 1
+
+Which filter works mainly as a biological process, needs no chemicals and suits small rural communities?
+
+- [Slow sand filter]{.correct data-explanation="The slow sand filter relies on a living layer (the schmutzdecke) on the sand surface and works by gravity without chemicals. The rapid sand filter is mechanical and needs coagulation and backwashing."}
+- Rapid sand filter
+- Activated carbon filter
+- Reverse osmosis unit
+:::
+
+---
+
+::: {.quiz-question}
+### Self-Check: Question 2
+
+In a slow sand filter, the schmutzdecke is:
+
+- [A biologically active layer on the surface of the sand bed]{.correct data-explanation="The schmutzdecke (&#x27;dirty skin&#x27;) is a film of algae, protozoa and bacteria on the sand surface. It strains, adsorbs and breaks down organic matter and preys on bacteria and viruses."}
+- The gravel support layer at the bottom
+- The coagulant added before filtration
+- The water used for backwashing
+:::
+
+---
+
+::: {.quiz-question}
+### Self-Check: Question 3
+
+Which pre-treatment must come before a rapid sand filter?
+
+- [Coagulation and flocculation, then sedimentation]{.correct data-explanation="Chemical coagulants such as alum make small particles clump into flocs, which settle during sedimentation. The clearer water then loads the rapid filter lightly."}
+- Boiling
+- Ozonation only
+- Reverse osmosis
+:::
+
+---
+
+::: {.quiz-question .quiz-multiple}
+### Self-Check: Question 4
+
+Which of the following are disadvantages of slow sand filters? (select ALL that apply)
+
+- [They need a large land area]{.correct data-explanation="Slow sand filters need land, work slowly, struggle with turbid water and need periodic scraping. They need no chemicals; coagulants are a requirement of rapid sand filters."}
+- [Filtration is slow]{.correct}
+- [They cope poorly with highly turbid water]{.correct}
+- They need coagulants before filtration
+- [The surface layer must be scraped periodically]{.correct}
+:::
+
+---
+
+::: {.quiz-question}
+### Self-Check: Question 5
+
+A small village with a shallow borehole has low-turbidity water, a limited budget and no trained operators. The best treatment is:
+
+- [Slow sand filtration followed by chlorination]{.correct data-explanation="Slow sand filtration is cheap, gravity-fed and simple to run, and low-turbidity water suits it. Chlorination adds a final barrier and a residual. Rapid filters, ozone and RO need chemicals, power and skilled operators."}
+- Rapid sand filtration with alum dosing
+- Ozonation followed by reverse osmosis
+- Activated sludge process
+:::
+
+---
+
+::: {.quiz-question}
+### Self-Check: Question 6
+
+Which disinfection method leaves a residual that continues to protect water in the distribution system?
+
+- [Chlorination]{.correct data-explanation="Chlorine remains in the water as a residual, protecting against recontamination in pipes and storage. UV, ozone and boiling act only at the time of treatment."}
+- Ultraviolet radiation
+- Ozonation
+- Boiling
+:::
+
+---
+
+::: {.quiz-question}
+### Self-Check: Question 7
+
+Which household method removes dissolved fluoride, arsenic and nitrate?
+
+- [Reverse osmosis]{.correct data-explanation="RO forces water through a semi-permeable membrane that holds back dissolved salts and metals. Activated carbon removes chlorine, odour and organics, cloth only strains particles, and boiling does not remove dissolved chemicals."}
+- Activated carbon alone
+- Cloth straining
+- Boiling
+:::
+
+---
+
+::: {.quiz-question}
+### Self-Check: Question 8
+
+Solar disinfection (SODIS) uses:
+
+- [Clear PET bottles exposed to sunlight (UV-A and heat)]{.correct data-explanation="SODIS fills clear PET bottles with low-turbidity water and leaves them in strong sunlight. UV-A and heat inactivate bacteria and many viruses. It is slow, weather-dependent and limited to small volumes."}
+- Brown glass bottles kept in shade
+- Chlorine tablets dissolved in a bucket
+- A UV-C lamp powered by electricity
+:::
+
+---
+
+::: {.quiz-question}
+### Self-Check: Question 9
+
+**Assertion (A):** Activated carbon alone cannot make water microbiologically safe.
+
+**Reason (R):** Activated carbon removes chlorine, odour and organic compounds but does not remove microorganisms.
+
+- [Both A and R are true, and R is the correct explanation of A]{.correct data-explanation="Both are true, and the reason explains the assertion. A carbon stage is paired with a disinfection step such as chlorination, UV or boiling."}
+- Both A and R are true, but R is NOT the correct explanation of A
+- A is true, R is false
+- A is false, R is true
+:::
 
 ---
 
@@ -979,10 +1091,9 @@ Design a water treatment system for a rural village of 5,000 people with limited
 - Water.gov.in - India Water Portal
 - WHO Drinking Water Standards
 
-**Video References:**
-- Slow Sand Filter Process [YouTube: Environmental Engineering Channel]
-- Rapid Sand Filter Operations [YouTube: Civil Engineering Videos]
-- Solar Water Disinfection [YouTube: SODIS.org]
+**Further Reading:**
+- Eawag-Sandec: [Solar water disinfection (SODIS)](https://eawag.ch/en/department/sandec/projects/swp/solar-water-disinfection-sodis)
+- SSWM Toolbox: [Slow sand filtration](https://sswm.info/humanitarian-crises/urban-settings/water-supply/water-purification/slow-sand-filtration)
 
 ---
 
@@ -998,4 +1109,4 @@ Design a water treatment system for a rural village of 5,000 people with limited
 **Resources Available:**
 - Slide deck (revisit anytime)
 - References section
-- Video links for visualization
+- Diagrams for visualization

@@ -4,7 +4,7 @@ subtitle: "Rain, Surface Water, and Groundwater"
 format:
   revealjs:
     theme: serif
-    css: custom.css
+    css: ../../../assets/slide_deck.css
     slide-number: true
     navigation-mode: linear
     code-copy: true
@@ -13,8 +13,9 @@ format:
     preview-links: true
     center: true
     zoom: true
-    footer: "[← Previous](module3_water_quality.html) | [Top](#home) | [Contents](../../../intro.html) | Module 4/8 | [Next →](module5_treatment.html)"
+    footer: "[← Previous](module3_water_quality.html) | [Top](#home) | [Contents](../../../intro.html) | Module 4/8 | [Next →](module5_water_treatment.html)"
 revealjs-plugins:
+  - parmsam/quiz
   - local/autosize
 ---
 
@@ -38,49 +39,53 @@ This module evaluates different water sources for drinking water supply, their c
 
 ---
 
-## Review: Water Quality Standards MCQs {.smaller}
+## Review: Water Quality Standards, Question 1 {background-color="#FDE8E8"}
 
-### Question 1 {.quiz-question}
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Review (Water Quality Standards): Question 1
 
 Which organic contaminant has the LOWEST guideline value due to high carcinogenicity?
 
 - Benzene (10 µg/L)
 - Vinyl chloride (0.5 µg/L)
-- [Benzo[a]pyrene (0.7 µg/L)]{.correct}
+- [Benzo\[a\]pyrene (0.7 µg/L)]{.correct data-explanation="Benzo[a]pyrene, a polynuclear aromatic hydrocarbon (PAH), has the strictest guideline (0.7 µg/L) due to its potent carcinogenicity. It forms during incomplete combustion and was historically released from coal-tar pipe linings."}
 - Carbon tetrachloride (2 µg/L)
-
-::: {.notes}
-**Explanation:** Benzo[a]pyrene, a polynuclear aromatic hydrocarbon (PAH), has the strictest guideline (0.7 µg/L) due to its potent carcinogenicity. It forms during incomplete combustion and was historically released from coal-tar pipe linings.
 :::
 
 ---
 
-### Question 2 {.quiz-question}
+## Review: Water Quality Standards, Question 2 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Review (Water Quality Standards): Question 2
 
 In the TDI formula GV = (TDI × bw × P) / C, the parameter 'P' represents:
 
 - Portion of daily water intake
-- [Proportion of TDI allocated to drinking water]{.correct}
+- [Proportion of TDI allocated to drinking water]{.correct data-explanation="P is the allocation factor representing the fraction of total daily intake (TDI) attributed to drinking water. Typically P = 0.1 (10%) since most chemicals come from multiple sources (food, air, soil). For water-specific contaminants like disinfection by-products, P may be higher (0.5-0.8)."}
 - Percentage uncertainty factor
 - Population body weight average
-
-::: {.notes}
-**Explanation:** P is the allocation factor representing the fraction of total daily intake (TDI) attributed to drinking water. Typically P = 0.1 (10%) since most chemicals come from multiple sources (food, air, soil). For water-specific contaminants like disinfection by-products, P may be higher (0.5-0.8).
 :::
 
 ---
 
-### Question 3 {.quiz-question}
+## Review: Water Quality Standards, Question 3 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Review (Water Quality Standards): Question 3
 
 Stochastic effects of radiation differ from non-stochastic effects because:
 
 - They have a threshold dose below which no effect occurs
 - They are hereditary while non-stochastic are somatic
-- [Their probability increases with dose but severity remains constant]{.correct}
+- [Their probability increases with dose but severity remains constant]{.correct data-explanation="Stochastic effects (like cancer) have NO threshold—probability increases with dose but severity doesn&#x27;t change (cancer is cancer). Non-stochastic/deterministic effects (cataracts, burns) have thresholds and severity increases with dose. This distinction is crucial for radiation protection."}
 - They only occur at very high radiation doses
-
-::: {.notes}
-**Explanation:** Stochastic effects (like cancer) have NO threshold—probability increases with dose but severity doesn't change (cancer is cancer). Non-stochastic/deterministic effects (cataracts, burns) have thresholds and severity increases with dose. This distinction is crucial for radiation protection.
 :::
 
 ---
@@ -735,64 +740,70 @@ Deep groundwater > Protected reservoirs > Shallow groundwater > Rivers > Tanks
 
 ---
 
-## Assessment: Module 4 MCQs {.smaller}
+## Self-Check: Question 1 {background-color="#FDE8E8"}
 
-### Question 1 {.quiz-question}
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 1
 
 The "safe yield" of a water source is defined as:
 
 - The maximum quantity that can be extracted without depleting the source
-- [The yield adequate for 95% of the year]{.correct}
+- [The yield adequate for 95% of the year]{.correct data-explanation="Safe yield is defined as the yield adequate for 95% of the year, accounting for seasonal variations. This ensures reliability even during dry periods. It&#x27;s used to assess whether a source can meet demand over the design period (typically 10-50 years)."}
 - The volume meeting design period population needs
 - The flow rate during lowest rainfall season
-
-::: {.notes}
-**Explanation:** Safe yield is defined as the yield adequate for 95% of the year, accounting for seasonal variations. This ensures reliability even during dry periods. It's used to assess whether a source can meet demand over the design period (typically 10-50 years).
 :::
 
 ---
 
-### Question 2 {.quiz-question}
+## Self-Check: Question 2 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 2
 
 Which statement about river self-purification is CORRECT?
 
 - Rivers completely purify contaminated water within 10-20 km
 - Self-purification makes river water safe without treatment
-- [Self-purification reduces contamination but does not eliminate pathogens or chemicals]{.correct}
+- [Self-purification reduces contamination but does not eliminate pathogens or chemicals]{.correct data-explanation="While rivers have natural purification mechanisms (dilution, sedimentation, aeration, oxidation, UV), these processes REDUCE but do NOT eliminate contamination to safe levels. Today&#x27;s pollution loads far exceed rivers&#x27; self-purification capacity. Treatment is always necessary for drinking water."}
 - Sunlight-induced UV disinfection is sufficient for potability
-
-::: {.notes}
-**Explanation:** While rivers have natural purification mechanisms (dilution, sedimentation, aeration, oxidation, UV), these processes REDUCE but do NOT eliminate contamination to safe levels. Today's pollution loads far exceed rivers' self-purification capacity. Treatment is always necessary for drinking water.
 :::
 
 ---
 
-### Question 3 {.quiz-question}
+## Self-Check: Question 3 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 3
 
 The MOST important single measure to improve dug well water quality is:
 
 - Installing a hand pump
 - Constructing a platform and drain
-- [Covering the well top with concrete slab]{.correct}
+- [Covering the well top with concrete slab]{.correct data-explanation="Studies show that covering wells alone causes marked improvement in bacteriological quality by preventing: (1) direct contamination from objects/animals falling in, (2) mosquito breeding, (3) manual drawing with contaminated ropes/buckets. While all measures are important, covering provides the greatest single impact on water safety."}
 - Maintaining 15-meter distance from latrines
-
-::: {.notes}
-**Explanation:** Studies show that covering wells alone causes marked improvement in bacteriological quality by preventing: (1) direct contamination from objects/animals falling in, (2) mosquito breeding, (3) manual drawing with contaminated ropes/buckets. While all measures are important, covering provides the greatest single impact on water safety.
 :::
 
 ---
 
-### Question 4 (Application-Based) {.quiz-question}
+## Self-Check: Question 4 (Application-Based) {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 4 (Application-Based)
 
 A village has three water source options: (A) River 2 km away requiring pumping and extensive treatment, (B) Shallow wells with nearby latrines, (C) Deep tube wells requiring drilling and pumps. Which should be prioritized?
 
 - Option A - Rivers are most reliable
 - Option B - Shallow wells are cheapest
-- [Option C - Deep tube wells despite higher cost]{.correct}
+- [Option C - Deep tube wells despite higher cost]{.correct data-explanation="Deep tube wells (Option C) are best because: (1) Low contamination risk (aquifer isolation), (2) Minimal treatment needed, (3) Reliable year-round, (4) Long-term operational costs lower than treating river water. Initial drilling cost is offset by reduced treatment and water quality reliability. Shallow wells near latrines (Option B) are unsafe. Rivers (Option A) require perpetual treatment costs."}
 - Use all three sources together
-
-::: {.notes}
-**Explanation:** Deep tube wells (Option C) are best because: (1) Low contamination risk (aquifer isolation), (2) Minimal treatment needed, (3) Reliable year-round, (4) Long-term operational costs lower than treating river water. Initial drilling cost is offset by reduced treatment and water quality reliability. Shallow wells near latrines (Option B) are unsafe. Rivers (Option A) require perpetual treatment costs.
 :::
 
 ---
@@ -845,7 +856,7 @@ A village has three water source options: (A) River 2 km away requiring pumping 
 
 **Next Module:** Water Treatment & Purification
 
-[← Previous](module3_water_quality.html) | [Top](#home) | [Contents](../../../intro.html) | Module 4/8 | [Next →](module5_treatment.html)
+[← Previous](module3_water_quality.html) | [Top](#home) | [Contents](../../../intro.html) | Module 4/8 | [Next →](module5_water_treatment.html)
 
 ::: {.notes}
 Congratulations on completing Module 4! You now understand different water sources, their characteristics, and selection criteria. Module 5 will cover how to treat these waters to make them safe for drinking—the longest and most detailed module covering all treatment methods.

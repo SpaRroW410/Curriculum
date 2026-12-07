@@ -4,7 +4,7 @@ subtitle: "WHO Guidelines and Health-Risk Assessment"
 format:
   revealjs:
     theme: serif
-    css: ../../assets/slide_deck.css
+    css: ../../../assets/slide_deck.css
     slide-number: true
     navigation-mode: linear
     code-copy: true
@@ -15,6 +15,7 @@ format:
     zoom: true
     footer: "[← Previous](module2_environment_health.html) | [Top](#home) | [Contents](../../../intro.html) | Module 3/8 | [Next →](module4_water_sources.html)"
 revealjs-plugins:
+  - parmsam/quiz
   - local/autosize
 ---
 
@@ -38,49 +39,53 @@ This module contains the most comprehensive and technically detailed content. We
 
 ---
 
-## Review: Environment & Health MCQs {.smaller}
+## Review: Environment & Health, Question 1 {background-color="#FDE8E8"}
 
-### Question 1 {.quiz-question}
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Review (Environment & Health): Question 1
 
 The 1972 UN Conference focused worldwide attention on:
 
 - Waterborne disease epidemics
-- [Environmental hazards threatening human beings]{.correct}
+- [Environmental hazards threatening human beings]{.correct data-explanation="The 1972 UN Conference on the Human Environment (Stockholm) brought global attention to environmental hazards affecting human health, leading to increased focus on pollution control, conservation, and sustainable development."}
 - Nuclear radiation risks
 - Industrial accidents
-
-::: {.notes}
-**Explanation:** The 1972 UN Conference on the Human Environment (Stockholm) brought global attention to environmental hazards affecting human health, leading to increased focus on pollution control, conservation, and sustainable development.
 :::
 
 ---
 
-### Question 2 {.quiz-question}
+## Review: Environment & Health, Question 2 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Review (Environment & Health): Question 2
 
 Which professional is NOT typically involved in modern environmental health programs?
 
 - Epidemiologist
 - Public health engineer
 - Town planner
-- [Veterinary surgeon]{.correct}
-
-::: {.notes}
-**Explanation:** While veterinarians are critical for One Health (Module 1), traditional environmental health teams include public health physicians, epidemiologists, engineers, town planners, sociologists, economists, and health inspectors. However, modern One Health approaches ARE integrating veterinarians into environmental health programs.
+- [Veterinary surgeon]{.correct data-explanation="While veterinarians are critical for One Health (Module 1), traditional environmental health teams include public health physicians, epidemiologists, engineers, town planners, sociologists, economists, and health inspectors. However, modern One Health approaches ARE integrating veterinarians into environmental health programs."}
 :::
 
 ---
 
-### Question 3 {.quiz-question}
+## Review: Environment & Health, Question 3 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Review (Environment & Health): Question 3
 
 Water quantity is as important as water quality because:
 
 - Large volume dilutes contaminants
-- [Adequate water enables hygiene practices like hand washing]{.correct}
+- [Adequate water enables hygiene practices like hand washing]{.correct data-explanation="Without abundant water near the home, hygiene becomes impossible. Hand washing after defecation, bathing, and cleaning require sufficient water quantity. A family conserves water if the source is far, compromising hygiene even if the water is microbiologically safe."}
 - People drink more water when it's available
 - Storage tanks require significant volumes
-
-::: {.notes}
-**Explanation:** Without abundant water near the home, hygiene becomes impossible. Hand washing after defecation, bathing, and cleaning require sufficient water quantity. A family conserves water if the source is far, compromising hygiene even if the water is microbiologically safe.
 :::
 
 ---
@@ -700,82 +705,87 @@ JavaScript library required).
 
 ---
 
-## Module 3 Assessment: MCQs (Current Module) {.smaller}
+## Self-Check: Question 1 {background-color="#FDE8E8"}
 
-### Question 1 {.quiz-question}
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 1
 
 The WHO guideline value for arsenic in drinking water is:
 
 - 0.05 mg/L
-- [0.01 mg/L]{.correct}
+- [0.01 mg/L]{.correct data-explanation="WHO guideline for arsenic is 0.01 mg/L (10 µg/L). This is based on cancer risk assessment from epidemiological studies. India also adopted 0.01 mg/L, though some arsenic-affected areas use 0.05 mg/L as interim target."}
 - 0.001 mg/L
 - 0.1 mg/L
-
-::: {.notes}
-**Explanation:** WHO guideline for arsenic is 0.01 mg/L (10 µg/L). This is based on cancer risk assessment from epidemiological studies. India also adopted 0.01 mg/L, though some arsenic-affected areas use 0.05 mg/L as interim target.
 :::
 
 ---
 
-### Question 2 {.quiz-question}
+## Self-Check: Question 2 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 2
 
 Which of the following is a water quality indicator used to detect REMOTE or intermittent fecal contamination?
 
 - E. coli
 - Total coliforms
-- [Clostridium perfringens]{.correct}
+- [Clostridium perfringens]{.correct data-explanation="Clostridium perfringens forms spores that survive harsh conditions and persist longer than vegetative bacteria. Its presence indicates remote or intermittent contamination. E. coli indicates recent contamination; it doesn&#x27;t survive long in water."}
 - Fecal streptococci
-
-::: {.notes}
-**Explanation:** *Clostridium perfringens* forms spores that survive harsh conditions and persist longer than vegetative bacteria. Its presence indicates remote or intermittent contamination. *E. coli* indicates recent contamination; it doesn't survive long in water.
 :::
 
 ---
 
-### Question 3 {.quiz-question}
+## Self-Check: Question 3 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 3
 
 The formula for calculating Tolerable Daily Intake (TDI) is:
 
 - TDI = NOAEL × UF
-- [TDI = NOAEL / UF]{.correct}
+- [TDI = NOAEL / UF]{.correct data-explanation="TDI = NOAEL / UF (or LOAEL / UF if NOAEL unavailable). We divide by uncertainty factor to account for inter/intraspecies variation and study limitations. Example: NOAEL 0.3 mg/kg/day, UF 100 → TDI = 0.003 mg/kg/day."}
 - TDI = (NOAEL / UF) × body weight
 - TDI = NOAEL - UF
-
-::: {.notes}
-**Explanation:** TDI = NOAEL / UF (or LOAEL / UF if NOAEL unavailable). We divide by uncertainty factor to account for inter/intraspecies variation and study limitations. Example: NOAEL 0.3 mg/kg/day, UF 100 → TDI = 0.003 mg/kg/day.
 :::
 
 ---
 
-### Question 4 {.quiz-question}
+## Self-Check: Question 4 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 4
 
 Gross alpha activity in drinking water should not exceed:
 
 - 0.1 Bq/L
-- [0.5 Bq/L]{.correct}
+- [0.5 Bq/L]{.correct data-explanation="WHO guideline: Gross alpha activity &lt;0.5 Bq/L, Gross beta activity &lt;1.0 Bq/L. These are screening levels; if exceeded, identify specific radionuclides (radon, radium, uranium, cesium-137, strontium-90) and assess individual doses."}
 - 1.0 Bq/L
 - 5.0 Bq/L
-
-::: {.notes}
-**Explanation:** WHO guideline: Gross alpha activity <0.5 Bq/L, Gross beta activity <1.0 Bq/L. These are screening levels; if exceeded, identify specific radionuclides (radon, radium, uranium, cesium-137, strontium-90) and assess individual doses.
 :::
 
 ---
 
-### Question 5 (Application-Based) {.quiz-question}
+## Self-Check: Question 5 (Application-Based) {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 5 (Application-Based)
 
 A contaminant has NOAEL = 0.5 mg/kg bw/day, UF = 100, P = 0.1, bw = 60 kg, C = 2 L/day. Calculate the guideline value:
 
 - 0.05 mg/L
 - 0.025 mg/L
-- [0.015 mg/L]{.correct}
+- [0.015 mg/L]{.correct data-explanation="TDI = 0.5/100 = 0.005 mg/kg/day; GV = (0.005 × 60 × 0.1) / 2 = 0.03 / 2 = 0.015 mg/L = 15 µg/L; This demonstrates application of the TDI derivation formula."}
 - 0.005 mg/L
-
-::: {.notes}
-**Explanation:** 
-TDI = 0.5/100 = 0.005 mg/kg/day
-GV = (0.005 × 60 × 0.1) / 2 = 0.03 / 2 = 0.015 mg/L = 15 µg/L
-This demonstrates application of the TDI derivation formula.
 :::
 
 ---

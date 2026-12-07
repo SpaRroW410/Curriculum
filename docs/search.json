@@ -12829,7 +12829,7 @@
     "href": "environment/env_health/water/module5_water_treatment.html#ssf-slow-sand-filtration",
     "title": "Water Treatment Purification",
     "section": "SSF: Slow Sand Filtration",
-    "text": "SSF: Slow Sand Filtration\nOperating Characteristics\nFlow Rate: 0.1-0.4 mm/hour (very slow)\nSand Specifications: - Grain size: 0.2-0.4 mm (fine sand) - Depth: 0.5-1.5 meters - Supported by gravel layer (30-40 cm) - Total surface area: ~15,000 m² per m³\nFiltration Duration: 24-72 hours for water to pass through\nPathogen Removal: 90-99% bacterial reduction",
+    "text": "SSF: Slow Sand Filtration\nOperating Characteristics\nFlow Rate: 0.1-0.4 m/hour (very slow)\nSand Specifications: - Grain size: 0.2-0.4 mm (fine sand) - Depth: 0.5-1.5 meters - Supported by gravel layer (30-40 cm) - Total surface area: ~15,000 m² per m³\nFiltration Duration: 24-72 hours for water to pass through\nPathogen Removal: 90-99% bacterial reduction",
     "crumbs": [
       "Contents",
       "Environment, Systems & Emergencies",
@@ -12913,7 +12913,7 @@
     "href": "environment/env_health/water/module5_water_treatment.html#rsf-rapid-sand-filtration",
     "title": "Water Treatment Purification",
     "section": "RSF: Rapid Sand Filtration",
-    "text": "RSF: Rapid Sand Filtration\nOperating Characteristics\nFlow Rate: 5-15 mm/hour (much faster than SSF)\nSand Specifications: - Grain size: 0.4-0.7 mm (coarser than SSF) - Depth: 0.5-1.5 meters - Supported by gravel layer - Allows faster water passage\nFiltration Duration: 2-8 hours (major advantage)\nPathogen Removal: 95-98% with pre-treatment",
+    "text": "RSF: Rapid Sand Filtration\nOperating Characteristics\nFlow Rate: 5-15 m/hour (much faster than SSF)\nSand Specifications: - Grain size: 0.4-0.7 mm (coarser than SSF) - Depth: 0.5-1.5 meters - Supported by gravel layer - Allows faster water passage\nFiltration Duration: 2-8 hours (major advantage)\nPathogen Removal: 95-98% with pre-treatment",
     "crumbs": [
       "Contents",
       "Environment, Systems & Emergencies",
@@ -12969,7 +12969,7 @@
     "href": "environment/env_health/water/module5_water_treatment.html#ssf-vs-rsf-detailed-comparison",
     "title": "Water Treatment Purification",
     "section": "SSF vs RSF: Detailed Comparison",
-    "text": "SSF vs RSF: Detailed Comparison\nParameter Analysis\n\n\n\nParameter\nSSF\nRSF\n\n\n\n\nFlow Rate\n0.1-0.4 mm/hr\n5-15 mm/hr\n\n\nSand Size\n0.2-0.4 mm\n0.4-0.7 mm\n\n\nPre-treatment\nNone\nCoagulation required\n\n\nFiltration Time\n24-72 hours\n2-8 hours\n\n\nBackwashing\nNot needed\nEvery 5-15 days\n\n\nPathogen Removal\n90-99%\n95-98%\n\n\nChemical Use\nNone\nCoagulants needed\n\n\nEnergy Required\nNil (gravity)\nPumps required\n\n\nLand Area\nLarge\nCompact\n\n\nMaintenance\nLow/simple\nFrequent/complex\n\n\nLifespan\n10-20 years\n8-15 years",
+    "text": "SSF vs RSF: Detailed Comparison\nParameter Analysis\n\n\n\nParameter\nSSF\nRSF\n\n\n\n\nFlow Rate\n0.1-0.4 m/hr\n5-15 m/hr\n\n\nSand Size\n0.2-0.4 mm\n0.4-0.7 mm\n\n\nPre-treatment\nNone\nCoagulation required\n\n\nFiltration Time\n24-72 hours\n2-8 hours\n\n\nBackwashing\nNot needed\nEvery 5-15 days\n\n\nPathogen Removal\n90-99%\n95-98%\n\n\nChemical Use\nNone\nCoagulants needed\n\n\nEnergy Required\nNil (gravity)\nPumps required\n\n\nLand Area\nLarge\nCompact\n\n\nMaintenance\nLow/simple\nFrequent/complex\n\n\nLifespan\n10-20 years\n8-15 years",
     "crumbs": [
       "Contents",
       "Environment, Systems & Emergencies",
@@ -13067,7 +13067,7 @@
     "href": "environment/env_health/water/module5_water_treatment.html#solar-powered-water-systems",
     "title": "Water Treatment Purification",
     "section": "Solar-Powered Water Systems",
-    "text": "Solar-Powered Water Systems\nRenewable Energy Integration\nSolar Disinfection (SODIS): - UV-A radiation + heat - Clear PET bottle in sunlight - Minimum exposure: 30 minutes optimal - Effective against bacteria, some viruses - NOT effective against: Cryptosporidium, Ascaris\nSolar Pumping: - Photovoltaic panels power pumps - Drives water through RO/UV systems - Sustainable for off-grid areas\nAdvantages: - ✓ No electricity costs - ✓ Scalable from household to community - ✓ Sustainable technology - ✓ Ideal for rural/remote areas\nLimitations: - ✗ Weather dependent - ✗ Lower effectiveness on cloudy days - ✗ May require backup system",
+    "text": "Solar-Powered Water Systems\nRenewable Energy Integration\nSolar Disinfection (SODIS): - UV-A radiation + heat - Clear PET bottle in sunlight - Exposure: at least 6 hours of full sun (2 days if cloudy) - Effective against bacteria, some viruses - NOT effective against: Cryptosporidium, Ascaris\nSolar Pumping: - Photovoltaic panels power pumps - Drives water through RO/UV systems - Sustainable for off-grid areas\nAdvantages: - ✓ No electricity costs - ✓ Scalable from household to community - ✓ Sustainable technology - ✓ Ideal for rural/remote areas\nLimitations: - ✗ Weather dependent - ✗ Lower effectiveness on cloudy days - ✗ May require backup system",
     "crumbs": [
       "Contents",
       "Environment, Systems & Emergencies",
@@ -13165,7 +13165,7 @@
     "href": "environment/env_health/water/module5_water_treatment.html#disinfection-method-5-solar-disinfection-sodis",
     "title": "Water Treatment Purification",
     "section": "Disinfection Method 5: Solar Disinfection (SODIS)",
-    "text": "Disinfection Method 5: Solar Disinfection (SODIS)\nHousehold-Level Solar Method\nRequirements: - Clear PET plastic bottles - Sunlight exposure - Minimum 30 minutes (longer on cloudy days)\nProcess: - UV-A radiation + heat (60-65°C) - Kills bacteria & viruses - Some viral inactivation\nEffectiveness: - ✓ Bacteria: highly effective - ✓ Viruses: effective - ✗ Protozoa: NOT effective (Cryptosporidium, Ascaris resistant)\nAdvantages: - ✓ Zero cost - ✓ No chemicals - ✓ Accessible to poorest communities - ✓ Simple to implement\nLimitations: - ✗ Weather dependent - ✗ Not effective against all pathogens - ✗ Time-consuming - ✗ Limited to small quantities",
+    "text": "Disinfection Method 5: Solar Disinfection (SODIS)\nHousehold-Level Solar Method\nRequirements: - Clear PET plastic bottles - Sunlight exposure - At least 6 hours in full sun (2 days if more than half cloudy)\nProcess: - UV-A radiation + heat (warming above about 45°C adds to the effect) - Kills bacteria & viruses - Some viral inactivation\nEffectiveness: - ✓ Bacteria: highly effective - ✓ Viruses: effective - ✗ Protozoa: NOT effective (Cryptosporidium, Ascaris resistant)\nAdvantages: - ✓ Zero cost - ✓ No chemicals - ✓ Accessible to poorest communities - ✓ Simple to implement\nLimitations: - ✗ Weather dependent - ✗ Not effective against all pathogens - ✗ Time-consuming - ✗ Limited to small quantities",
     "crumbs": [
       "Contents",
       "Environment, Systems & Emergencies",
@@ -13291,7 +13291,7 @@
     "href": "environment/env_health/water/module5_water_treatment.html#references-data-sources",
     "title": "Water Treatment Purification",
     "section": "References & Data Sources",
-    "text": "References & Data Sources\nBooks & Guidelines: - K. Park - Textbook of Preventive and Social Medicine (26th Edition) - WHO Guidelines for Drinking Water Quality (2011)\nOnline Resources: - Water.gov.in - India Water Portal - WHO Drinking Water Standards\nVideo References: - Slow Sand Filter Process [YouTube: Environmental Engineering Channel] - Rapid Sand Filter Operations [YouTube: Civil Engineering Videos] - Solar Water Disinfection [YouTube: SODIS.org]",
+    "text": "References & Data Sources\nBooks & Guidelines: - K. Park - Textbook of Preventive and Social Medicine (26th Edition) - WHO Guidelines for Drinking Water Quality (2011)\nOnline Resources: - Water.gov.in - India Water Portal - WHO Drinking Water Standards\nFurther Reading: - Eawag-Sandec: Solar water disinfection (SODIS) - SSWM Toolbox: Slow sand filtration",
     "crumbs": [
       "Contents",
       "Environment, Systems & Emergencies",
@@ -13305,7 +13305,7 @@
     "href": "environment/env_health/water/module5_water_treatment.html#questions-discussion",
     "title": "Water Treatment Purification",
     "section": "Questions & Discussion",
-    "text": "Questions & Discussion\nModule 5 Complete\nNext Steps: 1. Review key concepts 2. Complete assessment questions 3. Proceed to Module 6: Pollution & Diseases\nResources Available: - Slide deck (revisit anytime) - References section - Video links for visualization",
+    "text": "Questions & Discussion\nModule 5 Complete\nNext Steps: 1. Review key concepts 2. Complete assessment questions 3. Proceed to Module 6: Pollution & Diseases\nResources Available: - Slide deck (revisit anytime) - References section - Diagrams for visualization",
     "crumbs": [
       "Contents",
       "Environment, Systems & Emergencies",
@@ -29236,6 +29236,1132 @@
       "Contents",
       "Professionalism & Communication",
       "AETCOM: Attitude, Ethics and Communication (CM20.4)"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/module2_environment_health.html#review-one-health-question-1",
+    "href": "environment/env_health/module2_environment_health.html#review-one-health-question-1",
+    "title": "Module 2: Environment & Health Fundamentals",
+    "section": "Review: One Health, Question 1",
+    "text": "Review: One Health, Question 1\n🧡 QUESTION\n\nReview (One Health): Question 1\nAntimicrobial resistance (AMR) spreads through water systems primarily due to:\n\nInadequate chlorination of drinking water\nExcretion of antibiotics from livestock entering agricultural runoff\nNatural bacterial mutations in water bodies\nIndustrial chemical contamination",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Environment & Health Components"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/module2_environment_health.html#review-one-health-question-2",
+    "href": "environment/env_health/module2_environment_health.html#review-one-health-question-2",
+    "title": "Module 2: Environment & Health Fundamentals",
+    "section": "Review: One Health, Question 2",
+    "text": "Review: One Health, Question 2\n🧡 QUESTION\n\nReview (One Health): Question 2\nWhich of the following is a water-washed disease?\n\nLeptospirosis\nAcute Hepatitis A\nTrachoma\nLegionnaire’s Disease",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Environment & Health Components"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/module2_environment_health.html#review-one-health-question-3",
+    "href": "environment/env_health/module2_environment_health.html#review-one-health-question-3",
+    "title": "Module 2: Environment & Health Fundamentals",
+    "section": "Review: One Health, Question 3",
+    "text": "Review: One Health, Question 3\n🧡 QUESTION\n\nReview (One Health): Question 3\nThe One Health approach to cholera control would include all EXCEPT:\n\nImproving sanitation and hygiene education\nMonitoring aquatic animal health\nAdministering antibiotics to all livestock in affected areas\nProtecting water sources from contamination",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Environment & Health Components"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/module2_environment_health.html#self-check-question-1",
+    "href": "environment/env_health/module2_environment_health.html#self-check-question-1",
+    "title": "Module 2: Environment & Health Fundamentals",
+    "section": "Self-Check: Question 1",
+    "text": "Self-Check: Question 1\n🧡 QUESTION\n\nQuestion 1\nWhich component of environment is the MOST difficult to change but often most critical for health outcomes?\n\nPhysical environment\nBiological environment\nSocial environment\nBuilt (man-made) environment",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Environment & Health Components"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/module2_environment_health.html#self-check-question-2",
+    "href": "environment/env_health/module2_environment_health.html#self-check-question-2",
+    "title": "Module 2: Environment & Health Fundamentals",
+    "section": "Self-Check: Question 2",
+    "text": "Self-Check: Question 2\n🧡 QUESTION\n\nQuestion 2\nAccording to WHO, environmental sanitation is defined as:\n\nConstruction of latrines in rural areas\nControl of all factors in man’s physical environment that may affect health\nProvision of safe drinking water only\nWaste management programs",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Environment & Health Components"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/module2_environment_health.html#self-check-question-3",
+    "href": "environment/env_health/module2_environment_health.html#self-check-question-3",
+    "title": "Module 2: Environment & Health Fundamentals",
+    "section": "Self-Check: Question 3",
+    "text": "Self-Check: Question 3\n🧡 QUESTION\n\nQuestion 3\nWhich of the following is a water-based disease (pathogen spends part of life cycle in aquatic organism)?\n\nCholera\nTyphoid\nSchistosomiasis\nHepatitis A",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Environment & Health Components"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/module2_environment_health.html#self-check-question-4-application-based",
+    "href": "environment/env_health/module2_environment_health.html#self-check-question-4-application-based",
+    "title": "Module 2: Environment & Health Fundamentals",
+    "section": "Self-Check: Question 4 (Application-Based)",
+    "text": "Self-Check: Question 4 (Application-Based)\n🧡 QUESTION\n\nQuestion 4 (Application-Based)\nA village has 100% toilet coverage but diarrheal disease rates remain high. Possible reasons include all EXCEPT:\n\nContinued open defecation due to cultural norms\nLack of water for toilet use and hand washing\nPoor fecal sludge management from toilets\nInadequate antibiotic availability in the village",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Environment & Health Components"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/module2_environment_health.html#self-check-question-5",
+    "href": "environment/env_health/module2_environment_health.html#self-check-question-5",
+    "title": "Module 2: Environment & Health Fundamentals",
+    "section": "Self-Check: Question 5",
+    "text": "Self-Check: Question 5\n🧡 QUESTION\n\nQuestion 5\nThe malaria parasite both develops and multiplies inside the female Anopheles mosquito. This mode of transmission is classified as:\n\nMechanical transmission\nBiological — propagative\nBiological — cyclodevelopmental\nBiological — cyclopropagative",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Environment & Health Components"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module3_water_quality.html#review-environment-health-question-1",
+    "href": "environment/env_health/water/module3_water_quality.html#review-environment-health-question-1",
+    "title": "Module 3: Water Quality Standards & Criteria",
+    "section": "Review: Environment & Health, Question 1",
+    "text": "Review: Environment & Health, Question 1\n🧡 QUESTION\n\nReview (Environment & Health): Question 1\nThe 1972 UN Conference focused worldwide attention on:\n\nWaterborne disease epidemics\nEnvironmental hazards threatening human beings\nNuclear radiation risks\nIndustrial accidents",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Water Quality Standards"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module3_water_quality.html#review-environment-health-question-2",
+    "href": "environment/env_health/water/module3_water_quality.html#review-environment-health-question-2",
+    "title": "Module 3: Water Quality Standards & Criteria",
+    "section": "Review: Environment & Health, Question 2",
+    "text": "Review: Environment & Health, Question 2\n🧡 QUESTION\n\nReview (Environment & Health): Question 2\nWhich professional is NOT typically involved in modern environmental health programs?\n\nEpidemiologist\nPublic health engineer\nTown planner\nVeterinary surgeon",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Water Quality Standards"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module3_water_quality.html#review-environment-health-question-3",
+    "href": "environment/env_health/water/module3_water_quality.html#review-environment-health-question-3",
+    "title": "Module 3: Water Quality Standards & Criteria",
+    "section": "Review: Environment & Health, Question 3",
+    "text": "Review: Environment & Health, Question 3\n🧡 QUESTION\n\nReview (Environment & Health): Question 3\nWater quantity is as important as water quality because:\n\nLarge volume dilutes contaminants\nAdequate water enables hygiene practices like hand washing\nPeople drink more water when it’s available\nStorage tanks require significant volumes",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Water Quality Standards"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module3_water_quality.html#self-check-question-1",
+    "href": "environment/env_health/water/module3_water_quality.html#self-check-question-1",
+    "title": "Module 3: Water Quality Standards & Criteria",
+    "section": "Self-Check: Question 1",
+    "text": "Self-Check: Question 1\n🧡 QUESTION\n\nQuestion 1\nThe WHO guideline value for arsenic in drinking water is:\n\n0.05 mg/L\n0.01 mg/L\n0.001 mg/L\n0.1 mg/L",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Water Quality Standards"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module3_water_quality.html#self-check-question-2",
+    "href": "environment/env_health/water/module3_water_quality.html#self-check-question-2",
+    "title": "Module 3: Water Quality Standards & Criteria",
+    "section": "Self-Check: Question 2",
+    "text": "Self-Check: Question 2\n🧡 QUESTION\n\nQuestion 2\nWhich of the following is a water quality indicator used to detect REMOTE or intermittent fecal contamination?\n\nE. coli\nTotal coliforms\nClostridium perfringens\nFecal streptococci",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Water Quality Standards"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module3_water_quality.html#self-check-question-3",
+    "href": "environment/env_health/water/module3_water_quality.html#self-check-question-3",
+    "title": "Module 3: Water Quality Standards & Criteria",
+    "section": "Self-Check: Question 3",
+    "text": "Self-Check: Question 3\n🧡 QUESTION\n\nQuestion 3\nThe formula for calculating Tolerable Daily Intake (TDI) is:\n\nTDI = NOAEL × UF\nTDI = NOAEL / UF\nTDI = (NOAEL / UF) × body weight\nTDI = NOAEL - UF",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Water Quality Standards"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module3_water_quality.html#self-check-question-4",
+    "href": "environment/env_health/water/module3_water_quality.html#self-check-question-4",
+    "title": "Module 3: Water Quality Standards & Criteria",
+    "section": "Self-Check: Question 4",
+    "text": "Self-Check: Question 4\n🧡 QUESTION\n\nQuestion 4\nGross alpha activity in drinking water should not exceed:\n\n0.1 Bq/L\n0.5 Bq/L\n1.0 Bq/L\n5.0 Bq/L",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Water Quality Standards"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module3_water_quality.html#self-check-question-5-application-based",
+    "href": "environment/env_health/water/module3_water_quality.html#self-check-question-5-application-based",
+    "title": "Module 3: Water Quality Standards & Criteria",
+    "section": "Self-Check: Question 5 (Application-Based)",
+    "text": "Self-Check: Question 5 (Application-Based)\n🧡 QUESTION\n\nQuestion 5 (Application-Based)\nA contaminant has NOAEL = 0.5 mg/kg bw/day, UF = 100, P = 0.1, bw = 60 kg, C = 2 L/day. Calculate the guideline value:\n\n0.05 mg/L\n0.025 mg/L\n0.015 mg/L\n0.005 mg/L",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Water Quality Standards"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module4_water_sources.html#review-water-quality-standards-question-1",
+    "href": "environment/env_health/water/module4_water_sources.html#review-water-quality-standards-question-1",
+    "title": "Module 4: Water Sources & Characteristics",
+    "section": "Review: Water Quality Standards, Question 1",
+    "text": "Review: Water Quality Standards, Question 1\n🧡 QUESTION\n\nReview (Water Quality Standards): Question 1\nWhich organic contaminant has the LOWEST guideline value due to high carcinogenicity?\n\nBenzene (10 µg/L)\nVinyl chloride (0.5 µg/L)\nBenzo[a]pyrene (0.7 µg/L)\nCarbon tetrachloride (2 µg/L)",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Water Sources"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module4_water_sources.html#review-water-quality-standards-question-2",
+    "href": "environment/env_health/water/module4_water_sources.html#review-water-quality-standards-question-2",
+    "title": "Module 4: Water Sources & Characteristics",
+    "section": "Review: Water Quality Standards, Question 2",
+    "text": "Review: Water Quality Standards, Question 2\n🧡 QUESTION\n\nReview (Water Quality Standards): Question 2\nIn the TDI formula GV = (TDI × bw × P) / C, the parameter ‘P’ represents:\n\nPortion of daily water intake\nProportion of TDI allocated to drinking water\nPercentage uncertainty factor\nPopulation body weight average",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Water Sources"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module4_water_sources.html#review-water-quality-standards-question-3",
+    "href": "environment/env_health/water/module4_water_sources.html#review-water-quality-standards-question-3",
+    "title": "Module 4: Water Sources & Characteristics",
+    "section": "Review: Water Quality Standards, Question 3",
+    "text": "Review: Water Quality Standards, Question 3\n🧡 QUESTION\n\nReview (Water Quality Standards): Question 3\nStochastic effects of radiation differ from non-stochastic effects because:\n\nThey have a threshold dose below which no effect occurs\nThey are hereditary while non-stochastic are somatic\nTheir probability increases with dose but severity remains constant\nThey only occur at very high radiation doses",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Water Sources"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module4_water_sources.html#self-check-question-1",
+    "href": "environment/env_health/water/module4_water_sources.html#self-check-question-1",
+    "title": "Module 4: Water Sources & Characteristics",
+    "section": "Self-Check: Question 1",
+    "text": "Self-Check: Question 1\n🧡 QUESTION\n\nQuestion 1\nThe “safe yield” of a water source is defined as:\n\nThe maximum quantity that can be extracted without depleting the source\nThe yield adequate for 95% of the year\nThe volume meeting design period population needs\nThe flow rate during lowest rainfall season",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Water Sources"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module4_water_sources.html#self-check-question-2",
+    "href": "environment/env_health/water/module4_water_sources.html#self-check-question-2",
+    "title": "Module 4: Water Sources & Characteristics",
+    "section": "Self-Check: Question 2",
+    "text": "Self-Check: Question 2\n🧡 QUESTION\n\nQuestion 2\nWhich statement about river self-purification is CORRECT?\n\nRivers completely purify contaminated water within 10-20 km\nSelf-purification makes river water safe without treatment\nSelf-purification reduces contamination but does not eliminate pathogens or chemicals\nSunlight-induced UV disinfection is sufficient for potability",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Water Sources"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module4_water_sources.html#self-check-question-3",
+    "href": "environment/env_health/water/module4_water_sources.html#self-check-question-3",
+    "title": "Module 4: Water Sources & Characteristics",
+    "section": "Self-Check: Question 3",
+    "text": "Self-Check: Question 3\n🧡 QUESTION\n\nQuestion 3\nThe MOST important single measure to improve dug well water quality is:\n\nInstalling a hand pump\nConstructing a platform and drain\nCovering the well top with concrete slab\nMaintaining 15-meter distance from latrines",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Water Sources"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module4_water_sources.html#self-check-question-4-application-based",
+    "href": "environment/env_health/water/module4_water_sources.html#self-check-question-4-application-based",
+    "title": "Module 4: Water Sources & Characteristics",
+    "section": "Self-Check: Question 4 (Application-Based)",
+    "text": "Self-Check: Question 4 (Application-Based)\n🧡 QUESTION\n\nQuestion 4 (Application-Based)\nA village has three water source options: (A) River 2 km away requiring pumping and extensive treatment, (B) Shallow wells with nearby latrines, (C) Deep tube wells requiring drilling and pumps. Which should be prioritized?\n\nOption A - Rivers are most reliable\nOption B - Shallow wells are cheapest\nOption C - Deep tube wells despite higher cost\nUse all three sources together",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Water Sources"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module5_water_treatment.html#review-of-module-4-question-1",
+    "href": "environment/env_health/water/module5_water_treatment.html#review-of-module-4-question-1",
+    "title": "Water Treatment Purification",
+    "section": "Review of Module 4: Question 1",
+    "text": "Review of Module 4: Question 1\n\nQuestion 1: Water Quality\nWhich of the following is NOT a characteristic of deep wells?\n\nTaps water below first impervious layer\nProvides constant supply\nHighly liable to seasonal pollution\nFurnishes safest water",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Treatment"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module5_water_treatment.html#review-of-module-4-question-2",
+    "href": "environment/env_health/water/module5_water_treatment.html#review-of-module-4-question-2",
+    "title": "Water Treatment Purification",
+    "section": "Review of Module 4: Question 2",
+    "text": "Review of Module 4: Question 2\n\nQuestion 2: Water Sources\nSpring water becomes contaminated through:\n\nInadequate protective structures\nNatural purity only\nDepth alone\nRainwater mixing",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Treatment"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module5_water_treatment.html#review-of-module-4-question-3",
+    "href": "environment/env_health/water/module5_water_treatment.html#review-of-module-4-question-3",
+    "title": "Water Treatment Purification",
+    "section": "Review of Module 4: Question 3",
+    "text": "Review of Module 4: Question 3\n\nQuestion 3: Sanitary Wells\nA sanitary well lining should extend at least _____ meters above ground:\n\n0.5 meters\n0.6-0.9 meters (60-90 cm)\n1.5 meters\n2 meters",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Treatment"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module5_water_treatment.html#ssf-diagram",
+    "href": "environment/env_health/water/module5_water_treatment.html#ssf-diagram",
+    "title": "Water Treatment Purification",
+    "section": "SSF Diagram",
+    "text": "SSF Diagram\nHow a Slow Sand Filter Works\n\n\n\nSlow sand filter: supernatant water, schmutzdecke, fine sand, gravel and under-drain",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Treatment"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module5_water_treatment.html#rsf-diagram",
+    "href": "environment/env_health/water/module5_water_treatment.html#rsf-diagram",
+    "title": "Water Treatment Purification",
+    "section": "RSF Diagram",
+    "text": "RSF Diagram\nRapid Sand Filter: Treatment Train and Backwashing\n\n\n\nRapid sand filter treatment train with downward filtration and upward backwash",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Treatment"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module5_water_treatment.html#sodis-diagram",
+    "href": "environment/env_health/water/module5_water_treatment.html#sodis-diagram",
+    "title": "Water Treatment Purification",
+    "section": "SODIS Diagram",
+    "text": "SODIS Diagram\nSolar Disinfection Process\n\n\n\nSODIS: clear PET bottles in full sunlight for at least six hours",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Treatment"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module5_water_treatment.html#practice-questions-descriptive-module-5",
+    "href": "environment/env_health/water/module5_water_treatment.html#practice-questions-descriptive-module-5",
+    "title": "Water Treatment Purification",
+    "section": "Practice Questions: Descriptive (Module 5)",
+    "text": "Practice Questions: Descriptive (Module 5)\nFor written practice — work through these on paper; no auto-check for this slide.\nShort Answer Questions\n\nDescribe the role of schmutzdecke in slow sand filtration\nCompare advantages/disadvantages of household RO vs boiling\n\nLong Answer Question\n\nDesign a water treatment system for a rural village of 5,000 people with limited resources and a shallow borehole source. Justify your technology choices.",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Treatment"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module5_water_treatment.html#self-check-question-1",
+    "href": "environment/env_health/water/module5_water_treatment.html#self-check-question-1",
+    "title": "Water Treatment Purification",
+    "section": "Self-Check: Question 1",
+    "text": "Self-Check: Question 1\n\nWhich filter works mainly as a biological process, needs no chemicals and suits small rural communities?\n\nSlow sand filter\nRapid sand filter\nActivated carbon filter\nReverse osmosis unit",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Treatment"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module5_water_treatment.html#self-check-question-2",
+    "href": "environment/env_health/water/module5_water_treatment.html#self-check-question-2",
+    "title": "Water Treatment Purification",
+    "section": "Self-Check: Question 2",
+    "text": "Self-Check: Question 2\n\nIn a slow sand filter, the schmutzdecke is:\n\nA biologically active layer on the surface of the sand bed\nThe gravel support layer at the bottom\nThe coagulant added before filtration\nThe water used for backwashing",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Treatment"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module5_water_treatment.html#self-check-question-3",
+    "href": "environment/env_health/water/module5_water_treatment.html#self-check-question-3",
+    "title": "Water Treatment Purification",
+    "section": "Self-Check: Question 3",
+    "text": "Self-Check: Question 3\n\nWhich pre-treatment must come before a rapid sand filter?\n\nCoagulation and flocculation, then sedimentation\nBoiling\nOzonation only\nReverse osmosis",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Treatment"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module5_water_treatment.html#self-check-question-4",
+    "href": "environment/env_health/water/module5_water_treatment.html#self-check-question-4",
+    "title": "Water Treatment Purification",
+    "section": "Self-Check: Question 4",
+    "text": "Self-Check: Question 4\n\nWhich of the following are disadvantages of slow sand filters? (select ALL that apply)\n\nThey need a large land area\nFiltration is slow\nThey cope poorly with highly turbid water\nThey need coagulants before filtration\nThe surface layer must be scraped periodically",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Treatment"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module5_water_treatment.html#self-check-question-5",
+    "href": "environment/env_health/water/module5_water_treatment.html#self-check-question-5",
+    "title": "Water Treatment Purification",
+    "section": "Self-Check: Question 5",
+    "text": "Self-Check: Question 5\n\nA small village with a shallow borehole has low-turbidity water, a limited budget and no trained operators. The best treatment is:\n\nSlow sand filtration followed by chlorination\nRapid sand filtration with alum dosing\nOzonation followed by reverse osmosis\nActivated sludge process",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Treatment"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module5_water_treatment.html#self-check-question-6",
+    "href": "environment/env_health/water/module5_water_treatment.html#self-check-question-6",
+    "title": "Water Treatment Purification",
+    "section": "Self-Check: Question 6",
+    "text": "Self-Check: Question 6\n\nWhich disinfection method leaves a residual that continues to protect water in the distribution system?\n\nChlorination\nUltraviolet radiation\nOzonation\nBoiling",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Treatment"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module5_water_treatment.html#self-check-question-7",
+    "href": "environment/env_health/water/module5_water_treatment.html#self-check-question-7",
+    "title": "Water Treatment Purification",
+    "section": "Self-Check: Question 7",
+    "text": "Self-Check: Question 7\n\nWhich household method removes dissolved fluoride, arsenic and nitrate?\n\nReverse osmosis\nActivated carbon alone\nCloth straining\nBoiling",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Treatment"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module5_water_treatment.html#self-check-question-8",
+    "href": "environment/env_health/water/module5_water_treatment.html#self-check-question-8",
+    "title": "Water Treatment Purification",
+    "section": "Self-Check: Question 8",
+    "text": "Self-Check: Question 8\n\nSolar disinfection (SODIS) uses:\n\nClear PET bottles exposed to sunlight (UV-A and heat)\nBrown glass bottles kept in shade\nChlorine tablets dissolved in a bucket\nA UV-C lamp powered by electricity",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Treatment"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module5_water_treatment.html#self-check-question-9",
+    "href": "environment/env_health/water/module5_water_treatment.html#self-check-question-9",
+    "title": "Water Treatment Purification",
+    "section": "Self-Check: Question 9",
+    "text": "Self-Check: Question 9\n\nAssertion (A): Activated carbon alone cannot make water microbiologically safe.\nReason (R): Activated carbon removes chlorine, odour and organic compounds but does not remove microorganisms.\n\nBoth A and R are true, and R is the correct explanation of A\nBoth A and R are true, but R is NOT the correct explanation of A\nA is true, R is false\nA is false, R is true",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Treatment"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module6_pollution_diseases.html#review-of-module-5-question-1",
+    "href": "environment/env_health/water/module6_pollution_diseases.html#review-of-module-5-question-1",
+    "title": "Water Pollution & Diseases",
+    "section": "Review of Module 5: Question 1",
+    "text": "Review of Module 5: Question 1\n\nQuestion 1: SSF\nThe schmutzdecke layer in SSF performs which function?\n\nBiological filtration & predation of pathogens\nOnly mechanical straining\nChemical disinfection\nNeutralising the pH of the water",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Pollution & Diseases"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module6_pollution_diseases.html#review-of-module-5-question-2",
+    "href": "environment/env_health/water/module6_pollution_diseases.html#review-of-module-5-question-2",
+    "title": "Water Pollution & Diseases",
+    "section": "Review of Module 5: Question 2",
+    "text": "Review of Module 5: Question 2\n\nQuestion 2: Disinfection\nWhich disinfection method is most affected by water turbidity?\n\nChlorination\nUV radiation\nOzonation\nBoiling",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Pollution & Diseases"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module6_pollution_diseases.html#review-of-module-5-question-3",
+    "href": "environment/env_health/water/module6_pollution_diseases.html#review-of-module-5-question-3",
+    "title": "Water Pollution & Diseases",
+    "section": "Review of Module 5: Question 3",
+    "text": "Review of Module 5: Question 3\n\nQuestion 3: Treatment Selection\nFor emergency post-flood response, which filtration is better?\n\nSlow Sand Filter (startup 2-3 weeks)\nRapid Sand Filter (handles high turbidity immediately)\nBoth equally\nNeither suitable",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Pollution & Diseases"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module6_pollution_diseases.html#practice-questions-descriptive-module-6",
+    "href": "environment/env_health/water/module6_pollution_diseases.html#practice-questions-descriptive-module-6",
+    "title": "Water Pollution & Diseases",
+    "section": "Practice Questions: Descriptive (Module 6)",
+    "text": "Practice Questions: Descriptive (Module 6)\nFor written practice — work through these on paper; no auto-check for this slide.\nShort Answer Questions\n\nExplain how fecal streptococci differ from coliforms in contamination assessment\nDescribe the mechanism of methaemoglobinaemia from high nitrate water\n\nLong Answer Question\n\nA region has simultaneous problems: fluoride (66 mg/L), arsenic (20 μg/L), and waterborne disease outbreaks. Design a comprehensive public health intervention addressing all three.",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Pollution & Diseases"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module6_pollution_diseases.html#self-check-question-1",
+    "href": "environment/env_health/water/module6_pollution_diseases.html#self-check-question-1",
+    "title": "Water Pollution & Diseases",
+    "section": "Self-Check: Question 1",
+    "text": "Self-Check: Question 1\n\nQuestion 1\nWhich of the following is a water-washed disease, one linked to too little water for hygiene?\n\nTrachoma\nCholera\nSchistosomiasis\nTyphoid fever",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Pollution & Diseases"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module6_pollution_diseases.html#self-check-question-2",
+    "href": "environment/env_health/water/module6_pollution_diseases.html#self-check-question-2",
+    "title": "Water Pollution & Diseases",
+    "section": "Self-Check: Question 2",
+    "text": "Self-Check: Question 2\n\nQuestion 2\nWhich disease needs an aquatic snail as an intermediate host?\n\nSchistosomiasis\nCholera\nHepatitis A\nTrachoma",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Pollution & Diseases"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module6_pollution_diseases.html#self-check-question-3",
+    "href": "environment/env_health/water/module6_pollution_diseases.html#self-check-question-3",
+    "title": "Water Pollution & Diseases",
+    "section": "Self-Check: Question 3",
+    "text": "Self-Check: Question 3\n\nQuestion 3\nChronic exposure to arsenic in drinking water typically causes:\n\nSkin lesions with raised risk of skin, lung and bladder cancer\nMottling of the teeth\nBlue discoloration of infants\nSudden deafness",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Pollution & Diseases"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module6_pollution_diseases.html#self-check-question-4",
+    "href": "environment/env_health/water/module6_pollution_diseases.html#self-check-question-4",
+    "title": "Water Pollution & Diseases",
+    "section": "Self-Check: Question 4",
+    "text": "Self-Check: Question 4\n\nQuestion 4\nThe fluoride level recommended in India for protection against dental caries is about:\n\n0.5–0.8 ppm\n0.1–0.2 ppm\n1.5–3.0 ppm\nAbove 3.0 ppm",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Pollution & Diseases"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module6_pollution_diseases.html#self-check-question-5",
+    "href": "environment/env_health/water/module6_pollution_diseases.html#self-check-question-5",
+    "title": "Water Pollution & Diseases",
+    "section": "Self-Check: Question 5",
+    "text": "Self-Check: Question 5\n\nQuestion 5\nWhich of the following are WHO guideline values for drinking water? (select ALL that apply)\n\nArsenic 0.01 mg/L\nLead 0.01 mg/L\nNitrate 50 mg/L (as NO₃)\nFluoride 1.5 mg/L\nCadmium 0.03 mg/L",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Pollution & Diseases"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module6_pollution_diseases.html#self-check-question-6",
+    "href": "environment/env_health/water/module6_pollution_diseases.html#self-check-question-6",
+    "title": "Water Pollution & Diseases",
+    "section": "Self-Check: Question 6",
+    "text": "Self-Check: Question 6\n\nQuestion 6\nIndia’s main law for the control of water pollution, which set up the Central and State Pollution Control Boards, is the:\n\nWater (Prevention and Control of Pollution) Act, 1974\nFactories Act, 1948\nEpidemic Diseases Act, 1897\nIndian Easements Act, 1882",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Pollution & Diseases"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module6_pollution_diseases.html#self-check-question-7",
+    "href": "environment/env_health/water/module6_pollution_diseases.html#self-check-question-7",
+    "title": "Water Pollution & Diseases",
+    "section": "Self-Check: Question 7",
+    "text": "Self-Check: Question 7\n\nQuestion 7\nA high biochemical oxygen demand (BOD) in a river indicates:\n\nA large load of biodegradable organic pollution\nVery clean, oxygen-rich water\nHigh water hardness\nRadioactive contamination",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Pollution & Diseases"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module6_pollution_diseases.html#self-check-question-8",
+    "href": "environment/env_health/water/module6_pollution_diseases.html#self-check-question-8",
+    "title": "Water Pollution & Diseases",
+    "section": "Self-Check: Question 8",
+    "text": "Self-Check: Question 8\n\nQuestion 8\nAssertion (A): Excess fertiliser runoff can cause algal blooms in lakes.\nReason (R): Excess nitrogen and phosphorus feed algal growth, which later depletes the oxygen in the water.\n\nBoth A and R are true, and R is the correct explanation of A\nBoth A and R are true, but R is NOT the correct explanation of A\nA is true, R is false\nA is false, R is true",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Pollution & Diseases"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module6_pollution_diseases.html#self-check-question-9",
+    "href": "environment/env_health/water/module6_pollution_diseases.html#self-check-question-9",
+    "title": "Water Pollution & Diseases",
+    "section": "Self-Check: Question 9",
+    "text": "Self-Check: Question 9\n\nQuestion 9\nA village’s well water has fluoride 3.5 mg/L and many children have mottled teeth. A safe, uncontaminated well exists 300 m away. The cheapest first step is to:\n\nSwitch to the uncontaminated source\nBoil the water before drinking\nAdd chlorine to the well\nGive children ORS",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Pollution & Diseases"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module7_surveillance.html#review-of-module-6-question-1",
+    "href": "environment/env_health/water/module7_surveillance.html#review-of-module-6-question-1",
+    "title": "Water Surveillance & Monitoring",
+    "section": "Review of Module 6: Question 1",
+    "text": "Review of Module 6: Question 1\n\nQuestion 1: Indicators\nWhich is the most specific indicator of faecal contamination?\n\nTotal coliforms\nEscherichia coli\nPhysical turbidity\nColour intensity",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Surveillance"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module7_surveillance.html#review-of-module-6-question-2",
+    "href": "environment/env_health/water/module7_surveillance.html#review-of-module-6-question-2",
+    "title": "Water Surveillance & Monitoring",
+    "section": "Review of Module 6: Question 2",
+    "text": "Review of Module 6: Question 2\n\nQuestion 2: Health Associations\nHigh nitrate water primarily affects which age group through cyanosis?\n\nAdults\nInfants &lt;6 months\nElderly\nAll ages equally",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Surveillance"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module7_surveillance.html#review-of-module-6-question-3",
+    "href": "environment/env_health/water/module7_surveillance.html#review-of-module-6-question-3",
+    "title": "Water Surveillance & Monitoring",
+    "section": "Review of Module 6: Question 3",
+    "text": "Review of Module 6: Question 3\n\nQuestion 3: Arsenic Risk\nHow many Indians are at risk from excess arsenic in water?\n\n1 million\n10 million\n50 million\n100 million",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Surveillance"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module7_surveillance.html#practice-questions-descriptive-module-7",
+    "href": "environment/env_health/water/module7_surveillance.html#practice-questions-descriptive-module-7",
+    "title": "Water Surveillance & Monitoring",
+    "section": "Practice Questions: Descriptive (Module 7)",
+    "text": "Practice Questions: Descriptive (Module 7)\nFor written practice — work through these on paper; no auto-check for this slide.\nShort Answer Questions\n\nExplain the difference between E. coli and total coliforms in water surveillance\nDescribe proper water sample collection to prevent contamination\n\nLong Answer Question\n\nDesign a comprehensive surveillance program for a small piped water system serving 50,000 people. Include: monitoring frequency, testing methods, response protocols, and capacity requirements.",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Surveillance"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module7_surveillance.html#self-check-question-1",
+    "href": "environment/env_health/water/module7_surveillance.html#self-check-question-1",
+    "title": "Water Surveillance & Monitoring",
+    "section": "Self-Check: Question 1",
+    "text": "Self-Check: Question 1\n\nQuestion 1\nA cross-connection in a water supply is:\n\nAn unprotected link between drinking water and a non-potable or sewage system\nTwo pipes joined to increase pressure\nA valve that prevents any back flow\nA connection between two storage tanks of safe water",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Surveillance"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module7_surveillance.html#self-check-question-2",
+    "href": "environment/env_health/water/module7_surveillance.html#self-check-question-2",
+    "title": "Water Surveillance & Monitoring",
+    "section": "Self-Check: Question 2",
+    "text": "Self-Check: Question 2\n\nQuestion 2\nWhich measure best prevents contamination through cross-connections?\n\nPhysical separation of potable and non-potable lines\nIncreasing the chlorine dose\nFrequent boiling advisories\nUsing wider pipes",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Surveillance"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module7_surveillance.html#self-check-question-3",
+    "href": "environment/env_health/water/module7_surveillance.html#self-check-question-3",
+    "title": "Water Surveillance & Monitoring",
+    "section": "Self-Check: Question 3",
+    "text": "Self-Check: Question 3\n\nQuestion 3\nAfter collection, a water sample for bacteriological testing should reach the laboratory:\n\nWithin about 24 hours, kept chilled\nWithin a week, kept at room temperature\nOnly after the container is rinsed with tap water\nIn a metal container, in sunlight",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Surveillance"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module7_surveillance.html#self-check-question-4",
+    "href": "environment/env_health/water/module7_surveillance.html#self-check-question-4",
+    "title": "Water Surveillance & Monitoring",
+    "section": "Self-Check: Question 4",
+    "text": "Self-Check: Question 4\n\nQuestion 4\nIn the multiple-tube presumptive coliform test, gas in a lactose broth tube shows:\n\nPresumptive coliforms, not necessarily of faecal origin, needing confirmation\nConfirmed Escherichia coli\nFree of faecal contamination\nPresence of enteric viruses",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Surveillance"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module7_surveillance.html#self-check-question-5",
+    "href": "environment/env_health/water/module7_surveillance.html#self-check-question-5",
+    "title": "Water Surveillance & Monitoring",
+    "section": "Self-Check: Question 5",
+    "text": "Self-Check: Question 5\n\nQuestion 5\nWhich method gives a direct quantitative count after filtering a water sample through a 0.45 µm membrane?\n\nMembrane filtration technique\nMultiple-tube method\nNephelometry\nEDTA titration",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Surveillance"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module7_surveillance.html#self-check-question-6",
+    "href": "environment/env_health/water/module7_surveillance.html#self-check-question-6",
+    "title": "Water Surveillance & Monitoring",
+    "section": "Self-Check: Question 6",
+    "text": "Self-Check: Question 6\n\nQuestion 6\nFree and total residual chlorine in water is measured by the:\n\nDPD method\nEDTA titration\nNephelometer\nAtomic absorption spectrophotometry",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Surveillance"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module7_surveillance.html#self-check-question-7",
+    "href": "environment/env_health/water/module7_surveillance.html#self-check-question-7",
+    "title": "Water Surveillance & Monitoring",
+    "section": "Self-Check: Question 7",
+    "text": "Self-Check: Question 7\n\nQuestion 7\nA routine test of a municipal supply shows E. coli in a 100 mL sample. The most appropriate immediate action is to:\n\nRe-test to verify, trace the source, and alert the health and water authorities\nIgnore it, because E. coli is harmless\nWait for the next monthly report\nStop all sampling until the next quarter",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Surveillance"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module7_surveillance.html#self-check-question-8",
+    "href": "environment/env_health/water/module7_surveillance.html#self-check-question-8",
+    "title": "Water Surveillance & Monitoring",
+    "section": "Self-Check: Question 8",
+    "text": "Self-Check: Question 8\n\nQuestion 8\nWhich of the following are among the 11 recommended surveillance activities? (select ALL that apply)\n\nSanitary surveys\nWatershed protection\nCertification of operators\nCross-connection control\nPrice regulation of bottled water",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Surveillance"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module7_surveillance.html#self-check-question-9",
+    "href": "environment/env_health/water/module7_surveillance.html#self-check-question-9",
+    "title": "Water Surveillance & Monitoring",
+    "section": "Self-Check: Question 9",
+    "text": "Self-Check: Question 9\n\nQuestion 9\nAssertion (A): Positive results from rapid field tests should be confirmed in a laboratory.\nReason (R): Rapid tests are less specific than laboratory methods and are meant for screening.\n\nBoth A and R are true, and R is the correct explanation of A\nBoth A and R are true, but R is NOT the correct explanation of A\nA is true, R is false\nA is false, R is true",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Surveillance"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module8_safe_water_india.html#review-of-module-7-question-1",
+    "href": "environment/env_health/water/module8_safe_water_india.html#review-of-module-7-question-1",
+    "title": "Safe Water Provision in India",
+    "section": "Review of Module 7: Question 1",
+    "text": "Review of Module 7: Question 1\n\nQuestion 1: Surveillance\nWhat is the primary purpose of Clostridium perfringens testing?\n\nIndicate recent contamination\nIndicate remote/past contamination (spore resistance)\nDiagnose patient infection\nMonitor chlorination effectiveness",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Safe Water in India"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module8_safe_water_india.html#review-of-module-7-question-2",
+    "href": "environment/env_health/water/module8_safe_water_india.html#review-of-module-7-question-2",
+    "title": "Safe Water Provision in India",
+    "section": "Review of Module 7: Question 2",
+    "text": "Review of Module 7: Question 2\n\nQuestion 2: Sampling\nWhat should NOT be done during water sample collection?\n\nUse sterile container\nRinse container with tap water before collection\nCollect aseptically\nRecord time & location",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Safe Water in India"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module8_safe_water_india.html#review-of-module-7-question-3",
+    "href": "environment/env_health/water/module8_safe_water_india.html#review-of-module-7-question-3",
+    "title": "Safe Water Provision in India",
+    "section": "Review of Module 7: Question 3",
+    "text": "Review of Module 7: Question 3\n\nQuestion 3: Microbiological\nWhat is the drinking water standard for E. coli?\n\nUp to 1 CFU/100 mL\nAbsent (0 CFU/100 mL)\n&lt;10 CFU/100 mL\n&lt;100 CFU/100 mL",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Safe Water in India"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module8_safe_water_india.html#practice-questions-descriptive-module-8",
+    "href": "environment/env_health/water/module8_safe_water_india.html#practice-questions-descriptive-module-8",
+    "title": "Safe Water Provision in India",
+    "section": "Practice Questions: Descriptive (Module 8)",
+    "text": "Practice Questions: Descriptive (Module 8)\nFor written practice — work through these on paper; no auto-check for this slide.\nShort Answer Questions\n\nWhat are the 4 criteria defining a Problem Village? Provide one mitigation strategy for each.\nExplain the gap between Census 2011 “safe water access” (94%) and actual safe water provision in India\n\nLong Answer Question\n\nYou are assigned as Public Health Officer for a district with 5,000 problem villages. Design a prioritized 3-year intervention strategy addressing: fluoride contamination (2,000 villages), distance issues (2,500 villages), and water quality surveillance (all villages). Include budget allocation, community participation, and sustainability measures.",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Safe Water in India"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module8_safe_water_india.html#self-check-question-1",
+    "href": "environment/env_health/water/module8_safe_water_india.html#self-check-question-1",
+    "title": "Safe Water Provision in India",
+    "section": "Self-Check: Question 1",
+    "text": "Self-Check: Question 1\n\nQuestion 1\nThe Directive Principle that makes raising the level of nutrition and improving public health a duty of the State is Article:\n\n47\n14\n19\n32",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Safe Water in India"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module8_safe_water_india.html#self-check-question-2",
+    "href": "environment/env_health/water/module8_safe_water_india.html#self-check-question-2",
+    "title": "Safe Water Provision in India",
+    "section": "Self-Check: Question 2",
+    "text": "Self-Check: Question 2\n\nQuestion 2\nA village is classed as a ‘problem village’ for distance if no safe water source is available within:\n\n1.6 km\n0.5 km\n3 km\n5 km",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Safe Water in India"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module8_safe_water_india.html#self-check-question-3",
+    "href": "environment/env_health/water/module8_safe_water_india.html#self-check-question-3",
+    "title": "Safe Water Provision in India",
+    "section": "Self-Check: Question 3",
+    "text": "Self-Check: Question 3\n\nQuestion 3\nA village qualifies as a ‘problem village’ for depth if safe water is available only at a depth exceeding:\n\n15 metres\n5 metres\n10 metres\n30 metres",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Safe Water in India"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module8_safe_water_india.html#self-check-question-4",
+    "href": "environment/env_health/water/module8_safe_water_india.html#self-check-question-4",
+    "title": "Safe Water Provision in India",
+    "section": "Self-Check: Question 4",
+    "text": "Self-Check: Question 4\n\nQuestion 4\nWhich of the following qualify a village as a ‘problem village’? (ANY ONE is enough; select ALL that apply)\n\nNo safe source within 1.6 km\nSafe water only at depth over 15 m\nWater with excess fluoride, arsenic, iron or salinity\nSource exposed to the risk of cholera\nPopulation above 5,000",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Safe Water in India"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module8_safe_water_india.html#self-check-question-5",
+    "href": "environment/env_health/water/module8_safe_water_india.html#self-check-question-5",
+    "title": "Safe Water Provision in India",
+    "section": "Self-Check: Question 5",
+    "text": "Self-Check: Question 5\n\nQuestion 5\nCensus 2011 reported that about 94% of rural households had access to ‘safe’ drinking water. The main limitation of this figure is that it:\n\nCounts improved sources and does not verify quality, continuity or quantity\nIncluded only urban households\nCounted only piped supply\nWas based on bacteriological testing of every source",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Safe Water in India"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module8_safe_water_india.html#self-check-question-6",
+    "href": "environment/env_health/water/module8_safe_water_india.html#self-check-question-6",
+    "title": "Safe Water Provision in India",
+    "section": "Self-Check: Question 6",
+    "text": "Self-Check: Question 6\n\nQuestion 6\nThe Jal Jeevan Mission (2019) aims to provide every rural household with:\n\nA functional household tap connection\nA communal hand pump\nBottled water\nA water tanker once a week",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Safe Water in India"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module8_safe_water_india.html#self-check-question-7",
+    "href": "environment/env_health/water/module8_safe_water_india.html#self-check-question-7",
+    "title": "Safe Water Provision in India",
+    "section": "Self-Check: Question 7",
+    "text": "Self-Check: Question 7\n\nQuestion 7\nThe acceptable pH range for drinking water under IS 10500 is:\n\n6.5–8.5\n5.0–6.0\n7.5–9.5\n9.0–11.0",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Safe Water in India"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module8_safe_water_india.html#self-check-question-8",
+    "href": "environment/env_health/water/module8_safe_water_india.html#self-check-question-8",
+    "title": "Safe Water Provision in India",
+    "section": "Self-Check: Question 8",
+    "text": "Self-Check: Question 8\n\nQuestion 8\nWhich method can remove excess fluoride from a community water supply?\n\nActivated alumina or alum precipitation\nBoiling\nChlorination\nStraining through cloth",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Safe Water in India"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module8_safe_water_india.html#self-check-question-9",
+    "href": "environment/env_health/water/module8_safe_water_india.html#self-check-question-9",
+    "title": "Safe Water Provision in India",
+    "section": "Self-Check: Question 9",
+    "text": "Self-Check: Question 9\n\nQuestion 9\nAssertion (A): Intermittent water supply increases the risk of contamination.\nReason (R): When pipes empty, low pressure can let contaminated water enter through leaks and joints.\n\nBoth A and R are true, and R is the correct explanation of A\nBoth A and R are true, but R is NOT the correct explanation of A\nA is true, R is false\nA is false, R is true",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Safe Water in India"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module5_water_treatment.html#review-of-module-4-question-1-water-quality",
+    "href": "environment/env_health/water/module5_water_treatment.html#review-of-module-4-question-1-water-quality",
+    "title": "Water Treatment Purification",
+    "section": "Review of Module 4: Question 1 (Water Quality)",
+    "text": "Review of Module 4: Question 1 (Water Quality)\n\nWhich of the following is NOT a characteristic of deep wells?\n\nTaps water below first impervious layer\nProvides constant supply\nHighly liable to seasonal pollution\nFurnishes safest water",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Treatment"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module5_water_treatment.html#review-of-module-4-question-2-water-sources",
+    "href": "environment/env_health/water/module5_water_treatment.html#review-of-module-4-question-2-water-sources",
+    "title": "Water Treatment Purification",
+    "section": "Review of Module 4: Question 2 (Water Sources)",
+    "text": "Review of Module 4: Question 2 (Water Sources)\n\nSpring water becomes contaminated through:\n\nInadequate protective structures\nNatural purity only\nDepth alone\nRainwater mixing",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Treatment"
+    ]
+  },
+  {
+    "objectID": "environment/env_health/water/module5_water_treatment.html#review-of-module-4-question-3-sanitary-wells",
+    "href": "environment/env_health/water/module5_water_treatment.html#review-of-module-4-question-3-sanitary-wells",
+    "title": "Water Treatment Purification",
+    "section": "Review of Module 4: Question 3 (Sanitary Wells)",
+    "text": "Review of Module 4: Question 3 (Sanitary Wells)\n\nA sanitary well lining should extend at least _____ meters above ground:\n\n0.5 meters\n0.6-0.9 meters (60-90 cm)\n1.5 meters\n2 meters",
+    "crumbs": [
+      "Contents",
+      "Environment, Systems & Emergencies",
+      "Environment and Health",
+      "Water and Health",
+      "Treatment"
     ]
   }
 ]

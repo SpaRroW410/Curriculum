@@ -8,11 +8,12 @@ format:
     theme: dark
     transition: slide
     center: true
-    footer: "[← Previous](module7_surveillance.html) | [Top](#home) | [Contents](../../../intro.html) | Module 3/8 | [Next →](module9_quiz.html)"
+    footer: "[← Previous](module7_surveillance.html) | [Top](#home) | [Contents](../../../intro.html) | Module 8/8 | [Next →](module9_quiz.html)"
     width: 1200
     height: 720
 echo: false
 revealjs-plugins:
+  - parmsam/quiz
   - local/autosize
 ---
 
@@ -59,39 +60,42 @@ Government Norms | Census 2011 Data | Problem Villages | Chemical Challenges | S
 
 ---
 
-## Assessment: Previous Module {.quiz}
+::: {.quiz-question}
+### Review of Module 7: Question 1 (Surveillance)
 
-### Question 1: Surveillance
-**What is the primary purpose of Clostridium perfringens testing?**
+What is the primary purpose of Clostridium perfringens testing?
 
-- [ ] Indicate recent contamination
-- [x] Indicate remote/past contamination (spore resistance)
-- [ ] Diagnose patient infection
-- [ ] Monitor chlorination effectiveness
-
----
-
-## Assessment: Previous Module {.quiz}
-
-### Question 2: Sampling
-**What should NOT be done during water sample collection?**
-
-- [ ] Use sterile container
-- [x] Rinse container with tap water before collection
-- [ ] Collect aseptically
-- [ ] Record time & location
+- Indicate recent contamination
+- [Indicate remote/past contamination (spore resistance)]{.correct data-explanation="Clostridium perfringens forms spores that survive longer than vegetative bacteria, so its presence points to remote or past contamination and helps judge treatment efficacy. E. coli indicates recent contamination."}
+- Diagnose patient infection
+- Monitor chlorination effectiveness
+:::
 
 ---
 
-## Assessment: Previous Module {.quiz}
+::: {.quiz-question}
+### Review of Module 7: Question 2 (Sampling)
 
-### Question 3: Microbiological
-**What is the drinking water standard for E. coli?**
+What should NOT be done during water sample collection?
 
-- [ ] <1 CFU/100 mL
-- [x] Absent (0 CFU/100 mL)
-- [ ] <10 CFU/100 mL
-- [ ] <100 CFU/100 mL
+- Use sterile container
+- [Rinse container with tap water before collection]{.correct data-explanation="A bacteriological sample is collected aseptically in a sterile container, with time and place recorded. The container must not be rinsed, because rinsing can contaminate it or wash out the preservative."}
+- Collect aseptically
+- Record time & location
+:::
+
+---
+
+::: {.quiz-question}
+### Review of Module 7: Question 3 (Microbiological)
+
+What is the drinking water standard for E. coli?
+
+- Up to 1 CFU/100 mL
+- [Absent (0 CFU/100 mL)]{.correct data-explanation="Drinking water must contain no E. coli in 100 mL. Any positive result means faecal contamination and needs immediate action."}
+- <10 CFU/100 mL
+- <100 CFU/100 mL
+:::
 
 ---
 
@@ -737,24 +741,138 @@ Government Norms | Census 2011 Data | Problem Villages | Chemical Challenges | S
 
 ---
 
-## End of Module 8 {.center}
+## Practice Questions: Descriptive (Module 8)
 
-### Final Assessment Coming
+**For written practice — work through these on paper; no auto-check for this slide.**
 
-**You will now be assessed on:**
+**Short Answer Questions**
 
-1. Government norms & IS 10500
-2. Census 2011 data interpretation
-3. Problem village criteria & solutions
-4. Chemical challenges (fluoride, arsenic)
-5. Jal Jeevan Mission understanding
-
-**Short Answer Questions (2):**
 1. What are the 4 criteria defining a Problem Village? Provide one mitigation strategy for each.
 2. Explain the gap between Census 2011 "safe water access" (94%) and actual safe water provision in India
 
-**Long Answer Question (1):**
-You are assigned as Public Health Officer for a district with 5,000 problem villages. Design a prioritized 3-year intervention strategy addressing: fluoride contamination (2,000 villages), distance issues (2,500 villages), and water quality surveillance (all villages). Include budget allocation, community participation, and sustainability measures.
+**Long Answer Question**
+
+3. You are assigned as Public Health Officer for a district with 5,000 problem villages. Design a prioritized 3-year intervention strategy addressing: fluoride contamination (2,000 villages), distance issues (2,500 villages), and water quality surveillance (all villages). Include budget allocation, community participation, and sustainability measures.
+
+---
+
+::: {.quiz-question}
+### Self-Check: Question 1
+
+The Directive Principle that makes raising the level of nutrition and improving public health a duty of the State is Article:
+
+- [47]{.correct data-explanation="Article 47 directs the State to raise the standard of living and improve public health. The Supreme Court has also read safe water into the right to life under Article 21."}
+- 14
+- 19
+- 32
+:::
+
+---
+
+::: {.quiz-question}
+### Self-Check: Question 2
+
+A village is classed as a 'problem village' for distance if no safe water source is available within:
+
+- [1.6 km]{.correct data-explanation="The criterion is that safe water is not available within 1.6 km of the habitation."}
+- 0.5 km
+- 3 km
+- 5 km
+:::
+
+---
+
+::: {.quiz-question}
+### Self-Check: Question 3
+
+A village qualifies as a 'problem village' for depth if safe water is available only at a depth exceeding:
+
+- [15 metres]{.correct data-explanation="If the safe source lies deeper than 15 m, ordinary hand pumps cannot reach it, so the village is counted as a problem village."}
+- 5 metres
+- 10 metres
+- 30 metres
+:::
+
+---
+
+::: {.quiz-question .quiz-multiple}
+### Self-Check: Question 4
+
+Which of the following qualify a village as a 'problem village'? (ANY ONE is enough; select ALL that apply)
+
+- [No safe source within 1.6 km]{.correct data-explanation="The four criteria are distance, depth, chemical contamination and exposure to epidemic disease risk (cholera). Population size is not a criterion."}
+- [Safe water only at depth over 15 m]{.correct}
+- [Water with excess fluoride, arsenic, iron or salinity]{.correct}
+- [Source exposed to the risk of cholera]{.correct}
+- Population above 5,000
+:::
+
+---
+
+::: {.quiz-question}
+### Self-Check: Question 5
+
+Census 2011 reported that about 94% of rural households had access to 'safe' drinking water. The main limitation of this figure is that it:
+
+- [Counts improved sources and does not verify quality, continuity or quantity]{.correct data-explanation="&#x27;Improved source&#x27; is not the same as safe water. The census did not test quality, check whether supply was continuous, or measure litres per person."}
+- Included only urban households
+- Counted only piped supply
+- Was based on bacteriological testing of every source
+:::
+
+---
+
+::: {.quiz-question}
+### Self-Check: Question 6
+
+The Jal Jeevan Mission (2019) aims to provide every rural household with:
+
+- [A functional household tap connection]{.correct data-explanation="The mission&#x27;s goal is a functional household tap connection (FHTC) with adequate quantity, safe quality and regular supply, with community participation."}
+- A communal hand pump
+- Bottled water
+- A water tanker once a week
+:::
+
+---
+
+::: {.quiz-question}
+### Self-Check: Question 7
+
+The acceptable pH range for drinking water under IS 10500 is:
+
+- [6.5–8.5]{.correct data-explanation="Both IS 10500 and the WHO acceptability range are 6.5–8.5."}
+- 5.0–6.0
+- 7.5–9.5
+- 9.0–11.0
+:::
+
+---
+
+::: {.quiz-question}
+### Self-Check: Question 8
+
+Which method can remove excess fluoride from a community water supply?
+
+- [Activated alumina or alum precipitation]{.correct data-explanation="Defluoridation uses activated alumina, alum-based precipitation (the Nalgonda technique) or RO. Boiling, chlorination and cloth do not remove dissolved fluoride."}
+- Boiling
+- Chlorination
+- Straining through cloth
+:::
+
+---
+
+::: {.quiz-question}
+### Self-Check: Question 9
+
+**Assertion (A):** Intermittent water supply increases the risk of contamination.
+
+**Reason (R):** When pipes empty, low pressure can let contaminated water enter through leaks and joints.
+
+- [Both A and R are true, and R is the correct explanation of A]{.correct data-explanation="Both are true, and the reason explains the assertion. Continuous (24×7) supply keeps pipes under pressure and is the target of the Jal Jeevan Mission."}
+- Both A and R are true, but R is NOT the correct explanation of A
+- A is true, R is false
+- A is false, R is true
+:::
 
 ---
 

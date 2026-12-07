@@ -8,11 +8,12 @@ format:
     theme: dark
     transition: slide
     center: true
-    footer: "[← Previous](module6_pollution_diseases.html) | [Top](#home) | [Contents](../../../intro.html) | Module 3/8 | [Next →](module8_safe_water_india.html)"
+    footer: "[← Previous](module6_pollution_diseases.html) | [Top](#home) | [Contents](../../../intro.html) | Module 7/8 | [Next →](module8_safe_water_india.html)"
     width: 1200
     height: 720
 echo: false
 revealjs-plugins:
+  - parmsam/quiz
   - local/autosize
 ---
 
@@ -58,39 +59,42 @@ Surveillance Framework | 11-Point Activities | Sampling | Testing Methods | Qual
 
 ---
 
-## Assessment: Previous Module {.quiz}
+::: {.quiz-question}
+### Review of Module 6: Question 1 (Indicators)
 
-### Question 1: Indicators
-**Which is the most specific indicator of fecal contamination?**
+Which is the most specific indicator of faecal contamination?
 
-- [ ] Total coliforms
-- [x] Fecal streptococci
-- [ ] Physical turbidity
-- [ ] Color intensity
-
----
-
-## Assessment: Previous Module {.quiz}
-
-### Question 2: Health Associations
-**High nitrate water primarily affects which age group through cyanosis?**
-
-- [ ] Adults
-- [x] Infants <6 months
-- [ ] Elderly
-- [ ] All ages equally
+- Total coliforms
+- [Escherichia coli]{.correct data-explanation="E. coli is the most specific indicator of faecal contamination: it lives almost only in the gut of humans and animals. Total coliforms also include environmental species, and turbidity and colour are physical, non-specific measures."}
+- Physical turbidity
+- Colour intensity
+:::
 
 ---
 
-## Assessment: Previous Module {.quiz}
+::: {.quiz-question}
+### Review of Module 6: Question 2 (Health Associations)
 
-### Question 3: Arsenic Risk
-**How many Indians are at risk from excess arsenic in water?**
+High nitrate water primarily affects which age group through cyanosis?
 
-- [ ] 1 million
-- [x] 10 million
-- [ ] 50 million
-- [ ] 100 million
+- Adults
+- [Infants <6 months]{.correct data-explanation="Nitrate is converted to nitrite in the infant gut; nitrite turns haemoglobin into methaemoglobin, which cannot carry oxygen (blue baby syndrome). Infants under 6 months, especially bottle-fed, are most at risk."}
+- Elderly
+- All ages equally
+:::
+
+---
+
+::: {.quiz-question}
+### Review of Module 6: Question 3 (Arsenic Risk)
+
+How many Indians are at risk from excess arsenic in water?
+
+- 1 million
+- [10 million]{.correct data-explanation="About 10 million people in India, mainly in West Bengal and Assam, are at risk from excess arsenic in groundwater. (About 66 million are at risk from excess fluoride.)"}
+- 50 million
+- 100 million
+:::
 
 ---
 
@@ -949,24 +953,138 @@ Surveillance Framework | 11-Point Activities | Sampling | Testing Methods | Qual
 
 ---
 
-## End of Module 7 {.center}
+## Practice Questions: Descriptive (Module 7)
 
-### Assessment Questions Coming
+**For written practice — work through these on paper; no auto-check for this slide.**
 
-**You will now be assessed on:**
+**Short Answer Questions**
 
-1. 11-point surveillance framework
-2. Sampling procedures & aseptic technique
-3. Bacteriological testing methods
-4. Quality standards & interpretation
-5. Outbreak response protocols
-
-**Short Answer Questions (2):**
 1. Explain the difference between E. coli and total coliforms in water surveillance
 2. Describe proper water sample collection to prevent contamination
 
-**Long Answer Question (1):**
-Design a comprehensive surveillance program for a small piped water system serving 50,000 people. Include: monitoring frequency, testing methods, response protocols, and capacity requirements.
+**Long Answer Question**
+
+3. Design a comprehensive surveillance program for a small piped water system serving 50,000 people. Include: monitoring frequency, testing methods, response protocols, and capacity requirements.
+
+---
+
+::: {.quiz-question}
+### Self-Check: Question 1
+
+A cross-connection in a water supply is:
+
+- [An unprotected link between drinking water and a non-potable or sewage system]{.correct data-explanation="A cross-connection lets contaminated water enter the drinking supply, for example through back-siphonage. Physical separation, air gaps and check valves prevent it."}
+- Two pipes joined to increase pressure
+- A valve that prevents any back flow
+- A connection between two storage tanks of safe water
+:::
+
+---
+
+::: {.quiz-question}
+### Self-Check: Question 2
+
+Which measure best prevents contamination through cross-connections?
+
+- [Physical separation of potable and non-potable lines]{.correct data-explanation="Physical separation is the most reliable barrier. Air gaps, check valves and vacuum breakers are the next best protections."}
+- Increasing the chlorine dose
+- Frequent boiling advisories
+- Using wider pipes
+:::
+
+---
+
+::: {.quiz-question}
+### Self-Check: Question 3
+
+After collection, a water sample for bacteriological testing should reach the laboratory:
+
+- [Within about 24 hours, kept chilled]{.correct data-explanation="Bacteria multiply in stored samples, so samples are kept cool (about 4 °C) and delivered within 24 hours in a sterile container, with date, time and place recorded."}
+- Within a week, kept at room temperature
+- Only after the container is rinsed with tap water
+- In a metal container, in sunlight
+:::
+
+---
+
+::: {.quiz-question}
+### Self-Check: Question 4
+
+In the multiple-tube presumptive coliform test, gas in a lactose broth tube shows:
+
+- [Presumptive coliforms, not necessarily of faecal origin, needing confirmation]{.correct data-explanation="Gas from lactose fermentation indicates coliforms but is not specific to faeces. Confirmation uses EMB agar, Gram staining and biochemical tests."}
+- Confirmed Escherichia coli
+- Free of faecal contamination
+- Presence of enteric viruses
+:::
+
+---
+
+::: {.quiz-question}
+### Self-Check: Question 5
+
+Which method gives a direct quantitative count after filtering a water sample through a 0.45 µm membrane?
+
+- [Membrane filtration technique]{.correct data-explanation="In membrane filtration, bacteria are trapped on the membrane, which is placed on selective media and incubated, and the colonies are counted directly."}
+- Multiple-tube method
+- Nephelometry
+- EDTA titration
+:::
+
+---
+
+::: {.quiz-question}
+### Self-Check: Question 6
+
+Free and total residual chlorine in water is measured by the:
+
+- [DPD method]{.correct data-explanation="DPD (diethyl-p-phenylenediamine) gives a colour proportional to residual chlorine. EDTA titration measures hardness, a nephelometer turbidity, and AAS metals."}
+- EDTA titration
+- Nephelometer
+- Atomic absorption spectrophotometry
+:::
+
+---
+
+::: {.quiz-question}
+### Self-Check: Question 7
+
+A routine test of a municipal supply shows E. coli in a 100 mL sample. The most appropriate immediate action is to:
+
+- [Re-test to verify, trace the source, and alert the health and water authorities]{.correct data-explanation="E. coli should be absent from drinking water. The response is to verify the result, identify the source and population at risk, and notify authorities, with a boil-water notice if needed."}
+- Ignore it, because E. coli is harmless
+- Wait for the next monthly report
+- Stop all sampling until the next quarter
+:::
+
+---
+
+::: {.quiz-question .quiz-multiple}
+### Self-Check: Question 8
+
+Which of the following are among the 11 recommended surveillance activities? (select ALL that apply)
+
+- [Sanitary surveys]{.correct data-explanation="The 11 activities cover source approval, watershed protection, approval of construction and operating procedures, sanitary surveys, monitoring, operator certification, regulation of treatment chemicals, cross-connection control, back-flow prevention, leak detection and codes of practice. Pricing is not among them."}
+- [Watershed protection]{.correct}
+- [Certification of operators]{.correct}
+- [Cross-connection control]{.correct}
+- Price regulation of bottled water
+:::
+
+---
+
+::: {.quiz-question}
+### Self-Check: Question 9
+
+**Assertion (A):** Positive results from rapid field tests should be confirmed in a laboratory.
+
+**Reason (R):** Rapid tests are less specific than laboratory methods and are meant for screening.
+
+- [Both A and R are true, and R is the correct explanation of A]{.correct data-explanation="Both are true, and the reason explains the assertion: rapid tests are quick and portable but cannot definitively identify organisms."}
+- Both A and R are true, but R is NOT the correct explanation of A
+- A is true, R is false
+- A is false, R is true
+:::
 
 ---
 

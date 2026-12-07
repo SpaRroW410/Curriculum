@@ -8,11 +8,12 @@ format:
     theme: dark
     transition: slide
     center: true
-    footer: "[← Previous](module5_water_treatment.html) | [Top](#home) | [Contents](../../../intro.html) | Module 3/8 | [Next →](module7_surveillance.html)"
+    footer: "[← Previous](module5_water_treatment.html) | [Top](#home) | [Contents](../../../intro.html) | Module 6/8 | [Next →](module7_surveillance.html)"
     width: 1200
     height: 720
 echo: false
 revealjs-plugins:
+  - parmsam/quiz
   - local/autosize
 ---
 
@@ -56,39 +57,42 @@ Indicators | Diseases | Health Effects | Laws | Burden of Disease
 
 ---
 
-## Assessment: Previous Module {.quiz}
+::: {.quiz-question}
+### Review of Module 5: Question 1 (SSF)
 
-### Question 1: SSF
-**The schmutzdecke layer in SSF performs which function?**
+The schmutzdecke layer in SSF performs which function?
 
-- [x] Biological filtration & predation of pathogens
-- [ ] Only mechanical straining
-- [ ] Chemical disinfection
-- [ ] None of the above
-
----
-
-## Assessment: Previous Module {.quiz}
-
-### Question 2: Disinfection
-**Which disinfection method is most affected by water turbidity?**
-
-- [ ] Chlorination
-- [x] UV radiation
-- [ ] Ozonation
-- [ ] Boiling
+- [Biological filtration & predation of pathogens]{.correct data-explanation="The schmutzdecke is a biologically active layer on the sand surface. Algae, protozoa and bacteria strain and adsorb particles, break down organic matter and prey on bacteria and viruses, so the slow sand filter is a biological filter."}
+- Only mechanical straining
+- Chemical disinfection
+- Neutralising the pH of the water
+:::
 
 ---
 
-## Assessment: Previous Module {.quiz}
+::: {.quiz-question}
+### Review of Module 5: Question 2 (Disinfection)
 
-### Question 3: Treatment Selection
-**For emergency post-flood response, which filtration is better?**
+Which disinfection method is most affected by water turbidity?
 
-- [ ] Slow Sand Filter (startup 2-3 weeks)
-- [x] Rapid Sand Filter (handles high turbidity immediately)
-- [ ] Both equally
-- [ ] Neither suitable
+- Chlorination
+- [UV radiation]{.correct data-explanation="UV light must reach the microorganisms. Suspended particles shield them and absorb UV, so UV disinfection is the method most affected by turbidity."}
+- Ozonation
+- Boiling
+:::
+
+---
+
+::: {.quiz-question}
+### Review of Module 5: Question 3 (Treatment Selection)
+
+For emergency post-flood response, which filtration is better?
+
+- Slow Sand Filter (startup 2-3 weeks)
+- [Rapid Sand Filter (handles high turbidity immediately)]{.correct data-explanation="After a flood the source is very turbid. A slow sand filter needs 2–3 weeks for its biofilm to form and clogs with turbid water, whereas a rapid sand filter with coagulation handles turbid water and can start at once."}
+- Both equally
+- Neither suitable
+:::
 
 ---
 
@@ -842,23 +846,138 @@ Indicators | Diseases | Health Effects | Laws | Burden of Disease
 
 ---
 
-## End of Module 6 {.center}
+## Practice Questions: Descriptive (Module 6)
 
-### Assessment Questions Coming
+**For written practice — work through these on paper; no auto-check for this slide.**
 
-**You will now be assessed on:**
+**Short Answer Questions**
 
-1. Pollution indicators (physical, chemical, microbial)
-2. Waterborne disease classification
-3. Health associations (fluoride, arsenic, nitrates)
-4. Legal framework & prevention
-
-**Short Answer Questions (2):**
 1. Explain how fecal streptococci differ from coliforms in contamination assessment
 2. Describe the mechanism of methaemoglobinaemia from high nitrate water
 
-**Long Answer Question (1):**
-A region has simultaneous problems: fluoride (66 mg/L), arsenic (20 μg/L), and waterborne disease outbreaks. Design a comprehensive public health intervention addressing all three.
+**Long Answer Question**
+
+3. A region has simultaneous problems: fluoride (66 mg/L), arsenic (20 μg/L), and waterborne disease outbreaks. Design a comprehensive public health intervention addressing all three.
+
+---
+
+::: {.quiz-question}
+### Self-Check: Question 1
+
+Which of the following is a water-washed disease, one linked to too little water for hygiene?
+
+- [Trachoma]{.correct data-explanation="Water-washed diseases (trachoma, scabies, skin and eye infections) spread through poor hygiene when water is scarce. Cholera and typhoid are water-borne; schistosomiasis is water-based."}
+- Cholera
+- Schistosomiasis
+- Typhoid fever
+:::
+
+---
+
+::: {.quiz-question}
+### Self-Check: Question 2
+
+Which disease needs an aquatic snail as an intermediate host?
+
+- [Schistosomiasis]{.correct data-explanation="Schistosomiasis is a water-based disease: its cercariae develop in snails and penetrate the skin of people in contaminated water."}
+- Cholera
+- Hepatitis A
+- Trachoma
+:::
+
+---
+
+::: {.quiz-question}
+### Self-Check: Question 3
+
+Chronic exposure to arsenic in drinking water typically causes:
+
+- [Skin lesions with raised risk of skin, lung and bladder cancer]{.correct data-explanation="Chronic arsenic poisoning shows as hyperpigmentation and keratosis of the skin, peripheral neuropathy and cancers after a latency of 10–20 years. Mottled teeth point to fluoride; blue infants to nitrate."}
+- Mottling of the teeth
+- Blue discoloration of infants
+- Sudden deafness
+:::
+
+---
+
+::: {.quiz-question}
+### Self-Check: Question 4
+
+The fluoride level recommended in India for protection against dental caries is about:
+
+- [0.5–0.8 ppm]{.correct data-explanation="Around 0.5–0.8 ppm protects against caries. Above about 1.5 ppm dental fluorosis appears, and long-term high exposure causes skeletal fluorosis."}
+- 0.1–0.2 ppm
+- 1.5–3.0 ppm
+- Above 3.0 ppm
+:::
+
+---
+
+::: {.quiz-question .quiz-multiple}
+### Self-Check: Question 5
+
+Which of the following are WHO guideline values for drinking water? (select ALL that apply)
+
+- [Arsenic 0.01 mg/L]{.correct data-explanation="The WHO guideline for cadmium is 0.003 mg/L, ten times lower than the 0.03 mg/L given in this option."}
+- [Lead 0.01 mg/L]{.correct}
+- [Nitrate 50 mg/L (as NO₃)]{.correct}
+- [Fluoride 1.5 mg/L]{.correct}
+- Cadmium 0.03 mg/L
+:::
+
+---
+
+::: {.quiz-question}
+### Self-Check: Question 6
+
+India's main law for the control of water pollution, which set up the Central and State Pollution Control Boards, is the:
+
+- [Water (Prevention and Control of Pollution) Act, 1974]{.correct data-explanation="The 1974 Act created the pollution control boards, set standards for discharge, and requires industries to obtain consent before discharging effluent."}
+- Factories Act, 1948
+- Epidemic Diseases Act, 1897
+- Indian Easements Act, 1882
+:::
+
+---
+
+::: {.quiz-question}
+### Self-Check: Question 7
+
+A high biochemical oxygen demand (BOD) in a river indicates:
+
+- [A large load of biodegradable organic pollution]{.correct data-explanation="BOD measures the oxygen that bacteria use to decompose organic matter. A high BOD signals organic pollution such as sewage, and leaves less dissolved oxygen for aquatic life."}
+- Very clean, oxygen-rich water
+- High water hardness
+- Radioactive contamination
+:::
+
+---
+
+::: {.quiz-question}
+### Self-Check: Question 8
+
+**Assertion (A):** Excess fertiliser runoff can cause algal blooms in lakes.
+
+**Reason (R):** Excess nitrogen and phosphorus feed algal growth, which later depletes the oxygen in the water.
+
+- [Both A and R are true, and R is the correct explanation of A]{.correct data-explanation="Both are true, and the reason explains the assertion: nutrient enrichment (eutrophication) drives algal blooms, and their decay uses up dissolved oxygen."}
+- Both A and R are true, but R is NOT the correct explanation of A
+- A is true, R is false
+- A is false, R is true
+:::
+
+---
+
+::: {.quiz-question}
+### Self-Check: Question 9
+
+A village's well water has fluoride 3.5 mg/L and many children have mottled teeth. A safe, uncontaminated well exists 300 m away. The cheapest first step is to:
+
+- [Switch to the uncontaminated source]{.correct data-explanation="Switching to a safe source is the cheapest fix. Boiling and chlorination do not remove fluoride; boiling even concentrates it."}
+- Boil the water before drinking
+- Add chlorine to the well
+- Give children ORS
+:::
 
 ---
 
