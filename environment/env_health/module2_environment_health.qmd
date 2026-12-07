@@ -102,9 +102,11 @@ The One Health approach to cholera control would include all EXCEPT:
 Environment comprises all external factors—living and non-living, material and non-material—that surround humans and influence health outcomes.
 
 **Traditional View:**
+
 - Water, air, soil
 
 **Modern View:**
+
 - Physical environment (water, air, soil, housing, radiation)
 - Biological environment (plants, animals, microorganisms)
 - **Social environment** (customs, culture, income, occupation, religion)
@@ -122,6 +124,7 @@ The modern concept of environment expands beyond natural elements to include soc
 ### 1. Physical Environment
 
 **Elements:**
+
 - **Water**: Quality, quantity, accessibility
 - **Air**: Pollution, composition, ventilation
 - **Soil**: Contamination, fertility
@@ -152,6 +155,7 @@ Physical environment factors are often most amenable to control through engineer
   - Helminths (roundworm, tapeworm, flukes)
 
 **Vectors:**
+
 - **Insects**: Mosquitoes (malaria, dengue), flies (diarrhea), lice
 - **Rodents**: Rats (leptospirosis, plague)
 
@@ -174,6 +178,7 @@ Biological environment is dynamic and adapts (e.g., antimicrobial resistance, in
 - **Lifestyle**: Smoking, alcohol use, physical activity
 
 **Examples:**
+
 - **Open defecation** (cultural practice) → feco-oral disease transmission
 - **Low income** → inability to afford water purification or healthcare
 - **Illiteracy** → poor understanding of hygiene practices
@@ -201,6 +206,10 @@ Social environment is the most difficult to change but often the most critical. 
    - Pesticides, fertilizers
    - Industrial effluents
    - Solid waste contamination
+
+---
+
+## Ill-Health and Environmental Factors (contd.)
 
 3. **Air Pollution**
    - Indoor (cooking smoke, poor ventilation)
@@ -233,6 +242,10 @@ Much of human ill-health can be traced to adverse environmental factors. The 197
 - **Deforestation**: Loss of natural purification systems
 - **Waste Generation**: Plastics, e-waste, medical waste
 
+---
+
+## Human-Induced Pollution: Consequences
+
 **Consequences:**
 
 | Activity | Environmental Impact | Health Impact |
@@ -262,6 +275,7 @@ Man is often responsible for his own environmental problems. Rapid industrializa
 > "Sanitation is a way of life. It is the quality of living that is expressed in the clean home, the clean farm, the clean business, the clean neighbourhood and the clean community. Being a way of life, it must come from within the people; it is nourished by knowledge and grows as an obligation and an ideal in human relations."
 
 **Historical Perspective:**
+
 - **Past**: Centered on sanitary disposal of human excreta (latrines)
 - **Present**: Comprehensive control of all environmental factors affecting health
 
@@ -364,6 +378,10 @@ sanitary latrine in every house.
 | 2 | 3 |
 | 3 | 5 |
 | 4 | 7 |
+
+---
+
+## Healthful Housing: Health Effects and Policy {.smaller}
 
 **Health effects of poor housing:** respiratory infections (TB,
 bronchitis, measles), skin infections (scabies, ringworm), vector/rodent
@@ -474,6 +492,10 @@ importance:
 - **Arachnids**: hard ticks (Kyasanur Forest Disease, tick typhus),
   mites (scrub typhus via the chigger/larval stage)
 
+---
+
+## Modes of Transmission by a Vector {.smaller}
+
 **Modes of transmission by a vector:**
 
 | Type | Mechanism | Example |
@@ -510,6 +532,10 @@ expect:
 | *Anopheles* | Single eggs with floats | Adult rests at an angle to the surface | Clean, slow-moving/stagnant water |
 | *Culex* | Eggs laid as a **raft** | Adult rests parallel to the surface | Polluted water, drains |
 | *Aedes* | Single eggs, laid just above the waterline (resist desiccation) | Adult rests parallel to the surface | Small clean-water collections (containers, tyres, coolers) |
+
+---
+
+## Principles of Vector Control {.smaller}
 
 **Principles of vector control** (the same framework applies whether
 the target is mosquitoes, flies, or rodents):
@@ -561,6 +587,10 @@ cycle*
 - **Repellents** — do not kill; deter the arthropod from approaching
   or biting
 
+---
+
+## Insecticides: Chemical Groups {.smaller}
+
 **Classification of insecticides by chemical group:**
 
 | Group | Examples | Notes |
@@ -569,6 +599,10 @@ cycle*
 | **Organophosphates** | Malathion, fenitrothion | Widely used for indoor residual spraying and fogging; less environmentally persistent than organochlorines but more acutely toxic to humans |
 | **Carbamates** | Propoxur | Similar mode of action to organophosphates (cholinesterase inhibition) |
 | **Pyrethroids** | Deltamethrin, permethrin | Low mammalian toxicity; the insecticide class used to treat long-lasting insecticidal nets (LLINs) |
+
+---
+
+## Rodenticides and Insecticide Resistance {.smaller}
 
 **Rodenticides** are classified by speed of action:
 
@@ -594,6 +628,7 @@ emphasis on non-chemical (environmental, biological) methods.
 ### The Evolution
 
 **Old Problems Being Solved:**
+
 - Excreta disposal (latrines, sewage treatment)
 - Safe water supply (treatment plants, distribution)
 - Vector control (DDT, insecticides—though with new challenges)
@@ -620,6 +655,7 @@ As societies solve old problems, new challenges emerge. For example, India has i
 ### Who is Involved?
 
 **Traditional Approach:**
+
 - Medical professionals (diagnosis, treatment)
 - Engineers (infrastructure design)
 
@@ -627,6 +663,11 @@ As societies solve old problems, new challenges emerge. For example, India has i
 
 - **Public Health Physicians**: Disease surveillance, policy
 - **Epidemiologists**: Disease patterns, outbreak investigation
+
+---
+
+## Multi-Disciplinary Approach to Environmental Health (contd.)
+
 - **Public Health Engineers**: Water treatment, sanitation systems
 - **Town Planners**: Urban design, zoning
 - **Sociologists**: Community behavior, cultural practices
@@ -660,7 +701,12 @@ Create and maintain ecological conditions that will promote health and prevent d
 6. **Air Quality**: Reducing indoor and outdoor pollution
 7. **Occupational Health**: Safe working environments
 
+---
+
+## Purpose of Environmental Health (contd.)
+
 **Global Challenge (1990s):**
+
 - >1 billion people lacked safe drinking water
 - ~2 billion lacked adequate sanitation
 - Faeces near homes, contaminated water, polluted fish/produce = health hazards
@@ -690,9 +736,14 @@ Safe water and sanitation are fundamental human rights (UN General Assembly, 201
 - Cleaning utensils and surfaces
 - Laundry
 
+---
+
+## Water Quantity and Quality (contd.)
+
 **Water Quality:**
 
 Must be free from:
+
 - Pathogenic microorganisms (bacteria, viruses, protozoa, helminths)
 - Toxic chemicals (arsenic, fluoride, nitrates, heavy metals)
 - Excessive turbidity, color, odor
@@ -720,6 +771,10 @@ Studies show that proximity to water source matters more than water quality for 
    - Ascariasis (roundworm)
    - Hookworm
    - Tapeworm infections
+
+---
+
+## Environmental Diseases in Developing Countries (contd.)
 
 3. **Water-Washed Diseases** (inadequate water for hygiene)
    - Trachoma (leading cause of preventable blindness)
@@ -754,6 +809,10 @@ The lack of water supply and sanitation is the primary reason why faecal-oral di
 | **Indonesia** | 87% | 61% | 2015 |
 | **Thailand** | 98% | 93% | 2015 |
 
+---
+
+## Access to Safe Water and Sanitation: Key Observations
+
 **Key Observations:**
 
 - Urban-rural gap significant in most countries
@@ -776,6 +835,7 @@ India's 94% rural access to safe water (Census 2011) is misleading—it includes
 **From WHO's "Health for All" Strategy:**
 
 **1. Healthy Environment**
+
 - Safe water and sanitation
 - Clean air quality
 - Safe food supply
@@ -783,7 +843,12 @@ India's 94% rural access to safe water (Census 2011) is misleading—it includes
 - Solid waste management
 - **Requires**: Government policy, infrastructure investment, regulation enforcement
 
+---
+
+## Achieving "Health for All" (contd.)
+
 **2. Healthy Lifestyle**
+
 - Personal hygiene practices
 - Proper food handling
 - Hand washing at critical times

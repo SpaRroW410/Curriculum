@@ -106,18 +106,25 @@ water-borne diseases*
 **Two Essential Criteria:**
 
 **1. Quantity (Safe Yield)**
+
 - Must be sufficient for present population
 - Must accommodate future population (10-50 year design period)
 - **Safe yield**: Adequate supply for 95% of the year (accounts for seasonal variation)
 
 **2. Quality**
+
 - Physical, chemical, microbiological acceptability
 - Minimal treatment required (cost-effective)
 - Consistent quality throughout the year
 
+---
+
+## Water Sources: Selection Criteria (contd.)
+
 **Professional Assessment Required:**
 
 Selection requires expertise from hydrogeologists, public health engineers, and epidemiologists to evaluate:
+
 - Hydrogeology and aquifer characteristics
 - Contamination risks from surrounding activities
 - Infrastructure and treatment costs
@@ -163,16 +170,23 @@ The hydrological cycle is continuous and powered by solar energy. All freshwater
 **THREE PRIMARY SOURCES:**
 
 **1. RAIN**
+
 - Direct collection (rare as primary source)
 - Rainwater harvesting (supplementary)
 - Gibraltar, some islands depend on rain
 
 **2. SURFACE WATER**
+
 - **Impounding Reservoirs**: Artificial lakes, dams
 - **Rivers and Streams**: Flowing water
 - **Tanks, Ponds, Lakes**: Standing water
 
+---
+
+## Main Sources of Water (contd.)
+
 **3. GROUND WATER**
+
 - **Shallow Wells**: Tap subsoil water (<20m depth)
 - **Deep Wells**: Below first impervious layer (>20m depth)
 - **Springs**: Natural groundwater outflow
@@ -192,25 +206,34 @@ Priority reflects treatment needs and contamination risk. Groundwater requires m
 ### Characteristics and Limitations
 
 **Physical Characteristics:**
+
 - Clear, bright, sparkling appearance
 - Tasteless and odorless
 
 **Chemical Characteristics:**
+
 - **Purest water in nature** (~0.0005% dissolved solids)
 - **Very soft**: Lacks calcium/magnesium salts
 - Corrosive action on lead pipes due to softness
 - Absorbs atmospheric gases (CO₂, SO₂, NO₂ in polluted areas)
 
+---
+
+## Rain as a Water Source (contd.)
+
 **Microbiological:**
+
 - Usually free from pathogenic organisms in clean districts
 - Can carry microorganisms from air pollution
 
 **Impurities in Rain:**
+
 - **Dust and particulates**: Washout of atmospheric pollution
 - **Gases**: CO₂ (forms weak carbonic acid), industrial emissions
 - **Microorganisms**: Bacteria, fungal spores from air
 
 **Practical Use:**
+
 - Rainwater harvesting for groundwater recharge (India)
 - Supplementary source during monsoons
 - Emergency supply in water-scarce regions
@@ -226,11 +249,13 @@ While rain is chemically pure, it's rarely used as sole water source due to: (1)
 ### Characteristics and Quality
 
 **Construction:**
+
 - Artificial lakes created by dams across rivers/streams
 - Earthwork or masonry construction
 - **Catchment area**: Surrounding drainage area feeding reservoir
 
 **Examples in India:**
+
 - Mumbai (Tansa, Vaitarna, Tulsi lakes)
 - Chennai (Poondi, Red Hills reservoirs)
 - Nagpur (Totladoh reservoir)
@@ -241,6 +266,13 @@ While rain is chemically pure, it's rarely used as sole water source due to: (1)
 |--------|----------------|
 | **Clarity** | Usually clear and palatable |
 | **Purity** | Ranks next to rainwater |
+
+---
+
+## Impounding Reservoirs (contd.)
+
+| Aspect | Characteristics |
+|--------|----------------|
 | **Hardness** | Soft (low mineral content) |
 | **Color** | May be brownish if peat-covered hills in catchment |
 | **Microbiological** | Generally safe if catchment protected |
@@ -296,15 +328,22 @@ The catchment area is the "production zone" for reservoir water. Mumbai's reserv
 ### Characteristics and Challenges
 
 **Dependability:**
+
 - Many rivers provide reliable year-round supply
 - Major cities depend on rivers: Delhi (Yamuna), Kolkata (Hooghly), Allahabad (Ganga)
 
 **Physical Characteristics:**
+
 - **Turbidity**: Very high during monsoon (silt, clay, organic matter)
 - May be relatively clear in dry season
 - ⚠️ **Clarity ≠ Safety**: Clear river water can be heavily contaminated
 
+---
+
+## Rivers and Streams (contd.)
+
 **Chemical/Biological:**
+
 - Contains dissolved and suspended impurities of all types
 - High bacterial count including intestinal pathogens
 - Coliform count often exceeds thousands per 100 mL
@@ -326,27 +365,36 @@ Rivers are described as "a direct connection between the alimentary canal of peo
 **Major Pollution Sources:**
 
 **1. Sewage and Sullage**
+
 - Domestic wastewater from cities/towns
 - Pathogenic bacteria, viruses, protozoa
 - Organic matter (high BOD)
 
 **2. Industrial and Trade Wastes**
+
 - Chemical effluents (heavy metals, dyes, acids)
 - Thermal pollution (cooling water)
 - Toxic organic compounds
 
+---
+
+## River Water: Sources of Contamination (contd.)
+
 **3. Agricultural Drainage**
+
 - Fertilizers (nitrates, phosphates)
 - Pesticides, herbicides
 - Animal waste from farms
 
 **4. Cultural/Religious Practices**
+
 - Bathing, clothes washing
 - Animal washing
 - Disposal of cremated remains
 - Direct defecation on riverbanks
 
 **5. Surface Washings**
+
 - Soil erosion, silt
 - Urban runoff (oil, garbage)
 
@@ -367,26 +415,40 @@ In India, cultural and religious significance of rivers (Ganga, Yamuna, Godavari
 **Natural Purification Processes:**
 
 **1. Dilution**
+
 - Clean tributary water dilutes pollutants
 - Effectiveness depends on flow rate
 
+---
+
+## Self-Purification of Rivers (contd.)
+
 **2. Sedimentation**
+
 - Heavier particles settle to river bed
 - Reduces turbidity and some pathogens
 
 **3. Aeration**
+
 - Surface agitation dissolves atmospheric oxygen
 - Enables aerobic bacterial degradation of organic matter
 
+---
+
+## Self-Purification of Rivers (contd. 2)
+
 **4. Oxidation**
+
 - Organic matter broken down by bacteria
 - Reduces BOD (Biochemical Oxygen Demand)
 
 **5. Sunlight (UV)**
+
 - UV radiation kills some bacteria (surface layer only)
 - Limited penetration in turbid water
 
 **6. Biological Activity**
+
 - Aquatic plants, algae absorb nutrients
 - Predatory microorganisms reduce pathogen counts
 
@@ -405,6 +467,7 @@ Self-purification was adequate when populations were small and pollution loads m
 ### Village Water Sources
 
 **Description:**
+
 - Large excavations storing surface water
 - Common in rural India (Tamil Nadu, Karnataka, Andhra Pradesh)
 - Fed by rainwater runoff and streams
@@ -446,6 +509,7 @@ Tank water is often consumed without any treatment—not even boiling. Cultural 
 ### Sanitary Measures
 
 **Challenges:**
+
 - Cultural resistance to access restrictions
 - Poverty limits individual water treatment capacity
 - Multiple uses (drinking, washing, irrigation) conflict with safety
@@ -453,20 +517,28 @@ Tank water is often consumed without any treatment—not even boiling. Cultural 
 **Recommended Improvements:**
 
 **1. Physical Protection**
+
 - Elevate tank edges to prevent surface washings
 - Fence around tank → prevent animal access
 - Elevated platform for drawing water (not entering tank)
 
+---
+
+## Improvement of Tanks (contd.)
+
 **2. Hygiene Measures**
+
 - Prohibit direct entry into tank
 - Ban washing clothes, animals, utensils in tank
 - Prevent bathing, swimming (especially important for guinea worm)
 
 **3. Maintenance**
+
 - Periodic weed removal
 - Clean tank at end of dry season (remove accumulated sludge)
 
 **4. Treatment**
+
 - **Sand filtration**: Community-level slow sand filters
 - **Chlorination**: Continuous or batch chlorination of tank water
 
@@ -552,28 +624,41 @@ The 50-foot (15m) minimum distance between wells and latrines is based on soil p
 **DUG WELLS (Open Wells):**
 
 **Kutcha (Unlined) Wells:**
+
 - Simple excavation without permanent lining
 - Highly vulnerable to collapse and contamination
 - Should be improved with lining or converted to hand-pump wells
 
+---
+
+## Dug Wells vs. Tube Wells (contd.)
+
 **Pucca (Lined) Wells:**
+
 - Brick/stone masonry lining
 - Open top (major contamination risk)
 - Common in rural India
 
 **Step Wells:**
+
 - Historical construction with steps descending into well
 - Users enter well to fetch water → **direct contamination**
 - Fortunately becoming obsolete
 
+---
+
+## Dug Wells vs. Tube Wells (contd. 2)
+
 **TUBE WELLS:**
 
 **Shallow Tube Wells (Driven Wells):**
+
 - Galvanized iron pipe driven/bored into aquifer
 - Strainer at bottom, hand pump at top
 - Largest individual source for rural India
 
 **Deep Tube Wells (Bored Wells):**
+
 - Drilled through successive strata to deep aquifer
 - Hundreds of feet deep
 - Requires electric/diesel pumps
@@ -591,27 +676,37 @@ The India Mark II hand pump on tube wells has been revolutionary for rural water
 ### Essential Features
 
 **1. LOCATION (50-foot / 15-meter rule)**
+
 - ≥15m from contamination sources (latrines, septic tanks, drains, manure pits)
 - Higher elevation than pollution sources (if slope exists)
 - ≤100m from users (convenience → encourages use)
 
 **2. LINING**
+
 - Watertight brick/cement lining to ≥6m (20 feet) depth
 - Lining extends 60-90 cm (2-3 feet) above ground
 
 **3. PARAPET WALL**
+
 - 70-75 cm (28 inches) height above ground
 - Prevents surface water entry, provides safety
 
+---
+
+## Sanitary Wells: Design Criteria (contd.)
+
 **4. PLATFORM**
+
 - Cement-concrete apron extending ≥1m (3 feet) in all directions
 - Gentle outward slope toward drain
 
 **5. DRAIN**
+
 - Pucca drain carries spilled water away
 - Empties into soakage pit beyond well's "cone of filtration"
 
 **6. COVERING**
+
 - Cement-concrete cover over well top ⭐ (most important)
 - Studies show covering alone greatly improves water quality
 
@@ -626,17 +721,24 @@ The "sanitary well" concept recognizes that well water safety depends on constru
 ### Hand Pumps and Maintenance
 
 **7. HAND-PUMP**
+
 - Robust construction (withstands rough handling)
 - Eliminates buckets/ropes → prevents contamination
 - Hand pumps alone improve water quality significantly
 - Requires efficient maintenance service (immediate repairs)
 
 **8. WATER QUALITY**
+
 - Must conform to WHO/IS standards (physical, chemical, microbiological)
 - Regular testing (quarterly minimum)
 - Monitoring for arsenic, fluoride, nitrates (endemic areas)
 
+---
+
+## Sanitary Wells: Additional Requirements (contd.)
+
 **9. CONSUMER RESPONSIBILITY**
+
 - Maintain cleanliness around well
 - Prohibit personal ablutions, washing clothes/animals
 - No individual buckets/ropes (use pump only)
@@ -644,6 +746,7 @@ The "sanitary well" concept recognizes that well water safety depends on constru
 - **Requires health education** → community ownership
 
 **10. FILTER MEDIUM**
+
 - Sand bed: Effective diameter 0.2-0.3 mm
 - Clean, free from clay and organic matter
 - Gravel support layer (30-40 cm) prevents sand loss
@@ -705,22 +808,30 @@ Groundwater flowing naturally to surface under natural pressure (no pumping need
 **Types:**
 
 **1. Shallow Springs**
+
 - Emerge from perched water table (above first impervious layer)
 - Fed by local rainfall
 - Dry up quickly in summer months
 
 **2. Deep Springs**
+
 - Emerge from confined aquifer
 - Fed by distant recharge areas
 - **Do not show seasonal fluctuations** (perennial flow)
 - Preferred for water supply
 
+---
+
+## Springs (contd.)
+
 **Advantages:**
+
 - No pumping costs (gravity flow)
 - Generally good quality (filtered through soil/rock)
 - Reliable flow (deep springs)
 
 **Disadvantages:**
+
 - Exposed to surface contamination at emergence point
 - Require protection structures
 - Limited availability (geographically specific)

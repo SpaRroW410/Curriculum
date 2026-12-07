@@ -213,7 +213,12 @@ Testing for all pathogens is impractical. Indicators signal fecal contamination 
 - **Fecal Coliforms (Thermotolerant)**: Ferment lactose at 44°C; *E. coli* is the primary member
 - **Escherichia coli**: Definitive indicator of recent fecal contamination
 
+---
+
+## II. Microbiological Aspects (contd.)
+
 **Guideline:**
+
 - **Drinking water**: 0 *E. coli* or fecal coliforms per 100 mL
 - **Treated water entering distribution**: 0 coliforms per 100 mL
 - **Treated water in distribution**: <3 coliforms per 100 mL (if chlorine residual present)
@@ -234,6 +239,7 @@ Testing for all pathogens is impractical. Indicators signal fecal contamination 
 **Virological Aspects:**
 
 Waterborne viruses are major concern:
+
 - **Enteroviruses**: Poliovirus, Coxsackievirus, Echovirus
 - **Hepatitis A and E viruses**: Fecal-oral transmission
 - **Rotavirus**: Leading cause of infant diarrhea
@@ -409,6 +415,7 @@ Most organochlorine pesticides (DDT, Aldrin, Dieldrin, Chlordane) are banned or 
 **What are PAHs?**
 
 Polycyclic aromatic hydrocarbons formed during incomplete combustion of organic materials:
+
 - Coal, oil, wood, garbage burning
 - Vehicle exhaust
 - Industrial processes
@@ -635,21 +642,29 @@ Radiological contamination comes from natural (uranium, radium in rocks) or anth
 **Types of Effects:**
 
 **1. Somatic Effects** (manifest in exposed individual)
+
 - **Acute**: Radiation sickness, burns (high dose, short time)
 - **Delayed**: Cancer, cataracts, cardiovascular disease
 
 **2. Hereditary Effects** (affect descendants)
+
 - Genetic mutations passed to offspring
 - Risk increases with gonadal dose
 
 **Dose-Response Relationships:**
 
+---
+
+## Radiological Health Effects (contd.)
+
 **Stochastic Effects:**
+
 - **Probability** increases with dose (no threshold)
 - Severity constant
 - Example: Cancer risk (0.05% per mSv for solid cancers)
 
 **Non-Stochastic (Deterministic) Effects:**
+
 - **Severity** increases with dose (threshold exists)
 - Example: Cataracts (threshold ~2 Gy), skin burns
 
