@@ -2,6 +2,7 @@
 title: "Man and Medicine — Question Bank"
 format:
   html:
+    include-after-body: ../assets/qb_test.html
     toc: true
     page-layout: full
 ---
@@ -446,3 +447,8 @@ available as Self-Check slides within the chapter deck itself.
 9-b, 10-c, 11-b, 12-c, 13-a, 14-a, 15-b, 16-b\
 17-a, 18-c, 19-b, 20-c
 
+<!-- qb-expl:start -->
+```{=html}
+<script type="application/json" id="qb-expl">{}</script>
+```
+<!-- qb-expl:end -->
