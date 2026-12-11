@@ -4,7 +4,7 @@ subtitle: "Water, Environment & Health Quiz"
 format:
   revealjs:
     theme: serif
-    css: ../../assets/slide_deck.css
+    css: ../../../assets/slide_deck.css
     slide-number: true
     navigation-mode: linear
     incremental: false
@@ -644,7 +644,7 @@ Slow sand filters achieve what percentage bacterial reduction?
 Rapid sand filters differ from slow sand filters in that rapid filters:
 
 - Use finer sand (0.1-0.2 mm)
-- [Require chemical pre-treatment and regular backwashing]{.correct data-explanation="Rapid sand filters use coarser sand (0.4-0.7 mm), operate at 5-15 m³/m²/hr (vs SSF's 0.1-0.4), require chemical pre-treatment (coagulation/flocculation), and need regular backwashing (every 5-15 days). SSF needs no chemicals or backwashing."}
+- [Require chemical pre-treatment and regular backwashing]{.correct data-explanation="Rapid sand filters use coarser sand (0.4-0.7 mm), operate at 5-15 m³/m²/hr (vs SSF's 0.1-0.4), require chemical pre-treatment (coagulation/flocculation), and need regular backwashing (every 24-72 hours). SSF needs no chemicals or backwashing."}
 - Operate at lower filtration rates
 - Don't need disinfection after filtration
 :::

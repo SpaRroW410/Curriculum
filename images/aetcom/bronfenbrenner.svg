@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="460" viewBox="0 0 1000 460" role="img" aria-labelledby="title desc">
+  <title id="title">Bronfenbrenner's ecological systems theory</title>
+  <desc id="desc">Nested systems around the child: microsystem, mesosystem, exosystem and macrosystem, with the chronosystem as change over time.</desc>
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2c3e50"/></marker></defs>
+  <ellipse cx="300" cy="205" rx="285" ry="195" fill="#E6EEF5" stroke="#2c3e50" stroke-width="2"/>
+  <text x="300" y="38" text-anchor="middle" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#2c3e50">Macrosystem</text>
+  <ellipse cx="300" cy="205" rx="228" ry="155" fill="#E8E4F3" stroke="#2c3e50" stroke-width="2"/>
+  <text x="300" y="78" text-anchor="middle" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#2c3e50">Exosystem</text>
+  <ellipse cx="300" cy="205" rx="170" ry="115" fill="#FFF6DA" stroke="#2c3e50" stroke-width="2"/>
+  <text x="300" y="118" text-anchor="middle" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#2c3e50">Mesosystem</text>
+  <ellipse cx="300" cy="205" rx="112" ry="76" fill="#FDE8E8" stroke="#2c3e50" stroke-width="2"/>
+  <text x="300" y="157" text-anchor="middle" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#2c3e50">Microsystem</text>
+  <ellipse cx="300" cy="205" rx="55" ry="34" fill="#E3F2E1" stroke="#2c3e50" stroke-width="2"/>
+  <text x="300" y="213" text-anchor="middle" font-family="Georgia, serif" font-size="21" font-weight="bold" fill="#2c3e50">Child</text>
+  <line x1="25" y1="422" x2="575" y2="422" stroke="#2c3e50" stroke-width="3" marker-end="url(#arr)"/>
+  <text x="300" y="450" text-anchor="middle" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#2c3e50">Chronosystem: change over time</text>
+  <rect x="605" y="10" width="380" height="80" rx="8" fill="#FDE8E8" stroke="#2c3e50" stroke-width="1.5"/>
+  <text x="795.0" y="44.5" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">Microsystem</text>
+  <text x="795.0" y="69.5" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">family, school, peers, ASHA</text>
+  <rect x="605" y="99" width="380" height="80" rx="8" fill="#FFF6DA" stroke="#2c3e50" stroke-width="1.5"/>
+  <text x="795.0" y="133.5" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">Mesosystem</text>
+  <text x="795.0" y="158.5" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">links between them (parent–teacher)</text>
+  <rect x="605" y="188" width="380" height="80" rx="8" fill="#E8E4F3" stroke="#2c3e50" stroke-width="1.5"/>
+  <text x="795.0" y="222.5" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">Exosystem</text>
+  <text x="795.0" y="247.5" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">parent's workplace, health services</text>
+  <rect x="605" y="277" width="380" height="80" rx="8" fill="#E6EEF5" stroke="#2c3e50" stroke-width="1.5"/>
+  <text x="795.0" y="311.5" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">Macrosystem</text>
+  <text x="795.0" y="336.5" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">culture, beliefs, laws, economy</text>
+  <rect x="605" y="366" width="380" height="80" rx="8" fill="#ffffff" stroke="#2c3e50" stroke-width="1.5"/>
+  <text x="795.0" y="400.5" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">Chronosystem</text>
+  <text x="795.0" y="425.5" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">life events, era (e.g. COVID-19)</text>
+</svg>

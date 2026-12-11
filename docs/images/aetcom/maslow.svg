@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="445" viewBox="0 0 1000 445" role="img" aria-labelledby="title desc">
+  <title id="title">Maslow's hierarchy of needs</title>
+  <desc id="desc">Pyramid from base: physiological, safety, love and belonging, esteem, self-actualisation. The lower four are deficiency needs; the top is a growth need.</desc>
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2c3e50"/></marker></defs>
+  <polygon points="295.0,15 465.0,15 519.0,99 241.0,99" fill="#E8E4F3" stroke="#2c3e50" stroke-width="2"/>
+  <text x="380" y="51" text-anchor="middle" font-family="Georgia, serif" font-size="21" font-weight="bold" fill="#2c3e50">Self-actualisation</text>
+  <text x="380" y="79" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">potential, purpose</text>
+  <polygon points="241.0,99 519.0,99 573.0,183 187.0,183" fill="#FDE8E8" stroke="#2c3e50" stroke-width="2"/>
+  <text x="380" y="135" text-anchor="middle" font-family="Georgia, serif" font-size="21" font-weight="bold" fill="#2c3e50">Esteem</text>
+  <text x="380" y="163" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">respect, recognition</text>
+  <polygon points="187.0,183 573.0,183 627.0,267 133.0,267" fill="#FFF6DA" stroke="#2c3e50" stroke-width="2"/>
+  <text x="380" y="219" text-anchor="middle" font-family="Georgia, serif" font-size="21" font-weight="bold" fill="#2c3e50">Love and belonging</text>
+  <text x="380" y="247" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">family, friends, community</text>
+  <polygon points="133.0,267 627.0,267 681.0,351 79.0,351" fill="#E6EEF5" stroke="#2c3e50" stroke-width="2"/>
+  <text x="380" y="303" text-anchor="middle" font-family="Georgia, serif" font-size="21" font-weight="bold" fill="#2c3e50">Safety</text>
+  <text x="380" y="331" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">security, income, health</text>
+  <polygon points="79.0,351 681.0,351 735.0,435 25.0,435" fill="#E3F2E1" stroke="#2c3e50" stroke-width="2"/>
+  <text x="380" y="387" text-anchor="middle" font-family="Georgia, serif" font-size="21" font-weight="bold" fill="#2c3e50">Physiological</text>
+  <text x="380" y="415" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">food, water, sleep, shelter</text>
+  <path d="M 790 19 L 804 19 L 804 95 L 790 95" fill="none" stroke="#2c3e50" stroke-width="2"/>
+  <text x="818" y="53" text-anchor="start" font-family="Georgia, serif" font-size="21" font-weight="bold" fill="#2c3e50">Growth</text>
+  <text x="818" y="79" text-anchor="start" font-family="Georgia, serif" font-size="21" font-weight="bold" fill="#2c3e50">need</text>
+  <path d="M 790 103 L 804 103 L 804 431 L 790 431" fill="none" stroke="#2c3e50" stroke-width="2"/>
+  <text x="818" y="265" text-anchor="start" font-family="Georgia, serif" font-size="21" font-weight="bold" fill="#2c3e50">Deficiency</text>
+  <text x="818" y="291" text-anchor="start" font-family="Georgia, serif" font-size="21" font-weight="bold" fill="#2c3e50">needs</text>
+  <text x="818" y="317" text-anchor="start" font-family="Georgia, serif" font-size="20" font-style="italic" fill="#333">(meet first)</text>
+</svg>

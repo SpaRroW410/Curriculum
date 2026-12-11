@@ -8,11 +8,12 @@ format:
     theme: dark
     transition: slide
     center: true
-    footer: "[← Previous](module4_water_sources.html) | [Top](#home) | [Contents](../../../intro.html) | Module 3/8 | [Next →](module6_pollution_diseases.html)"
+    footer: "[← Previous](module4_water_sources.html) | [Top](#home) | [Contents](../../../intro.html) | Module 5/8 | [Next →](module6_pollution_diseases.html)"
     width: 1200
     height: 720
 echo: false
 revealjs-plugins:
+  - parmsam/quiz
   - local/autosize
 ---
 
@@ -22,26 +23,33 @@ revealjs-plugins:
 
 :::{.fragment}
 **Learning Objectives:**
+
 - Understand water treatment stages
 - Compare filtration methods
 - Learn disinfection techniques
 - Explore household systems
 :::
 
-:::{.fragment}
+---
+
+## Module 5: Key Topics {.center}
+
 **Key Topics Covered:**
-Storage & Sedimentation | SSF & RSF | Household Filtration | Solar Systems | Disinfection
-:::
+
+- Storage & Sedimentation
+- SSF & RSF
+- Household Filtration
+- Solar Systems
+- Disinfection
 
 ---
 
 ## Recap: Previous Module (Module 4) {.smaller}
 
-### Quick Review - Water Sources & Characteristics
-
 :::{.columns}
 :::{.column width="50%"}
 **Water Sources:**
+
 - Rainwater (purest)
 - Surface water (rivers, lakes)
 - Groundwater (wells, springs)
@@ -49,6 +57,7 @@ Storage & Sedimentation | SSF & RSF | Household Filtration | Solar Systems | Dis
 :::
 :::{.column width="50%"}
 **Contamination Risks:**
+
 - Biological (pathogens)
 - Chemical (heavy metals)
 - Physical (sediment)
@@ -58,39 +67,42 @@ Storage & Sedimentation | SSF & RSF | Household Filtration | Solar Systems | Dis
 
 ---
 
-## Assessment: Previous Module {.quiz}
+::: {.quiz-question}
+### Review of Module 4: Question 1 (Water Quality)
 
-### Question 1: Water Quality
-**Which of the following is NOT a characteristic of deep wells?**
+Which of the following is NOT a characteristic of deep wells?
 
-- [ ] Taps water below first impervious layer
-- [ ] Provides constant supply
-- [x] Highly liable to seasonal pollution
-- [ ] Furnishes safest water
-
----
-
-## Assessment: Previous Module {.quiz}
-
-### Question 2: Water Sources
-**Spring water becomes contaminated through:**
-
-- [x] Inadequate protective structures
-- [ ] Natural purity only
-- [ ] Depth alone
-- [ ] Rainwater mixing
+- Taps water below first impervious layer
+- Provides constant supply
+- [Highly liable to seasonal pollution]{.correct data-explanation="Deep wells tap water below the first impervious layer, give a constant supply and the safest water. They are far less liable to seasonal pollution than shallow wells, so &#x27;highly liable to seasonal pollution&#x27; is the feature that does NOT apply."}
+- Furnishes safest water
+:::
 
 ---
 
-## Assessment: Previous Module {.quiz}
+::: {.quiz-question}
+### Review of Module 4: Question 2 (Water Sources)
 
-### Question 3: Sanitary Wells
-**A sanitary well lining should extend at least _____ meters above ground:**
+Spring water becomes contaminated through:
 
-- [ ] 0.5 meters
-- [x] 0.6-0.9 meters (60-90 cm)
-- [ ] 1.5 meters
-- [ ] 2 meters
+- [Inadequate protective structures]{.correct data-explanation="Spring water is clean at its source. It becomes contaminated when protective structures (spring box, catchment protection) are inadequate."}
+- Natural purity only
+- Depth alone
+- Rainwater mixing
+:::
+
+---
+
+::: {.quiz-question}
+### Review of Module 4: Question 3 (Sanitary Wells)
+
+A sanitary well lining should extend at least \_\_\_\_\_ meters above ground:
+
+- 0.5 meters
+- [0.6-0.9 meters (60-90 cm)]{.correct data-explanation="A sanitary well&#x27;s lining extends 60–90 cm above ground and is finished with a parapet wall of at least 70 cm, to keep surface water and dirt out."}
+- 1.5 meters
+- 2 meters
+:::
 
 ---
 
@@ -113,6 +125,7 @@ chlorination*
 
 :::{.fragment}
 **Three Main Objectives:**
+
 1. **Remove Physical Impurities** (sediment, turbidity)
 2. **Eliminate Biological Threats** (bacteria, viruses, protozoa)
 3. **Reduce Chemical Contaminants** (heavy metals, salts)
@@ -125,8 +138,6 @@ chlorination*
 ---
 
 ## Core Treatment Stages {.smaller}
-
-### The Water Treatment Process
 
 ```
 Raw Water
@@ -142,6 +153,7 @@ Safe Drinking Water
 
 :::{.fragment}
 **Additional considerations:**
+
 - Post-treatment distribution protection
 - Household level treatment options
 - Advanced methods for special contaminants
@@ -154,12 +166,23 @@ Safe Drinking Water
 ### Purpose & Process
 
 **Primary Benefits:**
+
 - Removes ~90% suspended impurities in 24 hours
+
+---
+
+## Stage 1: Storage & Sedimentation (contd.) {.smaller}
+
 - Allows time for settling under gravity
 - Reduces load on downstream filters
 - Cost-effective natural purification
 
+---
+
+## Stage 1: Storage & Sedimentation (contd. 2) {.smaller}
+
 **Physical Changes:**
+
 - Clear water formation (better light penetration)
 - Turbidity reduction
 - Improved conditions for UV disinfection
@@ -171,18 +194,25 @@ Safe Drinking Water
 ### Oxidation & Bacterial Reduction
 
 **Chemical Processes:**
+
 - Aerobic bacteria oxidize organic matter
 - Free ammonia converts to nitrates
 - Dissolved oxygen is consumed
 - pH stabilizes
 
+---
+
+## Storage: Microbiological Changes {.smaller}
+
 **Microbiological Purification:**
+
 - Total bacterial count drops by **90% in 5-7 days**
 - Pathogenic organisms gradually die out
 - Viruses show significant reduction
 - **Optimal storage period: 10-14 days** (river water)
 
 **⚠️ Caution:**
+
 - Prolonged storage (>14 days) allows algae growth
 - Bad odors and color develop
 - Balance needed between purification and degradation
@@ -194,12 +224,18 @@ Safe Drinking Water
 ### Impounding Reservoirs & Tanks
 
 **Impounding Reservoirs:**
+
 - Large earthwork or masonry structures
 - Store significant water volumes
 - Suitable for urban systems
 - Cities: Mumbai, Chennai, Nagpur
 
+---
+
+## Storage Infrastructure (contd.) {.smaller}
+
 **Household/Community Tanks:**
+
 - Overhead ground-level storage
 - Rooftop collection systems
 - Simple gravity-fed distribution
@@ -240,9 +276,10 @@ Safe Drinking Water
 
 ### Operating Characteristics
 
-**Flow Rate:** 0.1-0.4 mm/hour (very slow)
+**Flow Rate:** 0.1-0.4 m/hour (very slow)
 
 **Sand Specifications:**
+
 - Grain size: 0.2-0.4 mm (fine sand)
 - Depth: 0.5-1.5 meters
 - Supported by gravel layer (30-40 cm)
@@ -259,6 +296,7 @@ Safe Drinking Water
 ### Biological Magic
 
 **What is Schmutzdecke?**
+
 - Biologically active layer at sand surface
 - Forms naturally within 2-3 weeks
 - Contains:
@@ -266,9 +304,19 @@ Safe Drinking Water
   - Protozoa (predatory)
   - Bacteria (beneficial)
 
+---
+
+## SSF: How the Schmutzdecke Works {.smaller}
+
 **How it Works:**
+
 1. **Mechanical straining** - Removes large particles
 2. **Adsorption** - Traps fine particles & some chemicals
+
+---
+
+## SSF: How the Schmutzdecke Works (contd.) {.smaller}
+
 3. **Biochemical degradation** - Microbes break down organics
 4. **Predation** - Protozoa consume bacteria & viruses
 
@@ -305,6 +353,7 @@ Purified Water
 ### Comparative Analysis
 
 **Advantages:**
+
 - ✓ Simple, low-cost technology
 - ✓ Minimal energy required (gravity-fed)
 - ✓ No chemicals needed
@@ -312,7 +361,12 @@ Purified Water
 - ✓ Highly effective (90-99% removal)
 - ✓ Low operational expertise required
 
+---
+
+## SSF: Disadvantages {.smaller}
+
 **Disadvantages:**
+
 - ✗ Requires significant land area
 - ✗ Slow process (24-72 hours)
 - ✗ Maintenance needed (schmutzdecke scraping)
@@ -326,16 +380,23 @@ Purified Water
 ### Regular Care Requirements
 
 **Schmutzdecke Maintenance:**
+
 - Scrape top 5-10cm every 2-3 months
 - Remove accumulated debris
 - Biological layer regenerates within days
 
+---
+
+## SSF: Sand Replacement and Benefits {.smaller}
+
 **Sand Replacement:**
+
 - Top sand layer removed during scraping
 - Replace periodically (every few years)
 - Bottom sand layers remain intact
 
 **Health Benefits Achieved:**
+
 - Removes bacteria, protozoa, some viruses
 - Reduces turbidity significantly
 - Improves taste & odor
@@ -343,13 +404,11 @@ Purified Water
 
 ---
 
-## SSF Demonstration {.center}
+## SSF Diagram {.center}
 
-### Visual Learning: How SSF Works
+### How a Slow Sand Filter Works
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/uXKbW1FPgpA" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-video-player; gyroscope; picture-in-picture" allowfullscreen></iframe>
-
-**Video:** Slow Sand Filter Process & Schmutzdecke Formation
+![Slow sand filter: supernatant water, schmutzdecke, fine sand, gravel and under-drain](../../../images/water/ssf_filter.svg){.slide-img .nostretch width="880px"}
 
 ---
 
@@ -357,9 +416,10 @@ Purified Water
 
 ### Operating Characteristics
 
-**Flow Rate:** 5-15 mm/hour (much faster than SSF)
+**Flow Rate:** 5-15 m/hour (much faster than SSF)
 
 **Sand Specifications:**
+
 - Grain size: 0.4-0.7 mm (coarser than SSF)
 - Depth: 0.5-1.5 meters
 - Supported by gravel layer
@@ -376,18 +436,25 @@ Purified Water
 ### Pre-Treatment is Essential
 
 **Stage 1: Coagulation-Flocculation**
+
 - Chemical coagulants added (alum, ferric sulfate)
 - Small particles aggregate into larger flocs
 - Duration: 15-30 minutes
 - Essential for water clarity
 
 **Stage 2: Sedimentation**
+
 - Flocs settle under gravity
 - Large particles removed
 - Duration: 2-4 hours
 - Reduces filter loading
 
+---
+
+## RSF: Rapid Filtration {.smaller}
+
 **Stage 3: Rapid Filtration**
+
 - Water passes through sand
 - Mechanical straining
 - Duration: 2-8 hours
@@ -400,32 +467,37 @@ Purified Water
 ### Operational Complexity
 
 **Regular Backwashing:**
-- Required every 5-15 days
+
+- Required every 24-72 hours (when head loss rises or turbidity breaks through)
 - Reverses water flow through sand
 - Removes trapped particles
 - Duration: 10-20 minutes
 - Energy intensive (requires pumps)
 
+---
+
+## RSF: Chemical Management and Troubleshooting {.smaller}
+
 **Chemical Management:**
+
 - Coagulants must be monitored
 - Dosage adjusted based on water quality
 - Additional cost for chemicals
 - Trained operators needed
 
 **Troubleshooting:**
+
 - Filter runs clogged → backwash
 - Poor water quality → adjust coagulant
 - Increased turbidity → check pre-treatment
 
 ---
 
-## RSF Demonstration {.center}
+## RSF Diagram {.center}
 
-### Visual Learning: Rapid Sand Filter
+### Rapid Sand Filter: Treatment Train and Backwashing
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/cSRqkFmqWrw" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-video-player; gyroscope; picture-in-picture" allowfullscreen></iframe>
-
-**Video:** Rapid Sand Filter Operation & Backwashing
+![Rapid sand filter treatment train with downward filtration and upward backwash](../../../images/water/rsf_filter.svg){.slide-img .nostretch width="880px"}
 
 ---
 
@@ -435,11 +507,11 @@ Purified Water
 
 | Parameter | SSF | RSF |
 |-----------|-----|-----|
-| **Flow Rate** | 0.1-0.4 mm/hr | 5-15 mm/hr |
+| **Flow Rate** | 0.1-0.4 m/hr | 5-15 m/hr |
 | **Sand Size** | 0.2-0.4 mm | 0.4-0.7 mm |
 | **Pre-treatment** | None | Coagulation required |
 | **Filtration Time** | 24-72 hours | 2-8 hours |
-| **Backwashing** | Not needed | Every 5-15 days |
+| **Backwashing** | Not needed | Every 24-72 hours |
 | **Pathogen Removal** | 90-99% | 95-98% |
 | **Chemical Use** | None | Coagulants needed |
 | **Energy Required** | Nil (gravity) | Pumps required |
@@ -454,6 +526,7 @@ Purified Water
 ### When to Use Each
 
 **Choose SSF When:**
+
 - ✓ Low turbidity water source
 - ✓ Small rural community
 - ✓ Limited budget/resources
@@ -461,7 +534,12 @@ Purified Water
 - ✓ Land availability not constrained
 - ✓ Chemical supply unreliable
 
+---
+
+## SSF vs RSF: Choose RSF When {.smaller}
+
 **Choose RSF When:**
+
 - ✓ High-volume water demand
 - ✓ Urban municipality
 - ✓ High-turbidity source
@@ -474,19 +552,32 @@ Purified Water
 
 ## Case Study: SSF vs RSF Selection {.smaller}
 
-### Scenario: Post-Flood Water Treatment
-
-**Context:** City experiences torrential flooding, water sources highly turbid
+**Scenario (post-flood):** City experiences torrential flooding, water sources highly turbid
 
 **SSF Option:**
+
 - Slow startup (needs 2-3 weeks biofilm)
-- Cannot handle high turbidity immediately
-- Suitable ONLY after water clears
+
+---
+
+## Case Study: SSF vs RSF Selection (contd.) {.smaller}
+
+- Cannot handle high turbidity; suitable ONLY after water clears
 - **Not ideal for emergency**
 
+---
+
+## Case Study: RSF Option and Answer {.smaller}
+
 **RSF Option:**
+
 - Coagulants aggregate particles rapidly
 - Handles high turbidity well
+
+---
+
+## Case Study: RSF Option and Answer (contd.) {.smaller}
+
 - Can operate immediately
 - **Better for emergency response**
 
@@ -499,15 +590,26 @@ Purified Water
 ### Point-of-Use Treatment
 
 **Multi-Stage Household Systems:**
+
 1. **Straining/Pre-filtration** - Remove debris, sediment
 2. **Activated Carbon** - Remove chlorine, odor, taste, VOCs
 3. **Sand Layer** - Mechanical filtration
 4. **Ceramic/Biosand** - Fine filtration, pathogen removal
 5. **Final Storage** - Protected container
 
+---
+
+## Household Filtration: Activated Carbon {.smaller}
+
 **Activated Carbon Benefits:**
+
 - Removes chlorine (taste/odor)
 - Absorbs organic contaminants (VOCs)
+
+---
+
+## Household Filtration: Activated Carbon (contd.) {.smaller}
+
 - Improves water palatability
 - Does NOT remove microorganisms alone
 - Requires proper maintenance
@@ -519,13 +621,19 @@ Purified Water
 ### Practical Options
 
 **DIY Low-Cost Filters:**
+
 - **Three-Pot Method** - Settling for 24-72 hours
 - **Cloth Straining** - Reduces turbidity 50%
 - **Biosand Filters** - Homemade sand filters
 - **Ceramic Pot Filters** - Replaceable cartridges
 - **Candle Filters** - Similar to pot filters
 
+---
+
+## Household Filtration: Commercial Options {.smaller}
+
 **Commercial Household Options:**
+
 - **RO Systems** - Remove heavy metals, fluoride, nitrates
 - **UV Lamps** - Kill microorganisms
 - **Gravity-Fed Filters** - No electricity needed
@@ -538,15 +646,26 @@ Purified Water
 ### Rural & Urban Contexts
 
 **Rural Household Storage:**
+
 - Open/covered wells
 - Earthen pots (cooling effect)
 - Plastic containers
 - Overhead concrete tanks
 - Underground/ground-level tanks
 
+---
+
+## Household Storage: Urban Systems {.smaller}
+
 **Urban Household Storage:**
+
 - Overhead water tanks (RCC, plastic)
 - Covered ground-level tanks
+
+---
+
+## Household Storage: Urban Systems (contd.) {.smaller}
+
 - Individual water purifiers with storage
 - Building-level sump & overhead systems
 
@@ -556,20 +675,25 @@ Purified Water
 
 ## Reverse Osmosis (RO) Systems {.smaller}
 
-### Advanced Household Technology
-
 **Mechanism:**
+
 - Semipermeable membrane with pore size: 0.001 micrometers (1 nanometer)
 - Water forced through under pressure
 - Removes dissolved salts, heavy metals
 - Contaminant removal capability: >99%
 
 **Effectiveness:**
+
 - ✓ Removes fluoride, arsenic, lead, nitrates
 - ✓ Desalination capable
 - ✓ Improves taste significantly
 
+---
+
+## Reverse Osmosis: Limitations {.smaller}
+
 **Limitations:**
+
 - ✗ Wastewater generation (3:1 ratio - 3L rejected per 1L purified)
 - ✗ Removes beneficial minerals
 - ✗ Higher cost
@@ -582,37 +706,43 @@ Purified Water
 ### Renewable Energy Integration
 
 **Solar Disinfection (SODIS):**
+
 - UV-A radiation + heat
 - Clear PET bottle in sunlight
-- Minimum exposure: 30 minutes optimal
+- Exposure: at least 6 hours of full sun (2 days if cloudy)
 - Effective against bacteria, some viruses
 - NOT effective against: Cryptosporidium, Ascaris
 
 **Solar Pumping:**
+
 - Photovoltaic panels power pumps
 - Drives water through RO/UV systems
 - Sustainable for off-grid areas
 
+---
+
+## Solar-Powered Water Systems (contd.) {.smaller}
+
 **Advantages:**
+
 - ✓ No electricity costs
 - ✓ Scalable from household to community
 - ✓ Sustainable technology
 - ✓ Ideal for rural/remote areas
 
 **Limitations:**
+
 - ✗ Weather dependent
 - ✗ Lower effectiveness on cloudy days
 - ✗ May require backup system
 
 ---
 
-## SODIS Demonstration {.center}
+## SODIS Diagram {.center}
 
 ### Solar Disinfection Process
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/c-Oob-4nKqk" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-video-player; gyroscope; picture-in-picture" allowfullscreen></iframe>
-
-**Video:** Solar Water Disinfection (SODIS) Method
+![SODIS: clear PET bottles in full sunlight for at least six hours](../../../images/water/sodis.svg){.slide-img .nostretch width="880px"}
 
 ---
 
@@ -637,20 +767,32 @@ Purified Water
 ### Heat-Based Inactivation
 
 **Process:**
+
 - Rolling boil for 10-20 minutes
 - All pathogens killed at 100°C
 - Exception: Clostridium (sporulating organisms) may survive
 
 **Advantages:**
+
 - ✓ Simple, no equipment needed
 - ✓ Effective against all microorganisms
 - ✓ No residual chemicals
 - ✓ Affordable (fuel-dependent)
 - ✓ Universal acceptance
 
+---
+
+## Disinfection Method 1: Boiling (contd.) {.smaller}
+
 **Disadvantages:**
+
 - ✗ Energy intensive
 - ✗ No residual protection (water recontaminates)
+
+---
+
+## Disinfection Method 1: Boiling (contd. 2) {.smaller}
+
 - ✗ Taste becomes bland
 - ✗ Not practical for large volumes
 
@@ -663,17 +805,24 @@ Purified Water
 ### Chemical Disinfection - Most Widely Used
 
 **Forms of Chlorine:**
+
 - Bleaching powder
 - Chlorine tablets/solution
 - Sodium hypochlorite
 - High test hypochlorite (HTH)
 
 **Typical Dosage:**
+
 - Residual chlorine: 0.3-0.5 mg/L
 - Contact time: 30 minutes minimum
 - Adjusted based on water quality
 
+---
+
+## Disinfection Method 2: Chlorination (contd.) {.smaller}
+
 **Advantages:**
+
 - ✓ Most widely used globally
 - ✓ Cost-effective
 - ✓ Provides residual protection
@@ -681,7 +830,8 @@ Purified Water
 - ✓ Scalable (household to municipality)
 
 **Limitations:**
-- ✗ Does NOT affect: HIV, Polio, Shigella, Salmonella, Cryptosporidium at normal doses
+
+- ✗ Not reliable against protozoan cysts (Cryptosporidium, Giardia) and helminth eggs at normal doses; less effective in turbid water
 - ✗ Forms disinfection by-products (DBPs)
 - ✗ Taste & odor (chlorine smell)
 - ✗ Requires careful dosing
@@ -693,18 +843,25 @@ Purified Water
 ### Light-Based Inactivation
 
 **Mechanism:**
+
 - UV-A/UV-C radiation damages DNA/RNA
 - Microorganisms cannot reproduce
 - Kills bacteria & viruses effectively
 
 **Advantages:**
+
 - ✓ No chemicals used
 - ✓ No harmful by-products
 - ✓ Effective against most pathogens
 - ✓ No taste/odor changes
 - ✓ Rapid disinfection
 
+---
+
+## Disinfection Method 3: UV Radiation (contd.) {.smaller}
+
 **Disadvantages:**
+
 - ✗ No residual protection (water recontaminates during distribution)
 - ✗ Requires electricity
 - ✗ Ineffective if water turbid (particles block UV)
@@ -720,21 +877,29 @@ Purified Water
 ### Advanced Oxidation
 
 **Mechanism:**
+
 - Ozone (O₃) oxidizes organic & microbial cell membranes
 - Very powerful disinfectant
 - Converts back to O₂ (no residue)
 
 **Effectiveness:**
+
 - More effective than chlorination
 - Works against resistant pathogens
 - Removes some chemicals/odors
 
+---
+
+## Disinfection Method 4: Ozonation (contd.) {.smaller}
+
 **Advantages:**
+
 - ✓ Powerful disinfection
 - ✓ No residual toxic by-products
 - ✓ Improves taste & odor
 
 **Disadvantages:**
+
 - ✗ Expensive technology
 - ✗ No residual protection
 - ✗ Ozone is toxic (requires containment)
@@ -750,27 +915,36 @@ Purified Water
 ### Household-Level Solar Method
 
 **Requirements:**
+
 - Clear PET plastic bottles
 - Sunlight exposure
-- Minimum 30 minutes (longer on cloudy days)
+- At least 6 hours in full sun (2 days if more than half cloudy)
 
 **Process:**
-- UV-A radiation + heat (60-65°C)
+
+- UV-A radiation + heat (warming above about 45°C adds to the effect)
 - Kills bacteria & viruses
 - Some viral inactivation
 
 **Effectiveness:**
+
 - ✓ Bacteria: highly effective
 - ✓ Viruses: effective
 - ✗ Protozoa: NOT effective (Cryptosporidium, Ascaris resistant)
 
+---
+
+## Disinfection Method 5: Solar Disinfection (SODIS) (contd.) {.smaller}
+
 **Advantages:**
+
 - ✓ Zero cost
 - ✓ No chemicals
 - ✓ Accessible to poorest communities
 - ✓ Simple to implement
 
 **Limitations:**
+
 - ✗ Weather dependent
 - ✗ Not effective against all pathogens
 - ✗ Time-consuming
@@ -790,7 +964,7 @@ Purified Water
 | **Ozonation** | High | No | Fast | Highest | Large urban only |
 | **SODIS** | Very low | No | Slow | Medium*** | Poorest communities |
 
-*Does not affect certain pathogens (HIV, Polio)
+*Not reliable against protozoan cysts (e.g. Cryptosporidium) or helminth eggs
 **Ineffective if water turbid
 ***Ineffective against protozoa
 
@@ -819,6 +993,7 @@ SAFE DRINKING WATER
 ```
 
 **Rationale:**
+
 - Redundancy ensures safety
 - Multiple barriers prevent failures
 - Fits resources & context
@@ -830,6 +1005,7 @@ SAFE DRINKING WATER
 ### For Special Contaminants
 
 **Activated Sludge Process:**
+
 - Biological treatment
 - Microorganisms decompose organic matter
 - Reduces BOD by 85-90%
@@ -837,13 +1013,19 @@ SAFE DRINKING WATER
 - Not typical for drinking water
 
 **Constructed Wetlands:**
+
 - Eco-friendly natural filtration
 - Plants remove nutrients
 - Sustainable approach
 - Lower cost
 - Longer residence time
 
+---
+
+## Advanced Water Treatment: Ion Exchange {.smaller}
+
 **Ion Exchange:**
+
 - Removes hardness
 - Softens water
 - Removes some heavy metals
@@ -856,6 +1038,7 @@ SAFE DRINKING WATER
 ### Real-World Application
 
 **Case 1: Rural Village (Limited Resources)**
+
 - Source: Shallow borehole
 - Challenge: Low turbidity, occasional coliforms
 - Solution: SSF + chlorination
@@ -863,15 +1046,26 @@ SAFE DRINKING WATER
 - Maintenance: Local community trained
 
 **Case 2: Urban Municipality (High Volume)**
+
 - Source: River with seasonal variation
 - Challenge: High turbidity, industrial pollution
 - Solution: RSF + ozonation + chlorination
 - Cost: Higher, but serves 100,000+ people
 - Maintenance: Professional operators
 
+---
+
+## Water Treatment Case Studies (contd.) {.smaller}
+
 **Case 3: Household (Individual)**
+
 - Source: Municipal supply or well
 - Challenge: Residual concerns
+
+---
+
+## Water Treatment Case Studies (contd. 2) {.smaller}
+
 - Solution: RO + boiling + SODIS
 - Cost: Medium for RO, low for alternatives
 - Maintenance: Filter replacement as needed
@@ -883,21 +1077,29 @@ SAFE DRINKING WATER
 ### Ensuring Safety
 
 **Physical Tests:**
+
 - Turbidity: Should be <1 NTU
 - Color: Absent or <5 TCU
 - Taste/Odor: None
 
 **Microbiological Tests:**
+
 - Total coliforms: Absent in 100 mL
 - E. coli: Absent
 - Fecal streptococci: Absent
 
+---
+
+## Quality Testing: Chemical Tests and Frequency {.smaller}
+
 **Chemical Tests:**
+
 - Residual chlorine: 0.3-0.5 mg/L (if chlorinated)
 - pH: 6.5-8.5
 - Key parameters: Based on source water
 
 **Monitoring Frequency:**
+
 - Municipal systems: Daily
 - Community systems: Monthly
 - Household: User-dependent
@@ -926,12 +1128,14 @@ SAFE DRINKING WATER
 :::{.columns}
 :::{.column width="50%"}
 **Treatment Stages:**
+
 - Storage
 - Filtration
 - Disinfection
 :::
 :::{.column width="50%"}
 **Context Matters:**
+
 - Rural vs urban
 - Resources available
 - Source water quality
@@ -940,6 +1144,7 @@ SAFE DRINKING WATER
 
 :::{.fragment}
 **Critical Success Factors:**
+
 - Multiple barriers
 - Proper maintenance
 - Operator training
@@ -948,41 +1153,157 @@ SAFE DRINKING WATER
 
 ---
 
-## End of Module 5 {.center}
+## Practice Questions: Descriptive (Module 5)
 
-### Assessment Questions Coming
+**For written practice — work through these on paper; no auto-check for this slide.**
 
-**You will now be assessed on:**
+**Short Answer Questions**
 
-1. Storage & sedimentation principles
-2. SSF vs RSF comparison
-3. Household filtration systems
-4. Disinfection methods
-5. Treatment selection criteria
-
-**Short Answer Questions (2):**
 1. Describe the role of schmutzdecke in slow sand filtration
 2. Compare advantages/disadvantages of household RO vs boiling
 
-**Long Answer Question (1):**
-Design a water treatment system for a rural village of 5,000 people with limited resources and a shallow borehole source. Justify your technology choices.
+**Long Answer Question**
+
+3. Design a water treatment system for a rural village of 5,000 people with limited resources and a shallow borehole source. Justify your technology choices.
+
+---
+
+::: {.quiz-question}
+### Self-Check: Question 1
+
+Which filter works mainly as a biological process, needs no chemicals and suits small rural communities?
+
+- [Slow sand filter]{.correct data-explanation="The slow sand filter relies on a living layer (the schmutzdecke) on the sand surface and works by gravity without chemicals. The rapid sand filter is mechanical and needs coagulation and backwashing."}
+- Rapid sand filter
+- Activated carbon filter
+- Reverse osmosis unit
+:::
+
+---
+
+::: {.quiz-question}
+### Self-Check: Question 2
+
+In a slow sand filter, the schmutzdecke is:
+
+- [A biologically active layer on the surface of the sand bed]{.correct data-explanation="The schmutzdecke (&#x27;dirty skin&#x27;) is a film of algae, protozoa and bacteria on the sand surface. It strains, adsorbs and breaks down organic matter and preys on bacteria and viruses."}
+- The gravel support layer at the bottom
+- The coagulant added before filtration
+- The water used for backwashing
+:::
+
+---
+
+::: {.quiz-question}
+### Self-Check: Question 3
+
+Which pre-treatment must come before a rapid sand filter?
+
+- [Coagulation and flocculation, then sedimentation]{.correct data-explanation="Chemical coagulants such as alum make small particles clump into flocs, which settle during sedimentation. The clearer water then loads the rapid filter lightly."}
+- Boiling
+- Ozonation only
+- Reverse osmosis
+:::
+
+---
+
+::: {.quiz-question .quiz-multiple}
+### Self-Check: Question 4
+
+Which of the following are disadvantages of slow sand filters? (select ALL that apply)
+
+- [They need a large land area]{.correct data-explanation="Slow sand filters need land, work slowly, struggle with turbid water and need periodic scraping. They need no chemicals; coagulants are a requirement of rapid sand filters."}
+- [Filtration is slow]{.correct}
+- [They cope poorly with highly turbid water]{.correct}
+- They need coagulants before filtration
+- [The surface layer must be scraped periodically]{.correct}
+:::
+
+---
+
+::: {.quiz-question}
+### Self-Check: Question 5
+
+A small village with a shallow borehole has low-turbidity water, a limited budget and no trained operators. The best treatment is:
+
+- [Slow sand filtration followed by chlorination]{.correct data-explanation="Slow sand filtration is cheap, gravity-fed and simple to run, and low-turbidity water suits it. Chlorination adds a final barrier and a residual. Rapid filters, ozone and RO need chemicals, power and skilled operators."}
+- Rapid sand filtration with alum dosing
+- Ozonation followed by reverse osmosis
+- Activated sludge process
+:::
+
+---
+
+::: {.quiz-question}
+### Self-Check: Question 6
+
+Which disinfection method leaves a residual that continues to protect water in the distribution system?
+
+- [Chlorination]{.correct data-explanation="Chlorine remains in the water as a residual, protecting against recontamination in pipes and storage. UV, ozone and boiling act only at the time of treatment."}
+- Ultraviolet radiation
+- Ozonation
+- Boiling
+:::
+
+---
+
+::: {.quiz-question}
+### Self-Check: Question 7
+
+Which household method removes dissolved fluoride, arsenic and nitrate?
+
+- [Reverse osmosis]{.correct data-explanation="RO forces water through a semi-permeable membrane that holds back dissolved salts and metals. Activated carbon removes chlorine, odour and organics, cloth only strains particles, and boiling does not remove dissolved chemicals."}
+- Activated carbon alone
+- Cloth straining
+- Boiling
+:::
+
+---
+
+::: {.quiz-question}
+### Self-Check: Question 8
+
+Solar disinfection (SODIS) uses:
+
+- [Clear PET bottles exposed to sunlight (UV-A and heat)]{.correct data-explanation="SODIS fills clear PET bottles with low-turbidity water and leaves them in strong sunlight. UV-A and heat inactivate bacteria and many viruses. It is slow, weather-dependent and limited to small volumes."}
+- Brown glass bottles kept in shade
+- Chlorine tablets dissolved in a bucket
+- A UV-C lamp powered by electricity
+:::
+
+---
+
+::: {.quiz-question}
+### Self-Check: Question 9
+
+**Assertion (A):** Activated carbon alone cannot make water microbiologically safe.
+
+**Reason (R):** Activated carbon removes chlorine, odour and organic compounds but does not remove microorganisms.
+
+- [Both A and R are true, and R is the correct explanation of A]{.correct data-explanation="Both are true, and the reason explains the assertion. A carbon stage is paired with a disinfection step such as chlorination, UV or boiling."}
+- Both A and R are true, but R is NOT the correct explanation of A
+- A is true, R is false
+- A is false, R is true
+:::
 
 ---
 
 ## References & Data Sources {.smaller}
 
 **Books & Guidelines:**
+
 - K. Park - Textbook of Preventive and Social Medicine (26th Edition)
 - WHO Guidelines for Drinking Water Quality (2011)
 
 **Online Resources:**
+
 - Water.gov.in - India Water Portal
 - WHO Drinking Water Standards
 
-**Video References:**
-- Slow Sand Filter Process [YouTube: Environmental Engineering Channel]
-- Rapid Sand Filter Operations [YouTube: Civil Engineering Videos]
-- Solar Water Disinfection [YouTube: SODIS.org]
+**Further Reading:**
+
+- Eawag-Sandec: [Solar water disinfection (SODIS)](https://eawag.ch/en/department/sandec/projects/swp/solar-water-disinfection-sodis)
+- SSWM Toolbox: [Slow sand filtration](https://sswm.info/humanitarian-crises/urban-settings/water-supply/water-purification/slow-sand-filtration)
 
 ---
 
@@ -991,11 +1312,13 @@ Design a water treatment system for a rural village of 5,000 people with limited
 ### Module 5 Complete
 
 **Next Steps:**
+
 1. Review key concepts
 2. Complete assessment questions
 3. Proceed to Module 6: Pollution & Diseases
 
 **Resources Available:**
+
 - Slide deck (revisit anytime)
 - References section
-- Video links for visualization
+- Diagrams for visualization

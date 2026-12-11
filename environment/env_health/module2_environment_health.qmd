@@ -15,6 +15,7 @@ format:
     zoom: true
     footer: "[← Previous](module1_one_health.html) | [Top](#home) | [Contents](../../intro.html) | Module 2/8 | [Next →](module3_water_quality.html)"
 revealjs-plugins:
+  - parmsam/quiz
   - local/autosize
 ---
 
@@ -39,49 +40,53 @@ This module establishes the foundational concepts of environmental health that u
 
 ---
 
-## Review: One Health MCQs {.smaller}
+## Review: One Health, Question 1 {background-color="#FDE8E8"}
 
-### Question 1 {.quiz-question}
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Review (One Health): Question 1
 
 Antimicrobial resistance (AMR) spreads through water systems primarily due to:
 
 - Inadequate chlorination of drinking water
-- [Excretion of antibiotics from livestock entering agricultural runoff]{.correct}
+- [Excretion of antibiotics from livestock entering agricultural runoff]{.correct data-explanation="75-90% of antibiotics given to livestock are excreted unchanged and enter water systems through manure and agricultural runoff, spreading resistant bacteria and resistance genes (Module 1 content)."}
 - Natural bacterial mutations in water bodies
 - Industrial chemical contamination
-
-::: {.notes}
-**Explanation:** 75-90% of antibiotics given to livestock are excreted unchanged and enter water systems through manure and agricultural runoff, spreading resistant bacteria and resistance genes (Module 1 content).
 :::
 
 ---
 
-### Question 2 {.quiz-question}
+## Review: One Health, Question 2 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Review (One Health): Question 2
 
 Which of the following is a water-washed disease?
 
 - Leptospirosis
 - Acute Hepatitis A
-- [Trachoma]{.correct}
+- [Trachoma]{.correct data-explanation="Trachoma is a water-washed disease caused by inadequate water for hygiene. Leptospirosis is water-borne (through contaminated water), Hepatitis A is feco-oral, and Legionnaire&#x27;s is water-based (grows in water systems)."}
 - Legionnaire's Disease
-
-::: {.notes}
-**Explanation:** Trachoma is a water-washed disease caused by inadequate water for hygiene. Leptospirosis is water-borne (through contaminated water), Hepatitis A is feco-oral, and Legionnaire's is water-based (grows in water systems).
 :::
 
 ---
 
-### Question 3 {.quiz-question}
+## Review: One Health, Question 3 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Review (One Health): Question 3
 
 The One Health approach to cholera control would include all EXCEPT:
 
 - Improving sanitation and hygiene education
 - Monitoring aquatic animal health
-- [Administering antibiotics to all livestock in affected areas]{.correct}
+- [Administering antibiotics to all livestock in affected areas]{.correct data-explanation="Cholera is a human disease caused by Vibrio cholerae (bacteria in water/food). While aquatic animals can be reservoirs, indiscriminately treating all livestock with antibiotics is not a One Health intervention and would contribute to AMR. The correct approach includes sanitation, water protection, and targeted monitoring."}
 - Protecting water sources from contamination
-
-::: {.notes}
-**Explanation:** Cholera is a human disease caused by *Vibrio cholerae* (bacteria in water/food). While aquatic animals can be reservoirs, indiscriminately treating all livestock with antibiotics is not a One Health intervention and would contribute to AMR. The correct approach includes sanitation, water protection, and targeted monitoring.
 :::
 
 ---
@@ -97,9 +102,11 @@ The One Health approach to cholera control would include all EXCEPT:
 Environment comprises all external factors—living and non-living, material and non-material—that surround humans and influence health outcomes.
 
 **Traditional View:**
+
 - Water, air, soil
 
 **Modern View:**
+
 - Physical environment (water, air, soil, housing, radiation)
 - Biological environment (plants, animals, microorganisms)
 - **Social environment** (customs, culture, income, occupation, religion)
@@ -117,6 +124,7 @@ The modern concept of environment expands beyond natural elements to include soc
 ### 1. Physical Environment
 
 **Elements:**
+
 - **Water**: Quality, quantity, accessibility
 - **Air**: Pollution, composition, ventilation
 - **Soil**: Contamination, fertility
@@ -147,6 +155,7 @@ Physical environment factors are often most amenable to control through engineer
   - Helminths (roundworm, tapeworm, flukes)
 
 **Vectors:**
+
 - **Insects**: Mosquitoes (malaria, dengue), flies (diarrhea), lice
 - **Rodents**: Rats (leptospirosis, plague)
 
@@ -169,6 +178,7 @@ Biological environment is dynamic and adapts (e.g., antimicrobial resistance, in
 - **Lifestyle**: Smoking, alcohol use, physical activity
 
 **Examples:**
+
 - **Open defecation** (cultural practice) → feco-oral disease transmission
 - **Low income** → inability to afford water purification or healthcare
 - **Illiteracy** → poor understanding of hygiene practices
@@ -196,6 +206,10 @@ Social environment is the most difficult to change but often the most critical. 
    - Pesticides, fertilizers
    - Industrial effluents
    - Solid waste contamination
+
+---
+
+## Ill-Health and Environmental Factors (contd.)
 
 3. **Air Pollution**
    - Indoor (cooking smoke, poor ventilation)
@@ -228,6 +242,10 @@ Much of human ill-health can be traced to adverse environmental factors. The 197
 - **Deforestation**: Loss of natural purification systems
 - **Waste Generation**: Plastics, e-waste, medical waste
 
+---
+
+## Human-Induced Pollution: Consequences
+
 **Consequences:**
 
 | Activity | Environmental Impact | Health Impact |
@@ -257,6 +275,7 @@ Man is often responsible for his own environmental problems. Rapid industrializa
 > "Sanitation is a way of life. It is the quality of living that is expressed in the clean home, the clean farm, the clean business, the clean neighbourhood and the clean community. Being a way of life, it must come from within the people; it is nourished by knowledge and grows as an obligation and an ideal in human relations."
 
 **Historical Perspective:**
+
 - **Past**: Centered on sanitary disposal of human excreta (latrines)
 - **Present**: Comprehensive control of all environmental factors affecting health
 
@@ -359,6 +378,10 @@ sanitary latrine in every house.
 | 2 | 3 |
 | 3 | 5 |
 | 4 | 7 |
+
+---
+
+## Healthful Housing: Health Effects and Policy {.smaller}
 
 **Health effects of poor housing:** respiratory infections (TB,
 bronchitis, measles), skin infections (scabies, ringworm), vector/rodent
@@ -469,6 +492,10 @@ importance:
 - **Arachnids**: hard ticks (Kyasanur Forest Disease, tick typhus),
   mites (scrub typhus via the chigger/larval stage)
 
+---
+
+## Modes of Transmission by a Vector {.smaller}
+
 **Modes of transmission by a vector:**
 
 | Type | Mechanism | Example |
@@ -505,6 +532,10 @@ expect:
 | *Anopheles* | Single eggs with floats | Adult rests at an angle to the surface | Clean, slow-moving/stagnant water |
 | *Culex* | Eggs laid as a **raft** | Adult rests parallel to the surface | Polluted water, drains |
 | *Aedes* | Single eggs, laid just above the waterline (resist desiccation) | Adult rests parallel to the surface | Small clean-water collections (containers, tyres, coolers) |
+
+---
+
+## Principles of Vector Control {.smaller}
 
 **Principles of vector control** (the same framework applies whether
 the target is mosquitoes, flies, or rodents):
@@ -556,6 +587,10 @@ cycle*
 - **Repellents** — do not kill; deter the arthropod from approaching
   or biting
 
+---
+
+## Insecticides: Chemical Groups {.smaller}
+
 **Classification of insecticides by chemical group:**
 
 | Group | Examples | Notes |
@@ -564,6 +599,10 @@ cycle*
 | **Organophosphates** | Malathion, fenitrothion | Widely used for indoor residual spraying and fogging; less environmentally persistent than organochlorines but more acutely toxic to humans |
 | **Carbamates** | Propoxur | Similar mode of action to organophosphates (cholinesterase inhibition) |
 | **Pyrethroids** | Deltamethrin, permethrin | Low mammalian toxicity; the insecticide class used to treat long-lasting insecticidal nets (LLINs) |
+
+---
+
+## Rodenticides and Insecticide Resistance {.smaller}
 
 **Rodenticides** are classified by speed of action:
 
@@ -589,6 +628,7 @@ emphasis on non-chemical (environmental, biological) methods.
 ### The Evolution
 
 **Old Problems Being Solved:**
+
 - Excreta disposal (latrines, sewage treatment)
 - Safe water supply (treatment plants, distribution)
 - Vector control (DDT, insecticides—though with new challenges)
@@ -615,6 +655,7 @@ As societies solve old problems, new challenges emerge. For example, India has i
 ### Who is Involved?
 
 **Traditional Approach:**
+
 - Medical professionals (diagnosis, treatment)
 - Engineers (infrastructure design)
 
@@ -622,6 +663,11 @@ As societies solve old problems, new challenges emerge. For example, India has i
 
 - **Public Health Physicians**: Disease surveillance, policy
 - **Epidemiologists**: Disease patterns, outbreak investigation
+
+---
+
+## Multi-Disciplinary Approach to Environmental Health (contd.)
+
 - **Public Health Engineers**: Water treatment, sanitation systems
 - **Town Planners**: Urban design, zoning
 - **Sociologists**: Community behavior, cultural practices
@@ -655,7 +701,12 @@ Create and maintain ecological conditions that will promote health and prevent d
 6. **Air Quality**: Reducing indoor and outdoor pollution
 7. **Occupational Health**: Safe working environments
 
+---
+
+## Purpose of Environmental Health (contd.)
+
 **Global Challenge (1990s):**
+
 - >1 billion people lacked safe drinking water
 - ~2 billion lacked adequate sanitation
 - Faeces near homes, contaminated water, polluted fish/produce = health hazards
@@ -685,9 +736,14 @@ Safe water and sanitation are fundamental human rights (UN General Assembly, 201
 - Cleaning utensils and surfaces
 - Laundry
 
+---
+
+## Water Quantity and Quality (contd.)
+
 **Water Quality:**
 
 Must be free from:
+
 - Pathogenic microorganisms (bacteria, viruses, protozoa, helminths)
 - Toxic chemicals (arsenic, fluoride, nitrates, heavy metals)
 - Excessive turbidity, color, odor
@@ -715,6 +771,10 @@ Studies show that proximity to water source matters more than water quality for 
    - Ascariasis (roundworm)
    - Hookworm
    - Tapeworm infections
+
+---
+
+## Environmental Diseases in Developing Countries (contd.)
 
 3. **Water-Washed Diseases** (inadequate water for hygiene)
    - Trachoma (leading cause of preventable blindness)
@@ -749,6 +809,10 @@ The lack of water supply and sanitation is the primary reason why faecal-oral di
 | **Indonesia** | 87% | 61% | 2015 |
 | **Thailand** | 98% | 93% | 2015 |
 
+---
+
+## Access to Safe Water and Sanitation: Key Observations
+
 **Key Observations:**
 
 - Urban-rural gap significant in most countries
@@ -771,6 +835,7 @@ India's 94% rural access to safe water (Census 2011) is misleading—it includes
 **From WHO's "Health for All" Strategy:**
 
 **1. Healthy Environment**
+
 - Safe water and sanitation
 - Clean air quality
 - Safe food supply
@@ -778,7 +843,12 @@ India's 94% rural access to safe water (Census 2011) is misleading—it includes
 - Solid waste management
 - **Requires**: Government policy, infrastructure investment, regulation enforcement
 
+---
+
+## Achieving "Health for All" (contd.)
+
 **2. Healthy Lifestyle**
+
 - Personal hygiene practices
 - Proper food handling
 - Hand washing at critical times
@@ -822,69 +892,80 @@ Module 3 will dive deep into water quality standards and criteria, covering WHO 
 
 ---
 
-## Assessment: Module 2 MCQs {.smaller}
+## Self-Check: Question 1 {background-color="#FDE8E8"}
 
-### Question 1 {.quiz-question}
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 1
 
 Which component of environment is the MOST difficult to change but often most critical for health outcomes?
 
 - Physical environment
 - Biological environment
-- [Social environment]{.correct}
-- None of the above
-
-::: {.notes}
-**Explanation:** Social environment (customs, culture, income, education) is hardest to change because it involves deep-rooted behaviors and beliefs. However, it's often most critical—for example, even with toilet infrastructure, open defecation continues if social norms don't change. Physical and biological factors are more amenable to engineering solutions.
+- [Social environment]{.correct data-explanation="Social environment (customs, culture, income, education) is hardest to change because it involves deep-rooted behaviors and beliefs. However, it&#x27;s often most critical—for example, even with toilet infrastructure, open defecation continues if social norms don&#x27;t change. Physical and biological factors are more amenable to engineering solutions."}
+- Built (man-made) environment
 :::
 
 ---
 
-### Question 2 {.quiz-question}
+## Self-Check: Question 2 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 2
 
 According to WHO, environmental sanitation is defined as:
 
 - Construction of latrines in rural areas
-- [Control of all factors in man's physical environment that may affect health]{.correct}
+- [Control of all factors in man's physical environment that may affect health]{.correct data-explanation="WHO defines environmental sanitation comprehensively as &quot;the control of all those factors in man&#x27;s physical environment which exercise or may exercise a deleterious effect on his physical development, health and survival.&quot; It&#x27;s not limited to latrines or water supply but encompasses all environmental health factors."}
 - Provision of safe drinking water only
 - Waste management programs
-
-::: {.notes}
-**Explanation:** WHO defines environmental sanitation comprehensively as "the control of all those factors in man's physical environment which exercise or may exercise a deleterious effect on his physical development, health and survival." It's not limited to latrines or water supply but encompasses all environmental health factors.
 :::
 
 ---
 
-### Question 3 {.quiz-question}
+## Self-Check: Question 3 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 3
 
 Which of the following is a water-based disease (pathogen spends part of life cycle in aquatic organism)?
 
 - Cholera
 - Typhoid
-- [Schistosomiasis]{.correct}
+- [Schistosomiasis]{.correct data-explanation="Schistosomiasis (bilharzia) is a water-based disease where the parasite Schistosoma spends part of its life cycle in aquatic snails. Cholera, typhoid, and hepatitis A are waterborne diseases (transmitted via contaminated water) but don&#x27;t require an aquatic intermediate host."}
 - Hepatitis A
-
-::: {.notes}
-**Explanation:** Schistosomiasis (bilharzia) is a water-based disease where the parasite *Schistosoma* spends part of its life cycle in aquatic snails. Cholera, typhoid, and hepatitis A are waterborne diseases (transmitted via contaminated water) but don't require an aquatic intermediate host.
 :::
 
 ---
 
-### Question 4 (Application-Based) {.quiz-question}
+## Self-Check: Question 4 (Application-Based) {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 4 (Application-Based)
 
 A village has 100% toilet coverage but diarrheal disease rates remain high. Possible reasons include all EXCEPT:
 
 - Continued open defecation due to cultural norms
 - Lack of water for toilet use and hand washing
 - Poor fecal sludge management from toilets
-- [Inadequate antibiotic availability in the village]{.correct}
-
-::: {.notes}
-**Explanation:** High diarrheal rates despite toilet coverage suggest behavioral issues (not using toilets), inadequate water supply (toilets unusable), or poor waste management (toilets contaminating environment). Antibiotic availability is irrelevant to prevention—antibiotics treat disease, not prevent transmission. This highlights that infrastructure alone doesn't ensure health outcomes.
+- [Inadequate antibiotic availability in the village]{.correct data-explanation="High diarrheal rates despite toilet coverage suggest behavioral issues (not using toilets), inadequate water supply (toilets unusable), or poor waste management (toilets contaminating environment). Antibiotic availability is irrelevant to prevention—antibiotics treat disease, not prevent transmission. This highlights that infrastructure alone doesn&#x27;t ensure health outcomes."}
 :::
 
 ---
 
-### Question 5 {.quiz-question}
+## Self-Check: Question 5 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 5
 
 The malaria parasite both develops and multiplies inside the female
 *Anopheles* mosquito. This mode of transmission is classified as:
@@ -892,15 +973,7 @@ The malaria parasite both develops and multiplies inside the female
 - Mechanical transmission
 - Biological — propagative
 - Biological — cyclodevelopmental
-- [Biological — cyclopropagative]{.correct}
-
-::: {.notes}
-**Explanation:** Cyclopropagative transmission means the agent both
-changes form (develops) and multiplies within the vector — exactly the
-malaria parasite's relationship with *Anopheles*. Propagative means
-multiplication only (e.g., plague bacillus in the flea);
-cyclodevelopmental means development only, without multiplication
-(e.g., microfilaria in the mosquito).
+- [Biological — cyclopropagative]{.correct data-explanation="Cyclopropagative transmission means the agent both; changes form (develops) and multiplies within the vector — exactly the; malaria parasite&#x27;s relationship with Anopheles. Propagative means; multiplication only (e.g., plague bacillus in the flea); cyclodevelopmental means development only, without multiplication; (e.g., microfilaria in the mosquito)."}
 :::
 
 ---

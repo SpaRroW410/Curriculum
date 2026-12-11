@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="455" viewBox="0 0 1000 455" role="img" aria-labelledby="title desc">
+  <title id="title">Transtheoretical model: stages of change</title>
+  <desc id="desc">Rising steps: precontemplation, contemplation, preparation, action and maintenance, with a relapse arrow back to an earlier stage.</desc>
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2c3e50"/></marker></defs>
+  <rect x="15" y="290" width="186" height="100" rx="8" fill="#FDE8E8" stroke="#2c3e50" stroke-width="1.5"/>
+  <text x="108.0" y="320" text-anchor="middle" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#2c3e50">Precontemplation</text>
+  <text x="108.0" y="347" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">no intention</text>
+  <text x="108.0" y="372" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">in next 6 months</text>
+  <line x1="138.0" y1="288" x2="240" y2="228" stroke="#2c3e50" stroke-width="2.2" marker-end="url(#arr)"/>
+  <rect x="210" y="228" width="186" height="100" rx="8" fill="#FFF6DA" stroke="#2c3e50" stroke-width="1.5"/>
+  <text x="303.0" y="258" text-anchor="middle" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#2c3e50">Contemplation</text>
+  <text x="303.0" y="285" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">intends within</text>
+  <text x="303.0" y="310" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">6 months</text>
+  <line x1="333.0" y1="226" x2="435" y2="166" stroke="#2c3e50" stroke-width="2.2" marker-end="url(#arr)"/>
+  <rect x="405" y="166" width="186" height="100" rx="8" fill="#E6EEF5" stroke="#2c3e50" stroke-width="1.5"/>
+  <text x="498.0" y="196" text-anchor="middle" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#2c3e50">Preparation</text>
+  <text x="498.0" y="223" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">acting within</text>
+  <text x="498.0" y="248" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">30 days</text>
+  <line x1="528.0" y1="164" x2="630" y2="104" stroke="#2c3e50" stroke-width="2.2" marker-end="url(#arr)"/>
+  <rect x="600" y="104" width="186" height="100" rx="8" fill="#E8E4F3" stroke="#2c3e50" stroke-width="1.5"/>
+  <text x="693.0" y="134" text-anchor="middle" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#2c3e50">Action</text>
+  <text x="693.0" y="161" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">changed for</text>
+  <text x="693.0" y="186" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">&lt; 6 months</text>
+  <line x1="723.0" y1="102" x2="825" y2="42" stroke="#2c3e50" stroke-width="2.2" marker-end="url(#arr)"/>
+  <rect x="795" y="42" width="186" height="100" rx="8" fill="#E3F2E1" stroke="#2c3e50" stroke-width="1.5"/>
+  <text x="888.0" y="72" text-anchor="middle" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#2c3e50">Maintenance</text>
+  <text x="888.0" y="99" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">sustained</text>
+  <text x="888.0" y="124" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#333">&gt; 6 months</text>
+  <path d="M 682 206 C 700 420, 320 430, 302 332" fill="none" stroke="#c0392b" stroke-width="2.5" stroke-dasharray="8,6" marker-end="url(#arr)"/>
+  <text x="510" y="438" text-anchor="middle" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#c0392b">Relapse is common: re-enter the cycle, it is not failure</text>
+  <text x="20" y="40" text-anchor="start" font-family="Georgia, serif" font-size="21" font-weight="bold" font-style="italic" fill="#2c3e50">Change is a process, not an event</text>
+</svg>

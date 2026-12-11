@@ -68,7 +68,7 @@ Index](topic-index.qmd).\
 ---
 
 ## F. Professionalism & Communication
-- [Chapter 27: AETCOM — Attitude, Ethics and Communication (CM20.4)](global/aetcom.qmd)
+- [Chapter 27: AETCOM — Attitude, Ethics and Communication (CM20.4)](global/aetcom.qmd) · [Question Bank](global/aetcom-question-bank.qmd)
 - [Chapter 28: Health Talks and Community IEC (CM4)](global/health-talks.qmd)
 
 ---

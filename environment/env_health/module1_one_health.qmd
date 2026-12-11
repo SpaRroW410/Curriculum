@@ -83,18 +83,25 @@ U.S. Government Definition established in 2017. The approach recognizes that app
 ### Three Interconnected Pillars
 
 **1. Human Health**
+
 - Disease surveillance and control
 - Public health infrastructure
 - Healthcare systems
 - Epidemiological monitoring
 
 **2. Animal Health**
+
 - Veterinary services
 - Livestock management
 - Wildlife health monitoring
 - Zoonotic disease tracking
 
+---
+
+## The One Health Triad (contd.)
+
 **3. Environmental Health**
+
 - Water quality and sanitation
 - Air pollution control
 - Soil health
@@ -183,6 +190,7 @@ India is one of the world's largest consumers of antibiotics in livestock produc
 **Initiated:** Based on PM-STIAC's (Prime Minister's Science, Technology & Innovation Advisory Council) recommendation
 
 **Lead Agencies:**
+
 - Ministry of Health & Family Welfare (MoHFW)
 - Ministry of Environment, Forest & Climate Change (MoEFCC)
 - Department of Animal Husbandry & Dairying (DAHD)
@@ -201,26 +209,36 @@ The mission represents India's commitment to collaborative health security. It a
 ### Strategic Priorities
 
 **1. Zoonotic Disease Surveillance**
+
 - Integrated disease surveillance at human-animal-environment interface
 - Early detection of emerging pathogens
 
 **2. Antimicrobial Resistance (AMR) Control**
+
 - Regulate antimicrobial use across sectors
 - Surveillance of resistance patterns
 
 **3. Food Safety**
+
 - Farm-to-fork safety measures
 - Quality assurance of animal-origin foods
 
+---
+
+## Six Focus Areas of India's One Health Mission (contd.)
+
 **4. Laboratory Capacity Building**
+
 - BSL-3/4 laboratory network for high-risk pathogens
 - Capacity for rapid outbreak response
 
 **5. Environmental Health Monitoring**
+
 - Water quality surveillance
 - Air pollution and vector control
 
 **6. Research & Development**
+
 - Vaccine platforms and diagnostics
 - Novel pathogen discovery using AI, NGS, metagenomics
 
@@ -273,6 +291,11 @@ A composite metric assessing state-level capacity and performance across 13 key 
 - Veterinary public health workforce
 - Water quality monitoring systems
 - AMR surveillance programs
+
+---
+
+## One Health Index for India (contd.)
+
 - Inter-sectoral coordination mechanisms
 - Environmental health regulations
 - Wildlife health monitoring
@@ -301,12 +324,20 @@ The index helps identify gaps and prioritize resource allocation across states. 
 | 1 | **Kerala** | 82.20 | Strong health infrastructure, surveillance |
 | 2 | **Tamil Nadu** | 72.42 | Laboratory capacity, coordination |
 | 3 | **Telangana** | 69.96 | Digital integration, urban WASH |
+
+---
+
+## State-Level One Health Performance (contd.)
+
+| Rank | State | Overall Score | Key Strengths |
+|------|-------|--------------|---------------|
 | 4 | **Andhra Pradesh** | 69.95 | Veterinary services, food safety |
 | ... | ... | ... | ... |
 | 18 | **Bihar** | 19.00 | Needs improvement across all sectors |
 | 19 | **Uttar Pradesh** | 34.00 | Gaps in surveillance, sanitation |
 
 **Regional Disparities:**
+
 - Southern states consistently outperform northern/eastern states
 - Urban-rural divide in One Health capacity
 - Smaller states (Mizoram, Tripura) show strong performance despite size
@@ -351,12 +382,18 @@ Traditional WASH programs focus on human health. One Health WASH expands this to
 ### Integrated Monitoring Systems
 
 **Conventional Approach:**
+
 - Monitor water for human pathogens only (E. coli, coliforms)
 - Reactive response after disease outbreaks
 
 **One Health Approach:**
+
 - Monitor for human, animal, and environmental health indicators
 - Proactive surveillance for early warning
+
+---
+
+## Water Quality Surveillance: A One Health Application (contd.)
 
 **Example: Wastewater-Based Epidemiology (WBE)**
 
@@ -419,6 +456,10 @@ The 2010 Haiti cholera outbreak demonstrated the consequences of ignoring the en
 - **Altered Rainfall**: Disrupts seasonal water availability, increases contamination
 - **Ecosystem Disruption**: Changes animal migration patterns, spreads diseases
 
+---
+
+## One Health in Climate Change Context (contd.)
+
 **One Health Climate Adaptation:**
 
 ```python
@@ -432,6 +473,7 @@ climate_factors = {
 ```
 
 **India-Specific Impacts:**
+
 - Increased dengue/malaria in previously non-endemic areas
 - More frequent waterborne disease outbreaks post-floods
 - Climate refugees migrating to areas with poor WASH infrastructure

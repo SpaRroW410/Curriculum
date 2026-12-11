@@ -4,7 +4,7 @@ subtitle: "Rain, Surface Water, and Groundwater"
 format:
   revealjs:
     theme: serif
-    css: custom.css
+    css: ../../../assets/slide_deck.css
     slide-number: true
     navigation-mode: linear
     code-copy: true
@@ -13,8 +13,9 @@ format:
     preview-links: true
     center: true
     zoom: true
-    footer: "[← Previous](module3_water_quality.html) | [Top](#home) | [Contents](../../../intro.html) | Module 4/8 | [Next →](module5_treatment.html)"
+    footer: "[← Previous](module3_water_quality.html) | [Top](#home) | [Contents](../../../intro.html) | Module 4/8 | [Next →](module5_water_treatment.html)"
 revealjs-plugins:
+  - parmsam/quiz
   - local/autosize
 ---
 
@@ -38,49 +39,53 @@ This module evaluates different water sources for drinking water supply, their c
 
 ---
 
-## Review: Water Quality Standards MCQs {.smaller}
+## Review: Water Quality Standards, Question 1 {background-color="#FDE8E8"}
 
-### Question 1 {.quiz-question}
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Review (Water Quality Standards): Question 1
 
 Which organic contaminant has the LOWEST guideline value due to high carcinogenicity?
 
 - Benzene (10 µg/L)
 - Vinyl chloride (0.5 µg/L)
-- [Benzo[a]pyrene (0.7 µg/L)]{.correct}
+- [Benzo\[a\]pyrene (0.7 µg/L)]{.correct data-explanation="Benzo[a]pyrene, a polynuclear aromatic hydrocarbon (PAH), has the strictest guideline (0.7 µg/L) due to its potent carcinogenicity. It forms during incomplete combustion and was historically released from coal-tar pipe linings."}
 - Carbon tetrachloride (2 µg/L)
-
-::: {.notes}
-**Explanation:** Benzo[a]pyrene, a polynuclear aromatic hydrocarbon (PAH), has the strictest guideline (0.7 µg/L) due to its potent carcinogenicity. It forms during incomplete combustion and was historically released from coal-tar pipe linings.
 :::
 
 ---
 
-### Question 2 {.quiz-question}
+## Review: Water Quality Standards, Question 2 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Review (Water Quality Standards): Question 2
 
 In the TDI formula GV = (TDI × bw × P) / C, the parameter 'P' represents:
 
 - Portion of daily water intake
-- [Proportion of TDI allocated to drinking water]{.correct}
+- [Proportion of TDI allocated to drinking water]{.correct data-explanation="P is the allocation factor representing the fraction of total daily intake (TDI) attributed to drinking water. Typically P = 0.1 (10%) since most chemicals come from multiple sources (food, air, soil). For water-specific contaminants like disinfection by-products, P may be higher (0.5-0.8)."}
 - Percentage uncertainty factor
 - Population body weight average
-
-::: {.notes}
-**Explanation:** P is the allocation factor representing the fraction of total daily intake (TDI) attributed to drinking water. Typically P = 0.1 (10%) since most chemicals come from multiple sources (food, air, soil). For water-specific contaminants like disinfection by-products, P may be higher (0.5-0.8).
 :::
 
 ---
 
-### Question 3 {.quiz-question}
+## Review: Water Quality Standards, Question 3 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Review (Water Quality Standards): Question 3
 
 Stochastic effects of radiation differ from non-stochastic effects because:
 
 - They have a threshold dose below which no effect occurs
 - They are hereditary while non-stochastic are somatic
-- [Their probability increases with dose but severity remains constant]{.correct}
+- [Their probability increases with dose but severity remains constant]{.correct data-explanation="Stochastic effects (like cancer) have NO threshold—probability increases with dose but severity doesn&#x27;t change (cancer is cancer). Non-stochastic/deterministic effects (cataracts, burns) have thresholds and severity increases with dose. This distinction is crucial for radiation protection."}
 - They only occur at very high radiation doses
-
-::: {.notes}
-**Explanation:** Stochastic effects (like cancer) have NO threshold—probability increases with dose but severity doesn't change (cancer is cancer). Non-stochastic/deterministic effects (cataracts, burns) have thresholds and severity increases with dose. This distinction is crucial for radiation protection.
 :::
 
 ---
@@ -101,18 +106,25 @@ water-borne diseases*
 **Two Essential Criteria:**
 
 **1. Quantity (Safe Yield)**
+
 - Must be sufficient for present population
 - Must accommodate future population (10-50 year design period)
 - **Safe yield**: Adequate supply for 95% of the year (accounts for seasonal variation)
 
 **2. Quality**
+
 - Physical, chemical, microbiological acceptability
 - Minimal treatment required (cost-effective)
 - Consistent quality throughout the year
 
+---
+
+## Water Sources: Selection Criteria (contd.)
+
 **Professional Assessment Required:**
 
 Selection requires expertise from hydrogeologists, public health engineers, and epidemiologists to evaluate:
+
 - Hydrogeology and aquifer characteristics
 - Contamination risks from surrounding activities
 - Infrastructure and treatment costs
@@ -158,16 +170,23 @@ The hydrological cycle is continuous and powered by solar energy. All freshwater
 **THREE PRIMARY SOURCES:**
 
 **1. RAIN**
+
 - Direct collection (rare as primary source)
 - Rainwater harvesting (supplementary)
 - Gibraltar, some islands depend on rain
 
 **2. SURFACE WATER**
+
 - **Impounding Reservoirs**: Artificial lakes, dams
 - **Rivers and Streams**: Flowing water
 - **Tanks, Ponds, Lakes**: Standing water
 
+---
+
+## Main Sources of Water (contd.)
+
 **3. GROUND WATER**
+
 - **Shallow Wells**: Tap subsoil water (<20m depth)
 - **Deep Wells**: Below first impervious layer (>20m depth)
 - **Springs**: Natural groundwater outflow
@@ -187,25 +206,34 @@ Priority reflects treatment needs and contamination risk. Groundwater requires m
 ### Characteristics and Limitations
 
 **Physical Characteristics:**
+
 - Clear, bright, sparkling appearance
 - Tasteless and odorless
 
 **Chemical Characteristics:**
+
 - **Purest water in nature** (~0.0005% dissolved solids)
 - **Very soft**: Lacks calcium/magnesium salts
 - Corrosive action on lead pipes due to softness
 - Absorbs atmospheric gases (CO₂, SO₂, NO₂ in polluted areas)
 
+---
+
+## Rain as a Water Source (contd.)
+
 **Microbiological:**
+
 - Usually free from pathogenic organisms in clean districts
 - Can carry microorganisms from air pollution
 
 **Impurities in Rain:**
+
 - **Dust and particulates**: Washout of atmospheric pollution
 - **Gases**: CO₂ (forms weak carbonic acid), industrial emissions
 - **Microorganisms**: Bacteria, fungal spores from air
 
 **Practical Use:**
+
 - Rainwater harvesting for groundwater recharge (India)
 - Supplementary source during monsoons
 - Emergency supply in water-scarce regions
@@ -221,11 +249,13 @@ While rain is chemically pure, it's rarely used as sole water source due to: (1)
 ### Characteristics and Quality
 
 **Construction:**
+
 - Artificial lakes created by dams across rivers/streams
 - Earthwork or masonry construction
 - **Catchment area**: Surrounding drainage area feeding reservoir
 
 **Examples in India:**
+
 - Mumbai (Tansa, Vaitarna, Tulsi lakes)
 - Chennai (Poondi, Red Hills reservoirs)
 - Nagpur (Totladoh reservoir)
@@ -236,6 +266,13 @@ While rain is chemically pure, it's rarely used as sole water source due to: (1)
 |--------|----------------|
 | **Clarity** | Usually clear and palatable |
 | **Purity** | Ranks next to rainwater |
+
+---
+
+## Impounding Reservoirs (contd.)
+
+| Aspect | Characteristics |
+|--------|----------------|
 | **Hardness** | Soft (low mineral content) |
 | **Color** | May be brownish if peat-covered hills in catchment |
 | **Microbiological** | Generally safe if catchment protected |
@@ -266,6 +303,12 @@ Impounding reservoirs provide large, reliable supply with natural sedimentation 
 ❌ "Mountain streams are always pure water"  
 ✅ Contamination possible even without nearby humans due to wild animals
 
+---
+
+## Impounding Reservoirs: Protection Measures
+
+### Keeping the Catchment Clean
+
 **Protection Measures:**
 
 1. **Fencing**: Prevent animal access to reservoir
@@ -285,15 +328,22 @@ The catchment area is the "production zone" for reservoir water. Mumbai's reserv
 ### Characteristics and Challenges
 
 **Dependability:**
+
 - Many rivers provide reliable year-round supply
 - Major cities depend on rivers: Delhi (Yamuna), Kolkata (Hooghly), Allahabad (Ganga)
 
 **Physical Characteristics:**
+
 - **Turbidity**: Very high during monsoon (silt, clay, organic matter)
 - May be relatively clear in dry season
 - ⚠️ **Clarity ≠ Safety**: Clear river water can be heavily contaminated
 
+---
+
+## Rivers and Streams (contd.)
+
 **Chemical/Biological:**
+
 - Contains dissolved and suspended impurities of all types
 - High bacterial count including intestinal pathogens
 - Coliform count often exceeds thousands per 100 mL
@@ -315,27 +365,36 @@ Rivers are described as "a direct connection between the alimentary canal of peo
 **Major Pollution Sources:**
 
 **1. Sewage and Sullage**
+
 - Domestic wastewater from cities/towns
 - Pathogenic bacteria, viruses, protozoa
 - Organic matter (high BOD)
 
 **2. Industrial and Trade Wastes**
+
 - Chemical effluents (heavy metals, dyes, acids)
 - Thermal pollution (cooling water)
 - Toxic organic compounds
 
+---
+
+## River Water: Sources of Contamination (contd.)
+
 **3. Agricultural Drainage**
+
 - Fertilizers (nitrates, phosphates)
 - Pesticides, herbicides
 - Animal waste from farms
 
 **4. Cultural/Religious Practices**
+
 - Bathing, clothes washing
 - Animal washing
 - Disposal of cremated remains
 - Direct defecation on riverbanks
 
 **5. Surface Washings**
+
 - Soil erosion, silt
 - Urban runoff (oil, garbage)
 
@@ -356,26 +415,40 @@ In India, cultural and religious significance of rivers (Ganga, Yamuna, Godavari
 **Natural Purification Processes:**
 
 **1. Dilution**
+
 - Clean tributary water dilutes pollutants
 - Effectiveness depends on flow rate
 
+---
+
+## Self-Purification of Rivers (contd.)
+
 **2. Sedimentation**
+
 - Heavier particles settle to river bed
 - Reduces turbidity and some pathogens
 
 **3. Aeration**
+
 - Surface agitation dissolves atmospheric oxygen
 - Enables aerobic bacterial degradation of organic matter
 
+---
+
+## Self-Purification of Rivers (contd. 2)
+
 **4. Oxidation**
+
 - Organic matter broken down by bacteria
 - Reduces BOD (Biochemical Oxygen Demand)
 
 **5. Sunlight (UV)**
+
 - UV radiation kills some bacteria (surface layer only)
 - Limited penetration in turbid water
 
 **6. Biological Activity**
+
 - Aquatic plants, algae absorb nutrients
 - Predatory microorganisms reduce pathogen counts
 
@@ -394,6 +467,7 @@ Self-purification was adequate when populations were small and pollution loads m
 ### Village Water Sources
 
 **Description:**
+
 - Large excavations storing surface water
 - Common in rural India (Tamil Nadu, Karnataka, Andhra Pradesh)
 - Fed by rainwater runoff and streams
@@ -405,6 +479,12 @@ Self-purification was adequate when populations were small and pollution loads m
 | **Post-monsoon** | Highly turbid, full of silt and colloidal matter |
 | **Dry season** | Clearer but contaminated from use |
 | **All seasons** | Aquatic vegetation (older tanks) |
+
+---
+
+## Tanks, Ponds, and Lakes: Contamination and Health Impact
+
+### Why Village Tanks Cause Disease
 
 **Unlimited Contamination Possibilities:**
 
@@ -429,6 +509,7 @@ Tank water is often consumed without any treatment—not even boiling. Cultural 
 ### Sanitary Measures
 
 **Challenges:**
+
 - Cultural resistance to access restrictions
 - Poverty limits individual water treatment capacity
 - Multiple uses (drinking, washing, irrigation) conflict with safety
@@ -436,20 +517,28 @@ Tank water is often consumed without any treatment—not even boiling. Cultural 
 **Recommended Improvements:**
 
 **1. Physical Protection**
+
 - Elevate tank edges to prevent surface washings
 - Fence around tank → prevent animal access
 - Elevated platform for drawing water (not entering tank)
 
+---
+
+## Improvement of Tanks (contd.)
+
 **2. Hygiene Measures**
+
 - Prohibit direct entry into tank
 - Ban washing clothes, animals, utensils in tank
 - Prevent bathing, swimming (especially important for guinea worm)
 
 **3. Maintenance**
+
 - Periodic weed removal
 - Clean tank at end of dry season (remove accumulated sludge)
 
 **4. Treatment**
+
 - **Sand filtration**: Community-level slow sand filters
 - **Chlorination**: Continuous or batch chlorination of tank water
 
@@ -504,6 +593,15 @@ Groundwater was traditionally considered "safe" due to natural filtration. Howev
 | **Construction** | Dug manually or with simple equipment | Machine-drilled (requires specialized equipment) |
 | **Yield** | Limited (may dry in summer) | High, constant supply |
 | **Water quality** | Liable to pollution (surface infiltration) | Safer (natural filtration through deep soil layers) |
+
+---
+
+## Wells: Shallow vs. Deep, Continued
+
+### Comparison
+
+| Characteristic | **Shallow Wells** | **Deep Wells** |
+|---------------|------------------|---------------|
 | **Hardness** | Moderately hard | Very hard (high mineral dissolution) |
 | **Contamination risk** | **High** (latrines, septic tanks, drains nearby) | Low (if properly sealed) |
 | **Prevalence in India** | Common in rural areas | Urban areas, large municipalities |
@@ -526,28 +624,41 @@ The 50-foot (15m) minimum distance between wells and latrines is based on soil p
 **DUG WELLS (Open Wells):**
 
 **Kutcha (Unlined) Wells:**
+
 - Simple excavation without permanent lining
 - Highly vulnerable to collapse and contamination
 - Should be improved with lining or converted to hand-pump wells
 
+---
+
+## Dug Wells vs. Tube Wells (contd.)
+
 **Pucca (Lined) Wells:**
+
 - Brick/stone masonry lining
 - Open top (major contamination risk)
 - Common in rural India
 
 **Step Wells:**
+
 - Historical construction with steps descending into well
 - Users enter well to fetch water → **direct contamination**
 - Fortunately becoming obsolete
 
+---
+
+## Dug Wells vs. Tube Wells (contd. 2)
+
 **TUBE WELLS:**
 
 **Shallow Tube Wells (Driven Wells):**
+
 - Galvanized iron pipe driven/bored into aquifer
 - Strainer at bottom, hand pump at top
 - Largest individual source for rural India
 
 **Deep Tube Wells (Bored Wells):**
+
 - Drilled through successive strata to deep aquifer
 - Hundreds of feet deep
 - Requires electric/diesel pumps
@@ -565,27 +676,37 @@ The India Mark II hand pump on tube wells has been revolutionary for rural water
 ### Essential Features
 
 **1. LOCATION (50-foot / 15-meter rule)**
+
 - ≥15m from contamination sources (latrines, septic tanks, drains, manure pits)
 - Higher elevation than pollution sources (if slope exists)
 - ≤100m from users (convenience → encourages use)
 
 **2. LINING**
+
 - Watertight brick/cement lining to ≥6m (20 feet) depth
 - Lining extends 60-90 cm (2-3 feet) above ground
 
 **3. PARAPET WALL**
+
 - 70-75 cm (28 inches) height above ground
 - Prevents surface water entry, provides safety
 
+---
+
+## Sanitary Wells: Design Criteria (contd.)
+
 **4. PLATFORM**
+
 - Cement-concrete apron extending ≥1m (3 feet) in all directions
 - Gentle outward slope toward drain
 
 **5. DRAIN**
+
 - Pucca drain carries spilled water away
 - Empties into soakage pit beyond well's "cone of filtration"
 
 **6. COVERING**
+
 - Cement-concrete cover over well top ⭐ (most important)
 - Studies show covering alone greatly improves water quality
 
@@ -600,17 +721,24 @@ The "sanitary well" concept recognizes that well water safety depends on constru
 ### Hand Pumps and Maintenance
 
 **7. HAND-PUMP**
+
 - Robust construction (withstands rough handling)
 - Eliminates buckets/ropes → prevents contamination
 - Hand pumps alone improve water quality significantly
 - Requires efficient maintenance service (immediate repairs)
 
 **8. WATER QUALITY**
+
 - Must conform to WHO/IS standards (physical, chemical, microbiological)
 - Regular testing (quarterly minimum)
 - Monitoring for arsenic, fluoride, nitrates (endemic areas)
 
+---
+
+## Sanitary Wells: Additional Requirements (contd.)
+
 **9. CONSUMER RESPONSIBILITY**
+
 - Maintain cleanliness around well
 - Prohibit personal ablutions, washing clothes/animals
 - No individual buckets/ropes (use pump only)
@@ -618,6 +746,7 @@ The "sanitary well" concept recognizes that well water safety depends on constru
 - **Requires health education** → community ownership
 
 **10. FILTER MEDIUM**
+
 - Sand bed: Effective diameter 0.2-0.3 mm
 - Clean, free from clay and organic matter
 - Gravel support layer (30-40 cm) prevents sand loss
@@ -679,22 +808,30 @@ Groundwater flowing naturally to surface under natural pressure (no pumping need
 **Types:**
 
 **1. Shallow Springs**
+
 - Emerge from perched water table (above first impervious layer)
 - Fed by local rainfall
 - Dry up quickly in summer months
 
 **2. Deep Springs**
+
 - Emerge from confined aquifer
 - Fed by distant recharge areas
 - **Do not show seasonal fluctuations** (perennial flow)
 - Preferred for water supply
 
+---
+
+## Springs (contd.)
+
 **Advantages:**
+
 - No pumping costs (gravity flow)
 - Generally good quality (filtered through soil/rock)
 - Reliable flow (deep springs)
 
 **Disadvantages:**
+
 - Exposed to surface contamination at emergence point
 - Require protection structures
 - Limited availability (geographically specific)
@@ -735,64 +872,70 @@ Deep groundwater > Protected reservoirs > Shallow groundwater > Rivers > Tanks
 
 ---
 
-## Assessment: Module 4 MCQs {.smaller}
+## Self-Check: Question 1 {background-color="#FDE8E8"}
 
-### Question 1 {.quiz-question}
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 1
 
 The "safe yield" of a water source is defined as:
 
 - The maximum quantity that can be extracted without depleting the source
-- [The yield adequate for 95% of the year]{.correct}
+- [The yield adequate for 95% of the year]{.correct data-explanation="Safe yield is defined as the yield adequate for 95% of the year, accounting for seasonal variations. This ensures reliability even during dry periods. It&#x27;s used to assess whether a source can meet demand over the design period (typically 10-50 years)."}
 - The volume meeting design period population needs
 - The flow rate during lowest rainfall season
-
-::: {.notes}
-**Explanation:** Safe yield is defined as the yield adequate for 95% of the year, accounting for seasonal variations. This ensures reliability even during dry periods. It's used to assess whether a source can meet demand over the design period (typically 10-50 years).
 :::
 
 ---
 
-### Question 2 {.quiz-question}
+## Self-Check: Question 2 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 2
 
 Which statement about river self-purification is CORRECT?
 
 - Rivers completely purify contaminated water within 10-20 km
 - Self-purification makes river water safe without treatment
-- [Self-purification reduces contamination but does not eliminate pathogens or chemicals]{.correct}
+- [Self-purification reduces contamination but does not eliminate pathogens or chemicals]{.correct data-explanation="While rivers have natural purification mechanisms (dilution, sedimentation, aeration, oxidation, UV), these processes REDUCE but do NOT eliminate contamination to safe levels. Today&#x27;s pollution loads far exceed rivers&#x27; self-purification capacity. Treatment is always necessary for drinking water."}
 - Sunlight-induced UV disinfection is sufficient for potability
-
-::: {.notes}
-**Explanation:** While rivers have natural purification mechanisms (dilution, sedimentation, aeration, oxidation, UV), these processes REDUCE but do NOT eliminate contamination to safe levels. Today's pollution loads far exceed rivers' self-purification capacity. Treatment is always necessary for drinking water.
 :::
 
 ---
 
-### Question 3 {.quiz-question}
+## Self-Check: Question 3 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 3
 
 The MOST important single measure to improve dug well water quality is:
 
 - Installing a hand pump
 - Constructing a platform and drain
-- [Covering the well top with concrete slab]{.correct}
+- [Covering the well top with concrete slab]{.correct data-explanation="Studies show that covering wells alone causes marked improvement in bacteriological quality by preventing: (1) direct contamination from objects/animals falling in, (2) mosquito breeding, (3) manual drawing with contaminated ropes/buckets. While all measures are important, covering provides the greatest single impact on water safety."}
 - Maintaining 15-meter distance from latrines
-
-::: {.notes}
-**Explanation:** Studies show that covering wells alone causes marked improvement in bacteriological quality by preventing: (1) direct contamination from objects/animals falling in, (2) mosquito breeding, (3) manual drawing with contaminated ropes/buckets. While all measures are important, covering provides the greatest single impact on water safety.
 :::
 
 ---
 
-### Question 4 (Application-Based) {.quiz-question}
+## Self-Check: Question 4 (Application-Based) {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 4 (Application-Based)
 
 A village has three water source options: (A) River 2 km away requiring pumping and extensive treatment, (B) Shallow wells with nearby latrines, (C) Deep tube wells requiring drilling and pumps. Which should be prioritized?
 
 - Option A - Rivers are most reliable
 - Option B - Shallow wells are cheapest
-- [Option C - Deep tube wells despite higher cost]{.correct}
+- [Option C - Deep tube wells despite higher cost]{.correct data-explanation="Deep tube wells (Option C) are best because: (1) Low contamination risk (aquifer isolation), (2) Minimal treatment needed, (3) Reliable year-round, (4) Long-term operational costs lower than treating river water. Initial drilling cost is offset by reduced treatment and water quality reliability. Shallow wells near latrines (Option B) are unsafe. Rivers (Option A) require perpetual treatment costs."}
 - Use all three sources together
-
-::: {.notes}
-**Explanation:** Deep tube wells (Option C) are best because: (1) Low contamination risk (aquifer isolation), (2) Minimal treatment needed, (3) Reliable year-round, (4) Long-term operational costs lower than treating river water. Initial drilling cost is offset by reduced treatment and water quality reliability. Shallow wells near latrines (Option B) are unsafe. Rivers (Option A) require perpetual treatment costs.
 :::
 
 ---
@@ -845,7 +988,7 @@ A village has three water source options: (A) River 2 km away requiring pumping 
 
 **Next Module:** Water Treatment & Purification
 
-[← Previous](module3_water_quality.html) | [Top](#home) | [Contents](../../../intro.html) | Module 4/8 | [Next →](module5_treatment.html)
+[← Previous](module3_water_quality.html) | [Top](#home) | [Contents](../../../intro.html) | Module 4/8 | [Next →](module5_water_treatment.html)
 
 ::: {.notes}
 Congratulations on completing Module 4! You now understand different water sources, their characteristics, and selection criteria. Module 5 will cover how to treat these waters to make them safe for drinking—the longest and most detailed module covering all treatment methods.

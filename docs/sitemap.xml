@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>index.qmd/topic-index.html</loc>
-    <lastmod>2026-10-28T18:03:13.510Z</lastmod>
+    <lastmod>2026-12-05T03:59:08.467Z</lastmod>
   </url>
   <url>
     <loc>index.qmd/programs/preventive-medicine.html</loc>
@@ -30,11 +30,11 @@
   </url>
   <url>
     <loc>index.qmd/global/health-education.html</loc>
-    <lastmod>2026-09-23T05:51:45.431Z</lastmod>
+    <lastmod>2026-12-04T21:57:26.023Z</lastmod>
   </url>
   <url>
     <loc>index.qmd/global/aetcom.html</loc>
-    <lastmod>2026-09-23T06:02:12.935Z</lastmod>
+    <lastmod>2026-12-05T03:55:51.988Z</lastmod>
   </url>
   <url>
     <loc>index.qmd/foundations/principles-epidemiology.html</loc>
@@ -58,15 +58,15 @@
   </url>
   <url>
     <loc>index.qmd/environment/env_health/water/module8_safe_water_india.html</loc>
-    <lastmod>2026-09-07T05:31:14.235Z</lastmod>
+    <lastmod>2026-12-07T13:56:51.249Z</lastmod>
   </url>
   <url>
     <loc>index.qmd/environment/env_health/water/module6_pollution_diseases.html</loc>
-    <lastmod>2026-09-07T05:31:14.235Z</lastmod>
+    <lastmod>2026-12-07T13:55:52.936Z</lastmod>
   </url>
   <url>
     <loc>index.qmd/environment/env_health/water/module4_water_sources.html</loc>
-    <lastmod>2026-09-23T06:07:35.943Z</lastmod>
+    <lastmod>2026-12-07T13:53:22.983Z</lastmod>
   </url>
   <url>
     <loc>index.qmd/environment/env_health/water.html</loc>
@@ -74,7 +74,7 @@
   </url>
   <url>
     <loc>index.qmd/environment/env_health/module2_environment_health.html</loc>
-    <lastmod>2026-09-23T06:07:27.407Z</lastmod>
+    <lastmod>2026-12-07T13:48:19.266Z</lastmod>
   </url>
   <url>
     <loc>index.qmd/environment/env_health/light_health.html</loc>
@@ -206,7 +206,7 @@
   </url>
   <url>
     <loc>index.qmd/environment/env_health/module1_one_health.html</loc>
-    <lastmod>2026-09-23T06:05:13.743Z</lastmod>
+    <lastmod>2026-12-07T13:48:19.262Z</lastmod>
   </url>
   <url>
     <loc>index.qmd/environment/env_health/radiation_health.html</loc>
@@ -214,19 +214,19 @@
   </url>
   <url>
     <loc>index.qmd/environment/env_health/water/module3_water_quality.html</loc>
-    <lastmod>2026-09-23T06:07:39.563Z</lastmod>
+    <lastmod>2026-12-07T13:48:19.269Z</lastmod>
   </url>
   <url>
     <loc>index.qmd/environment/env_health/water/module5_water_treatment.html</loc>
-    <lastmod>2026-09-23T06:07:37.331Z</lastmod>
+    <lastmod>2026-12-07T13:54:45.445Z</lastmod>
   </url>
   <url>
     <loc>index.qmd/environment/env_health/water/module7_surveillance.html</loc>
-    <lastmod>2026-09-07T05:31:14.235Z</lastmod>
+    <lastmod>2026-12-07T13:56:07.342Z</lastmod>
   </url>
   <url>
     <loc>index.qmd/environment/env_health/water/module9_quiz.html</loc>
-    <lastmod>2026-09-07T05:31:14.236Z</lastmod>
+    <lastmod>2026-12-07T13:29:24.338Z</lastmod>
   </url>
   <url>
     <loc>index.qmd/environment/genetics.html</loc>
@@ -266,7 +266,7 @@
   </url>
   <url>
     <loc>index.qmd/intro.html</loc>
-    <lastmod>2026-10-28T16:48:55.101Z</lastmod>
+    <lastmod>2026-12-04T20:46:38.273Z</lastmod>
   </url>
   <url>
     <loc>index.qmd/programs/demography.html</loc>
@@ -282,14 +282,18 @@
   </url>
   <url>
     <loc>index.qmd/foundations/man-and-medicine-question-bank.html</loc>
-    <lastmod>2026-10-07T07:49:42.456Z</lastmod>
+    <lastmod>2026-12-08T21:16:01.339Z</lastmod>
   </url>
   <url>
     <loc>index.qmd/foundations/concept-health-disease-question-bank.html</loc>
-    <lastmod>2026-10-07T07:49:12.506Z</lastmod>
+    <lastmod>2026-12-08T21:16:01.340Z</lastmod>
   </url>
   <url>
     <loc>index.qmd/foundations/epidemiology-question-bank.html</loc>
-    <lastmod>2026-11-04T06:19:57.713Z</lastmod>
+    <lastmod>2026-12-08T21:16:01.344Z</lastmod>
+  </url>
+  <url>
+    <loc>index.qmd/global/aetcom-question-bank.html</loc>
+    <lastmod>2026-12-08T21:16:01.347Z</lastmod>
   </url>
 </urlset>
