@@ -1,0 +1,10 @@
+/* Chapter look: aetcom. Loaded after slide_village.css; overrides colours and the bottom strip. */
+.reveal {
+  --v-paper: #fdf6f4;
+  --v-head: #4a1d3d;
+  --v-accent: #9d174d;
+  --v-accent2: #4d7c0f;
+  --v-line: #e6c9d0;
+  --v-quote: #fbe8ee;
+}
+.reveal .slide-background::after { background-image: url("strip-aetcom.svg"); }

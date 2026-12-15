@@ -4,8 +4,16 @@ subtitle: "Attitude, Ethics and Communication · Health Laws · Research Ethics"
 format:
   revealjs:
     theme: serif
-    css: ../assets/slide_deck.css
+    css:
+      - ../assets/slide_deck.css
+      - ../assets/slide_village.css
+      - ../assets/scene-aetcom.css
     slide-number: true
+    title-slide-attributes:
+      data-background-image: ../assets/scene-aetcom.svg
+      data-background-size: 100% auto
+      data-background-position: center bottom
+      data-background-color: "#f7d9df"
     navigation-mode: linear
     code-copy: true
     chalkboard: true

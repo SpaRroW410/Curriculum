@@ -11,6 +11,8 @@
   --v-head: #44281d;
   --v-accent: #c2410c;
   --v-accent2: #4d7c0f;
+  --v-line: #d6c3a5;
+  --v-quote: #f1f5e1;
   font-family: 'Source Sans 3', Georgia, sans-serif;
   color: var(--v-ink);
 }
@@ -34,7 +36,7 @@ body .reveal .slides h1 { color: var(--v-accent); }
   color: var(--v-head);
   text-transform: none;
 }
-.reveal h2 { color: var(--v-accent); border-bottom: 2px solid #d6c3a5; padding-bottom: .15em; }
+.reveal h2 { color: var(--v-accent); border-bottom: 2px solid var(--v-line); padding-bottom: .15em; }
 .reveal h3 { color: var(--v-head); }
 .reveal a { color: var(--v-accent); }
 .reveal strong { color: inherit; }
@@ -42,9 +44,14 @@ body .reveal .slides h1 { color: var(--v-accent); }
 
 .reveal table th { background: var(--v-head); color: #fff; }
 .reveal table td { border-color: #e5d6b8; }
-.reveal blockquote { border-left: 5px solid var(--v-accent2); background: #f1f5e1; box-shadow: none; }
+.reveal blockquote { border-left: 5px solid var(--v-accent2); background: var(--v-quote); box-shadow: none; }
 
 /* Title slide: the full village scene sits behind the title */
 .reveal .slides section#home { text-align: center; }
 .reveal .slides section#home h2 { border: none; font-size: 1.6em; }
 .reveal .slides section#home h3 { color: var(--v-accent); }
+
+/* Title slide: lift the text clear of the scene's buildings and huts */
+.reveal #title-slide { position: relative; top: -70px; }
+.reveal #title-slide h1.title { font-size: 1.15em; line-height: 1.1; margin-bottom: .25em; }
+.reveal #title-slide .subtitle { font-size: .5em; }
