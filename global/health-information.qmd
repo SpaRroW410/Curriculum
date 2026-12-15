@@ -62,7 +62,8 @@ defined back in the Demography chapter.
   with legal backing, collecting population size, composition, density,
   literacy, and occupational structure. Records either **de facto**
   (location at the time of enumeration) or **de jure** (usual place of
-  residence)
+  residence). India uses the **extended (modified) de facto canvasser
+  method**
 - **Civil Registration System (CRS)** — aims at **universal, legal
   registration** of every individual birth and death, for documentary and
   legal purposes
@@ -76,6 +77,27 @@ defined back in the Demography chapter.
 is incomplete, SRS provides India's most reliable source of birth/death
 rate estimates — it has served as the standard data source for India's
 mortality indicators since the late 1960s.
+
+---
+
+## Census Method and Census 2027: Recap {background-color="#FFF6DA"}
+
+🟡 **SHOULD KNOW**
+
+- **Method:** since 1941 India has used the **extended (modified) de
+  facto canvasser method**: no single census night, people assigned by
+  **normal residence**, a fixed enumeration period, and a **revisional
+  round** to update the count to the census moment
+- **Census 2027** (16th census, 8th since Independence) keeps the same
+  rules. What is new: **smartphone-app** enumeration, **online
+  self-enumeration**, and **caste** counted for the first time since 1931
+- **Schedule:** house-listing April–September 2026; population enumeration
+  from **1 December 2026** in Goa, Punjab, Uttar Pradesh and non-snow-bound
+  Uttarakhand, and **25 January – 28 February 2027** in most of India
+
+Full explanation, the timeline from 1865, and the de facto vs de jure
+discussion are in
+[Chapter 13: Census: De Facto vs De Jure](../programs/demography.html#census-de-facto-vs-de-jure).
 
 ---
 

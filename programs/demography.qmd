@@ -184,6 +184,130 @@ rates already covered.
 
 ---
 
+## Census: De Facto vs De Jure {background-color="#E3F2E1"}
+
+🟢 **MUST KNOW**
+
+- **De facto** census: each person is counted **where found** at the
+  time of the census
+- **De jure** census: each person is counted at their **usual
+  (normal) place of residence**
+- **India:** the Census of India calls its method the **extended
+  (modified) de facto canvasser method**
+- **Canvasser method:** a trained enumerator visits every household and
+  fills in the schedule (as opposed to the householder filling it in)
+
+**Exam answer:** *modified de facto (ORGI), with de jure features* —
+people are assigned to households by **normal residence**, but there is a
+fixed **enumeration period**, a **revisional round**, and visitors and
+houseless people are counted **where found**.
+
+---
+
+## How the Indian Census Method Evolved {background-color="#FFF6DA" .smaller}
+
+🟡 **SHOULD KNOW**
+
+| Period | Type of census |
+|---|---|
+| 1865–1872 | **Non-synchronous:** provinces counted in different years |
+| 1881–1931 | **Synchronous, one-night de facto:** everyone counted where found on census night |
+| 1941 onward | **Extended de facto:** no single night; counted over an enumeration period by normal residence, then updated to the census moment |
+| 2011 | Extended de facto, two phases, **paper** schedules |
+| 2027 | Extended de facto, two phases, **digital + self-enumeration + caste** |
+
+The first synchronous census was held on the night of **17 February
+1881** (Viceroy Lord Ripon). "One-night de facto" is accurate **only for
+1881–1931**.
+
+---
+
+## Census 2011: The Classic Model {background-color="#FFF6DA"}
+
+🟡 **SHOULD KNOW**
+
+- **Phase 1:** house-listing. **Phase 2:** population enumeration,
+  **9–28 February 2011**, one questionnaire per household filled by an
+  enumerator over about three weeks
+- **Revisional round, 1–5 March 2011:** updated the count to the
+  **reference moment (00:00 hours, 1 March 2011)** by recording births,
+  deaths and migration since the visit
+- **Normal residents** away when the enumerator called, but expected back
+  by 28 February, were still **listed in their household** (the de jure
+  logic)
+- **Visitors** present for the whole enumeration period were counted
+  **where found**, if not counted elsewhere (the de facto logic)
+
+---
+
+## Census 2027: What Has Changed {background-color="#FFF6DA"}
+
+🟡 **SHOULD KNOW**
+
+**The method is the same; the data collection is new.** India still uses
+the extended (modified) de facto canvasser method, with the same
+residence rules.
+
+- **Digital:** enumerators enter data directly into a **smartphone app**
+- **Self-enumeration:** households can fill in their own details
+  **online**, in both phases
+- **Caste** is counted in the decennial census for the first time since
+  **1931** (the 2011 SECC collected caste data, but it was never
+  released)
+- The **16th** census overall and the **8th** since Independence
+
+---
+
+## Census 2027: Schedule {background-color="#FFF6DA" .smaller}
+
+🟡 **SHOULD KNOW**
+
+| Phase | Where / when |
+|---|---|
+| **Phase I** — house-listing | April–September 2026 (a 30-day window per State/UT) |
+| **Phase II** — Goa, Punjab, Uttar Pradesh, non-snow-bound Uttarakhand | Enumeration **1 Dec 2026 – 4 Jan 2027**; revisional round 5–9 Jan; reference moment **00:00, 5 Jan 2027** |
+| **Phase II** — rest of India | Self-enumeration 10–24 Jan; enumeration **25 Jan – 28 Feb 2027**; revisional round 1–5 Mar; reference moment **00:00, 1 Mar 2027** |
+| Ladakh and snow-bound areas | Reference moment **1 Oct 2026** |
+
+*Dates from Government of India (PIB) releases, checked 15 December 2026.
+One PIB release gives 1 March 2027 for the four early States; the
+gazette notification and other releases give 5 January 2027. Confirm
+against ORGI before quoting in an exam.*
+
+---
+
+## Discussion: Is the Indian Census De Facto or De Jure? {background-color="#FDE8E8"}
+
+🧡 **DISCUSSION QUESTION**
+
+Park's and Suryakantha's textbooks call the Indian census **de jure**.
+The Census of India's own 2011 report calls it **extended de facto**.
+
+- Which one is right?
+- What does "extended" add to "de facto"?
+- Does Census 2027, with its smartphone app and online self-enumeration,
+  change the answer?
+
+---
+
+## Discussion: De Facto or De Jure? {background-color="#FDE8E8"}
+
+🧡 **DISCUSSION**
+
+- **Both are right**, because they describe different parts of the method
+- **"De facto" (ORGI):** a fixed enumeration window, a revisional round
+  that updates the count to the census moment, and visitors counted where
+  found
+- **"De jure" (textbooks):** the rule for deciding who belongs to a
+  household is **normal residence**, so someone away but expected back is
+  still counted at home. This dates from **1941**
+- **Census 2027:** same rules; only collection has gone digital
+
+**Viva answer:** *"modified (extended) de facto canvasser method per ORGI,
+with de jure features."*
+
+---
+
 ## National Population Policy 2000 {background-color="#FFF6DA"}
 
 🟡 **SHOULD KNOW**
@@ -488,6 +612,40 @@ permanent method would most likely choose:
 
 ---
 
+## Self-Check: Question 7 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 7
+
+From 1941 onward, the Indian census method is officially described as:
+
+- A one-night de facto count
+- A pure de jure householder-filled census
+- [The extended (modified) de facto canvasser method]{.correct data-explanation="Since 1941 there is no single census night. People are assigned by normal residence over an enumeration period and the count is updated to the census moment, which the Census of India calls the extended de facto canvasser method."}
+- A non-synchronous count, with each province counted in a different year
+:::
+
+---
+
+## Self-Check: Question 8 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 8
+
+Compared with Census 2011, what is new in Census 2027?
+
+- A switch from de facto to de jure counting
+- A single-night count
+- [Digital data collection with online self-enumeration, and caste counted for the first time since 1931]{.correct data-explanation="The counting rules (extended de facto, two phases) are unchanged. What is new is smartphone-app enumeration, online self-enumeration, and caste in the decennial census."}
+- Dropping the house-listing phase
+:::
+
+---
+
 ## References {background-color="#FFF6DA"}
 
 1. Our World in Data. "Demographic transition: Why is rapid population
@@ -500,6 +658,15 @@ permanent method would most likely choose:
    2000*.
 5. Government of India. *Medical Termination of Pregnancy Act, 1971*
    (as amended, 2021).
+6. Press Information Bureau, Government of India. *Census 2027* releases
+   (Phase I and Phase II schedules, self-enumeration, reference dates);
+   retrieved 15 December 2026.
+7. Office of the Registrar General & Census Commissioner, India. *Census
+   of India 2011* and earlier census reports — enumeration method
+   ("extended de facto canvasser method").
+8. Park K. *Park's Textbook of Preventive and Social Medicine*, and
+   Suryakantha AH. *Community Medicine with Recent Advances* — census
+   methods in the standard texts.
 
 ---
 
