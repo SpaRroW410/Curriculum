@@ -124,6 +124,17 @@ Patterns, levels of prevention, NCRP, and HPV vaccination.\
 [Ch 4 – Matching in Case-Control Studies](foundations/epidemiologic-methods.qmd#matching-in-case-control-studies) ·
 [Ch 4 – Nested Case-Control Study](foundations/epidemiologic-methods.qmd#nested-case-control-study)
 
+**Census**\
+[Ch 13 – Census: De Facto vs De Jure](programs/demography.qmd#census-de-facto-vs-de-jure) ·
+[Ch 13 – How the Indian Census Method Evolved](programs/demography.qmd#how-the-indian-census-method-evolved) ·
+[Ch 13 – Census 2011: The Classic Model](programs/demography.qmd#census-2011-the-classic-model) ·
+[Ch 13 – Census 2027: What Has Changed](programs/demography.qmd#census-2027-what-has-changed) ·
+[Ch 13 – Census 2027: Schedule](programs/demography.qmd#census-2027-schedule) ·
+[Ch 13 – Discussion: De Facto or De Jure?](programs/demography.qmd#discussion-de-facto-or-de-jure) ·
+[Ch 13 – Sources of Vital Statistics](programs/demography.qmd#sources-of-vital-statistics) ·
+[Ch 21 – Census, Civil Registration, and Sample Registration](global/health-information.qmd#census-civil-registration-and-sample-registration) ·
+[Ch 21 – Census Method and Census 2027: Recap](global/health-information.qmd#census-method-and-census-2027-recap)
+
 **Chain of Infection**\
 [Ch 6 – The Chain of Infection](diseases/communicable-diseases.qmd#the-chain-of-infection)
 
@@ -221,6 +232,10 @@ V.P. Shantha; District/State/National Commissions.\
 Clinical spectrum, warning signs, DHF/DSS, and diagnosis.\
 [CD Mod 10 – Dengue: Clinical Spectrum](diseases/cd/module10_vector_borne_fevers.qmd#dengue-clinical-spectrum) ·
 [CD Mod 10 – Dengue: Diagnosis and Management](diseases/cd/module10_vector_borne_fevers.qmd#dengue-diagnosis-and-management)
+
+**De Facto and De Jure Census**\
+[Ch 13 – Census: De Facto vs De Jure](programs/demography.qmd#census-de-facto-vs-de-jure) ·
+[Ch 13 – Discussion: De Facto or De Jure?](programs/demography.qmd#discussion-de-facto-or-de-jure)
 
 **Demographic Transition Model**\
 [Ch 13 – The Demographic Transition Model](programs/demography.qmd#the-demographic-transition-model)
