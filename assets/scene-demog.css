@@ -1,0 +1,10 @@
+/* Chapter look: demog. Loaded after slide_village.css; overrides colours and the bottom strip. */
+.reveal {
+  --v-paper: #fffaf0;
+  --v-head: #5b3a0a;
+  --v-accent: #b45309;
+  --v-accent2: #2f8f9d;
+  --v-line: #e6d3a8;
+  --v-quote: #e4f3f4;
+}
+.reveal .slide-background::after { background-image: url("strip-demog.svg"); }

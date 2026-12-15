@@ -1,0 +1,10 @@
+/* Chapter look: env. Loaded after slide_village.css; overrides colours and the bottom strip. */
+.reveal {
+  --v-paper: #f4faf8;
+  --v-head: #0b4a5a;
+  --v-accent: #0e7490;
+  --v-accent2: #2f855a;
+  --v-line: #b9d8d4;
+  --v-quote: #e3f3ee;
+}
+.reveal .slide-background::after { background-image: url("strip-env.svg"); }

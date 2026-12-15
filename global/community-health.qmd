@@ -4,8 +4,16 @@ subtitle: "Levels of Care and India's Rural Health Infrastructure"
 format:
   revealjs:
     theme: serif
-    css: ../assets/slide_deck.css
+    css:
+      - ../assets/slide_deck.css
+      - ../assets/slide_village.css
+      - ../assets/scene-learn.css
     slide-number: true
+    title-slide-attributes:
+      data-background-image: ../assets/scene-learn.svg
+      data-background-size: 100% auto
+      data-background-position: center bottom
+      data-background-color: "#d9def7"
     navigation-mode: linear
     code-copy: true
     chalkboard: true

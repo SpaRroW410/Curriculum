@@ -1,0 +1,57 @@
+/* ==========================================================
+   Slide deck: Warm Paper + Village  (pilot, loaded AFTER slide_deck.css)
+   Tinted tier slides (Must/Should/May/Question) keep their pastel colours.
+   Per-chapter look: change only the four --v-* variables on .reveal.
+   ========================================================== */
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Source+Sans+3:wght@400;500;600;700&display=swap');
+
+.reveal {
+  --v-paper: #fbf5ea;
+  --v-ink: #3b2f2a;
+  --v-head: #44281d;
+  --v-accent: #c2410c;
+  --v-accent2: #4d7c0f;
+  --v-line: #d6c3a5;
+  --v-quote: #f1f5e1;
+  font-family: 'Source Sans 3', Georgia, sans-serif;
+  color: var(--v-ink);
+}
+
+/* Paper colour for plain slides (tier-tinted slides keep their pastel) */
+html, body, .reveal-viewport, .reveal { background-color: var(--v-paper) !important; }
+
+/* A thin village band along the bottom of EVERY slide, drawn over the tint.
+   Huts and palms sit clear of the footer links, icons and slide number. */
+.reveal .slide-background::after {
+  content: "";
+  position: absolute; left: 0; right: 0; bottom: 0;
+  aspect-ratio: 1600 / 70;
+  background: url("village-strip.svg") no-repeat center bottom / 100% 100%;
+  pointer-events: none;
+}
+
+body .reveal .slides h1 { color: var(--v-accent); }
+.reveal h1, .reveal h2, .reveal h3, .reveal h4 {
+  font-family: 'Fraunces', Georgia, serif;
+  color: var(--v-head);
+  text-transform: none;
+}
+.reveal h2 { color: var(--v-accent); border-bottom: 2px solid var(--v-line); padding-bottom: .15em; }
+.reveal h3 { color: var(--v-head); }
+.reveal a { color: var(--v-accent); }
+.reveal strong { color: inherit; }
+.reveal ul li::marker { color: var(--v-accent); }
+
+.reveal table th { background: var(--v-head); color: #fff; }
+.reveal table td { border-color: #e5d6b8; }
+.reveal blockquote { border-left: 5px solid var(--v-accent2); background: var(--v-quote); box-shadow: none; }
+
+/* Title slide: the full village scene sits behind the title */
+.reveal .slides section#home { text-align: center; }
+.reveal .slides section#home h2 { border: none; font-size: 1.6em; }
+.reveal .slides section#home h3 { color: var(--v-accent); }
+
+/* Title slide: lift the text clear of the scene's buildings and huts */
+.reveal #title-slide { position: relative; top: -70px; }
+.reveal #title-slide h1.title { font-size: 1.15em; line-height: 1.1; margin-bottom: .25em; }
+.reveal #title-slide .subtitle { font-size: .5em; }

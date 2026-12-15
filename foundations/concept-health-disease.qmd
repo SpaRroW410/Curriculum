@@ -4,8 +4,15 @@ subtitle: "Health, Disease, and the Indicators and Systems That Measure and Deli
 format:
   revealjs:
     theme: serif
-    css: ../assets/slide_deck.css
+    css:
+      - ../assets/slide_deck.css
+      - ../assets/slide_village.css
     slide-number: true
+    title-slide-attributes:
+      data-background-image: ../assets/village-bg.svg
+      data-background-size: 100% auto
+      data-background-position: center bottom
+      data-background-color: "#fde7c8"
     navigation-mode: linear
     code-copy: true
     chalkboard: true

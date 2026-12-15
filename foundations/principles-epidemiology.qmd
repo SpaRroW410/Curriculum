@@ -4,8 +4,16 @@ subtitle: "Definition, Measures of Frequency and Mortality, Data Sources, and De
 format:
   revealjs:
     theme: serif
-    css: ../assets/slide_deck.css
+    css:
+      - ../assets/slide_deck.css
+      - ../assets/slide_village.css
+      - ../assets/scene-epi.css
     slide-number: true
+    title-slide-attributes:
+      data-background-image: ../assets/scene-epi.svg
+      data-background-size: 100% auto
+      data-background-position: center bottom
+      data-background-color: "#d7e6f5"
     navigation-mode: linear
     code-copy: true
     chalkboard: true

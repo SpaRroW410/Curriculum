@@ -1,0 +1,10 @@
+/* Chapter look: stats. Loaded after slide_village.css; overrides colours and the bottom strip. */
+.reveal {
+  --v-paper: #f8fafc;
+  --v-head: #1e293b;
+  --v-accent: #475569;
+  --v-accent2: #f59e0b;
+  --v-line: #d3dbe4;
+  --v-quote: #e8eef5;
+}
+.reveal .slide-background::after { background-image: url("strip-stats.svg"); }

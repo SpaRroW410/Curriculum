@@ -5,7 +5,17 @@ author: "Environmental Health"
 date: today
 format:
   revealjs:
-    theme: dark
+    theme: serif
+    slide-number: true
+    title-slide-attributes:
+      data-background-image: ../../../assets/scene-env.svg
+      data-background-size: 100% auto
+      data-background-position: center bottom
+      data-background-color: "#cfe9f5"
+    css:
+      - ../../../assets/slide_deck.css
+      - ../../../assets/slide_village.css
+      - ../../../assets/scene-env.css
     transition: slide
     center: true
     footer: "[← Previous](module7_surveillance.html) | [Top](#home) | [Contents](../../../intro.html) | Module 8/8 | [Next →](module9_quiz.html)"

@@ -4,8 +4,16 @@ subtitle: "Sources, Indicators, and Summary Measures of Population Health"
 format:
   revealjs:
     theme: serif
-    css: ../assets/slide_deck.css
+    css:
+      - ../assets/slide_deck.css
+      - ../assets/slide_village.css
+      - ../assets/scene-stats.css
     slide-number: true
+    title-slide-attributes:
+      data-background-image: ../assets/scene-stats.svg
+      data-background-size: 100% auto
+      data-background-position: center bottom
+      data-background-color: "#dde5ef"
     navigation-mode: linear
     code-copy: true
     chalkboard: true

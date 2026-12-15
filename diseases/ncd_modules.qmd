@@ -3,7 +3,6 @@ title: "Selected Non-Communicable Diseases"
 format:
   html:
     code-copy: true
-    theme: cosmo
     toc: true
     lightbox: auto
 

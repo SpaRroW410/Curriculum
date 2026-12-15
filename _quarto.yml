@@ -3,6 +3,7 @@ project:
   output-dir: docs
   resources:
     - .nojekyll
+    - assets/village-bg.svg
   render:
     - "*.qmd"
     - "**/*.qmd"
@@ -11,317 +12,196 @@ project:
 website:
   title: "Social and Public health"
   site-url: "index.qmd"
-
   navbar:
     left:
-      - text: "Contents"
+      - icon: house-fill
+        href: index.qmd
+        aria-label: "Home"
+      - text: "Content"
         href: intro.qmd
-      - text: "Topic Index"
+      - text: "Question bank"
+        href: question-bank.qmd
+      - text: "Index"
         href: topic-index.qmd
-      - text: "Foundations"
-        menu:
-          - text: "Man and Medicine: Towards Health for All"
-            href: foundations/man-and-medicine.qmd
-          - text: "Concept of Health and Disease (CM1)"
-            href: foundations/concept-health-disease.qmd
-          - text: "Principles of Epidemiology (CM7)"
-            href: foundations/principles-epidemiology.qmd
-          - text: "Epidemiologic Methods (CM7)"
-            href: foundations/epidemiologic-methods.qmd
-          - text: "Screening for Disease (CM7)"
-            href: foundations/screening.qmd
-      - text: "CDs and NCDs"
-        menu:
-          - text: "Epidemiology of Communicable Diseases (CM7–CM8)"
-            href: diseases/communicable-diseases.qmd
-          - text: "Selected Diseases: Overview (CM8)"
-            href: diseases/cd.qmd
-          - text: "Module 1: Malaria"
-            href: diseases/cd/module1_malaria.qmd
-          - text: "Module 2: Typhoid Fever & Cholera"
-            href: diseases/cd/module2_typhoid_cholera.qmd
-          - text: "Module 3: Viral Hepatitis"
-            href: diseases/cd/module3_viral_hepatitis.qmd
-          - text: "Module 4: Poliomyelitis"
-            href: diseases/cd/module4_poliomyelitis.qmd
-          - text: "Module 5: Food Poisoning & Diarrhoeal Disease"
-            href: diseases/cd/module5_food_poisoning.qmd
-          - text: "Module 6: Hospital-Acquired Infections"
-            href: diseases/cd/module6_hospital_acquired_infections.qmd
-          - text: "Module 7: Tuberculosis"
-            href: diseases/cd/module7_tuberculosis.qmd
-          - text: "Module 8: HIV/AIDS, STIs and NACP"
-            href: diseases/cd/module8_hiv_stis.qmd
-          - text: "Module 9: Leprosy"
-            href: diseases/cd/module9_leprosy.qmd
-          - text: "Module 10: Vector-Borne Viral Fevers"
-            href: diseases/cd/module10_vector_borne_fevers.qmd
-          - text: "Module 11: Rabies and Other Zoonoses"
-            href: diseases/cd/module11_rabies_zoonoses.qmd
-          - text: "Module 12: Filariasis and Kala-azar"
-            href: diseases/cd/module12_filaria_kalaazar.qmd
-          - text: "Module 13: Other Vaccine-Preventable Infections"
-            href: diseases/cd/module13_other_infections.qmd
-          - text: "Epidemiology of Chronic Non-Communicable Diseases (CM8)"
-            href: diseases/ncd.qmd
-          - text: "Selected NCDs: Overview (CM8)"
-            href: diseases/ncd_modules.qmd
-          - text: "Module 1: Diabetes Mellitus"
-            href: diseases/ncd/module1_diabetes.qmd
-          - text: "Module 2: Hypertension"
-            href: diseases/ncd/module2_hypertension.qmd
-          - text: "Module 3: Stroke"
-            href: diseases/ncd/module3_stroke.qmd
-          - text: "Module 4: Cancer Epidemiology and Control"
-            href: diseases/ncd/module4_cancer.qmd
-          - text: "Module 5: Blindness and Visual Impairment"
-            href: diseases/ncd/module5_blindness.qmd
-          - text: "Module 6: Injuries"
-            href: diseases/ncd/module6_injuries.qmd
-          - text: "Module 7: Other Significant NCDs"
-            href: diseases/ncd/module7_other_ncds.qmd
-          - text: "Essential Medicines and Counterfeit Medicines (CM19)"
-            href: diseases/essential-medicines.qmd
-          - text: "Nutrition and Health (CM5)"
-            href: diseases/nutrition.qmd
-          - text: "Mental Health (CM15)"
-            href: diseases/mental-health.qmd
-      - text: "Pragrams & demography"
-        menu:
-          - text: "Health Programmes in India"
-            href: programs/health-programmes.qmd
-          - text: "Millennium Development Goals to Sustainable Development Goals (CM1/CM17)"
-            href: programs/mdg-sdg.qmd
-          - text: "Demography and Family Planning (CM9/CM10)"
-            href: programs/demography.qmd
-          - text: "Preventive Medicine in Obstetrics, Paediatrics and Geriatrics (CM10/CM12)"
-            href: programs/preventive-medicine.qmd
-          - text: "Tribal Health in India"
-            href: programs/tribal-health.qmd
-      - text: "Environment"
-        menu:
-          - text: "Environment and Health (CM3)"
-            href: environment/environment-health.qmd
-          - text: "One Health"
-            href: environment/env_health/module1_one_health.qmd
-          - text: "Environment & Health Components"
-            href: environment/env_health/module2_environment_health.qmd
-          - text: "Water and Health"
-            href: environment/env_health/water.qmd
-          - text: "Air and Health"
-            href: environment/env_health/air_health.qmd
-          - text: "Light and Health"
-            href: environment/env_health/light_health.qmd
-          - text: "Radiation and Noise"
-            href: environment/env_health/radiation_health.qmd
-          - text: "Hospital Waste Management (CM14)"
-            href: environment/waste-management.qmd
-          - text: "Disaster Management (CM13)"
-            href: environment/disaster-management.qmd
-          - text: "Occupational Health (CM11)"
-            href: environment/occupational-health.qmd
-          - text: "Genetics and Health (CM8)"
-            href: environment/genetics.qmd
-      - text: "Miscellaneous"
-        menu:
-          - text: "Health Information and Basic Medical Statistics (CM9)"
-            href: global/health-information.qmd
-          - text: "Communication for Health Education (CM4)"
-            href: global/health-education.qmd
-          - text: "Medicine and Social Sciences (CM2)"
-            href: global/social-sciences.qmd
-          - text: "Health Planning and Management (CM16)"
-            href: global/health-planning.qmd
-          - text: "Health Care of the Community (CM17)"
-            href: global/community-health.qmd
-          - text: "International Health (CM18)"
-            href: global/international-health.qmd
-      - text: "Professionalism"
-        menu:
-          - text: "AETCOM: Attitude, Ethics and Communication (CM20.4)"
-            href: global/aetcom.qmd
-          - text: "Health Talks and Community IEC (CM4)"
-            href: global/health-talks.qmd
-      - text: "Biostatistics"
-        menu:
-          - text: "Basic Biostatistics (CM6)"
-            href: foundations/biostatistics.qmd
-      - text: "Post Graduate"
-        menu:
-          - text: "Guide for Dissertation"
-            href: post_graduate/dissertation-guide.qmd
-
-
-    right:
-      - text: "Reference"
-        icon: book
-        menu:
-          - text: "Contact Us"
-            href: assets/contact.qmd
-          - text: "References"
-            href: assets/references.qmd
+      - text: "References"
+        href: assets/references.qmd
+      - text: "About us"
+        href: assets/contact.qmd
 
   sidebar:
     style: "docked"
-    collapse: true
+    collapse-level: 1
     search: true
     contents:
-      - section: "Foundations of Health & Epidemiology"
+      - section: "A. Foundations of Health & Epidemiology"
         contents:
-          - text: "Man and Medicine: Towards Health for All"
-            file: foundations/man-and-medicine.qmd
-          - text: "Concept of Health and Disease (CM1)"
-            file: foundations/concept-health-disease.qmd
-          - text: "Principles of Epidemiology (CM7)"
-            file: foundations/principles-epidemiology.qmd
-          - text: "Epidemiologic Methods (CM7)"
-            file: foundations/epidemiologic-methods.qmd
-          - text: "Screening for Disease (CM7)"
-            file: foundations/screening.qmd
-
-      - section: "Communicable & Non-Communicable Diseases"
-        contents:
-          - text: "Epidemiology of Communicable Diseases (CM7–CM8)"
-            file: diseases/communicable-diseases.qmd
-          - section: "Selected Communicable Diseases"
+          - section: "1. Man and Medicine (Towards Health for All)"
+            href: foundations/man-and-medicine.qmd
             contents:
-              - text: "Overview (CM8)"
-                file: diseases/cd.qmd
+              - text: "Question Bank"
+                href: foundations/man-and-medicine-question-bank.qmd
+          - section: "2. Concept of Health and Disease (CM1)"
+            href: foundations/concept-health-disease.qmd
+            contents:
+              - text: "Question Bank"
+                href: foundations/concept-health-disease-question-bank.qmd
+          - section: "3. Principles of Epidemiology (CM7)"
+            href: foundations/principles-epidemiology.qmd
+            contents:
+              - text: "Question Bank (Epidemiology)"
+                href: foundations/epidemiology-question-bank.qmd
+          - section: "4. Epidemiologic Methods (CM7)"
+            href: foundations/epidemiologic-methods.qmd
+            contents:
+              - text: "Question Bank (Epidemiology)"
+                href: foundations/epidemiology-question-bank.qmd
+          - section: "5. Screening for Disease (CM7)"
+            href: foundations/screening.qmd
+            contents:
+              - text: "Question Bank (Epidemiology)"
+                href: foundations/epidemiology-question-bank.qmd
+      - section: "B. Communicable & Non-Communicable Diseases"
+        contents:
+          - section: "6. Epidemiology of Communicable Diseases (CM7–CM8)"
+            href: diseases/communicable-diseases.qmd
+            contents:
+              - text: "Overview of Selected Diseases (CM8)"
+                href: diseases/cd.qmd
               - text: "Module 1: Malaria"
-                file: diseases/cd/module1_malaria.qmd
+                href: diseases/cd/module1_malaria.qmd
               - text: "Module 2: Typhoid Fever & Cholera"
-                file: diseases/cd/module2_typhoid_cholera.qmd
+                href: diseases/cd/module2_typhoid_cholera.qmd
               - text: "Module 3: Viral Hepatitis"
-                file: diseases/cd/module3_viral_hepatitis.qmd
+                href: diseases/cd/module3_viral_hepatitis.qmd
               - text: "Module 4: Poliomyelitis"
-                file: diseases/cd/module4_poliomyelitis.qmd
+                href: diseases/cd/module4_poliomyelitis.qmd
               - text: "Module 5: Food Poisoning & Diarrhoeal Disease"
-                file: diseases/cd/module5_food_poisoning.qmd
+                href: diseases/cd/module5_food_poisoning.qmd
               - text: "Module 6: Hospital-Acquired Infections"
-                file: diseases/cd/module6_hospital_acquired_infections.qmd
+                href: diseases/cd/module6_hospital_acquired_infections.qmd
               - text: "Module 7: Tuberculosis"
-                file: diseases/cd/module7_tuberculosis.qmd
+                href: diseases/cd/module7_tuberculosis.qmd
               - text: "Module 8: HIV/AIDS, STIs and NACP"
-                file: diseases/cd/module8_hiv_stis.qmd
+                href: diseases/cd/module8_hiv_stis.qmd
               - text: "Module 9: Leprosy"
-                file: diseases/cd/module9_leprosy.qmd
+                href: diseases/cd/module9_leprosy.qmd
               - text: "Module 10: Vector-Borne Viral Fevers"
-                file: diseases/cd/module10_vector_borne_fevers.qmd
+                href: diseases/cd/module10_vector_borne_fevers.qmd
               - text: "Module 11: Rabies and Other Zoonoses"
-                file: diseases/cd/module11_rabies_zoonoses.qmd
+                href: diseases/cd/module11_rabies_zoonoses.qmd
               - text: "Module 12: Filariasis and Kala-azar"
-                file: diseases/cd/module12_filaria_kalaazar.qmd
+                href: diseases/cd/module12_filaria_kalaazar.qmd
               - text: "Module 13: Other Vaccine-Preventable Infections"
-                file: diseases/cd/module13_other_infections.qmd
-          - text: "Epidemiology of Chronic Non-Communicable Diseases (CM8)"
-            file: diseases/ncd.qmd
-          - section: "Selected Non-Communicable Diseases"
+                href: diseases/cd/module13_other_infections.qmd
+              - text: "Question Bank (Epidemiology)"
+                href: foundations/epidemiology-question-bank.qmd
+          - section: "7. Epidemiology of Chronic Non-Communicable Diseases (CM8)"
+            href: diseases/ncd.qmd
             contents:
-              - text: "Overview (CM8)"
-                file: diseases/ncd_modules.qmd
+              - text: "Overview of Selected NCDs (CM8)"
+                href: diseases/ncd_modules.qmd
               - text: "Module 1: Diabetes Mellitus"
-                file: diseases/ncd/module1_diabetes.qmd
+                href: diseases/ncd/module1_diabetes.qmd
               - text: "Module 2: Hypertension"
-                file: diseases/ncd/module2_hypertension.qmd
+                href: diseases/ncd/module2_hypertension.qmd
               - text: "Module 3: Stroke"
-                file: diseases/ncd/module3_stroke.qmd
+                href: diseases/ncd/module3_stroke.qmd
               - text: "Module 4: Cancer Epidemiology and Control"
-                file: diseases/ncd/module4_cancer.qmd
+                href: diseases/ncd/module4_cancer.qmd
               - text: "Module 5: Blindness and Visual Impairment"
-                file: diseases/ncd/module5_blindness.qmd
+                href: diseases/ncd/module5_blindness.qmd
               - text: "Module 6: Injuries"
-                file: diseases/ncd/module6_injuries.qmd
+                href: diseases/ncd/module6_injuries.qmd
               - text: "Module 7: Other Significant NCDs"
-                file: diseases/ncd/module7_other_ncds.qmd
-          - text: "Essential Medicines and Counterfeit Medicines (CM19)"
-            file: diseases/essential-medicines.qmd
-          - text: "Nutrition and Health (CM5)"
-            file: diseases/nutrition.qmd
-          - text: "Mental Health (CM15)"
-            file: diseases/mental-health.qmd
-
-      - section: "Health Programs & Populations"
+                href: diseases/ncd/module7_other_ncds.qmd
+          - text: "8. Essential Medicines and Counterfeit Medicines (CM19)"
+            href: diseases/essential-medicines.qmd
+          - text: "9. Nutrition and Health (CM5)"
+            href: diseases/nutrition.qmd
+          - text: "10. Mental Health (CM15)"
+            href: diseases/mental-health.qmd
+      - section: "C. Health Programs & Populations"
         contents:
-          - text: "Health Programmes in India"
-            file: programs/health-programmes.qmd
-          - text: "Millennium Development Goals to Sustainable Development Goals (CM1/CM17)"
-            file: programs/mdg-sdg.qmd
-          - text: "Demography and Family Planning (CM9/CM10)"
-            file: programs/demography.qmd
-          - text: "Preventive Medicine in Obstetrics, Paediatrics and Geriatrics (CM10/CM12)"
-            file: programs/preventive-medicine.qmd
-          - text: "Tribal Health in India"
-            file: programs/tribal-health.qmd
-
-      - section: "Environment, Systems & Emergencies"
+          - text: "11. Health Programmes in India"
+            href: programs/health-programmes.qmd
+          - text: "12. Millennium Development Goals to SDGs (CM1/CM17)"
+            href: programs/mdg-sdg.qmd
+          - text: "13. Demography and Family Planning (CM9/CM10)"
+            href: programs/demography.qmd
+          - text: "14. Preventive Medicine in Obstetrics, Paediatrics and Geriatrics (CM10/CM12)"
+            href: programs/preventive-medicine.qmd
+          - text: "15. Tribal Health in India"
+            href: programs/tribal-health.qmd
+      - section: "D. Environment, Systems & Emergencies"
         contents:
-          - section: "Environment and Health"
+          - section: "16. Environment and Health (CM3)"
+            href: environment/environment-health.qmd
             contents:
-              - text: "Overview (CM3)"
-                file: environment/environment-health.qmd
               - text: "One Health"
-                file: environment/env_health/module1_one_health.qmd
+                href: environment/env_health/module1_one_health.qmd
               - text: "Environment & Health Components"
-                file: environment/env_health/module2_environment_health.qmd
-              - section: "Water and Health"
-                contents:
-                  - text: "Overview"
-                    file: environment/env_health/water.qmd
-                  - text: "Water Quality Standards"
-                    file: environment/env_health/water/module3_water_quality.qmd
-                  - text: "Water Sources"
-                    file: environment/env_health/water/module4_water_sources.qmd
-                  - text: "Treatment"
-                    file: environment/env_health/water/module5_water_treatment.qmd
-                  - text: "Pollution & Diseases"
-                    file: environment/env_health/water/module6_pollution_diseases.qmd
-                  - text: "Surveillance"
-                    file: environment/env_health/water/module7_surveillance.qmd
-                  - text: "Safe Water in India"
-                    file: environment/env_health/water/module8_safe_water_india.qmd
-                  - text: "Quiz"
-                    file: environment/env_health/water/module9_quiz.qmd
+                href: environment/env_health/module2_environment_health.qmd
+              - text: "Water and Health: Overview"
+                href: environment/env_health/water.qmd
+              - text: "Water: Quality Standards"
+                href: environment/env_health/water/module3_water_quality.qmd
+              - text: "Water: Sources"
+                href: environment/env_health/water/module4_water_sources.qmd
+              - text: "Water: Treatment"
+                href: environment/env_health/water/module5_water_treatment.qmd
+              - text: "Water: Pollution & Diseases"
+                href: environment/env_health/water/module6_pollution_diseases.qmd
+              - text: "Water: Surveillance"
+                href: environment/env_health/water/module7_surveillance.qmd
+              - text: "Water: Safe Water in India"
+                href: environment/env_health/water/module8_safe_water_india.qmd
+              - text: "Water: Quiz"
+                href: environment/env_health/water/module9_quiz.qmd
               - text: "Air and Health"
-                file: environment/env_health/air_health.qmd
+                href: environment/env_health/air_health.qmd
               - text: "Light and Health"
-                file: environment/env_health/light_health.qmd
+                href: environment/env_health/light_health.qmd
               - text: "Radiation and Noise"
-                file: environment/env_health/radiation_health.qmd
-          - text: "Hospital Waste Management (CM14)"
-            file: environment/waste-management.qmd
-          - text: "Disaster Management (CM13)"
-            file: environment/disaster-management.qmd
-          - text: "Occupational Health (CM11)"
-            file: environment/occupational-health.qmd
-          - text: "Genetics and Health (CM8)"
-            file: environment/genetics.qmd
-
-      - section: "Health Information, Education & Global Perspectives"
+                href: environment/env_health/radiation_health.qmd
+          - text: "17. Hospital Waste Management (CM14)"
+            href: environment/waste-management.qmd
+          - text: "18. Disaster Management (CM13)"
+            href: environment/disaster-management.qmd
+          - text: "19. Occupational Health (CM11)"
+            href: environment/occupational-health.qmd
+          - text: "20. Genetics and Health (CM8)"
+            href: environment/genetics.qmd
+      - section: "E. Health Information, Education & Global Perspectives"
         contents:
-          - text: "Health Information and Basic Medical Statistics (CM9)"
-            file: global/health-information.qmd
-          - text: "Communication for Health Education (CM4)"
-            file: global/health-education.qmd
-          - text: "Medicine and Social Sciences (CM2)"
-            file: global/social-sciences.qmd
-          - text: "Health Planning and Management (CM16)"
-            file: global/health-planning.qmd
-          - text: "Health Care of the Community (CM17)"
-            file: global/community-health.qmd
-          - text: "International Health (CM18)"
-            file: global/international-health.qmd
-
-      - section: "Professionalism & Communication"
+          - text: "21. Health Information and Basic Medical Statistics (CM9)"
+            href: global/health-information.qmd
+          - text: "22. Communication for Health Education (CM4)"
+            href: global/health-education.qmd
+          - text: "23. Medicine and Social Sciences (CM2)"
+            href: global/social-sciences.qmd
+          - text: "24. Health Planning and Management (CM16)"
+            href: global/health-planning.qmd
+          - text: "25. Health Care of the Community (CM17)"
+            href: global/community-health.qmd
+          - text: "26. International Health (CM18)"
+            href: global/international-health.qmd
+      - section: "F. Professionalism & Communication"
         contents:
-          - text: "AETCOM: Attitude, Ethics and Communication (CM20.4)"
-            file: global/aetcom.qmd
-          - text: "Health Talks and Community IEC (CM4)"
-            file: global/health-talks.qmd
-
-      - section: "Biostatistics"
+          - section: "27. AETCOM: Attitude, Ethics and Communication (CM20.4)"
+            href: global/aetcom.qmd
+            contents:
+              - text: "Question Bank"
+                href: global/aetcom-question-bank.qmd
+          - text: "28. Health Talks and Community IEC (CM4)"
+            href: global/health-talks.qmd
+      - section: "G. Biostatistics"
         contents:
-          - text: "Basic Biostatistics (CM6)"
-            file: foundations/biostatistics.qmd
+          - text: "29. Basic Biostatistics (CM6)"
+            href: foundations/biostatistics.qmd
+      - section: "Post Graduate"
+        contents:
+          - text: "Guide for Dissertation"
+            href: post_graduate/dissertation-guide.qmd
 
 format:
   html:

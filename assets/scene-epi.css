@@ -1,0 +1,10 @@
+/* Chapter look: epi. Loaded after slide_village.css; overrides colours and the bottom strip. */
+.reveal {
+  --v-paper: #f5f8fb;
+  --v-head: #14304f;
+  --v-accent: #1d4e89;
+  --v-accent2: #c2410c;
+  --v-line: #c3d3e3;
+  --v-quote: #e6eef7;
+}
+.reveal .slide-background::after { background-image: url("strip-epi.svg"); }

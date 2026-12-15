@@ -3,18 +3,8 @@ title: "Environment"
 format:
   html:
     code-copy: true
-    theme: cosmo
     toc: true
     lightbox: auto
-
-sidebar:
-  style: "floating"
-  contents:
-    - section: "Environment"
-      contents:
-        - href: water.qmd
-          text: "Water"
-         
 
 editor:
   markdown:

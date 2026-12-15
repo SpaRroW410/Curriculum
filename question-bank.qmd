@@ -1,0 +1,25 @@
+---
+title: "Question Bank"
+format:
+  html:
+    toc: false
+---
+
+# Question Bank
+
+Written question banks that go with the lecture decks. Each bank has
+descriptive questions for written practice and MCQs with a lettered
+answer key. Every bank also has a **Random test** mode: all questions are
+shuffled so you can test yourself, or you can read the bank as a document.
+
+| Bank | Covers | MCQs |
+|------|--------|-----:|
+| [Man and Medicine](foundations/man-and-medicine-question-bank.qmd) | Chapter 1 | 53 |
+| [Concept of Health and Disease (CM1)](foundations/concept-health-disease-question-bank.qmd) | Chapter 2 | 81 |
+| [Epidemiology (CM7)](foundations/epidemiology-question-bank.qmd) | Chapters 3, 4, 5 and 6: all 15 CM7 lectures | 287 |
+| [AETCOM and Health Laws (CM20.4)](global/aetcom-question-bank.qmd) | Chapter 27 | 127 |
+
+More banks will be added as the other chapters are completed. Chapters
+without a bank have Self-Check questions inside their decks.
+
+Back to the [Contents](intro.qmd) or the [Topic Index](topic-index.qmd).

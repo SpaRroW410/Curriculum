@@ -1,5 +1,5 @@
 ---
-title: "Contact Us"
+title: "About us"
 format:
   html:
     toc: false
