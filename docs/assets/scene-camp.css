@@ -1,0 +1,10 @@
+/* Chapter look: camp. Loaded after slide_village.css; overrides colours and the bottom strip. */
+.reveal {
+  --v-paper: #fdf7f5;
+  --v-head: #4a1414;
+  --v-accent: #b91c1c;
+  --v-accent2: #0f766e;
+  --v-line: #e8cfc8;
+  --v-quote: #fbe9e6;
+}
+.reveal .slide-background::after { background-image: url("strip-camp.svg"); }

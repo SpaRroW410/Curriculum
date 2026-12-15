@@ -4,8 +4,16 @@ subtitle: "Hazard Classification, Pneumoconiosis, and Worker Protection"
 format:
   revealjs:
     theme: serif
-    css: ../assets/slide_deck.css
+    css:
+      - ../assets/slide_deck.css
+      - ../assets/slide_village.css
+      - ../assets/scene-env.css
     slide-number: true
+    title-slide-attributes:
+      data-background-image: ../assets/scene-env.svg
+      data-background-size: 100% auto
+      data-background-position: center bottom
+      data-background-color: "#cfe9f5"
     navigation-mode: linear
     code-copy: true
     chalkboard: true

@@ -6,8 +6,16 @@ date: today
 format:
   revealjs:
     theme: serif
-    css: ../assets/slide_deck.css
+    css:
+      - ../assets/slide_deck.css
+      - ../assets/slide_village.css
+      - ../assets/scene-stats.css
     slide-number: true
+    title-slide-attributes:
+      data-background-image: ../assets/scene-stats.svg
+      data-background-size: 100% auto
+      data-background-position: center bottom
+      data-background-color: "#dde5ef"
     navigation-mode: linear
     code-copy: true
     code-fold: true
@@ -18,7 +26,6 @@ format:
     footer: "ABVMUUP Dissertation Guidelines | [Contents](../intro.html)"
 revealjs-plugins:
   - local/autosize
-
 ---
 
 # MD/MS Dissertation Preparation Guide {background-color="#0284c7"}

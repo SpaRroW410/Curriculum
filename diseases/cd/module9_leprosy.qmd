@@ -4,8 +4,16 @@ subtitle: "Classification, Multidrug Therapy, and NLEP"
 format:
   revealjs:
     theme: serif
-    css: ../../assets/slide_deck.css
+    css:
+      - ../../assets/slide_deck.css
+      - ../../assets/slide_village.css
+      - ../../assets/scene-camp.css
     slide-number: true
+    title-slide-attributes:
+      data-background-image: ../../assets/scene-camp.svg
+      data-background-size: 100% auto
+      data-background-position: center bottom
+      data-background-color: "#d9eee6"
     navigation-mode: linear
     code-copy: true
     chalkboard: true

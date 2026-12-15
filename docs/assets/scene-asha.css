@@ -1,0 +1,10 @@
+/* Chapter look: asha. Loaded after slide_village.css; overrides colours and the bottom strip. */
+.reveal {
+  --v-paper: #faf7ff;
+  --v-head: #2e1a5c;
+  --v-accent: #7e22ce;
+  --v-accent2: #4c9f38;
+  --v-line: #dccbee;
+  --v-quote: #f1e8fb;
+}
+.reveal .slide-background::after { background-image: url("strip-asha.svg"); }

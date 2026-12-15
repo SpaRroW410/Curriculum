@@ -211,6 +211,142 @@ def demo_strip():
     return strip(lambda a: (s_hut(a, 190), s_hut(a, 235), s_fig(a, 285, 58, "#2f6b8a"), s_fig(a, 305, 58, "#c2410c"), s_fig(a, 322, 58, "#f2b134", .35), s_hut(a, 400), s_palm(a, 470), s_palm(a, 1130), s_hut(a, 1205), s_hut(a, 1250), s_fig(a, 1330, 58, "#b8336a"), s_fig(a, 1350, 58, "#2f8f9d", .4), s_hut(a, 1420)),
                  "#e8dfb4", "#d1d396", "#a9bd5f", "#93a94d")
 
+# ========== 5. CAMP (diseases) ==========
+def camp_scene(a):
+    sky(a, "#d9eee6", "#ecf5ee", "#f8f6ec", sun=("#f7c25a", 1290, 140, True)); clouds(a); birds(a, col="#5a7a6a")
+    hills(a, "#c3dcc4", "#a7cba9", "#8fbb92", 330)
+    # bunting
+    a('<path d="M60 120 Q400 190 760 120" stroke="#8a6a4a" stroke-width="3" fill="none"/>')
+    cols = ["#d64545", "#f2b134", "#fff", "#2f8f9d", "#d64545", "#f2b134", "#fff", "#2f8f9d", "#d64545"]
+    for i, c in enumerate(cols):
+        x = 100 + i * 72; y = 120 + 70 * (1 - ((x - 410) / 350) ** 2) * .62 + 0
+        a(f'<path d="M{x} {y:.0f} l24 0 l-12 28Z" fill="{c}" opacity=".95"/>')
+    # big tent with red cross
+    a('<g transform="translate(470,430)"><path d="M-190 0 L-150 -110 L0 -170 L150 -110 L190 0Z" fill="#f4efe4"/><path d="M-150 -110 L0 -170 L150 -110" fill="none" stroke="#d64545" stroke-width="10"/>'
+      '<path d="M-60 0 L-60 -70 Q0 -100 60 -70 L60 0Z" fill="#6b4a2f"/><rect x="-16" y="-150" width="32" height="12" fill="#d64545"/><rect x="-6" y="-160" width="12" height="32" fill="#d64545"/></g>')
+    # ambulance
+    a('<g transform="translate(1180,452)"><rect x="-120" y="-80" width="170" height="80" rx="10" fill="#fff"/><path d="M50 -80 h46 l24 34 v46 h-70Z" fill="#f1f1ec"/><rect x="64" y="-70" width="30" height="28" fill="#cfe3ee"/><rect x="-56" y="-60" width="22" height="46" fill="#d64545"/><rect x="-68" y="-48" width="46" height="22" fill="#d64545"/>'
+      '<circle cx="-70" cy="2" r="19" fill="#3a3a3a"/><circle cx="76" cy="2" r="19" fill="#3a3a3a"/><circle cx="-70" cy="2" r="8" fill="#bbb"/><circle cx="76" cy="2" r="8" fill="#bbb"/><rect x="-20" y="-96" width="30" height="14" rx="5" fill="#d64545"/></g>')
+    ground(a, "#93bf86", "#7eac72")
+    # mosquito-net cot
+    a('<g transform="translate(860,500)"><rect x="-70" y="-26" width="140" height="12" fill="#8a5a2a"/><rect x="-66" y="-14" width="8" height="22" fill="#6b4a2f"/><rect x="58" y="-14" width="8" height="22" fill="#6b4a2f"/>'
+      '<path d="M-80 -120 L0 -140 L80 -120 L66 -26 H-66Z" fill="#ffffff" opacity=".6" stroke="#b9c9d4" stroke-width="3"/><path d="M-60 -110 L-48 -28 M-30 -118 L-24 -28 M0 -122 L0 -28 M30 -118 L24 -28 M60 -110 L48 -28" stroke="#b9c9d4" stroke-width="2" opacity=".8"/></g>')
+    # queue of villagers
+    for i, (x, c) in enumerate([(290, "#2f6b8a"), (340, "#c2410c"), (392, "#b8336a"), (440, "#2f8f9d")]):
+        person(a, x, 520 - (i % 2) * 4, 1.05, c)
+    person(a, 620, 516, 1.2, "#f8f8f8", "#8a5a3a", coat=True)
+    a('<g transform="translate(700,520)"><rect x="-26" y="-38" width="52" height="38" rx="6" fill="#2f8f9d"/><rect x="-26" y="-44" width="52" height="8" rx="3" fill="#1f6b78"/><rect x="-5" y="-30" width="10" height="22" fill="#fff"/><rect x="-11" y="-24" width="22" height="10" fill="#fff"/></g>')
+    palm(a, 90, 470, 1.0); tree(a, 1500, 470, .8, "#5f9a5a", "#4a7f46")
+    tufts(a, 21, "#5f9a5a", ("#d64545", "#f2b134", "#ffffff"))
+
+def camp_strip():
+    def cross(a, x, y=40): a(f'<g transform="translate({x},{y})"><rect x="-10" y="-10" width="20" height="20" rx="3" fill="#fff" stroke="#d64545" stroke-width="2"/><rect x="-6" y="-2" width="12" height="4" fill="#d64545"/><rect x="-2" y="-6" width="4" height="12" fill="#d64545"/></g>')
+    def tent(a, x, y=54): a(f'<g transform="translate({x},{y})"><path d="M-26 0 L-18 -22 L0 -32 L18 -22 L26 0Z" fill="#f4efe4"/><path d="M-18 -22 L0 -32 L18 -22" fill="none" stroke="#d64545" stroke-width="2.5"/><path d="M-8 0 V-12 Q0 -17 8 -12 V0Z" fill="#6b4a2f"/></g>')
+    def syringe(a, x, y=44): a(f'<g transform="translate({x},{y}) rotate(-35)"><rect x="-14" y="-4" width="26" height="8" rx="2" fill="#eaf4f6" stroke="#2f8f9d" stroke-width="2"/><rect x="12" y="-1" width="12" height="2" fill="#2f8f9d"/><rect x="-20" y="-5" width="4" height="10" fill="#2f8f9d"/></g>')
+    return strip(lambda a: (tent(a, 200), cross(a, 255), s_fig(a, 310, 58, "#2f6b8a"), s_fig(a, 345, 58, "#c2410c"), syringe(a, 410), s_tree(a, 475, c1="#5f9a5a", c2="#4a7f46"), s_tree(a, 1130, c1="#5f9a5a", c2="#4a7f46"), cross(a, 1200), tent(a, 1270), s_fig(a, 1345, 58, "#f8f8f8", skin="#8a5a3a"), syringe(a, 1410), s_palm(a, 1470)),
+                 "#cfe5d4", "#b3d4b5", "#93bf86", "#7eac72")
+
+# ========== 6. ASHA (health programmes) ==========
+def asha_scene(a):
+    sky(a, "#e6dcf5", "#f1e9f7", "#faf3ee", sun=("#f6b04a", 1290, 150, True)); clouds(a); birds(a, col="#7a5a8a")
+    # pennant bunting in programme colours
+    a('<path d="M40 90 Q420 170 800 90 T1560 100" stroke="#7a5a8a" stroke-width="3" fill="none"/>')
+    cols = ["#e5243b", "#dda63a", "#4c9f38", "#c5192d", "#ff3a21", "#26bde2", "#fcc30b", "#a21942", "#fd6925", "#dd1367", "#fd9d24", "#bf8b2e", "#3f7e44", "#0a97d9", "#56c02b", "#00689d", "#19486a"]
+    for i, c in enumerate(cols):
+        x = 70 + i * 90
+        y = 90 + (80 * (1 - ((x % 760) - 380) ** 2 / 380 ** 2) * .85 if x < 800 else 80 * (1 - (((x - 800) % 760) - 380) ** 2 / 380 ** 2) * .85) + 6
+        a(f'<path d="M{x} {y:.0f} l26 0 l-13 30Z" fill="{c}"/>')
+    hills(a, "#d9cdea", "#c8c9a5", "#aebf86", 340)
+    # anganwadi building
+    a('<g transform="translate(1180,420)"><rect x="-140" y="-120" width="280" height="120" fill="#fde68a"/><path d="M-156 -118 L0 -182 L156 -118Z" fill="#c2410c"/><rect x="-22" y="-84" width="44" height="84" rx="20 20 0 0" fill="#6b4a2f"/>'
+      '<rect x="-112" y="-92" width="48" height="42" fill="#cfe3ee" stroke="#6b4a2f" stroke-width="4"/><rect x="64" y="-92" width="48" height="42" fill="#cfe3ee" stroke="#6b4a2f" stroke-width="4"/>'
+      '<rect x="-70" y="-148" width="140" height="22" rx="4" fill="#fff" stroke="#6b4a2f" stroke-width="3"/><circle cx="-44" cy="-137" r="6" fill="#e2674a"/><circle cx="-24" cy="-137" r="6" fill="#4c9f38"/><circle cx="-4" cy="-137" r="6" fill="#26bde2"/></g>')
+    ground(a, "#a8bf7a", "#94ab66")
+    # kids playing
+    for x, c in [(1000, "#e5243b"), (1050, "#26bde2"), (1100, "#fcc30b")]:
+        person(a, x, 524, .62, c)
+    a('<circle cx="1075" cy="478" r="14" fill="#e5243b"/><path d="M1061 478 h28 M1075 464 v28" stroke="#fff" stroke-width="2"/>')
+    # ASHA with bag, mother with baby
+    person(a, 520, 514, 1.5, "#7e22ce", "#8a5a3a")
+    a('<rect x="540" y="466" width="22" height="26" rx="4" fill="#2f8f9d"/><rect x="547" y="474" width="8" height="10" fill="#fff"/>')
+    person(a, 640, 514, 1.4, "#e5243b")
+    a('<g transform="translate(662,470)"><ellipse cx="0" cy="0" rx="14" ry="10" fill="#fff"/><circle cx="-8" cy="-6" r="7" fill="#8a5a3a"/></g>')
+    # bicycle
+    a('<g transform="translate(330,520)" stroke="#444" stroke-width="4" fill="none"><circle cx="-34" cy="0" r="22"/><circle cx="34" cy="0" r="22"/><path d="M-34 0 L-6 -34 L24 -34 L34 0 M-6 -34 L8 0 L-34 0 M24 -34 L20 -48 L34 -48 M-8 -38 L-14 -40"/></g>')
+    tree(a, 140, 470, .9, "#8aa94a", "#6f8f3a"); palm(a, 1520, 470, .9)
+    tufts(a, 22, "#7f9a4a", ("#7e22ce", "#f2b134", "#ffffff"))
+
+def asha_strip():
+    def flag(a, x, y=30, cols=("#e5243b", "#fcc30b", "#4c9f38")):
+        a(f'<g transform="translate({x},{y})"><path d="M0 0 V26" stroke="#7a5a8a" stroke-width="2"/>' + ''.join(f'<rect x="{1+i*0}" y="{i*5}" width="18" height="5" fill="{c}"/>' for i, c in enumerate(cols)) + '</g>')
+    def bike(a, x, y=54): a(f'<g transform="translate({x},{y})" stroke="#555" stroke-width="2" fill="none"><circle cx="-12" cy="-8" r="8"/><circle cx="12" cy="-8" r="8"/><path d="M-12 -8 L-2 -20 L9 -20 L12 -8 M-2 -20 L3 -8 L-12 -8"/></g>')
+    return strip(lambda a: (flag(a, 190), s_fig(a, 245, 58, "#7e22ce"), s_fig(a, 280, 58, "#e5243b"), s_heart(a, 320, 24, "#a21942"), bike(a, 395), flag(a, 450), flag(a, 1130, cols=("#26bde2", "#a21942", "#fd9d24")), s_house(a, 1200, wall="#fde68a", roof="#c2410c"), s_fig(a, 1280, 58, "#e5243b"), s_fig(a, 1310, 58, "#26bde2", .4), bike(a, 1370), s_tree(a, 1440, c1="#8aa94a", c2="#6f8f3a")),
+                 "#e1d7ee", "#cfcbae", "#a8bf7a", "#94ab66")
+
+# ========== 7. LEARN (education / planning / global) ==========
+def learn_scene(a):
+    sky(a, "#d9def7", "#e9ecf9", "#f6f4ee", sun=("#f7c25a", 300, 150, True)); clouds(a, ((700, 80, .9), (1100, 120, .7), (1450, 60, .8))); birds(a, ((900, 150), (930, 138)), "#5a5a8a")
+    hills(a, "#cfd3ea", "#b6c3c9", "#9fb89a", 340)
+    # school building with bell tower
+    a('<g transform="translate(1150,420)"><rect x="-150" y="-110" width="300" height="110" fill="#fbe7a8"/><rect x="-24" y="-190" width="48" height="84" fill="#f2d57a"/><path d="M-34 -188 L0 -222 L34 -188Z" fill="#b5533c"/><circle cx="0" cy="-150" r="10" fill="#8a6a2a"/>'
+      '<rect x="-132" y="-84" width="48" height="40" fill="#cfe3ee" stroke="#6b4a2f" stroke-width="4"/><rect x="84" y="-84" width="48" height="40" fill="#cfe3ee" stroke="#6b4a2f" stroke-width="4"/><rect x="-22" y="-76" width="44" height="76" rx="20 20 0 0" fill="#6b4a2f"/>'
+      '<path d="M-160 -108 H160 V-96 H-160Z" fill="#b5533c"/></g>')
+    ground(a, "#9cb98a", "#86a674")
+    # blackboard on easel with chart
+    a('<g transform="translate(560,500)"><path d="M-70 0 L-50 -150 M70 0 L50 -150 M0 0 V-80" stroke="#6b4a2f" stroke-width="7"/><rect x="-92" y="-250" width="184" height="124" rx="6" fill="#2f4a3f" stroke="#8a5a2a" stroke-width="8"/>'
+      '<rect x="-66" y="-100" width="22" height="-26" fill="#fff"/>' + ''.join(f'<rect x="{-70+i*30}" y="{-140-h}" width="20" height="{h}" fill="{c}"/>' for i, (h, c) in enumerate([(22, "#f2b134"), (40, "#e2674a"), (56, "#7fd1c8"), (34, "#fff")])) + '<path d="M-70 -138 H66" stroke="#fff" stroke-width="3"/></g>')
+    # globe on stand
+    a('<g transform="translate(860,500)"><path d="M0 0 V-60" stroke="#6b4a2f" stroke-width="8"/><ellipse cx="0" cy="2" rx="40" ry="9" fill="#6b4a2f"/><circle cx="0" cy="-110" r="56" fill="#4f9fd6"/>'
+      '<path d="M-30 -140 q14 -12 30 -2 q8 16 -6 26 q-14 -2 -24 -10Z M6 -100 q18 -4 26 12 q-6 22 -22 20 q-10 -14 -4 -32Z M-40 -96 q8 -4 12 6 q-4 14 -12 8Z" fill="#6fbf6a"/>'
+      '<path d="M-56 -110 H56 M0 -166 V-54" stroke="#fff" stroke-width="2" opacity=".6"/></g>')
+    # teacher + learners
+    person(a, 400, 518, 1.5, "#3730a3", "#8a5a3a")
+    for x, c in [(700, "#e5243b"), (750, "#fcc30b"), (1000, "#26bde2"), (1050, "#2f8f4a")]:
+        person(a, x, 526, .7, c)
+    # book stack
+    a('<g transform="translate(1000,538)"><rect x="-30" y="-10" width="60" height="10" fill="#d64545"/><rect x="-26" y="-20" width="52" height="10" fill="#2f8f9d"/><rect x="-22" y="-30" width="44" height="10" fill="#f2b134"/></g>')
+    palm(a, 90, 470, 1.0); tree(a, 220, 470, .8, "#6a9a5a", "#4f7f46")
+    tufts(a, 23, "#6a9a5a", ("#3730a3", "#f2b134", "#ffffff"))
+
+def learn_strip():
+    def book(a, x, y=54): a(f'<g transform="translate({x},{y})"><rect x="-14" y="-6" width="28" height="6" fill="#d64545"/><rect x="-11" y="-12" width="22" height="6" fill="#2f8f9d"/><rect x="-8" y="-18" width="16" height="6" fill="#f2b134"/></g>')
+    def globe(a, x, y=54): a(f'<g transform="translate({x},{y})"><path d="M0 0 V-10" stroke="#6b4a2f" stroke-width="3"/><circle cx="0" cy="-22" r="13" fill="#4f9fd6"/><path d="M-6 -26 q4 -4 8 0 q2 6 -3 7Z" fill="#6fbf6a"/></g>')
+    def board(a, x, y=54): a(f'<g transform="translate({x},{y})"><rect x="-20" y="-34" width="40" height="24" rx="2" fill="#2f4a3f" stroke="#8a5a2a" stroke-width="3"/><rect x="-12" y="-22" width="5" height="8" fill="#f2b134"/><rect x="-4" y="-27" width="5" height="13" fill="#e2674a"/><rect x="4" y="-19" width="5" height="5" fill="#fff"/><path d="M-12 -4 L-16 0 M12 -4 L16 0" stroke="#6b4a2f" stroke-width="2"/></g>')
+    return strip(lambda a: (board(a, 200), s_fig(a, 255, 58, "#3730a3"), book(a, 310), globe(a, 370), s_tree(a, 440, c1="#6a9a5a", c2="#4f7f46"), s_house(a, 1130, wall="#fbe7a8", roof="#b5533c"), board(a, 1210), globe(a, 1280), s_fig(a, 1340, 58, "#e5243b"), book(a, 1400), s_palm(a, 1460)),
+                 "#d3d9ef", "#bcc8cd", "#9cb98a", "#86a674")
+
+# ========== 8. STATS (information / biostatistics / research) ==========
+def stats_scene(a):
+    sky(a, "#dde5ef", "#ebeff5", "#f7f6f1", sun=("#f7c25a", 1300, 130, True)); clouds(a); birds(a, col="#5a6a7a")
+    # bell curve as the big hill
+    a('<path d="M0 520 C300 515 480 500 600 400 C700 320 740 200 800 190 C860 200 900 320 1000 400 C1120 500 1300 515 1600 520 V560 H0Z" fill="#c4d3dd"/>')
+    a('<path d="M560 520 C640 470 730 250 800 190 C870 250 960 470 1040 520Z" fill="#9db8c9"/>')
+    a('<path d="M800 190 V520" stroke="#334155" stroke-width="3" stroke-dasharray="10 8"/>')
+    for x, lab in [(560, "-1"), (800, "0"), (1040, "+1")]:
+        a(f'<circle cx="{x}" cy="520" r="6" fill="#334155"/>')
+    ground(a, "#9fb6a3", "#8aa38f")
+    a('<path d="M180 540 H1420" stroke="#334155" stroke-width="3"/>')
+    # scatter plot on right
+    a('<g transform="translate(1180,300)"><rect x="0" y="0" width="300" height="190" rx="10" fill="#fff" opacity=".85" stroke="#334155" stroke-width="3"/>')
+    pts = [(30, 150), (55, 130), (70, 140), (95, 110), (120, 100), (140, 105), (165, 75), (190, 80), (215, 50), (245, 40), (265, 30)]
+    for x, y in pts: a(f'<circle cx="{x}" cy="{y}" r="7" fill="#e2674a"/>')
+    a('<path d="M20 160 L280 20" stroke="#334155" stroke-width="4" stroke-linecap="round"/></g>')
+    # bar chart signboard on left
+    a('<g transform="translate(260,300)"><rect x="0" y="0" width="300" height="190" rx="10" fill="#fff" opacity=".85" stroke="#334155" stroke-width="3"/>' + ''.join(f'<rect x="{26+i*52}" y="{170-h}" width="38" height="{h}" fill="{c}"/>' for i, (h, c) in enumerate([(60, "#2f8f9d"), (110, "#f2b134"), (80, "#e2674a"), (140, "#475569"), (100, "#2f8f9d")])) + '</g>')
+    # researcher with clipboard
+    person(a, 640, 534, 1.3, "#475569", "#8a5a3a")
+    a('<rect x="654" y="470" width="30" height="40" rx="3" fill="#fff" stroke="#334155" stroke-width="3"/><path d="M660 482 h18 M660 492 h18 M660 502 h12" stroke="#334155" stroke-width="2"/>')
+    person(a, 960, 534, 1.1, "#f59e0b")
+    palm(a, 90, 480, 1.0); tree(a, 200, 485, .7, "#6a9a7a", "#4f7f60")
+    tufts(a, 24, "#6a9a7a", ("#f59e0b", "#e2674a", "#ffffff"))
+
+def stats_strip():
+    def curve(a, x, y=56): a(f'<g transform="translate({x},{y})"><path d="M-30 0 C-16 -2 -10 -34 0 -34 C10 -34 16 -2 30 0Z" fill="#9db8c9"/><path d="M0 -34 V0" stroke="#334155" stroke-width="2" stroke-dasharray="3 3"/></g>')
+    def scat(a, x, y=52):
+        a(f'<g transform="translate({x},{y})"><path d="M-24 0 L24 -28" stroke="#334155" stroke-width="2.5"/>' + ''.join(f'<circle cx="{px}" cy="{py}" r="3" fill="#e2674a"/>' for px, py in [(-20, -4), (-10, -10), (0, -12), (8, -22), (18, -24)]) + '</g>')
+    return strip(lambda a: (curve(a, 200), s_bars(a, 250, c="#2f8f9d"), s_fig(a, 330, 58, "#475569"), scat(a, 400), s_tree(a, 470, c1="#6a9a7a", c2="#4f7f60"), s_bars(a, 1120, c="#f59e0b"), curve(a, 1230), s_fig(a, 1290, 58, "#f59e0b"), scat(a, 1360), s_palm(a, 1440)),
+                 "#d3deea", "#b8c8cf", "#9fb6a3", "#8aa38f")
+
 if __name__ == '__main__':
-    for name, sc, st in [('env', env_scene, env_strip), ('epi', epi_scene, epi_strip), ('aetcom', aet_scene, aet_strip), ('demog', demo_scene, demo_strip)]:
+    for name, sc, st in [('env', env_scene, env_strip), ('epi', epi_scene, epi_strip), ('aetcom', aet_scene, aet_strip), ('demog', demo_scene, demo_strip), ('camp', camp_scene, camp_strip), ('asha', asha_scene, asha_strip), ('learn', learn_scene, learn_strip), ('stats', stats_scene, stats_strip)]:
         svg(f'scene-{name}.svg', scene(sc)); svg(f'strip-{name}.svg', st())

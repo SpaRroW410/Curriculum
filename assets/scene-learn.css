@@ -1,0 +1,10 @@
+/* Chapter look: learn. Loaded after slide_village.css; overrides colours and the bottom strip. */
+.reveal {
+  --v-paper: #f6f6ff;
+  --v-head: #1e1b4b;
+  --v-accent: #3730a3;
+  --v-accent2: #b45309;
+  --v-line: #cfd2ef;
+  --v-quote: #e8eafb;
+}
+.reveal .slide-background::after { background-image: url("strip-learn.svg"); }
