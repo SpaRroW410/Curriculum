@@ -1,83 +1,117 @@
-/* === Typography === */
-body {
-  font-family: 'Georgia', serif, Times, "Times New Roman";
-  font-size: 1.05em;
-  line-height: 1.6;
-  color: #333333;
-  background-color: #f9f9f9;
+/* ==========================================================
+   Warm Paper + Village  (site theme)
+   Cream paper panels over a fixed village-scene background.
+   ========================================================== */
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Source+Sans+3:wght@400;500;600;700&family=Fira+Code&display=swap');
+
+:root {
+  --paper: #fbf5ea;
+  --paper-2: #f4e9d4;
+  --line: #d6c3a5;
+  --brown: #44281d;
+  --terra: #c2410c;
+  --sage: #4d7c0f;
+  --ink: #3b2f2a;
 }
 
-h1, h2, h3, h4 {
-  font-family: 'Merriweather', serif, Times, "Times New Roman";
-  color: #2c3e50;
+/* === Background: sky gradient + village scene pinned to the bottom === */
+body {
+  font-family: 'Source Sans 3', 'Source Sans Pro', Georgia, sans-serif;
+  font-size: 1.08em;
+  line-height: 1.6;
+  color: var(--ink);
+  background-color: #fbeed6;
+  background-image:
+    url("village-bg.svg"),
+    linear-gradient(#fde7c8 0%, #fbf5ea 70%);
+  background-repeat: no-repeat, no-repeat;
+  background-position: center bottom, center top;
+  background-size: 100% auto, 100% 100%;
+  background-attachment: fixed, fixed;
+}
+@media (max-width: 767px) {
+  body { background-size: auto 230px, 100% 100%; background-attachment: scroll, fixed; }
+}
+
+/* === Headings === */
+h1, h2, h3, h4, h5 {
+  font-family: 'Fraunces', Georgia, serif;
+  color: var(--brown);
   margin-top: 1.5em;
   margin-bottom: 0.5em;
 }
+main h1, main h1.title { color: var(--terra); font-weight: 800; }
+main h2 { border-bottom: 1px solid var(--line); padding-bottom: .25em; }
+main h2::before { content: "\2766\00a0"; color: var(--terra); font-size: .8em; }
+main h2.anchored::before { content: none; }
 
-body:not(.reveal) code,
-body:not(.reveal) pre {
-  font-family: 'Fira Code', monospace;
-  background-color: #f0f0f0;
-  padding: 0.2em 0.4em;
-  border-radius: 4px;
-  color: #d6336c;
+/* === Paper panels so text stays readable over the scene === */
+#quarto-content > main.content,
+main.content {
+  background: rgba(251, 245, 234, .97);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  box-shadow: 0 6px 24px rgba(68, 40, 29, .14);
+  padding: 1.2rem 1.8rem 2rem;
+  margin-top: 1rem;
+  margin-bottom: 2rem;
+}
+#quarto-margin-sidebar {
+  background: rgba(251, 245, 234, .96);
+  border-radius: 12px;
+  margin-top: 1rem;
+  padding-top: .6rem;
+  align-self: flex-start;
 }
 
-/* === Layout Enhancements === */
-.container {
-  max-width: 960px;
-  margin: auto;
-  padding: 1em;
+/* === Navbar === */
+.navbar {
+  background: var(--brown) !important;
+  border-bottom: 4px solid var(--terra);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, .25);
+}
+.navbar .navbar-brand, .navbar .navbar-title, .navbar .nav-link,
+.navbar .menu-text, .navbar .navbar-toggler { color: #fbeed6 !important; }
+.navbar .navbar-title, .navbar .nav-link { font-family: 'Fraunces', Georgia, serif; }
+.navbar .nav-link { font-weight: 600; padding: .9rem 1rem; transition: background .15s; }
+.navbar .nav-link:hover, .navbar .nav-link.active { color: #fff !important; background: var(--terra); }
+#navbarCollapse .navbar-nav > li.nav-item:first-child .menu-text { display: none; }
+#navbarCollapse .navbar-nav > li.nav-item:first-child .bi { margin-right: 0; font-size: 1.15rem; }
+
+/* === Left sidebar === */
+#quarto-sidebar, .sidebar.sidebar-navigation {
+  background: rgba(244, 233, 212, .97) !important;
+  border-right: 1px solid var(--line);
+}
+#quarto-sidebar .sidebar-item a { color: var(--brown); border-radius: 6px; transition: background .15s; }
+#quarto-sidebar .sidebar-item a:hover { background: #ead8b6; }
+#quarto-sidebar .sidebar-item-container .active { background: var(--terra); color: #fff !important; }
+#quarto-sidebar .sidebar-item-section > .sidebar-item-container > a.sidebar-item-text {
+  font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: .95em;
 }
 
-section {
-  margin-bottom: 2em;
-}
+/* === Links === */
+a { color: var(--terra); text-decoration: underline; text-decoration-color: #e8b894; text-underline-offset: 3px; }
+a:hover { color: var(--sage); text-decoration-color: currentColor; }
+.navbar a, #quarto-sidebar a, #TOC a, .sidebar a { text-decoration: none; }
+nav[role=doc-toc] a { color: var(--brown); }
+#TOC a.active, .sidebar nav[role=doc-toc] ul > li > a.active, nav[role=doc-toc] a.active:hover { color: var(--terra) !important; border-color: var(--terra) !important; }
 
-/* === Table Styling === */
-table {
-  width: 100%;
-  border-collapse: collapse;
-  margin: 1em 0;
-}
+/* === Tables === */
+table { width: 100%; border-collapse: collapse; margin: 1em 0; border-radius: 8px; overflow: hidden; }
+th, td { border: 1px solid #e5d6b8; padding: 0.6em; text-align: left; }
+th { background: var(--brown); color: #fff; font-weight: 600; }
+td { background: #fffaf0; }
 
-th, td {
-  border: 1px solid #ccc;
-  padding: 0.6em;
-  text-align: left;
-}
-
-th {
-  background-color: #e9ecef;
-  font-weight: bold;
-}
-
-/* === Link Styling === */
-a {
-  color: #007ACC;
-  text-decoration: none;
-}
-
-a:hover {
-  text-decoration: underline;
-}
-
-/* === Sidebar or TOC === */
-.toc {
-  background-color: #ffffff;
-  border-left: 3px solid #007ACC;
-  padding-left: 1em;
-  margin-top: 2em;
-}
-
-/* === Highlighted Blocks === */
+/* === Blockquotes, code, images === */
 blockquote {
-  background-color: #f0f8ff;
-  border-left: 4px solid #007ACC;
-  padding: 1em;
-  margin: 1em 0;
-  font-style: italic;
+  background: #f1f5e1; border-left: 5px solid var(--sage); border-radius: 0 8px 8px 0;
+  padding: .7rem 1rem; margin: 1em 0; font-style: italic;
 }
+body:not(.reveal) code, body:not(.reveal) pre {
+  font-family: 'Fira Code', monospace; background-color: #f1e6d0; border-radius: 4px; color: #9a3412;
+}
+main img { border-radius: 8px; }
 
 /* === Iframe Container === */
 .iframe-container {
@@ -123,7 +157,3 @@ blockquote {
 .dataTables_wrapper table.compact tbody th {
   padding: 3px 6px;
 }
-/* Navbar: first item is the home icon only (Quarto adds the page title as text) */
-#navbarCollapse .navbar-nav > li.nav-item:first-child .menu-text { display: none; }
-#navbarCollapse .navbar-nav > li.nav-item:first-child .menu-text + *, 
-#navbarCollapse .navbar-nav > li.nav-item:first-child .bi { margin-right: 0; font-size: 1.15rem; }

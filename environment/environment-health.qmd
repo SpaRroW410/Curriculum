@@ -3,7 +3,6 @@ title: "Environment"
 format:
   html:
     code-copy: true
-    theme: cosmo
     toc: true
     lightbox: auto
 
