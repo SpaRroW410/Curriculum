@@ -14615,9 +14615,9 @@
     "section": "Welcome",
     "text": "Welcome\nConcept of Health and Disease\nLearning Objectives:\n\nLecture 1 — Concept of Health: models and definitions of health, dimensions and the spectrum of health, well-being and quality-of-life indices (PQLI, HDI), determinants of health, right to health, and India’s health status\nLecture 2 — Concept of Disease and Prevention: disease vs illness vs sickness, causation models, natural history of disease, levels and modes of prevention, concept of control, changing patterns of disease\nLecture 3 — Indicators of Health: the full taxonomy of health indicators, health service philosophy and delivery, health promotion, and disease classification (ICD-11, ICF)\n\nEach lecture’s divider slide carries its own detailed scope — use them to navigate.\nNMC Community Medicine Code: CM1\n🟢 MUST KNOW · 🟡 SHOULD KNOW · 🟣 MAY KNOW · 🧡 QUESTION\n\nThis chapter now carries the full “concept of health” and “population medicine” material that used to sit in Chapter 1 (Man and Medicine), alongside its original disease/prevention/indicators content — Chapter 1 is now focused on the history and identity of medicine as a discipline. This is a large, three-lecture chapter; use the Lecture dividers to navigate and pace a single sitting per lecture if teaching it across multiple sessions.",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -14627,9 +14627,9 @@
     "section": "Lecture 1: Concept of Health",
     "text": "Lecture 1: Concept of Health\n📚 Lecture 1 of 3 · CM1.L1\nNaming and scope of community/preventive/social medicine; concept, definitions, and dimensions of health; well-being and quality-of-life indices (PQLI, HDI); determinants of health; right to health and responsibility for health; India’s health status",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -14639,9 +14639,9 @@
     "section": "Concepts of Health: Four Models",
     "text": "Concepts of Health: Four Models\n🟢 MUST KNOW\nThe concept of health evolved from a narrow, disease-focused view toward an ever-broader one — each model added a layer the earlier model could not explain:\n\n\n\n\n\n\n\nModel\nCore idea\n\n\n\n\nBiomedical\nHealth = absence of disease; rooted in 19th-century germ theory. Oldest, narrowest — ignores social/environmental/psychological factors\n\n\nEcological\nHealth = a dynamic equilibrium between humans and environment; disease = a maladjustment (“imperfect man” meets “imperfect environment”)\n\n\nPsychosocial\nHealth is shaped by social, psychological, cultural, economic, and political factors, not biology alone\n\n\nHolistic\nA synthesis of all three — every sector affects health; the broadest model, underlying the WHO’s 1948 definition\n\n\n\nExam tip: biomedical → ecological → psychosocial → holistic is both the historical order and the order of increasing breadth.",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -14651,9 +14651,9 @@
     "section": "Lecture 2: Concept of Disease and Prevention",
     "text": "Lecture 2: Concept of Disease and Prevention\n📚 Lecture 2 of 3 · CM1.L2\nConcept of disease (impairment, disability, handicap), causation models, natural history of disease, levels and modes of prevention, concept of control, changing pattern of disease",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -14663,9 +14663,9 @@
     "section": "Disease, Illness, and Sickness",
     "text": "Disease, Illness, and Sickness\n🟢 MUST KNOW\nThese three words are often used interchangeably but mean different things in community medicine:\n\nDisease — an objective, measurable deviation from normal structure or function of the body, detectable by clinical or laboratory means\nIllness — the subjective experience of feeling unwell, as perceived by the person themselves\nSickness — the social dimension: society’s recognition that a person is unwell (e.g. being excused from work)\n\nWhy the distinction matters: a person can have disease without illness (asymptomatic infection), or feel ill without demonstrable disease — both are relevant to how and when a health system responds.",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -14675,9 +14675,9 @@
     "section": "The Epidemiological Triad",
     "text": "The Epidemiological Triad\n🟢 MUST KNOW\nDisease results from an interaction between three factors:\n\n\nAgent\nThe factor whose presence (or excess/deficiency) is necessary for disease — biological (bacteria, virus), chemical, physical, nutritional, or mechanical\n\nHost\nThe organism that harbours disease — human factors like age, sex, immunity, genetics, and behaviour affect susceptibility\n\nEnvironment\nExternal conditions that bring agent and host together — physical, biological, and socio-economic environment\n\nDisease occurs when this triad is out of balance — a change in any one factor can tip the balance toward or away from disease.",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -14687,9 +14687,9 @@
     "section": "Natural History of Disease",
     "text": "Natural History of Disease\n🟢 MUST KNOW\nThe natural history of disease is how a disease would progress over time without any intervention — from first cause to final outcome. It has two broad phases:\n\nPre-pathogenesis phase — the disease agent exists in the environment, but has not yet entered the human host; risk factors are accumulating\nPathogenesis phase — begins once the agent enters a susceptible host: incubation → early (subclinical) pathogenesis → clinical disease → outcome (recovery, disability, or death)\n\nKey idea: prevention is most effective the earlier it acts in this timeline — this is exactly what the levels of prevention (next slides) are built around.",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -14699,9 +14699,9 @@
     "section": "The Iceberg Phenomenon",
     "text": "The Iceberg Phenomenon\n🟢 MUST KNOW\nClinically diagnosed cases in a community are often only the visible tip of the true disease burden:\nVisible: clinically diagnosed, reported cases Hidden (below the surface): sub-clinical, undiagnosed, and unreported cases — often the majority\nImplication: relying only on reported/diagnosed cases underestimates the real scale of a disease in a population — this is why screening and active surveillance matter (screening is covered in a later Foundations chapter).",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -14711,9 +14711,9 @@
     "section": "Levels of Prevention",
     "text": "Levels of Prevention\n🟢 MUST KNOW\nPrevention is classified by when it intervenes in the natural history of disease:\n\n\n\n\n\n\n\n\nLevel\nTarget\nExample\n\n\n\n\nPrimordial\nPrevents risk factors from ever emerging\nAnti-tobacco social norms in children who don’t smoke yet\n\n\nPrimary\nPrevents disease onset in exposed/at-risk people\nVaccination, health education\n\n\nSecondary\nDetects and treats disease early, before it’s clinically obvious\nCancer screening, early diagnosis\n\n\nTertiary\nLimits disability and aids rehabilitation once disease is established\nPhysiotherapy after stroke, disease-management programs\n\n\n\nExam tip: Primordial ≠ Primary. Primordial acts on risk factors before they exist; Primary acts once risk/exposure is already present but before disease develops.",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -14723,9 +14723,9 @@
     "section": "Multifactorial Causation",
     "text": "Multifactorial Causation\n🟢 MUST KNOW\nMost disease — especially non-communicable disease — does not have a single cause. The web of causation model shows disease arising from an interconnected network of contributing factors (biological, behavioural, environmental, social), rather than one agent producing one disease.\nContrast with infectious disease: classical infectious disease causation (one specific agent → one specific disease) is closer to a single-cause model — which is exactly what Koch’s postulates were built to test.",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -14735,9 +14735,9 @@
     "section": "Koch’s Postulates",
     "text": "Koch’s Postulates\n🟡 SHOULD KNOW\nRobert Koch’s 19th-century criteria for proving a microorganism causes a specific disease:\n\nThe organism must be found in all cases of the disease, and absent in healthy individuals\nIt must be isolated from the diseased host and grown in pure culture\nThe cultured organism must reproduce the disease when introduced into a healthy, susceptible host\nThe organism must be re-isolated from that newly infected host and shown to be identical to the original\n\nLimitation: doesn’t work for viruses, asymptomatic carriers, or diseases with multiple contributing causes — one reason Bradford Hill’s criteria were later developed for broader causal inference.",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -14747,9 +14747,9 @@
     "section": "Bradford Hill Criteria of Causation",
     "text": "Bradford Hill Criteria of Causation\n🟡 SHOULD KNOW\nSir Austin Bradford Hill (1965) proposed nine viewpoints to judge whether an association found in epidemiological studies is likely causal:\n\nStrength of association\nConsistency across studies/populations\nSpecificity of the effect\nTemporality — cause precedes effect (the only criterion considered truly essential)\nBiological gradient — dose–response relationship\nPlausibility\nCoherence with existing knowledge\nExperiment — evidence from intervention/removal of the exposure\nAnalogy with similar known causal relationships\n\nUsed for: non-communicable disease and environmental exposures, where Koch’s postulates don’t apply.",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -14759,9 +14759,9 @@
     "section": "Risk Factors",
     "text": "Risk Factors\n🟡 SHOULD KNOW\nA risk factor is any attribute, exposure, or characteristic that increases the probability of disease, without necessarily being a sufficient or direct cause.\n\nNon-modifiable — age, sex, genetic makeup, family history\nModifiable — smoking, diet, physical inactivity, blood pressure, occupational exposure\n\nPublic health prevention strategy focuses on modifiable risk factors, since non-modifiable ones can only inform risk stratification, not intervention.",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -14783,9 +14783,9 @@
     "section": "Lecture 3: Indicators of Health",
     "text": "Lecture 3: Indicators of Health\n📚 Lecture 3 of 3 · CM1.L3\nIndicators of health — mortality, morbidity, disability, and more; the WHO’s 100 core health indicators; health service philosophy; community diagnosis and health-care delivery; primary health care and health promotion; disease classification",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -14795,9 +14795,9 @@
     "section": "Indicators of Health: A Classification",
     "text": "Indicators of Health: A Classification\n🟡 SHOULD KNOW\nThe WHO defines a health indicator as a variable that helps measure changes which cannot be measured directly. No single indicator captures “health” — a full profile draws on several categories, covered across the next few slides:\nMortality · Morbidity · Disability · Nutritional status · Health-care delivery · Utilization · Social/mental health · Environmental · Socio-economic · Health policy · Quality of life · SDG indicators\nA good indicator should be:\n\n\n\nCharacteristic\nMeaning\n\n\n\n\nValid\nActually measures what it claims to measure\n\n\nReliable\nGives consistent results on repeated measurement\n\n\nSensitive\nDetects real changes when they occur\n\n\nSpecific\nReflects changes only in the condition it targets\n\n\nFeasible\nCan realistically be collected given resources\n\n\nRelevant\nHas clear bearing on health policy or action",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -14807,9 +14807,9 @@
     "section": "Sufficient-Component Cause Model",
     "text": "Sufficient-Component Cause Model\n🟣 MAY KNOW\nRothman’s “causal pie” model refines the web-of-causation idea: a disease occurs only when a sufficient cause — a full “pie” made of several component causes — is complete. The same disease can have multiple different sufficient causes (multiple different pies), each built from different combinations of components. Removing just one component (a “necessary cause,” if it appears in every pie) can prevent the disease even without knowing every other component.",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -14819,9 +14819,9 @@
     "section": "From Miasma to Germ Theory",
     "text": "From Miasma to Germ Theory\n🟣 MAY KNOW\n\nMiasma theory (dominant until the 19th century) — believed disease spread through “bad air” from decomposing matter; still drove genuinely useful sanitation reforms\nGerm theory (Pasteur, Koch, late 19th century) — established that specific microorganisms cause specific diseases, replacing miasma theory and giving rise to modern microbiology and Koch’s postulates",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -14831,9 +14831,9 @@
     "section": "Syndemics: A Modern Extension",
     "text": "Syndemics: A Modern Extension\n🟣 MAY KNOW\nA syndemic is the concept that two or more diseases (or a disease and a social condition) cluster together and interact within a population, each worsening the other — for example, the interaction between undernutrition, poor sanitation, and infectious disease in the same vulnerable communities. It extends the web-of-causation idea from a single disease to interacting epidemics.",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -14855,9 +14855,9 @@
     "section": "Right to Health and Responsibility for Health",
     "text": "Right to Health and Responsibility for Health\n🟣 MAY KNOW\nThe WHO Constitution was the first instrument to formally recognize health as a right: “the enjoyment of the highest attainable standard of health is one of the fundamental rights of every human being, without distinction of race, religion, political belief, economic or social condition.”\nResponsibility for realizing that right is shared across four levels:\n\nIndividual — self-care: the health decisions and habits a person controls directly\nCommunity — participates through manpower/resources, through planning–management–evaluation, and simply by using health services\nState — in India, health is constitutionally a state subject; the Constitution’s Part IV (Directive Principles of State Policy), Article 47, directs the State to regard “the raising of the level of nutrition and the standard of living of its people and the improvement of public health” as among its primary duties — not legally enforceable in court, but fundamental in governance\nInternational — cooperation between governments and bodies inside and outside the UN system (e.g. exchange of experts, drugs and supplies, cross-border communicable disease control)",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -14867,9 +14867,9 @@
     "section": "Self-Check: Question 1",
     "text": "Self-Check: Question 1\n🧡 QUESTION\n\nQuestion 1\nAccording to the WHO Constitution, health is a state of complete physical, mental, and social well-being and:\n\nA state achieved only after recovering from an illness\nNot merely the absence of disease or infirmity\nThe same as having access to good hospitals\nA purely subjective, unmeasurable feeling",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -14879,9 +14879,9 @@
     "section": "Self-Check: Question 2",
     "text": "Self-Check: Question 2\n🧡 QUESTION\n\nQuestion 2\nIn the health-field / determinants-of-health model used in this chapter, which of the following is one of the four domains?\n\nPolitical ideology\nHeredity / biology\nClimate change policy\nInternational trade",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -14891,9 +14891,9 @@
     "section": "Self-Check: Question 3",
     "text": "Self-Check: Question 3\n🧡 QUESTION\n\nQuestion 3\nWhich stage in the evolution of medicine shifts the unit of concern from the individual patient to the community as a whole?\n\nCurative medicine\nPreventive medicine\nSocial medicine\nCommunity medicine / Public health",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -14903,9 +14903,9 @@
     "section": "Self-Check: Question 4",
     "text": "Self-Check: Question 4\n🧡 QUESTION\n\nQuestion 4\nCommunity medicine primarily differs from clinical medicine in that it focuses on:\n\nIndividual patient care\nHospital-based management\nHealth of populations\nCurative services only",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -14915,9 +14915,9 @@
     "section": "Self-Check: Question 5",
     "text": "Self-Check: Question 5\n🧡 QUESTION\n\nQuestion 5\nWhich of the following best reflects the scope of community medicine?\n\nDiagnosis and treatment\nRehabilitation only\nPrevention, promotion, and protection of health\nEmergency care",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -14927,9 +14927,9 @@
     "section": "Self-Check: Question 6",
     "text": "Self-Check: Question 6\n🧡 QUESTION\n\nQuestion 6\nThe term “Community Medicine” places its central emphasis on:\n\nDiagnosis and treatment of individual patients\nThe community/population as the unit of care, not the individual\nAdvanced laboratory investigations\nHospital bed-occupancy management",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -14939,9 +14939,9 @@
     "section": "Self-Check: Question 7",
     "text": "Self-Check: Question 7\n🧡 QUESTION\n\nQuestion 7\nA district health officer, on noticing a cluster of diarrhoeal cases in a village, organizes house-to-house surveys, tests drinking-water sources, and conducts health education sessions. This set of activities best illustrates:\n\nClinical case management\nApplied community medicine practice in the field\nHospital infection control\nIndividual patient counselling",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -14951,9 +14951,9 @@
     "section": "References",
     "text": "References\n\nWorld Health Organization. Constitution of the World Health Organization (1946/1948).\nWorld Health Organization / UNICEF. Declaration of Alma-Ata, International Conference on Primary Health Care, Alma-Ata, USSR, 6–12 September 1978.\nWorld Health Organization. Ottawa Charter for Health Promotion, First International Conference on Health Promotion, Ottawa, 1986.\nWorld Health Organization. Jakarta Declaration on Leading Health Promotion into the 21st Century, Fourth International Conference on Health Promotion, Jakarta, 1997.\nBlum, H.L. Planning for Health: Development and Application of Social Change Theory. Human Sciences Press, 1974.\nLalonde, M. A New Perspective on the Health of Canadians. Government of Canada, 1974.\nKoch, R. (1884). Die Aetiologie der Tuberkulose. Postulates as later formalized by Koch and Loeffler.\nHill, A.B. (1965). “The Environment and Disease: Association or Causation?” Proceedings of the Royal Society of Medicine, 58(5), 295–300.\nRothman, K.J. (1976). “Causes.” American Journal of Epidemiology, 104(6), 587–592.\nWorld Health Organization. Prevention concepts and levels of prevention — standard public health teaching reference.\nSingh, A., et al. Syndemic theory in public health — as applied to co-occurring disease and social conditions.",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -14963,9 +14963,9 @@
     "section": "Thank You!",
     "text": "Thank You!\nNext Chapter: Principles of Epidemiology\n← Previous | Top | Contents | Chapter 2/29 | Next Chapter →",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -17854,9 +17854,9 @@
     "section": "Self-Check: Question 8",
     "text": "Self-Check: Question 8\n🧡 QUESTION\n\nQuestion 8\nThe primary purpose of field visits during the Community Medicine posting is to:\n\nFulfil attendance requirements only\nStudy health problems and services in their real community setting\nPractice surgical procedures\nConduct hospital ward rounds",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -17866,9 +17866,9 @@
     "section": "Self-Check: Question 9",
     "text": "Self-Check: Question 9\n🧡 QUESTION\n\nQuestion 9\nCommunity Medicine contributes most directly to national health development by:\n\nRunning private specialty clinics\nPlanning, implementing, and evaluating public health programmes\nPublishing case reports only\nTraining only surgical residents",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -18596,9 +18596,9 @@
     "section": "Self-Check: Question 10",
     "text": "Self-Check: Question 10\n🧡 QUESTION (select ALL that apply)\n\nQuestion 10\nWhich of the following are recognized functions of Community Medicine?\n\nPrevention and control of disease in populations\nMarketing pharmaceutical products\nPromotion of health through education and intersectoral action\nMaximizing hospital revenue",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -18608,9 +18608,9 @@
     "section": "Self-Check: Question 11",
     "text": "Self-Check: Question 11\n🧡 QUESTION (select ALL that apply)\n\nQuestion 11\nCommunity Medicine integrates knowledge and methods from which of the following disciplines?\n\nEpidemiology and biostatistics\nSocial and behavioural sciences\nCorporate financial accounting\nAutomotive engineering",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -18620,9 +18620,9 @@
     "section": "Self-Check: Question 12",
     "text": "Self-Check: Question 12\n🧡 QUESTION\n\nQuestion 12\nAssertion (A): Community Medicine serves as a bridge between clinical medicine and the social sciences.\nReason (R): The WHO was founded in 1948 with its headquarters in Geneva.\n\nA is true, R is false\nA is false, R is true\nBoth A and R are true, but R is NOT the correct explanation of A\nBoth A and R are false",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -18632,9 +18632,9 @@
     "section": "Self-Check: Question 13",
     "text": "Self-Check: Question 13\n🧡 QUESTION\n\nQuestion 13\nWhich of the following is NOT a valid point of difference between curative and preventive medicine?\n\nCurative medicine treats existing disease; preventive medicine averts future disease\nBoth curative and preventive medicine are entirely unconcerned with the community\nCurative medicine is individual-oriented; preventive medicine is population-oriented\nCurative medicine acts after disease onset; preventive medicine acts before onset",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -18644,9 +18644,9 @@
     "section": "Self-Check: Question 14",
     "text": "Self-Check: Question 14\n🧡 QUESTION\n\nQuestion 14\nThe physical, mental, and social aspects within the WHO’s definition of health are collectively referred to as its:\n\nDeterminants\nIndicators\nDimensions (subdomains) of health\nIndices",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -18656,9 +18656,9 @@
     "section": "Self-Check: Question 15",
     "text": "Self-Check: Question 15\n🧡 QUESTION\n\nQuestion 15\nMany scholars argue that the original WHO definition of health omits a dimension that has since been widely proposed as a fourth component. Which dimension is this?\n\nPhysical\nMental\nSocial\nSpiritual",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -18668,9 +18668,9 @@
     "section": "Self-Check: Question 16",
     "text": "Self-Check: Question 16\n🧡 QUESTION\n\nQuestion 16\nThe most widely cited standard definition of Public Health was given by:\n\nC.E.A. Winslow\nHippocrates\nJohn Snow\nEdwin Chadwick",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -18680,9 +18680,9 @@
     "section": "Self-Check: Question 17",
     "text": "Self-Check: Question 17\n🧡 QUESTION\n\nQuestion 17\nThe discipline of “Social Medicine” is chiefly associated with the pioneering work of:\n\nAlfred Grotjahn\nJohn Snow\nEdwin Chadwick\nC.E.A. Winslow",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -18692,9 +18692,9 @@
     "section": "Self-Check: Question 18",
     "text": "Self-Check: Question 18\n🧡 QUESTION\n\nQuestion 18\nA health-care system in which the government funds and provides medical care to all citizens free at the point of use is best described as:\n\nCommunity medicine\nPrivate insurance-based medicine\nSocialized (state) medicine\nFamily medicine",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -18704,9 +18704,9 @@
     "section": "Self-Check: Question 19",
     "text": "Self-Check: Question 19\n🧡 QUESTION\n\nQuestion 19\nWhich of the following best describes Community Medicine?\n\nFocuses only on hospital-based curative care\nIntegrates preventive, promotive, curative, and rehabilitative care\nDeals only with sanitation and hygiene\nConcerned solely with family-level care",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -18716,9 +18716,9 @@
     "section": "Self-Check: Question 20",
     "text": "Self-Check: Question 20\n🧡 QUESTION (select ALL that apply)\n\nQuestion 20\nWhich of the following belong to the extended taxonomy of health dimensions (beyond the six core dimensions)?\n\nPhilosophical\nPhysical\nCultural\nMental",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -18728,9 +18728,9 @@
     "section": "Self-Check: Question 21",
     "text": "Self-Check: Question 21\n🧡 QUESTION\n\nQuestion 21\nThe “level of living” index, as distinct from “standard of living,” measures:\n\nAspirational material wealth a population could have\nThe actual living conditions people experience — food, housing, health, education\nSubjective life satisfaction alone\nGDP per capita alone",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -18740,9 +18740,9 @@
     "section": "Self-Check: Question 22",
     "text": "Self-Check: Question 22\n🧡 QUESTION\n\nQuestion 22\nAccording to the most recent UNDP Human Development Report, India’s HDI places it in which category?\n\nLow Human Development\nMedium Human Development, approaching the High-HD threshold\nHigh Human Development\nVery High Human Development",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -18752,9 +18752,9 @@
     "section": "Self-Check: Question 23",
     "text": "Self-Check: Question 23\n🧡 QUESTION\n\nQuestion 23\nOn the spectrum of health, which point sits immediately before “Positive Health”?\n\nFreedom from Sickness\nBetter Health\nUnrecognized Sickness\nMild Sickness",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -18764,9 +18764,9 @@
     "section": "Self-Check: Question 24",
     "text": "Self-Check: Question 24\n🧡 QUESTION\n\nQuestion 24\nIndia’s overall SDG India Index score for 2023–24, as reported by NITI Aayog, was approximately:\n\n57\n66\n71\n85",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -18776,9 +18776,9 @@
     "section": "Self-Check: Question 25",
     "text": "Self-Check: Question 25\n🧡 QUESTION\n\nQuestion 25\nThe extended determinants-of-health wheel used in this lecture adds which two domains to the classic four (environment, heredity/biology, lifestyle, health services)?\n\nReligion and language\nAgeing and gender\nClimate and geography\nTechnology and industry",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -18788,9 +18788,9 @@
     "section": "Self-Check: Question 26",
     "text": "Self-Check: Question 26\n🧡 QUESTION\n\nQuestion 26\nWhich article of the Indian Constitution, under the Directive Principles of State Policy (Part IV), directs the State to regard the improvement of public health as among its primary duties?\n\nArticle 21\nArticle 32\nArticle 47\nArticle 14",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -18800,9 +18800,9 @@
     "section": "Self-Check: Question 27",
     "text": "Self-Check: Question 27\n🧡 QUESTION\n\nQuestion 27\nThe concept of health that views disease as resulting from an imbalance between man, agent, and environment is termed the:\n\nBiomedical model\nEcological model\nPsychosocial model\nHolistic model",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -18857,9 +18857,9 @@
     "section": "Evolution and Scope of Community Medicine",
     "text": "Evolution and Scope of Community Medicine\n🟢 MUST KNOW\nCommunity Medicine broadens the scope of medicine from the individual to the community.\nIt integrates preventive, promotive, curative, and rehabilitative services through organized efforts.\nCore idea: Health is achieved not only by treating disease but by improving living conditions, sanitation, nutrition, and education.",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -18869,9 +18869,9 @@
     "section": "Hygiene, Preventive, and Social Medicine",
     "text": "Hygiene, Preventive, and Social Medicine\n🟡 SHOULD KNOW\n\n\n\n\n\n\n\n\nField\nFocus\nExample\n\n\n\n\nHygiene\nPersonal and environmental cleanliness\nHand‑washing, safe water\n\n\nPreventive Medicine\nPreventing disease before it occurs\nImmunization, screening\n\n\nSocial Medicine\nStudying social causes of disease\nPoverty, housing, education\n\n\nCommunity Medicine\nApplying all these at population level\nNational health programs\n\n\n\nKey link: Preventive medicine acts at the individual level; social medicine acts at the societal level; community medicine integrates both.",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -18881,9 +18881,9 @@
     "section": "Public Health: Definition and Functions",
     "text": "Public Health: Definition and Functions\n🟢 MUST KNOW\n\n“The science and art of preventing disease, prolonging life, and promoting physical health and efficiency through organized community efforts for the sanitation of the environment, the control of community infections, the education of the individual in principles of personal hygiene, the organization of medical and nursing services for early diagnosis and preventive treatment of disease, and the development of social machinery which will ensure every individual a standard of living adequate for the maintenance of health.” — C.E.A. Winslow, 1920\n\nFunctions: - Health promotion through education\n- Disease prevention via immunization\n- Health restoration through medical care\n- Rehabilitation of the handicapped\nAim: Create conditions for good health — aligning with WHO’s 1948 definition.",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -18893,9 +18893,9 @@
     "section": "Difference Between Community Medicine, Family Medicine, Preventive Medicine, and Social Medicine",
     "text": "Difference Between Community Medicine, Family Medicine, Preventive Medicine, and Social Medicine\n🟢 MUST KNOW\n\n\n\n\n\n\n\n\n\n\nAspect\nCommunity Medicine\nFamily Medicine\nPreventive Medicine\nSocial Medicine\n\n\n\n\nUnit of focus\nCommunity/population\nFamily & individual across lifespan\nIndividual risk factors\nSociety & social determinants\n\n\nScope\nEpidemiology, health programs, PHC, public health\nContinuity of care, holistic family-centered practice\nImmunization, screening, prophylaxis\nLinks health with social, economic, cultural context\n\n\nApproach\nPopulation-based interventions\nPerson-centered, longitudinal care\nDisease prevention before onset\nUnderstanding social causes of disease\n\n\nExamples\nNational immunization program, sanitation drives\nManaging diabetes in a family context\nVaccination, health check-ups\nStudying impact of poverty on TB outcomes",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -18905,9 +18905,9 @@
     "section": "Evolution of Medicine",
     "text": "Evolution of Medicine\n🟡 SHOULD KNOW\nMedicine’s scope has widened in stages:\n\nCurative medicine — treating disease in the individual patient\nPreventive medicine — stopping disease before it starts (e.g. immunization, screening)\nSocial medicine — recognizing that disease has social causes and consequences, not only biological ones\nCommunity medicine / Public health — shifting the unit of concern from the individual patient to the community as a whole\n\nEach stage didn’t replace the one before it — modern health systems practice all four simultaneously, for different needs.",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -18929,9 +18929,9 @@
     "section": "Dimensions of Health",
     "text": "Dimensions of Health\n🟢 MUST KNOW\n\n\nCore dimensions:\n\nPhysical — normal structure and function of the body\nMental — a state of balance with oneself and one’s environment\nSocial — harmony with the social fabric: family, community, work\nSpiritual — a sense of purpose, values, or belief\nEmotional — the ability to recognize and appropriately express feelings\nVocational — satisfaction and productive engagement in one’s work or occupation\n\n\nExtended taxonomy (textbooks add):\n\nPhilosophical — a consistent personal philosophy of life\nCultural — practices and beliefs shaped by one’s culture\nSocio-economic — income, occupation, and social standing\nEnvironmental — the quality of the physical surroundings\nEducational — access to and benefit from education\nNutritional — adequacy of diet and nutritional status\nCurative — availability of treatment when illness occurs\nPreventive — protection against disease before it occurs\n\n\nWhy this matters: a person can be free of diagnosable disease and still not be “healthy” by this definition — e.g. someone who is physically fit but socially isolated or under chronic mental distress.",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -18977,9 +18977,9 @@
     "section": "Community Diagnosis",
     "text": "Community Diagnosis\n🟡 SHOULD KNOW\n\n\n\nAspect\nClinical Diagnosis\nCommunity Diagnosis\n\n\n\n\nMade by\nDoctor\nEpidemiologist\n\n\nConcerned with\nIndividual\nDefined population\n\n\nScope\nOnly sick\nBoth sick and healthy\n\n\nPurpose\nDecide treatment\nPlan prevention and promotion\n\n\nFollow-up\nCase\nProgram\n\n\n\nStages: Data collection and analysis → Interpretation → Dissemination → Action\nRelevance: Identifies community health problems, sets priorities, and guides interventions.",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -18989,9 +18989,9 @@
     "section": "Community Diagnosis: Steps and Parameters",
     "text": "Community Diagnosis: Steps and Parameters\n🟡 SHOULD KNOW\nHow a community diagnosis is made (same logic as diagnosing a patient — history, examination, tests — applied to a population):\n\nCollect socio-demographic data (age, sex, education, occupation, income)\nCollect environmental data (housing, water, sanitation)\nIdentify mortality/morbidity causes and risk factors\nDistinguish professionally identified needs from felt needs\nWrite the findings as a short “community diagnosis” statement, then plan community treatment\n\nParameters used to assess a health service for that community: Relevance, Adequacy, Accessibility, Availability, Affordability, Completeness.",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19001,9 +19001,9 @@
     "section": "Community vs Hospital Medicine",
     "text": "Community vs Hospital Medicine\n🟡 SHOULD KNOW\n\n\n\nAspect\nCommunity Medicine\nHospital Medicine\n\n\n\n\nService area\nDefined population\nIll-defined catchment\n\n\nApproach\nActive outreach\nPassive, patient-driven\n\n\nFocus\nPrevention and promotion\nCurative care\n\n\nCoordination\nIntersectoral\nLimited\n\n\nCost-benefit\nHigh (population impact)\nIndividual outcome\n\n\n\nPrinciple: Prevention is safer, cheaper, and easier than cure.",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19013,9 +19013,9 @@
     "section": "Social Anatomy, Physiology, Pathology, and Therapy",
     "text": "Social Anatomy, Physiology, Pathology, and Therapy\n🟣 MAY KNOW\n\n\n\n\n\n\n\n\nConcept\nAnalogy\nExample\n\n\n\n\nSocial Anatomy\nStructure of society\nSocial stratification, institutions\n\n\nSocial Physiology\nFunctions of society\nEducation, communication\n\n\nSocial Pathology\nAbnormalities\nCrime, poverty, delinquency\n\n\nSocial Therapy\nTreatment\nLegislation, reform, welfare services",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19025,9 +19025,9 @@
     "section": "Essential Public health services",
     "text": "Essential Public health services\n🟢 MUST KNOW\n\n\n\n\n\nEssential Public Health Services wheel\n\n\n\n\nMonitor health\n\nDiagnose and investigate\n\nInform, educate, empower\n\nMobilize community partnerships\n\nDevelop policies\n\nEnforce laws\n\nLink to/provide care\n\nAssure competent workforce\n\nEvaluate\n\nResearch for new insights",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19037,9 +19037,9 @@
     "section": "Primary Health Care: Alma-Ata, 1978",
     "text": "Primary Health Care: Alma-Ata, 1978\n🟢 MUST KNOW\nAt Alma-Ata (in present-day Kazakhstan), 134 WHO member states and 67 organisations adopted a declaration defining Primary Health Care (PHC):\n\n“Essential health care based on practical, scientifically sound and socially acceptable methods and technology, made universally accessible to individuals and families… through their full participation and at a cost the community and country can afford… the first level of contact of individuals, the family and community with the national health system.”\n\nThe goal it set: “Health for All by the year 2000” — a level of health that would let all people lead a socially and economically productive life, with PHC declared the key strategy to reach it.",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19049,9 +19049,9 @@
     "section": "Levels of Healthcare: Primary, Secondary, Tertiary",
     "text": "Levels of Healthcare: Primary, Secondary, Tertiary\n🟢 MUST KNOW\nHealth-care is delivered through a graded, three-tier system — most needs are met at the base, with progressively fewer patients needing the more specialized tiers above:\n\n\n\nThe three-tier health-care pyramid",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19061,9 +19061,9 @@
     "section": "Principles of Primary Health Care",
     "text": "Principles of Primary Health Care\n🟢 MUST KNOW\n\nEquitable distribution — care reaches rural and underserved populations, not just cities\nCommunity participation — individuals and communities help plan and run their own care, not just receive it\nIntersectoral coordination — health links to agriculture, education, housing, water supply, and rural development\nAppropriate technology — methods that are scientifically valid, affordable, and acceptable to the community, not merely the most advanced available",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19073,9 +19073,9 @@
     "section": "Equality, Equity, and Justice",
     "text": "Equality, Equity, and Justice\n🟡 SHOULD KNOW\nThese three terms are often confused, but public health cares most about equity:\n\n\n\nEquality, equity, and justice illustrated as a race\n\n\nExample: Ayushman Bharat gives free secondary/tertiary care specifically to the poorest households — the whole population has access to care, but the most disadvantaged get an extra opportunity. That is equity, not mere equality.",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19085,9 +19085,9 @@
     "section": "WHO’s Definition and the Operational Definition of Health",
     "text": "WHO’s Definition and the Operational Definition of Health\n🟢 MUST KNOW\nWHO Constitution (1948):\n\n“Health is a state of complete physical, mental and social well-being and not merely the absence of disease or infirmity.”\n\nThis definition has never been formally amended. Two things make it radical for its time:\n\nIt rejects the purely biomedical view (health = absence of disease)\nIt names three dimensions at once — physical, mental, social — as jointly necessary\n\nThe “new philosophy” of health: later thinking reframed health from a state to be achieved into a resource for living — the Ottawa Charter (1986) put it directly: “health is a resource for everyday life, not the objective of living.”\nAn operational definition (for measurement and health-system planning, since “complete well-being” cannot itself be measured): health = the ability of an individual to function normally in the roles and tasks for which they have been socialized, assessed through measurable indicators — mortality, morbidity, disability, and functional-capacity data — rather than through the ideal state itself.\n\nDrafted at the International Health Conference, New York, 1946; the WHO Constitution entered into force on 7 April 1948 (now marked annually as World Health Day).",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19097,9 +19097,9 @@
     "section": "The Spectrum of Health",
     "text": "The Spectrum of Health\n🟢 MUST KNOW\nHealth is not a fixed state but a continuum, moving in both directions between death and positive health:\n\n\n\nThe spectrum of health\n\n\nPositive health implies resilience and reserve capacity to cope with stress; public health aims to shift populations toward it, not just treat people once they’ve crossed into illness.",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19109,9 +19109,9 @@
     "section": "Determinants of Health: The Full Picture",
     "text": "Determinants of Health: The Full Picture\n🟢 MUST KNOW\nThe classic Blum/Lalonde model names four domains; Indian teaching extends this to eight:\n\n\n\nThe determinants of health\n\n\nKey implication: health-care services are only one of eight determinants, and historically not the largest.\n\nThis is the Blum/Lalonde-style “health field concept,” standard across Indian community-medicine teaching, extended with ageing and gender as further recognized determinants (see next slide for the political/developmental dimension).",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19121,9 +19121,9 @@
     "section": "Determinants of Health: Political, Developmental, and Ecological Dimensions",
     "text": "Determinants of Health: Political, Developmental, and Ecological Dimensions\n🟡 SHOULD KNOW\n\nPolitical determinants — resource allocation, manpower policy, and how accessible health services are made to different segments of society are all shaped by a country’s political system; WHO’s target is ≥5% of GNP spent on health (India currently spends about 2%)\nHealth and development — health is not merely an outcome of development, it is an input to it. Health services are one subsystem within the broader socio-economic system, and human health and well-being are treated as an ultimate goal of development, not a byproduct\nEcology of health — the ecological model (Four Models slide) frames health as a dynamic balance between man, agent, and environment; a change in any one element (a new pathogen, a polluted water source, a crowded settlement) can tip that balance toward disease",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19133,9 +19133,9 @@
     "section": "Positive Health and the Relative Concept of Health",
     "text": "Positive Health and the Relative Concept of Health\n🟢 MUST KNOW\n\nPositive health is more than “not sick” — Hippocrates linked it to genetics, diet, and exercise; it predicts longer life, lower health spending, and better prognosis during illness\nWellness — a state of good health actively pursued through healthy-lifestyle choices — is commonly described across six dimensions: physical, emotional, intellectual, social, occupational, and spiritual\nWell-being has two components: a subjective one (quality of life — how happy a person feels about their life) and an objective one (standard/level of living — income, housing, sanitation, education, and health-care access)\n“Relativeness” of health: health is not one fixed ideal state — it is relative to community, race, and genetic make-up. Example: the average height of Gurkhas from Nepal (~162 cm) is far below that of Scottish highlanders (~180 cm), yet both populations are equally healthy and physically fit for their own build — a reminder not to mistake population variation for disease",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19145,9 +19145,9 @@
     "section": "Concept of Well-Being: Standard of Living, Level of Living, and Quality of Life",
     "text": "Concept of Well-Being: Standard of Living, Level of Living, and Quality of Life\n🟡 SHOULD KNOW\nThree related but distinct terms describe how “doing well” is measured:\n\n\n\n\n\n\n\n\nTerm\nWhat it measures\nNature\n\n\n\n\nStandard of living\nThe material comfort and wealth a population could or should have — income, possessions, affordability\nNormative / aspirational benchmark\n\n\nLevel of living\nThe conditions people actually experience: food, housing, health, education, leisure, social security\nDescriptive, measured (e.g. UN’s Level-of-Living Index, 9 components)\n\n\nQuality of life\nA broader, more subjective measure of life satisfaction and well-being — physical, psychological, and social\nHolistic and subjective (WHOQOL)\n\n\n\nWell-being itself has two components: a subjective one (how happy a person feels about their life — quality of life) and an objective one (standard/level of living — income, housing, sanitation, education, and health-care access).",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19157,9 +19157,9 @@
     "section": "PQLI and HDI: Composition and Formula",
     "text": "PQLI and HDI: Composition and Formula\n🟣 MAY KNOW\nTwo composite indices built to summarize development/well-being in a single number:\n\n\n\n\n\n\n\n\nIndex\nComponents\nScale\n\n\n\n\nPhysical Quality of Life Index (PQLI)\nInfant mortality + life expectancy at age 1 + literacy, equally weighted\n0 (worst) – 100 (best)\n\n\nHuman Development Index (HDI)\nLife expectancy at birth + education (mean/expected years of schooling) + GNI per capita (PPP US$)\n0 – 1\n\n\n\nBoth consolidate outcome measures rather than inputs, and both allow country-to-country comparison over time — HDI is the more widely cited today (UNDP’s Human Development Report).\nRelated indices: the Human Poverty Index (HPI), Gender-related Development Index (GDI), and Gender Empowerment Measure (GEM) extend the same idea to deprivation and gender-specific development — all complementary to, not replacements for, PQLI/HDI.",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19169,9 +19169,9 @@
     "section": "PQLI/HDI Worked Example and India’s Current Standing",
     "text": "PQLI/HDI Worked Example and India’s Current Standing\n🟣 MAY KNOW\nHow HDI is calculated: HDI is the geometric mean of three normalized sub-indices, each scaled 0–1 using (actual − minimum) / (maximum − minimum):\n\nLife Expectancy Index — from life expectancy at birth\nEducation Index — mean years of schooling + expected years of schooling\nIncome Index — log of GNI per capita (PPP US$)\n\nIndia’s current standing (UNDP Human Development Report, 2025 edition, using 2023 data):\n\nHDI value: 0.685 — up from 0.676 the previous year\nGlobal rank: 130 of 193 countries — improved from rank 133\nCategory: Medium Human Development, approaching the High Human Development threshold (HDI ≥ 0.700)\nLife expectancy at birth: 72.0 years — highest ever recorded for India\nInequality reduces India’s HDI by about 30.7% when adjusted (the Inequality-adjusted HDI, IHDI)\n\nFigures retrieved via web search this session; check the latest UNDP report for current numbers.",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19181,9 +19181,9 @@
     "section": "Health Status of India: The NITI Aayog View",
     "text": "Health Status of India: The NITI Aayog View\n🟡 SHOULD KNOW\nNITI Aayog’s SDG India Index tracks the country’s progress against all 17 Sustainable Development Goals using over 100 national indicators:\n\nOverall SDG India Index score (2023–24): 71 / 100 — up from 66 in 2020–21 and 57 in the baseline year 2018, moving India toward “Front-Runner” status\nSDG 3 (Good Health and Well-being) goal score: 77 / 100 — driven by gains in immunization coverage, institutional deliveries, and rising life expectancy\n\nScoring bands: Aspirant (0–49) · Performer (50–64) · Front-Runner (65–99) · Achiever (100)\nFigures retrieved via web search during this session; check the latest NITI Aayog SDG India Index report for the current edition.",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19193,9 +19193,9 @@
     "section": "Developed vs Developing Countries: Contrasting Health Profiles",
     "text": "Developed vs Developing Countries: Contrasting Health Profiles\n🟡 SHOULD KNOW\n\n\n\n\n\n\n\n\nFeature\nDeveloped countries\nDeveloping countries (e.g. India)\n\n\n\n\nDisease burden\nDominated by non-communicable diseases (NCDs) — cardiovascular disease, cancer, diabetes\nDouble burden: persisting communicable diseases alongside a fast-rising NCD burden\n\n\nPopulation structure\nAgeing population; low birth rates\nYounger population; birth rate declining but still comparatively high\n\n\nHealth expenditure\nHigh, often &gt;8–10% of GDP\nLower, India currently spends approximately 2% of GDP on health\n\n\nMaternal and child health\nLow maternal/infant mortality\nHigher, though rapidly improving (India’s IMR has fallen from 129 in 1971 to 25 in 2023)\n\n\nHealth infrastructure\nDense, well-staffed, tertiary-care-heavy\nUneven, concentrated in urban centres, primary-care gaps in rural areas\n\n\n\nCommunity Medicine in India must address both ends of this table at once — a double burden of disease layered onto resource constraints.",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19205,9 +19205,9 @@
     "section": "The Urban–Rural Health Divide",
     "text": "The Urban–Rural Health Divide\n🟡 SHOULD KNOW\nIndia’s health indicators consistently show a gap between urban and rural populations. India’s Infant Mortality Rate (IMR), 2023 SRS:\n\n\n\nArea\nIMR (per 1,000 live births)\n\n\n\n\nNational\n25\n\n\nRural\n28\n\n\nUrban\n18\n\n\n\nWhy the gap persists: lower density and reach of health facilities in rural areas, longer travel times to care, lower health-worker density, poorer sanitation and water-supply infrastructure in some regions, and lower health literacy/awareness — all are determinants of health (previous slides) operating unevenly across the urban-rural divide.\nFigures from the Sample Registration System (SRS) Statistical Report 2023, retrieved via web search during this session.",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19217,9 +19217,9 @@
     "section": "Self-Check: Question 1",
     "text": "Self-Check: Question 1\n🧡 QUESTION\n\nQuestion 1\nA person feels unwell and is fatigued, but no clinical or laboratory abnormality can be found. This best describes:\n\nDisease\nIllness\nSickness\nSyndemic",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19229,9 +19229,9 @@
     "section": "Self-Check: Question 2",
     "text": "Self-Check: Question 2\n🧡 QUESTION\n\nQuestion 2\nWhich of the following is NOT part of the epidemiological triad?\n\nAgent\nHost\nEnvironment\nOutcome",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19241,9 +19241,9 @@
     "section": "Self-Check: Question 3",
     "text": "Self-Check: Question 3\n🧡 QUESTION\n\nQuestion 3\nAn anti-smoking campaign aimed at children who have never smoked, to prevent the smoking habit from ever starting, is an example of:\n\nPrimary prevention\nPrimordial prevention\nSecondary prevention\nTertiary prevention",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19253,9 +19253,9 @@
     "section": "Self-Check: Question 4",
     "text": "Self-Check: Question 4\n🧡 QUESTION\n\nQuestion 4\nPhysiotherapy and rehabilitation after a stroke, to limit disability, is an example of:\n\nPrimary prevention\nSecondary prevention\nTertiary prevention\nPrimordial prevention",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19265,9 +19265,9 @@
     "section": "Self-Check: Question 5",
     "text": "Self-Check: Question 5\n🧡 QUESTION\n\nQuestion 5\nWhich criterion is considered the one truly essential Bradford Hill criterion for causation?\n\nAnalogy\nSpecificity\nTemporality\nCoherence",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19277,9 +19277,9 @@
     "section": "Self-Check: Question 6",
     "text": "Self-Check: Question 6\n🧡 QUESTION\n\nQuestion 6\nKoch’s postulates are best suited to establishing causation for:\n\nChronic non-communicable diseases with multiple risk factors\nA specific microorganism causing a specific infectious disease\nSocial determinants of health\nEnvironmental exposures with no identifiable single agent",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19289,9 +19289,9 @@
     "section": "Self-Check: Question 7",
     "text": "Self-Check: Question 7\n🧡 QUESTION\n\nQuestion 7\nThe “tip of the iceberg” in the iceberg phenomenon of disease refers to:\n\nAll disease cases in a community, visible and hidden\nOnly the clinically diagnosed, reported cases\nOnly fatal cases\nCases prevented by primordial prevention",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19301,9 +19301,9 @@
     "section": "Self-Check: Question 8",
     "text": "Self-Check: Question 8\n🧡 QUESTION\n\nQuestion 8\nA person with hearing loss is unable to communicate effectively but can still perform most daily activities. This condition is best termed as:\n\nDisease\nImpairment\nDisability\nHandicap",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19313,9 +19313,9 @@
     "section": "Self-Check: Question 9",
     "text": "Self-Check: Question 9\n🧡 QUESTION\n\nQuestion 9\nA patient has early-stage hypertension detectable only through blood pressure measurement, with no symptoms and normal daily functioning. This best illustrates:\n\nClinical disease\nSubclinical disease\nDisability\nHandicap",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19325,9 +19325,9 @@
     "section": "Self-Check: Question 10",
     "text": "Self-Check: Question 10\n🧡 QUESTION\n\nQuestion 10\nIn a community screening programme, for every one clinically diagnosed case of diabetes identified, several undiagnosed and pre-diabetic cases are found in the population. This phenomenon is best described as:\n\nNatural history of disease\nLevels of prevention\nThe iceberg phenomenon\nSufficient-component cause model",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19337,9 +19337,9 @@
     "section": "Self-Check: Question 11",
     "text": "Self-Check: Question 11\n🧡 QUESTION\n\nQuestion 11\nAssertion (A): The iceberg phenomenon shows that the visible/diagnosed cases of a disease in a community are only a small fraction of its true burden.\nReason (R): Many cases of disease exist in subclinical, undiagnosed, or presymptomatic stages that never come to medical attention.\n\nBoth A and R are true, and R is the correct explanation of A\nBoth A and R are true, but R is not the correct explanation of A\nA is true, R is false\nA is false, R is true",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19349,9 +19349,9 @@
     "section": "Self-Check: Question 12",
     "text": "Self-Check: Question 12\n🧡 QUESTION\n\nQuestion 12\nLeg-muscle weakness following polio, with no effect yet on the person’s daily activities, is an example of:\n\nImpairment\nDisability\nHandicap\nDisease",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19361,9 +19361,9 @@
     "section": "Self-Check: Question 13",
     "text": "Self-Check: Question 13\n🧡 QUESTION\n\nQuestion 13\nGenetic counselling offered to a couple before conception is an example of prevention applied at which unit?\n\nIndividual\nFamily\nCommunity\nSystem",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19373,9 +19373,9 @@
     "section": "Self-Check: Question 14",
     "text": "Self-Check: Question 14\n🧡 QUESTION\n\nQuestion 14\nScreening, case-finding, and prompt treatment to halt disease progression is the mode of intervention known as:\n\nHealth promotion\nSpecific protection\nEarly diagnosis and treatment\nRehabilitation",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19385,9 +19385,9 @@
     "section": "Self-Check: Question 15",
     "text": "Self-Check: Question 15\n🧡 QUESTION\n\nQuestion 15\nThe permanent, worldwide reduction of a disease’s incidence to zero, such that intervention measures are no longer needed, is termed:\n\nControl\nElimination\nEradication\nSurveillance",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19397,9 +19397,9 @@
     "section": "Self-Check: Question 16",
     "text": "Self-Check: Question 16\n🧡 QUESTION\n\nQuestion 16\nSurveillance based on a selected sample of reporting sites, rather than the whole population, is called:\n\nMonitoring\nSentinel surveillance\nEvaluation of control\nEradication",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19409,9 +19409,9 @@
     "section": "Self-Check: Question 17",
     "text": "Self-Check: Question 17\n🧡 QUESTION\n\nQuestion 17\nIndia’s simultaneous experience of a continuing communicable-disease burden alongside a fast-rising non-communicable-disease burden is termed:\n\nEpidemiological transition\nDouble burden of disease\nTriple burden\nSyndemic",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19421,9 +19421,9 @@
     "section": "Self-Check: Question 18",
     "text": "Self-Check: Question 18\n🧡 QUESTION\n\nQuestion 18\nA health service that is physically present but unaffordable to most of the population it serves fails which principle of health service philosophy?\n\nAvailable\nAffordable\nAppropriate\nFeasible",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19433,9 +19433,9 @@
     "section": "Self-Check: Question 19",
     "text": "Self-Check: Question 19\n🧡 QUESTION\n\nQuestion 19\nWhich cadre of community-level health worker in India is most directly responsible for linking the community to the formal health system at the village level?\n\nASHA (Accredited Social Health Activist)\nA specialist physician\nA hospital administrator\nA pharmacist",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19445,9 +19445,9 @@
     "section": "Self-Check: Question 20",
     "text": "Self-Check: Question 20\n🧡 QUESTION\n\nQuestion 20\nThe three underlying strategies that run through all five of the Ottawa Charter’s action areas are:\n\nEnable, mediate, advocate\nPlan, implement, evaluate\nPromote, prevent, treat\nFund, train, regulate",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19457,9 +19457,9 @@
     "section": "Self-Check: Question 21",
     "text": "Self-Check: Question 21\n🧡 QUESTION\n\nQuestion 21\nThe Jakarta Declaration (1997) was notable as the first international health promotion conference held in:\n\nEurope\nA developing country\nNorth America\nAustralia",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19469,9 +19469,9 @@
     "section": "Self-Check: Question 22",
     "text": "Self-Check: Question 22\n🧡 QUESTION\n\nQuestion 22\nWhich of the following is directly enforceable in a court of law?\n\nNational Health Policy 2017\nThe Food Safety and Standards Act\nWHO guidelines\nA government white paper",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19481,9 +19481,9 @@
     "section": "Self-Check: Question 23",
     "text": "Self-Check: Question 23\n🧡 QUESTION\n\nQuestion 23\nResearch conducted within an ongoing immunization programme, specifically to find out why drop-out rates are high in one district, is best described as:\n\nHealth services research\nOperational research\nBasic biomedical research\nEpidemiological surveillance",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19493,9 +19493,9 @@
     "section": "Self-Check: Question 24",
     "text": "Self-Check: Question 24\n🧡 QUESTION\n\nQuestion 24\nCombining a stem code with one or more extension codes to build a precise diagnostic entity in ICD-11 is called:\n\nLinearization\nCluster coding (post-coordination)\nFoundation mapping\nSentinel coding",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19505,9 +19505,9 @@
     "section": "Self-Check: Question 25",
     "text": "Self-Check: Question 25\n🧡 QUESTION\n\nQuestion 25\nUnlike ICD-11, which classifies diseases, the ICF primarily classifies:\n\nDrug interactions\nFunctioning, disability, and health\nHospital administration\nHealth insurance claims",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19517,9 +19517,9 @@
     "section": "Self-Check: Question 26",
     "text": "Self-Check: Question 26\n🧡 QUESTION\n\nQuestion 26\nWHO’s 2018 Global Reference List organizes its 100 core health indicators into which four domains?\n\nInput, process, output, impact\nHealth status, risk factors, service coverage, health systems\nMortality, morbidity, disability, nutrition\nNational, state, district, community",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19529,9 +19529,9 @@
     "section": "Concept of Disease: Impairment, Disability, and Handicap",
     "text": "Concept of Disease: Impairment, Disability, and Handicap\n🟢 MUST KNOW\nBeyond disease/illness/sickness, the WHO’s classical taxonomy traces the consequences of disease through three further stages:\n\n\n\n\n\n\n\n\nTerm\nDefinition\nExample (after polio)\n\n\n\n\nImpairment\nAny loss or abnormality of psychological, physiological, or anatomical structure or function\nWeakness of the leg muscles\n\n\nDisability\nAny restriction or lack of ability to perform an activity in the manner considered normal\nDifficulty walking\n\n\nHandicap\nThe social disadvantage that results, limiting or preventing fulfilment of a normal role\nUnable to continue work as a manual labourer\n\n\n\nKey point: not every impairment causes a disability, and not every disability causes a handicap — the final stage depends heavily on social and environmental context, not biology alone.",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19541,9 +19541,9 @@
     "section": "Levels of Prevention by Unit of Application: Individual, Family, Community, System",
     "text": "Levels of Prevention by Unit of Application: Individual, Family, Community, System\n🟡 SHOULD KNOW\nThe same levels of prevention (primordial, primary, secondary, tertiary) can be applied at different units of organization:\n\n\n\n\n\n\n\nUnit\nExample activity\n\n\n\n\nIndividual\nPersonal health education; vaccination of a person; individual risk counselling\n\n\nFamily\nGenetic counselling; family planning services; home-based care of a disabled member\n\n\nCommunity\nCommunity-wide screening programmes; sanitation and water-supply projects; health education campaigns\n\n\nSystem\nHealth policy and legislation; regulation of food/drug safety; national insurance and financing schemes\n\n\n\nPrevention planning works best when interventions are coordinated across all four units, not applied at only one.",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19553,9 +19553,9 @@
     "section": "Modes of Intervention",
     "text": "Modes of Intervention\n🟡 SHOULD KNOW\nFive modes of intervention operationalize the levels of prevention:\n\n\n\n\n\n\n\n\nMode\nWhat it involves\nMaps to\n\n\n\n\nHealth promotion\nHealth education, environmental modification, nutritional intervention, lifestyle change\nPrimordial / Primary prevention\n\n\nSpecific protection\nImmunization, use of specific nutrients, protection against occupational hazards\nPrimary prevention\n\n\nEarly diagnosis and treatment\nScreening, case-finding, prompt treatment to halt progression\nSecondary prevention\n\n\nDisability limitation\nAdequate treatment to arrest disease and prevent further complications\nSecondary / Tertiary prevention\n\n\nRehabilitation\nRestoring the individual to maximum functional capacity, physically, socially, and economically\nTertiary prevention",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19577,9 +19577,9 @@
     "section": "Changing Pattern of Disease: Epidemiological Transition and the Double/Triple Burden",
     "text": "Changing Pattern of Disease: Epidemiological Transition and the Double/Triple Burden\n🟣 MAY KNOW\nEpidemiological transition: as a population develops economically, its pattern of disease and death shifts from being dominated by infection and malnutrition toward chronic, degenerative, and man-made diseases — classically described in stages (Age of Pestilence and Famine → Age of Receding Pandemics → Age of Degenerative and Man-made Diseases).\n\nDouble burden of disease: a population experiencing both a continuing high communicable-disease burden and a fast-rising non-communicable-disease burden at the same time — the pattern India and many developing countries face today (see Lecture 1’s developed-vs-developing comparison)\nTriple burden: the double burden plus a third component — most often emerging and re-emerging infections (e.g. COVID-19, drug-resistant TB, dengue resurgence); some texts instead name injuries/accidents as the third component",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19589,9 +19589,9 @@
     "section": "Self-Check: Question 1",
     "text": "Self-Check: Question 1\n🧡 QUESTION\n\nQuestion 1\nThe Alma-Ata Declaration (1978) set which goal?\n\nEradication of all communicable disease by 1990\nHealth for All by the year 2000, through Primary Health Care\nUniversal vaccination coverage by 1985\nA single global health insurance scheme",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19601,9 +19601,9 @@
     "section": "Self-Check: Question 2",
     "text": "Self-Check: Question 2\n🧡 QUESTION\n\nQuestion 2\nWhich principle of Primary Health Care specifically refers to health linking with sectors like agriculture, education, and water supply?\n\nAppropriate technology\nEquitable distribution\nIntersectoral coordination\nCommunity participation",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19613,9 +19613,9 @@
     "section": "Self-Check: Question 3",
     "text": "Self-Check: Question 3\n🧡 QUESTION\n\nQuestion 3\nBefore planning any intervention, medical students conduct a village health survey to identify the prevailing health problems and locally available resources. This activity is an example of:\n\nA clinical audit\nCommunity diagnosis\nA case-control study\nA hospital needs-assessment",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19625,9 +19625,9 @@
     "section": "Self-Check: Question 4",
     "text": "Self-Check: Question 4\n🧡 QUESTION\n\nQuestion 4\nThe Declaration of Alma-Ata, which established Primary Health Care as the key strategy for Health for All, was adopted in:\n\n1946\n1974\n1978\n1990",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19637,9 +19637,9 @@
     "section": "Self-Check: Question 5",
     "text": "Self-Check: Question 5\n🧡 QUESTION\n\nQuestion 5\nWhich of the following is commonly used as an indicator of health equity within a population?\n\nGross Domestic Product\nPrevalence of childhood stunting\nNumber of hospital beds\nLiteracy rate of health workers",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19649,9 +19649,9 @@
     "section": "Self-Check: Question 6",
     "text": "Self-Check: Question 6\n🧡 QUESTION\n\nQuestion 6\nThe deployment of trained Village Health Guides (VHGs) drawn from within the community is best regarded as an example of which pillar of Primary Health Care?\n\nCommunity participation\nAppropriate technology\nIntersectoral coordination\nEquitable distribution",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19661,9 +19661,9 @@
     "section": "Self-Check: Question 7",
     "text": "Self-Check: Question 7\n🧡 QUESTION\n\nQuestion 7\nIndia’s health-care delivery system is organized into how many graded tiers/levels?\n\nTwo\nThree — Primary, Secondary, and Tertiary\nFour\nFive",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19673,9 +19673,9 @@
     "section": "Self-Check: Question 8",
     "text": "Self-Check: Question 8\n🧡 QUESTION\n\nQuestion 8\nWhich of the following is NOT a characteristic of Primary Health Care as defined at Alma-Ata?\n\nUniversal accessibility\nCommunity participation\nPriority given to state-of-the-art tertiary hospitals\nUse of appropriate, affordable technology",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19685,9 +19685,9 @@
     "section": "Self-Check: Question 9",
     "text": "Self-Check: Question 9\n🧡 QUESTION\n\nQuestion 9\nOf the various strategies proposed to achieve “Health for All,” which was identified as the single most essential?\n\nVertical disease-control programmes\nHospital expansion\nPrimary Health Care\nMedical research funding",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19697,9 +19697,9 @@
     "section": "Self-Check: Question 10",
     "text": "Self-Check: Question 10\n🧡 QUESTION\n\nQuestion 10\nThe Integrated Child Development Services (ICDS) scheme, which combines health, nutrition, and early-education inputs across ministries, exemplifies which principle?\n\nIntersectoral coordination\nAppropriate technology\nEquitable distribution\nCommunity participation",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19709,9 +19709,9 @@
     "section": "Self-Check: Question 11",
     "text": "Self-Check: Question 11\n🧡 QUESTION\n\nQuestion 11\nCommunity participation, intersectoral coordination, appropriate technology, and equitable distribution are together known as the four pillars of:\n\nThe Bhore Committee report\nPrimary Health Care\nThe National Health Policy\nThe Sustainable Development Goals",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19721,9 +19721,9 @@
     "section": "Self-Check: Question 12",
     "text": "Self-Check: Question 12\n🧡 QUESTION\n\nQuestion 12\n“Appropriate treatment of common diseases and injuries” is one of the:\n\nDeterminants of health\nEssential elements/components of Primary Health Care\nSDG targets\nFunctions of the Bhore Committee",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19733,9 +19733,9 @@
     "section": "Self-Check: Question 13",
     "text": "Self-Check: Question 13\n🧡 QUESTION\n\nQuestion 13\nThe original Alma-Ata Declaration set the target of “Health for All” to be achieved by the year:\n\n1990\n1995\n2000\n2010",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19745,9 +19745,9 @@
     "section": "Self-Check: Question 14",
     "text": "Self-Check: Question 14\n🧡 QUESTION\n\nQuestion 14\nA district has an Infant Mortality Rate far higher than its Crude Death Rate would suggest. This pattern most strongly points to:\n\nAn ageing population\nHigh literacy rates\nPoor maternal and child health services\nGood sanitation coverage",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19757,9 +19757,9 @@
     "section": "Self-Check: Question 15",
     "text": "Self-Check: Question 15\n🧡 QUESTION\n\nQuestion 15\nWhich of the following is NOT typically used as a health-care delivery/utilization indicator?\n\nDoctor–population ratio\nBed–population ratio\nHospital utilization rate\nPer-capita income",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19769,9 +19769,9 @@
     "section": "Concept of Control: Control, Elimination, and Eradication",
     "text": "Concept of Control: Control, Elimination, and Eradication\n🟣 MAY KNOW\n\n\n\n\n\n\n\nTerm\nDefinition\n\n\n\n\nControl\nReduction of disease incidence, prevalence, morbidity, or mortality to a locally acceptable level through deliberate effort — continued intervention is still required\n\n\nElimination\nReduction to zero of the incidence of a disease in a defined geographic area — continued intervention is still required (e.g. maternal and neonatal tetanus elimination)\n\n\nEradication\nPermanent reduction to zero of the worldwide incidence of infection — intervention measures are no longer needed (e.g. smallpox)\n\n\n\nKey distinction: all three reduce disease toward zero, but only eradication means intervention can stop entirely — control and elimination both require it to continue.",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19781,9 +19781,9 @@
     "section": "Monitoring, Surveillance, and Evaluation of Control",
     "text": "Monitoring, Surveillance, and Evaluation of Control\n🟣 MAY KNOW\n\n\n\n\n\n\n\nTerm\nDefinition\n\n\n\n\nMonitoring\nContinuous measurement of disease occurrence or programme performance\n\n\nSurveillance\nOngoing, systematic collection, analysis, and interpretation of health data essential to planning, implementation, and evaluation of public health practice\n\n\nSentinel surveillance\nSurveillance based on a selected sample of reporting sites (sentinel sites/physicians) rather than the whole population — used when complete coverage isn’t feasible\n\n\nEvaluation of control\nComparing the outcomes achieved against pre-set objectives, to judge a programme’s effectiveness",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19793,9 +19793,9 @@
     "section": "Mortality and Morbidity Indicators",
     "text": "Mortality and Morbidity Indicators\n🟢 MUST KNOW\n\n\n\n\n\n\n\nType\nExamples\n\n\n\n\nMortality indicators\nCrude Death Rate (CDR), Infant Mortality Rate (IMR), Maternal Mortality Ratio (MMR), Under-5 Mortality Rate, Life Expectancy at Birth\n\n\nMorbidity indicators\nIncidence and prevalence rates, notification rates of specific diseases, case-fatality rate, disease-specific attack rates\n\n\n\nMortality indicators remain the most widely available and comparable health indicators across countries; morbidity indicators are harder to collect completely but capture non-fatal disease burden that mortality data misses entirely.",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19805,9 +19805,9 @@
     "section": "Disability Indicators: HALE, QALY, DALY",
     "text": "Disability Indicators: HALE, QALY, DALY\n🟢 MUST KNOW\nComposite indicators that combine mortality and non-fatal health loss into a single number:\n\n\n\n\n\n\n\nIndicator\nWhat it captures\n\n\n\n\nHALE (Health-Adjusted Life Expectancy)\nExpected years of life lived in full health, discounting years lived with disability\n\n\nQALY (Quality-Adjusted Life Year)\nA year of life weighted by the quality of health during it — used mainly in cost-effectiveness analysis\n\n\nDALY (Disability-Adjusted Life Year)\nYears of healthy life lost — years lost to premature death (YLL) + years lived with disability (YLD)\n\n\n\nFull methodology and worked calculations for DALY/QALY/HALE are covered in depth in Health Information and Basic Medical Statistics (Chapter 21) — this slide gives the definitional overview needed here.",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19817,9 +19817,9 @@
     "section": "Nutritional, Health-Care Delivery, and Utilization Indicators",
     "text": "Nutritional, Health-Care Delivery, and Utilization Indicators\n🟡 SHOULD KNOW\n\n\n\n\n\n\n\nCategory\nExamples\n\n\n\n\nNutritional indicators\nPrevalence of low birth weight, stunting/wasting/underweight in children, Body Mass Index distribution, prevalence of anaemia\n\n\nHealth-care delivery indicators\nDoctor–population ratio, bed–population ratio, nurse–population ratio, number of health facilities per population\n\n\nUtilization indicators\nHospital bed-occupancy rate, average length of stay, outpatient attendance rate, immunization coverage rate\n\n\n\nDelivery indicators measure what exists; utilization indicators measure what is actually used — a well-resourced system with poor utilization still produces poor outcomes.",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19829,9 +19829,9 @@
     "section": "Social, Mental Health, Environmental, and Socio-Economic Indicators",
     "text": "Social, Mental Health, Environmental, and Socio-Economic Indicators\n🟡 SHOULD KNOW\n\n\n\n\n\n\n\nCategory\nExamples\n\n\n\n\nSocial indicators\nLiteracy rate, dependency ratio, family size, housing quality\n\n\nMental health indicators\nSuicide rate, prevalence of common mental disorders, psychiatric-bed availability\n\n\nEnvironmental indicators\nAccess to safe drinking water, sanitation coverage, air-quality index\n\n\nSocio-economic indicators\nPer-capita income, unemployment rate, Gini coefficient of inequality\n\n\n\nEach category captures a determinant of health (Lecture 1) being tracked as an indicator of health status — the two lists overlap by design.",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19841,9 +19841,9 @@
     "section": "Health Policy and Quality-of-Life Indicators",
     "text": "Health Policy and Quality-of-Life Indicators\n🟣 MAY KNOW\n\nHealth policy indicators — proportion of GDP/GNP spent on health, proportion of health budget allocated to primary care, existence and implementation status of a national health policy\nQuality-of-life indicators — composite measures such as PQLI and HDI (see Lecture 1 for full composition, formula, and India’s current standing) — not re-derived here, only cross-referenced\n\nThese sit at the “softer,” more holistic end of the indicator spectrum — harder to measure precisely, but closer to what communities actually experience as health.",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19853,9 +19853,9 @@
     "section": "SDG Indicators and India’s Health Status",
     "text": "SDG Indicators and India’s Health Status\n🟣 MAY KNOW\n\nSDG indicators — each of the 17 Sustainable Development Goals carries specific, globally agreed indicators; SDG 3 (Good Health and Well-being) alone has indicators spanning maternal/child mortality, communicable and non-communicable disease, universal health coverage, and health-system capacity\nIndia’s current health status, via NITI Aayog’s SDG India Index, and the urban-rural divide in key indicators (e.g. infant mortality) are covered in full in Lecture 1 — cross-referenced here rather than repeated\n\nIndicators only matter when tracked against a target and a timeline — the SDGs supply both.",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19865,9 +19865,9 @@
     "section": "WHO’s Global Reference List of 100 Core Health Indicators (2018)",
     "text": "WHO’s Global Reference List of 100 Core Health Indicators (2018)\n🟡 SHOULD KNOW\nWHO’s 2018 Global Reference List organizes exactly 100 indicators (plus health-related SDG indicators) into four domains, further split into eight subdomains:\n\n\n\n\n\n\n\nDomain\nExample subdomains / indicators\n\n\n\n\nHealth status\nMortality, morbidity — e.g. maternal mortality ratio, under-5 mortality rate\n\n\nRisk factors\nCommunicable and non-communicable disease risk factors — e.g. tobacco use, child immunization status\n\n\nService coverage\nReproductive/maternal/newborn/child health, injuries and violence — e.g. skilled birth attendance, family-planning coverage\n\n\nHealth systems\nHealth workforce, financing, infrastructure — e.g. health-worker density, health expenditure as % of GDP\n\n\n\nWhy it exists: to reduce duplicate reporting burden on countries by giving one standard, globally comparable indicator set that also now aligns with the health-related SDG indicators.\nStructure confirmed via web search during this session (WHO/HIS/IER/GPM/2018.1); this slide summarizes the framework, not the full 100-indicator list.",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19877,9 +19877,9 @@
     "section": "Health Service Philosophy",
     "text": "Health Service Philosophy\n🟡 SHOULD KNOW\nSeven principles that define what makes a health service genuinely useful to the population it serves:\n\n\n\n\n\n\n\nPrinciple\nMeaning\n\n\n\n\nAppropriate\nMatched to the actual health needs and local context\n\n\nComprehensive\nCovers promotive, preventive, curative, and rehabilitative care together\n\n\nAdequate\nSufficient in quantity and quality to meet demand\n\n\nAvailable\nPresent where and when it is needed\n\n\nAccessible\nReachable physically, socially, and in terms of information\n\n\nAffordable\nWithin the financial means of the population served\n\n\nFeasible\nRealistically deliverable with existing resources and systems",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19889,9 +19889,9 @@
     "section": "The Health Team and “Health for All”",
     "text": "The Health Team and “Health for All”\n🟡 SHOULD KNOW\n\nThe health team — modern health care is delivered not by doctors alone but by a coordinated team: physicians, nurses, pharmacists, allied health professionals, community health workers (ASHAs, ANMs in India), and health administrators, each contributing a distinct, complementary role\n“Health for All” — the Alma-Ata goal (Lecture 3) depends on this team being present at every tier of the health-care pyramid (Lecture 3’s levels-of-care slide), not concentrated only at the tertiary level — primary-care-level health workers are what make population-wide coverage possible",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19901,9 +19901,9 @@
     "section": "Health Promotion: The Ottawa Charter’s Five Action Areas",
     "text": "Health Promotion: The Ottawa Charter’s Five Action Areas\n🟢 MUST KNOW\nThe 1986 Ottawa Charter for Health Promotion defined health promotion as “the process of enabling people to increase control over, and to improve, their health” — operationalized through five action areas:\n\n\n\nThe Ottawa Charter’s five action areas\n\n\nThree underlying strategies run through all five: enable, mediate, advocate.",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19913,9 +19913,9 @@
     "section": "The Jakarta Declaration (1997)",
     "text": "The Jakarta Declaration (1997)\n🟡 SHOULD KNOW\nThe Fourth International Conference on Health Promotion (Jakarta, 1997) — the first held in a developing country — set five priorities for carrying health promotion into the 21st century:\n\nPromote social responsibility for health\nIncrease investment for health development\nConsolidate and expand partnerships for health\nIncrease community capacity and empower the individual\nSecure an infrastructure for health promotion\n\nKey shift from Ottawa to Jakarta: Jakarta explicitly widened the lens beyond the health sector, calling for coordinated action across all social sectors — government, private sector, and civil society alike.",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19925,9 +19925,9 @@
     "section": "Health Policy vs Health Law",
     "text": "Health Policy vs Health Law\n🟣 MAY KNOW\n\n\n\n\n\n\n\n\n\nHealth Policy\nHealth Law\n\n\n\n\nNature\nA statement of intent/direction — goals, priorities, strategies\nA binding legal rule, enforceable by the state\n\n\nExample\nNational Health Policy (1983, 2002, 2017)\nThe Clinical Establishments Act; the Food Safety and Standards Act\n\n\nFlexibility\nCan be revised administratively as priorities shift\nRequires formal legislative amendment to change\n\n\nEnforceability\nGuides action but is not directly justiciable\nDirectly enforceable in court\n\n\n\nPolicy sets the direction; law provides the binding mechanism to achieve it — most health systems need both.",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19937,9 +19937,9 @@
     "section": "Operational Research and Health Services Research",
     "text": "Operational Research and Health Services Research\n🟡 SHOULD KNOW\n\nOperational research — applied research conducted within an ongoing programme to solve a specific implementation problem (e.g. why immunization drop-out is high in a district) and improve that programme’s performance in real time, rather than to generate generalizable new knowledge\nHealth services research — a broader field studying how health-care systems are organized, financed, and delivered, and how these factors affect access, cost, quality, and outcomes — informs policy rather than a single programme’s day-to-day operation\n\nKey distinction: operational research is narrow and action-oriented (fix this programme); health services research is broad and system-oriented (understand the system).",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19949,9 +19949,9 @@
     "section": "Disease Classification: ICD-11 Structure and Worked Examples",
     "text": "Disease Classification: ICD-11 Structure and Worked Examples\n🟣 MAY KNOW\nThe WHO’s International Classification of Diseases, 11th Revision (ICD-11), in effect since January 2022, has a structure quite different from ICD-10:\n\nFoundation Component — a single, large multidimensional knowledge base containing all diseases, disorders, injuries, and related entities\nLinearizations — purpose-specific subsets drawn from the Foundation (e.g. for mortality reporting, morbidity reporting) arranged as a conventional tabular list\nExtension codes — over 14,000 modifier codes capturing severity, temporality, and other detail\nCluster coding (post-coordination) — combining a stem code with one or more extension codes to build a precise diagnostic entity, instead of needing one fixed code for every possible combination\n\nWorked example: 5A21 Hypoglycaemia in the context of diabetes mellitus → 5A21.0 …without coma (a stem code refined by its own subcategory) can be further clustered with extension codes for severity or laterality where relevant; 8C03.0 codes Diabetic polyneuropathy as a related complication.",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -19961,9 +19961,9 @@
     "section": "ICF: The International Classification of Functioning, Disability and Health",
     "text": "ICF: The International Classification of Functioning, Disability and Health\n🟣 MAY KNOW\nWhere ICD-11 classifies diseases, the ICF classifies functioning — a complementary, not competing, framework:\n\nCovers body functions and structures, activities (task execution by an individual), and participation (involvement in life situations) — directly building on the impairment/disability/handicap taxonomy from Lecture 2\nExplicitly includes environmental and personal contextual factors — recognizing that the same impairment can produce very different levels of disability depending on context (a wheelchair user faces a very different “disability” in a building with ramps versus one with only stairs)\nUsed alongside ICD-11 for a complete health picture: ICD-11 answers “what disease/disorder does this person have?”; ICF answers “how does it affect what this person can actually do and participate in?”",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -20105,9 +20105,9 @@
     "section": "Self-Check: Question 16",
     "text": "Self-Check: Question 16\n🧡 QUESTION (select ALL that apply)\n\nQuestion 16\nIndicators of health are useful for:\n\nAssessing the health status of a community\nDiagnosing an individual patient’s illness\nComparing health status across regions/countries\nMonitoring and evaluating health programmes",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -20117,9 +20117,9 @@
     "section": "Self-Check: Question 17",
     "text": "Self-Check: Question 17\n🧡 QUESTION\n\nQuestion 17\nAssertion (A): Infant Mortality Rate (IMR) is considered one of the most sensitive indicators of a community’s health status.\nReason (R): IMR reflects the combined effects of maternal health, nutrition, sanitation, and access to health services on the most vulnerable age group.\n\nBoth A and R are true, and R is the correct explanation of A\nBoth A and R are true, but R is not the correct explanation of A\nA is true, R is false\nA is false, R is true",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -20129,9 +20129,9 @@
     "section": "Self-Check: Question 28",
     "text": "Self-Check: Question 28\n🧡 QUESTION\n\nQuestion 28\nThe concept of positive health mainly refers to:\n\nAbsence of symptoms\nAbility to perform daily activities\nOptimal functioning of the individual\nLack of disability",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -20141,9 +20141,9 @@
     "section": "Self-Check: Question 29",
     "text": "Self-Check: Question 29\n🧡 QUESTION\n\nQuestion 29\nA government scheme that improves housing quality, sanitation access, and school enrolment in a slum community is primarily working through:\n\nCurative health services\nBiomedical intervention\nModification of social determinants of health\nGenetic screening",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -20153,9 +20153,9 @@
     "section": "Self-Check: Question 30",
     "text": "Self-Check: Question 30\n🧡 QUESTION\n\nQuestion 30\nA composite index that combines life expectancy, education (literacy/schooling), and per-capita income to measure a country’s overall development is the:\n\nPQLI\nDALY\nHuman Development Index (HDI)\nCrude Death Rate",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -20165,9 +20165,9 @@
     "section": "Self-Check: Question 31",
     "text": "Self-Check: Question 31\n🧡 QUESTION\n\nQuestion 31\nThe WHO’s definition of health primarily emphasizes:\n\nAbsence of disease alone\nAccess to health-care services\nA positive, holistic state of complete well-being\nGenetic normalcy",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -20177,9 +20177,9 @@
     "section": "Self-Check: Question 32",
     "text": "Self-Check: Question 32\n🧡 QUESTION\n\nQuestion 32\nThe statement “Health is a resource for everyday life, not the objective of living” comes from the:\n\nWHO Constitution (1948)\nAlma-Ata Declaration (1978)\nOttawa Charter for Health Promotion (1986)\nBangkok Charter (2005)",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -20189,9 +20189,9 @@
     "section": "Self-Check: Question 33",
     "text": "Self-Check: Question 33\n🧡 QUESTION\n\nQuestion 33\nWhich single composite indicator is most widely used to reflect a population’s overall quality of life?\n\nCrude Birth Rate\nLiteracy Rate alone\nHuman Development Index\nBed-occupancy rate",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -20201,9 +20201,9 @@
     "section": "Self-Check: Question 34",
     "text": "Self-Check: Question 34\n🧡 QUESTION\n\nQuestion 34\nThe ability to form and maintain harmonious relationships with others in society reflects which dimension of health?\n\nPhysical dimension\nMental dimension\nSocial dimension\nSpiritual dimension",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -20213,9 +20213,9 @@
     "section": "Self-Check: Question 35",
     "text": "Self-Check: Question 35\n🧡 QUESTION (select ALL that apply)\n\nQuestion 35\nWhich of the following are recognized dimensions of health?\n\nPhysical\nMental\nPolitical\nSocial",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -20225,9 +20225,9 @@
     "section": "Self-Check: Question 36",
     "text": "Self-Check: Question 36\n🧡 QUESTION (select ALL that apply)\n\nQuestion 36\nWhich of the following are recognized determinants of health?\n\nHeredity / biology\nEnvironment\nLifestyle / behaviour\nAstrological sign",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -20237,9 +20237,9 @@
     "section": "Self-Check: Question 37",
     "text": "Self-Check: Question 37\n🧡 QUESTION (select ALL that apply)\n\nQuestion 37\nWhich of the following are commonly considered components of “quality of life”?\n\nGross national product alone\nPhysical and psychological well-being\nLevel of independence and social relationships\nEnvironment and personal beliefs",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -20249,9 +20249,9 @@
     "section": "Self-Check: Question 38",
     "text": "Self-Check: Question 38\n🧡 QUESTION\n\nQuestion 38\nAssertion (A): The Physical Quality of Life Index (PQLI) does not include per-capita income as one of its components.\nReason (R): PQLI is composed of infant mortality rate, life expectancy at age one, and literacy rate.\n\nBoth A and R are true, and R is the correct explanation of A\nBoth A and R are true, but R is not the correct explanation of A\nA is true, R is false\nA is false, R is true",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -20261,9 +20261,9 @@
     "section": "Practice Questions: Descriptive (Lecture 1)",
     "text": "Practice Questions: Descriptive (Lecture 1)\nFor written practice — work through these on paper; no auto-check for this slide.\nLong Essay\n\nDefine health and discuss the different models/concepts of health — biomedical, ecological, psychosocial, and holistic.\nDiscuss the concept of positive health and describe the various indicators used to measure the health status of a community.\n\nShort Essay\n\nDescribe the dimensions of health.\nDiscuss the spectrum of health and the iceberg phenomenon of disease.\nDescribe the determinants of health, including political determinants.\nDiscuss PQLI and HDI as composite indices of development and health.\n\nShort Answers / Notes\n\nWrite short notes on: (a) Impairment, disability, and handicap (b) Well-being vs wellness (c) Relativeness of health.",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -20273,9 +20273,9 @@
     "section": "Practice Questions: Descriptive (Lecture 1, contd.)",
     "text": "Practice Questions: Descriptive (Lecture 1, contd.)\nReasoning Type\n\nWhy is health considered a multidimensional and dynamic concept rather than a static, purely biomedical one?\nWhy are objective indicators of health alone considered insufficient to capture the true health status of a population?\n\nCase Scenario\n\nA 45-year-old man from a low-income household reports feeling constantly fatigued, though clinical investigations show no diagnosable disease. He has been unable to work regularly and feels socially isolated.\n\nIs this individual “healthy” by the biomedical model? Justify.\nHow would the WHO’s definition of health assess this individual?\nWhich dimension(s) of health are primarily affected?\nWhere would you place this individual on the health–disease spectrum?\nSuggest measures, drawing on the determinants of health, that could improve this individual’s health status.",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -20285,9 +20285,9 @@
     "section": "Practice Questions: Descriptive (Lecture 2)",
     "text": "Practice Questions: Descriptive (Lecture 2)\nFor written practice — work through these on paper; no auto-check for this slide.\n\nDifferentiate between disease, illness, and sickness, and explain the impairment-disability-handicap taxonomy with an example.\nDescribe the natural history of disease and the iceberg phenomenon, using a disease of your choice as an example.\nDiscuss the levels of prevention and the corresponding modes of intervention, applied across the individual, family, community, and system units.\nDifferentiate between disease control, elimination, and eradication, giving one example of each.\nDiscuss the epidemiological transition and the double/triple burden of disease in the Indian context.",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -20297,9 +20297,9 @@
     "section": "Practice Questions: Descriptive (Lecture 3)",
     "text": "Practice Questions: Descriptive (Lecture 3)\nFor written practice — work through these on paper; no auto-check for this slide.\n\nClassify the indicators of health used to assess a community’s health status, with examples of each category.\nDiscuss DALY, QALY, and HALE as composite indicators of health status.\nDescribe the structure of the WHO’s Global Reference List of 100 Core Health Indicators.\nDiscuss the principles of health service philosophy and their relevance to primary health care delivery.\nDescribe the Ottawa Charter’s five action areas and the Jakarta Declaration’s priorities for health promotion.\nDifferentiate between ICD-11 and ICF as classification systems, with an example of each.",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -20309,9 +20309,9 @@
     "section": "References (contd.)",
     "text": "References (contd.)\nItems 13–15 below cite figures retrieved via web search during this session — check the latest edition of each source for current numbers.\n\nPark, K. Park’s Textbook of Preventive and Social Medicine — standard reference for concepts of health, determinants, indicators of health, PQLI, and right to health.\nUnited Nations Development Programme. Human Development Report 2025 (data year 2023) — HDI methodology, India’s current value/rank.\nNITI Aayog, Government of India. SDG India Index 2023–24 — overall and goal-wise scores.\nGovernment of India. Sample Registration System (SRS) Statistical Report 2023 — infant mortality rate, national/rural/urban.\nConstitution of India, Part IV (Directive Principles of State Policy), Article 47.",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
@@ -20321,9 +20321,9 @@
     "section": "References (contd. 2)",
     "text": "References (contd. 2)\n\nWorld Health Organization. 2018 Global Reference List of 100 Core Health Indicators (plus health-related SDGs). WHO/HIS/IER/GPM/2018.1.\nWorld Health Organization. International Classification of Diseases, 11th Revision (ICD-11), in effect since January 2022.\nWorld Health Organization. International Classification of Functioning, Disability and Health (ICF).\nBhalwar, R. (Ed.) Text Book of Community Medicine.\nIndian Association of Preventive and Social Medicine (IAPSM), Core Committee. Community Medicine: An Introduction.\n\nWant to practice? See the companion Concept of Health and Disease Question Bank for long essay, short essay, reasoning-type, case-scenario, and MCQ questions with an answer key.",
     "crumbs": [
-      "Contents",
-      "Foundations of Health & Epidemiology",
-      "Concept of Health and Disease (CM1)"
+      "**Community Medicine Lecture Series**",
+      "A. Foundations of Health & Epidemiology",
+      "2. Concept of Health and Disease (CM1)"
     ]
   },
   {
