@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>index.qmd/topic-index.html</loc>
-    <lastmod>2026-12-05T03:59:08.467Z</lastmod>
+    <lastmod>2026-12-15T05:03:25.998Z</lastmod>
   </url>
   <url>
     <loc>index.qmd/programs/preventive-medicine.html</loc>
@@ -14,11 +14,11 @@
   </url>
   <url>
     <loc>index.qmd/post_graduate/dissertation-guide.html</loc>
-    <lastmod>2026-09-07T07:35:48.619Z</lastmod>
+    <lastmod>2026-11-28T03:47:07.542Z</lastmod>
   </url>
   <url>
     <loc>index.qmd/index.html</loc>
-    <lastmod>2026-08-28T09:27:29.302Z</lastmod>
+    <lastmod>2026-12-15T05:04:03.290Z</lastmod>
   </url>
   <url>
     <loc>index.qmd/global/international-health.html</loc>
@@ -54,7 +54,7 @@
   </url>
   <url>
     <loc>index.qmd/environment/environment-health.html</loc>
-    <lastmod>2026-09-23T05:24:34.870Z</lastmod>
+    <lastmod>2026-12-15T05:03:51.325Z</lastmod>
   </url>
   <url>
     <loc>index.qmd/environment/env_health/water/module8_safe_water_india.html</loc>
@@ -70,7 +70,7 @@
   </url>
   <url>
     <loc>index.qmd/environment/env_health/water.html</loc>
-    <lastmod>2026-08-28T09:27:29.295Z</lastmod>
+    <lastmod>2026-11-28T03:47:07.530Z</lastmod>
   </url>
   <url>
     <loc>index.qmd/environment/env_health/module2_environment_health.html</loc>
@@ -86,7 +86,7 @@
   </url>
   <url>
     <loc>index.qmd/diseases/ncd_modules.html</loc>
-    <lastmod>2026-09-23T05:24:33.906Z</lastmod>
+    <lastmod>2026-11-28T03:47:07.450Z</lastmod>
   </url>
   <url>
     <loc>index.qmd/diseases/ncd/module6_injuries.html</loc>
@@ -138,15 +138,15 @@
   </url>
   <url>
     <loc>index.qmd/assets/references.html</loc>
-    <lastmod>2026-08-28T09:27:29.052Z</lastmod>
+    <lastmod>2026-11-28T03:47:07.448Z</lastmod>
   </url>
   <url>
     <loc>index.qmd/assets/contact.html</loc>
-    <lastmod>2026-08-28T09:27:29.052Z</lastmod>
+    <lastmod>2026-12-15T05:03:57.608Z</lastmod>
   </url>
   <url>
     <loc>index.qmd/diseases/cd.html</loc>
-    <lastmod>2026-09-23T05:24:32.722Z</lastmod>
+    <lastmod>2026-11-28T03:47:07.448Z</lastmod>
   </url>
   <url>
     <loc>index.qmd/diseases/cd/module11_rabies_zoonoses.html</loc>
@@ -266,7 +266,7 @@
   </url>
   <url>
     <loc>index.qmd/intro.html</loc>
-    <lastmod>2026-12-04T20:46:38.273Z</lastmod>
+    <lastmod>2026-12-15T05:03:25.998Z</lastmod>
   </url>
   <url>
     <loc>index.qmd/programs/demography.html</loc>
@@ -282,18 +282,22 @@
   </url>
   <url>
     <loc>index.qmd/foundations/man-and-medicine-question-bank.html</loc>
-    <lastmod>2026-12-08T21:16:01.339Z</lastmod>
+    <lastmod>2026-12-15T05:03:25.992Z</lastmod>
   </url>
   <url>
     <loc>index.qmd/foundations/concept-health-disease-question-bank.html</loc>
-    <lastmod>2026-12-08T21:16:01.340Z</lastmod>
+    <lastmod>2026-12-15T05:03:25.992Z</lastmod>
   </url>
   <url>
     <loc>index.qmd/foundations/epidemiology-question-bank.html</loc>
-    <lastmod>2026-12-08T21:16:01.344Z</lastmod>
+    <lastmod>2026-12-15T05:03:25.992Z</lastmod>
   </url>
   <url>
     <loc>index.qmd/global/aetcom-question-bank.html</loc>
-    <lastmod>2026-12-08T21:16:01.347Z</lastmod>
+    <lastmod>2026-12-15T05:03:25.992Z</lastmod>
+  </url>
+  <url>
+    <loc>index.qmd/question-bank.html</loc>
+    <lastmod>2026-12-15T05:03:57.597Z</lastmod>
   </url>
 </urlset>

@@ -20,18 +20,10 @@ You’ll find everything you need to learn, teach, or improve your understanding
 
 -   Build capacity to design, implement, and evaluate **community-based interventions**
 
-## Way Around the Lectures
+## Way Around the Site
 
-To look at each module, use the navigation bar above:
+-   **Top bar:** the home icon returns here. **Content** lists all 29 chapters, **Question bank** opens the written question banks, **Index** is an A–Z topic index, **References** lists sources, and **About us** has contact details.
 
--   **Foundations of Community Medicine**\
-    Learn the scope, philosophy, and evolution of Community Medicine as a discipline.
+-   **Left sidebar:** the chapters in order, numbered 1–29 and grouped by theme. Click a chapter to open it; chapters with modules or a question bank expand to show them.
 
--   **Epidemiology & Biostatistics**\
-    Understand study designs, data interpretation, and the application of statistics in public health.
-
--   **Health Programs & Policies**\
-    Explore national health programs, policies, and their implementation in communities.
-
--   **Fieldwork & Case Studies**\
-    Engage with real-world examples, surveys, and practical exercises.
+-   **Search:** use the search box at the top of the sidebar to find a topic quickly.

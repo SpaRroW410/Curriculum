@@ -123,3 +123,7 @@ blockquote {
 .dataTables_wrapper table.compact tbody th {
   padding: 3px 6px;
 }
+/* Navbar: first item is the home icon only (Quarto adds the page title as text) */
+#navbarCollapse .navbar-nav > li.nav-item:first-child .menu-text { display: none; }
+#navbarCollapse .navbar-nav > li.nav-item:first-child .menu-text + *, 
+#navbarCollapse .navbar-nav > li.nav-item:first-child .bi { margin-right: 0; font-size: 1.15rem; }

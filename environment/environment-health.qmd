@@ -7,15 +7,6 @@ format:
     toc: true
     lightbox: auto
 
-sidebar:
-  style: "floating"
-  contents:
-    - section: "Environment"
-      contents:
-        - href: water.qmd
-          text: "Water"
-         
-
 editor:
   markdown:
     wrap: 72
