@@ -5,7 +5,6 @@ format:
     toc: false
 ---
 
-# Question Bank
 
 Written question banks that go with the lecture decks. Each bank has
 descriptive questions for written practice and MCQs with a lettered
