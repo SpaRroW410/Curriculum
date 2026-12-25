@@ -40,7 +40,8 @@ revealjs-plugins:
 - Describe India's Employees' State Insurance (ESI) scheme's role
 - Recognize lead poisoning and the major occupational cancers
 - Distinguish human from environmental causes of industrial accidents
-- Outline the Factories Act, 1948 alongside the ESI Act
+- Trace India's labour laws to the four Labour Codes, including the
+  building workers (BOCW) provisions
 - Apply correct first aid for snakebite envenoming
 
 **NMC Community Medicine Code:** CM11
@@ -290,11 +291,28 @@ fatigue-related error).
 
 ---
 
-## Lecture 5: ESI Act and Occupational Health Legislation {background-color="#E6EEF5"}
+## Lecture 5: Occupational Health Legislation and the Labour Codes {background-color="#E6EEF5"}
 
 📚 **Lecture 5 of 5** · **CM11.L5**
 
-*ESI Act and occupational health legislation in India*
+*Labour laws, the four Labour Codes, the ESI scheme and building
+workers (BOCW)*
+
+---
+
+## Labour Laws in India: Timeline {background-color="#FFF6DA" .smaller .nostretch}
+
+🟡 **SHOULD KNOW**
+
+![](../images/occupational/labour-law-timeline.svg){width="1040px" fig-alt="Flowchart timeline: Workmen's Compensation and Trade Unions Acts 1923-26; Payment of Wages 1936; Factories, ESI and Minimum Wages Acts 1948; Plantations, Mines and EPF 1951-52; Maternity Benefit, Contract Labour and Gratuity 1961-72; Equal Remuneration and Inter-State Migrant Workmen 1976-79; Dock Workers 1986; two BOCW Acts 1996; Unorganised Workers' Social Security 2008; Code on Wages 2019; three Codes 2020; all in force 21 November 2025."}
+
+---
+
+## The Four Labour Codes {background-color="#FFF6DA" .smaller .nostretch}
+
+🟡 **SHOULD KNOW**
+
+![](../images/occupational/labour-codes-29-to-4.svg){width="980px" fig-alt="29 central labour laws become four Codes: Code on Wages 2019 (4 laws), Industrial Relations Code 2020 (3 laws), Code on Social Security 2020 (9 laws including the BOCW Welfare Cess Act), and the OSH and Working Conditions Code 2020 (13 laws including the Factories Act and the BOCW Act)."}
 
 ---
 
@@ -302,41 +320,74 @@ fatigue-related error).
 
 🟢 **MUST KNOW**
 
-Workers registered under the **Employees' State Insurance Act, 1948**
-receive medical treatment through **ESI hospitals**, providing a social
-insurance mechanism specifically for organized-sector workers, including
-coverage for occupational disease and injury.
+The **ESI Act, 1948** was repealed on **21 November 2025**; the scheme
+continues under **Chapter IV of the Code on Social Security, 2020**.
 
-**State-level policy example:** Haryana's pneumoconiosis rehabilitation
-policy provides financial aid and pension support to affected workers —
-illustrating how national ESI coverage is complemented by state-specific
-disease-focused schemes for occupational conditions.
-
-**ESI's seven benefit categories:** medical, sickness, maternity,
-disablement, dependants', funeral expenses, and rehabilitation — funded
-by employer (3.25% of wages) and employee (0.75% of wages) contributions
-plus central/state grants.
+- **Coverage:** establishments with **10 or more** employees (other than
+  seasonal factories); wage ceiling **₹21,000** a month (₹25,000 for
+  persons with disability)
+- **Contributions:** employer **3.25%** and employee **0.75%** of wages
+  (Social Security (Central) Rules, 2026)
+- **Seven benefits:** medical, sickness, maternity, disablement,
+  dependants', funeral expenses and rehabilitation
+- Covers **occupational disease and injury**, through ESI hospitals and
+  dispensaries
 
 ---
 
-## The Factories Act, 1948 {background-color="#FFF6DA"}
+## From the Factories Act to the OSH Code {background-color="#FFF6DA"}
 
 🟡 **SHOULD KNOW**
 
-India's principal occupational safety legislation, predating the ESI
-Act by the same year — together they form the two-pillar legal
-foundation of Indian occupational health (**ESI = health insurance and
-benefits; Factories Act = workplace safety standards and conditions**).
+The **Factories Act, 1948** was India's main workplace safety law until
+it was subsumed into the **Occupational Safety, Health and Working
+Conditions (OSH) Code, 2020**.
 
-Core provisions include mandated standards for:
+- **Factory:** now **20 or more** workers with power, or **40 or more**
+  without (earlier 10 and 20)
+- **Employer's duties:** a workplace free from hazards; safe disposal of
+  hazardous waste; **free annual health examination** for the classes of
+  employees prescribed (announced for those aged **40 and above**)
+- **Health, safety and welfare:** ventilation, lighting, drinking water,
+  sanitation, machine guarding, fire precautions, washing and rest
+  facilities
+- **Working time:** 8 hours a day, 48 hours a week; women may work at
+  night with their consent and safeguards
+- **Crèche** (under the Social Security Code): establishments with
+  **50 or more** employees
 
-- Health — cleanliness, ventilation, lighting, drinking water, sanitation
-- Safety — machine guarding, safe means of access, precautions against
-  fire
-- Welfare — washing facilities, canteens (in larger factories), rest
-  rooms
-- Working hours and conditions — limits on daily/weekly working hours,
-  overtime, and employment of young persons
+---
+
+## Building and Other Construction Workers (BOCW) {background-color="#FFF6DA"}
+
+🟡 **SHOULD KNOW**
+
+**Two 1996 Acts**, now split between two Codes:
+
+| 1996 law | Now in |
+|---|---|
+| BOCW (Regulation of Employment and Conditions of Service) Act | **OSH Code, 2020**: safety, health and working conditions |
+| BOCW Welfare Cess Act | **Code on Social Security, 2020**: cess and welfare |
+
+- **Cess:** **1–2%** of the cost of construction (excluding land), as
+  notified, paid by the employer
+- **State BOCW Welfare Boards** run a **Welfare Fund** from the cess
+- **Registration:** workers aged **18–60** with at least **90 days** of
+  construction work in the previous 12 months
+
+---
+
+## Construction Work: Health Hazards {background-color="#FFF6DA"}
+
+🟡 **SHOULD KNOW**
+
+| Hazard | Example and effect | Prevention |
+|---|---|---|
+| **Accidents** | Falls from height, falling objects, electrocution | Guard rails, safety nets, helmets, harness |
+| **Dust** | Silica and cement: silicosis, COPD | Wet cutting, respirators |
+| **Physical** | Noise, vibration, heat | Ear protection, rest, water, shade |
+| **Chemical** | Cement: contact dermatitis; solvents, paints | Gloves, boots, washing facilities |
+| **Social** | Migrant labour, poor housing and sanitation | Registration, welfare schemes, health camps |
 
 ---
 
@@ -714,6 +765,109 @@ Which are types of benefit under the ESI scheme?
 
 ---
 
+## Self-Check: Question 19 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 19
+
+The number of central labour laws consolidated into the four Labour Codes is
+
+- 13
+- [29]{.correct data-explanation="Wages 4, Industrial Relations 3, Social Security 9 and OSH 13."}
+- 9
+- 44
+:::
+
+---
+
+## Self-Check: Question 20 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 20
+
+The Building and Other Construction Workers' Welfare Cess Act, 1996 is now part of the
+
+- OSH and Working Conditions Code, 2020
+- Code on Wages, 2019
+- [Code on Social Security, 2020]{.correct data-explanation="The cess and welfare boards are in the Social Security Code; the conditions-of-service Act is in the OSH Code."}
+- Industrial Relations Code, 2020
+:::
+
+---
+
+## Self-Check: Question 21 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 21
+
+Under the Code on Social Security, 2020, the cess for building workers' welfare is levied at
+
+- 5 to 10% of the cost of construction
+- 1 to 2% of the worker's wages
+- A flat fee per worker
+- [1 to 2% of the cost of construction]{.correct data-explanation="Section 100: not less than 1% and not more than 2%, excluding the cost of land."}
+:::
+
+---
+
+## Self-Check: Question 22 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 22
+
+To be registered as a beneficiary of a Building Workers' Welfare Board, a worker aged 18 to 60 must have worked in construction for at least
+
+- [90 days in the preceding 12 months]{.correct data-explanation="Section 106 of the Code on Social Security, 2020."}
+- 240 days in the preceding 12 months
+- 30 days in the preceding 12 months
+- 5 years continuously
+:::
+
+---
+
+## Self-Check: Question 23 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 23
+
+Which of these remains a separate law outside the four Labour Codes?
+
+- Maternity Benefit Act, 1961
+- Factories Act, 1948
+- [Child and Adolescent Labour (Prohibition and Regulation) Act, 1986]{.correct data-explanation="The other three have been subsumed into the Codes."}
+- Industrial Disputes Act, 1947
+:::
+
+---
+
+## Self-Check: Question 24 {background-color="#FDE8E8"}
+
+🧡 **QUESTION (select ALL that apply)**
+
+::: {.quiz-question .quiz-multiple}
+### Question 24
+
+Which Acts have been subsumed into the OSH and Working Conditions Code, 2020?
+
+- [Contract Labour (Regulation and Abolition) Act, 1970]{.correct data-explanation="ESI is in the Social Security Code and minimum wages in the Code on Wages."}
+- [Factories Act, 1948]{.correct}
+- [Mines Act, 1952]{.correct}
+- Employees' State Insurance Act, 1948
+- Minimum Wages Act, 1948
+:::
+
+---
+
 <!-- qb-new:end -->
 
 ## References {background-color="#FFF6DA"}
@@ -722,10 +876,14 @@ Which are types of benefit under the ESI scheme?
    *Joint ILO/WHO Committee on Occupational Health* (1950; revised
    1995) — definition and objectives.
 2. StatPearls. *Pneumoconiosis*.
-3. Government of India. *Employees' State Insurance Act, 1948*.
+3. Government of India. *Code on Social Security, 2020* (ss. 53, 67,
+   100, 106, 108, 164) and *Social Security (Central) Rules, 2026*.
 4. PMC. "Global, regional and national burden of disease attributable to
    19 selected occupational risk factors... WHO/ILO Joint Estimates."
-5. Government of India. *The Factories Act, 1948* (as amended).
+5. Government of India. *Occupational Safety, Health and Working
+   Conditions Code, 2020* (ss. 2, 6, 143); Ministry of Labour and
+   Employment, PIB release on the four Labour Codes, 21 November 2025.
+   Checked December 2026.
 6. Park, K. *Park's Textbook of Preventive and Social Medicine* —
    standard reference for lead poisoning, occupational cancers, and
    industrial accident epidemiology.

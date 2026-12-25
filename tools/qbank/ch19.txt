@@ -5,6 +5,9 @@
 LE: Classify occupational diseases. Describe the measures for their prevention.
 LE: Describe silicosis, its epidemiology and control.
 SE: Describe the benefits under the Employees' State Insurance scheme.
+SE: Trace the development of labour laws in India up to the four Labour Codes.
+SN: Building and Other Construction Workers (BOCW) welfare
+SN: Health hazards of construction workers
 SE: Describe the main health and safety provisions of the Occupational Safety, Health and Working Conditions Code, 2020.
 SN: Lead poisoning
 SN: Pre-placement examination
@@ -24,3 +27,10 @@ S: Benzene exposure is associated with | Leukaemia | Mesothelioma | Silicosis | 
 S: A sign of chronic lead poisoning is | Burtonian line on the gums | Koplik spots | Bitot spots | Trousseau sign | Basophilic stippling and wrist drop are other features.
 S: Employees' State Insurance benefits are financed mainly by | Contributions from employers and employees | Only the employee | Only general taxation | Voluntary donations | State governments share the cost of medical benefit.
 M: Which are types of benefit under the ESI scheme? | *Medical benefit | *Sickness benefit | *Disablement and dependants' benefit | Housing loan benefit | Free higher education for all workers | Maternity benefit and funeral expenses are also provided.
+S: The number of central labour laws consolidated into the four Labour Codes is | 29 | 13 | 44 | 9 | Wages 4, Industrial Relations 3, Social Security 9 and OSH 13.
+S: The Building and Other Construction Workers' Welfare Cess Act, 1996 is now part of the | Code on Social Security, 2020 | OSH and Working Conditions Code, 2020 | Code on Wages, 2019 | Industrial Relations Code, 2020 | The cess and welfare boards are in the Social Security Code; the conditions-of-service Act is in the OSH Code.
+S: Under the Code on Social Security, 2020, the cess for building workers' welfare is levied at | 1 to 2% of the cost of construction | 5 to 10% of the cost of construction | 1 to 2% of the worker's wages | A flat fee per worker | Section 100: not less than 1% and not more than 2%, excluding the cost of land.
+S: To be registered as a beneficiary of a Building Workers' Welfare Board, a worker aged 18 to 60 must have worked in construction for at least | 90 days in the preceding 12 months | 30 days in the preceding 12 months | 240 days in the preceding 12 months | 5 years continuously | Section 106 of the Code on Social Security, 2020.
+S: Which of these remains a separate law outside the four Labour Codes? | Child and Adolescent Labour (Prohibition and Regulation) Act, 1986 | Factories Act, 1948 | Maternity Benefit Act, 1961 | Industrial Disputes Act, 1947 | The other three have been subsumed into the Codes.
+M: Which Acts have been subsumed into the OSH and Working Conditions Code, 2020? | *Factories Act, 1948 | *Mines Act, 1952 | *Contract Labour (Regulation and Abolition) Act, 1970 | Employees' State Insurance Act, 1948 | Minimum Wages Act, 1948 | ESI is in the Social Security Code and minimum wages in the Code on Wages.
+

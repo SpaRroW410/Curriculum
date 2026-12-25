@@ -69,6 +69,10 @@ India's flagship health assurance scheme and its two pillars.\
 ---
 
 ## B
+
+**BOCW (Building and Other Construction Workers)**\
+[Ch 19 – Building and Other Construction Workers (BOCW)](environment/occupational-health.qmd#building-and-other-construction-workers-bocw) ·
+[Ch 19 – Construction Work: Health Hazards](environment/occupational-health.qmd#construction-work-health-hazards)
 **Behaviour-Change Models (Overview)**\
 Individual, interpersonal, community, ecological and planning models.\
 [Ch 27 – Why Behaviour-Change Models Matter](global/aetcom.qmd#why-behaviour-change-models-matter)
@@ -331,7 +335,7 @@ AETCOM module 3.5.\
 
 
 **The Factories Act, 1948**\
-[Ch 19 – The Factories Act, 1948](environment/occupational-health.qmd#the-factories-act-1948)
+[Ch 19 – From the Factories Act to the OSH Code](environment/occupational-health.qmd#from-the-factories-act-to-the-osh-code)
 
 **Fluorosis / Fluoride Contamination**\
 [Water Mod 6 – Health Associations: Fluoride](environment/env_health/water/module6_pollution_diseases.qmd#health-associations-fluoride) ·
@@ -510,6 +514,10 @@ Tick-borne; monkey deaths as a sentinel event.\
 ---
 
 ## L
+
+**Labour Codes and Labour Laws**\
+[Ch 19 – Labour Laws in India: Timeline](environment/occupational-health.qmd#labour-laws-in-india-timeline) ·
+[Ch 19 – The Four Labour Codes](environment/occupational-health.qmd#the-four-labour-codes)
 
 **Leprosy**\
 PB/MB classification, multidrug therapy, NLEP, and SPARSH.\
