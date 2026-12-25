@@ -18,7 +18,7 @@ import sys
 BANKS = sorted(glob.glob("*/*question-bank.qmd"))
 DECKS = sorted(f for f in glob.glob("**/*.qmd", recursive=True)
                if not f.endswith("question-bank.qmd") and not f.startswith("docs/")
-               and ".quiz-question" in open(f, encoding="utf-8").read())
+               and "quiz-question" in open(f, encoding="utf-8").read())
 START, END = "<!-- qb-expl:start -->", "<!-- qb-expl:end -->"
 INCLUDE = "    include-after-body: ../assets/qb_test.html\n"
 
@@ -32,7 +32,7 @@ def deck_explanations():
     out = {}
     for path in DECKS:
         src = open(path, encoding="utf-8").read()
-        for m in re.finditer(r"^::: *\{\.quiz-question[^}]*\}\n(.*?)^:::\s*$", src, flags=re.S | re.M):
+        for m in re.finditer(r"^::: *(?:\{\.quiz-question[^}]*\}|quiz-question)[ \t]*\n(.*?)^:::\s*$", src, flags=re.S | re.M):
             block = re.sub(r"^### [^\n]*\n", "", m.group(1).lstrip("\n"), count=1).strip("\n")
             q = re.match(r"(.*?)\n\n?- ", block, flags=re.S)
             e = re.findall(r'data-explanation="([^"]*)"', block)
