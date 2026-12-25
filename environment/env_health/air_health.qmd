@@ -241,6 +241,24 @@ throughout this course:
 
 ---
 
+<!-- practice:start -->
+
+## Practice Questions: Descriptive {background-color="#FFF6DA"}
+
+**For written practice — work through these on paper; no auto-check for this slide.**
+
+**Long Essay**
+
+1. Describe the sources of air pollution, its health effects and control.
+
+**Short Notes**
+
+2. Air Quality Index
+
+---
+
+<!-- practice:end -->
+
 ## Self-Check: Question 1 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**

@@ -200,6 +200,43 @@ alongside pathogen-kill effectiveness and cost.
 
 ---
 
+<!-- practice:start -->
+
+## Practice Questions: Descriptive {background-color="#FFF6DA"}
+
+**For written practice — work through these on paper; no auto-check for this slide.**
+
+**Long Essay**
+
+1. Describe the categories of biomedical waste, their segregation, treatment and disposal under the 2016 Rules.
+
+**Short Essay**
+
+2. Compare autoclaving with incineration.
+
+**Short Notes**
+
+3. Barcoding and record keeping of biomedical waste
+4. Duties of the occupier
+
+---
+
+## Practice Questions: Descriptive (part 2) {background-color="#FFF6DA"}
+
+**For written practice — work through these on paper; no auto-check for this slide.**
+
+**Reasoning**
+
+5. Why is segregation done at the point of generation?
+
+**Case Scenario**
+
+6. A staff nurse finds used needles in a yellow bag in your ward. a. What are the risks? b. What should the correct container have been? c. What corrective steps will you take?
+
+---
+
+<!-- practice:end -->
+
 ## Self-Check: Question 1 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**

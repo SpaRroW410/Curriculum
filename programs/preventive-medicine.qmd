@@ -611,6 +611,50 @@ each stage as a separate programme.
 
 ---
 
+<!-- practice:start -->
+
+## Practice Questions: Descriptive {background-color="#FFF6DA"}
+
+**For written practice — work through these on paper; no auto-check for this slide.**
+
+**Long Essay**
+
+1. Describe antenatal care: its objectives, the services given and the high-risk approach.
+2. Describe the National Immunisation Schedule and the cold chain.
+
+**Short Essay**
+
+3. Describe infant and young child feeding practices.
+4. Describe the health problems of the elderly and the National Programme for Health Care of the Elderly.
+
+**Short Notes**
+
+5. Partograph
+
+---
+
+## Practice Questions: Descriptive (part 2) {background-color="#FFF6DA"}
+
+**For written practice — work through these on paper; no auto-check for this slide.**
+
+**Short Notes**
+
+6. Kangaroo mother care
+7. Pradhan Mantri Surakshit Matritva Abhiyan
+8. Palliative care and the WHO analgesic ladder
+
+**Reasoning**
+
+9. Why is exclusive breastfeeding recommended for six months?
+
+**Case Scenario**
+
+10. A newborn weighs 1.8 kg at a PHC delivery. a. Classify the baby. b. What immediate care will you give? c. When will you refer?
+
+---
+
+<!-- practice:end -->
+
 ## Self-Check: Question 1 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**

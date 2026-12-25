@@ -218,6 +218,24 @@ supplement, not replace, water/sanitation measures.
 
 ---
 
+<!-- practice:start -->
+
+## Practice Questions: Descriptive {background-color="#FFF6DA"}
+
+**For written practice — work through these on paper; no auto-check for this slide.**
+
+**Short Essay**
+
+1. Compare the control measures for typhoid fever and cholera.
+
+**Reasoning**
+
+2. Why is mass chemoprophylaxis not recommended to control cholera?
+
+---
+
+<!-- practice:end -->
+
 ## Self-Check: Question 1 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**

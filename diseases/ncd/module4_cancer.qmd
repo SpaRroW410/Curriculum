@@ -154,6 +154,28 @@ cancer cases — making cervical cancer one of the few cancers with a
 
 ---
 
+<!-- practice:start -->
+
+## Practice Questions: Descriptive {background-color="#FFF6DA"}
+
+**For written practice — work through these on paper; no auto-check for this slide.**
+
+**Short Essay**
+
+1. Describe the National Cancer Registry Programme and the types of cancer registry.
+
+**Short Notes**
+
+2. Screening for oral, breast and cervical cancer at the primary level
+
+**Case Scenario**
+
+3. A 40-year-old woman attends an Ayushman Arogya Mandir for NCD screening. a. Which three cancers will you screen for and by what method? b. At what interval? c. What will you do if VIA is positive?
+
+---
+
+<!-- practice:end -->
+
 ## Self-Check: Question 1 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**

@@ -207,6 +207,28 @@ structured diabetes education on self-care and monitoring.
 
 ---
 
+<!-- practice:start -->
+
+## Practice Questions: Descriptive {background-color="#FFF6DA"}
+
+**For written practice — work through these on paper; no auto-check for this slide.**
+
+**Short Essay**
+
+1. Describe the diagnostic criteria for diabetes mellitus and the levels of prevention.
+
+**Short Notes**
+
+2. Gestational diabetes screening by DIPSI
+
+**Reasoning**
+
+3. Why is diabetic foot care part of tertiary prevention?
+
+---
+
+<!-- practice:end -->
+
 ## Self-Check: Question 1 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**

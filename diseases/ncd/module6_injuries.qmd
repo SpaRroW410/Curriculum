@@ -166,6 +166,24 @@ message.
 
 ---
 
+<!-- practice:start -->
+
+## Practice Questions: Descriptive {background-color="#FFF6DA"}
+
+**For written practice — work through these on paper; no auto-check for this slide.**
+
+**Short Essay**
+
+1. Apply the Haddon matrix to the prevention of road traffic injuries.
+
+**Short Notes**
+
+2. Golden hour
+
+---
+
+<!-- practice:end -->
+
 ## Self-Check: Question 1 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**

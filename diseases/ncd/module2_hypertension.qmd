@@ -167,6 +167,28 @@ prescribing guide) added for confirmed hypertension.
 
 ---
 
+<!-- practice:start -->
+
+## Practice Questions: Descriptive {background-color="#FFF6DA"}
+
+**For written practice — work through these on paper; no auto-check for this slide.**
+
+**Short Essay**
+
+1. Describe the tracking of blood pressure and the rule of halves in hypertension.
+
+**Short Notes**
+
+2. Lifestyle measures to control blood pressure
+
+**Case Scenario**
+
+3. A 45-year-old man is found to have a blood pressure of 150/96 mmHg at a health camp. a. How will you confirm the diagnosis? b. Which non-drug measures will you advise? c. How will you ensure follow-up under NP-NCD?
+
+---
+
+<!-- practice:end -->
+
 ## Self-Check: Question 1 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
