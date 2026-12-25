@@ -1,0 +1,21 @@
+%out programs/mdg-sdg-question-bank.qmd
+%title Millennium and Sustainable Development Goals (Chapter 12)
+%intro Companion to Chapter 12: the MDGs, the SDGs and India's progress.
+## From MDGs to SDGs | programs/mdg-sdg.qmd | CM1 / CM17
+LE: Describe the Sustainable Development Goals with special reference to Goal 3 and its targets.
+SE: Compare the Millennium Development Goals with the Sustainable Development Goals.
+SN: Health-related SDG targets outside Goal 3
+SN: NITI Aayog SDG India Index
+R: Why are the SDGs described as universal and indivisible?
+S: The SDG target for the global maternal mortality ratio by 2030 is less than | 70 per 100,000 live births | 100 per 100,000 live births | 140 per 100,000 live births | 25 per 100,000 live births | SDG 3.1.
+S: The SDG target for neonatal mortality by 2030 is at least as low as | 12 per 1000 live births | 25 per 1000 live births | 5 per 1000 live births | 30 per 1000 live births | SDG 3.2 asks for neonatal mortality of 12 or lower and under-five mortality of 25 or lower.
+S: India's maternal mortality ratio for 2022–24, as reported by the Sample Registration System, was | 87 per 100,000 live births | 130 per 100,000 live births | 167 per 100,000 live births | 45 per 100,000 live births | It fell from 88 in 2021–23; the SDG target of below 70 is not yet met.
+S: The number of targets in the 2030 Agenda for Sustainable Development is | 169 | 100 | 48 | 232 | There are 17 goals and 169 targets; 232 was the original number of indicators.
+M: Which of the following were Millennium Development Goals? | *Reduce child mortality | *Improve maternal health | *Combat HIV/AIDS, malaria and other diseases | Reduce inequality within and among countries | Climate action | The last two are SDGs 10 and 13.
+S: The Millennium Development Goals were to be achieved by | 2015 | 2000 | 2020 | 2030 | They were adopted in 2000 with 1990 as the baseline.
+S: The Sustainable Development Goals came into effect on | 1 January 2016 | 1 January 2000 | 7 April 2015 | 1 April 2020 | The UN General Assembly adopted the agenda in September 2015.
+S: The SDG target date for ending the epidemics of AIDS, tuberculosis and malaria is | 2030 | 2025 | 2035 | 2050 | This is target 3.3.
+S: Target 3.8 of the SDGs concerns | Universal health coverage | Road traffic deaths | Tobacco control | Pollution deaths | Road traffic deaths are 3.6 and pollution 3.9.
+S: Universal health coverage has how many dimensions in the WHO cube? | Three | Two | Four | Six | Population covered, services covered and the share of costs covered.
+S: Which SDG is about clean water and sanitation? | Goal 6 | Goal 2 | Goal 5 | Goal 11 | Goal 2 is zero hunger, 5 gender equality and 11 sustainable cities.
+M: Which are targets under SDG 3? | *Halve deaths and injuries from road traffic accidents | *Ensure universal access to sexual and reproductive health care services | *Strengthen implementation of the WHO Framework Convention on Tobacco Control | End poverty in all its forms everywhere | Protect life below water | The last two are Goals 1 and 14.

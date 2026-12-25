@@ -1,0 +1,193 @@
+---
+title: "Communication for Health Education (Chapter 22) — Question Bank"
+format:
+  html:
+    include-after-body: ../assets/qb_test.html
+    toc: true
+    toc-depth: 2
+    page-layout: full
+---
+
+# Communication for Health Education (Chapter 22): Question Bank
+
+Companion to Chapter 22: communication, health education methods, counselling and behaviour change.
+
+Descriptive questions are for written practice. MCQs are followed by a lettered
+answer key; try them before checking. The same 17 MCQs appear as interactive
+Self-Check slides in the deck(s).
+
+**Assertion–reason options:** a. Both A and R are true, and R is the correct
+explanation of A · b. Both A and R are true, but R is NOT the correct
+explanation of A · c. A is true, R is false · d. A is false, R is true.
+
+------------------------------------------------------------------------
+
+## Communication and health education
+
+*CM4 · slides and interactive versions: [open the deck](health-education.qmd)*
+
+### Descriptive Questions
+
+**Long Essay**
+
+1. Define health education. Describe its principles, methods and aids.
+
+**Short Essay**
+
+2. Describe the barriers to effective communication and how to overcome them.
+3. Explain social and behaviour change communication with an example.
+
+**Short Notes**
+
+4. Group discussion
+5. GATHER approach to counselling
+6. Role play
+
+**Reasoning**
+
+7. Why does information alone often fail to change behaviour?
+
+**Case Scenario**
+
+8. You must improve the use of iron tablets among pregnant women in a village. a. Which methods and aids will you choose? b. Apply the Health Belief Model. c. How will you evaluate the effect?
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. In the basic communication model, the element that allows the sender to
+   know whether a message was understood correctly is:
+
+   a. Noise
+   b. Channel
+   c. Feedback
+   d. Encoding
+
+2. Compared to IEC, BCC is distinguished mainly by being:
+
+   a. Purely one-way and information-focused
+   b. Two-way, dialogic, and focused on addressing real-world barriers to behaviour change
+   c. Used only for infectious disease campaigns
+   d. Identical to mass media messaging
+
+3. A person believes quitting smoking would reduce their health risk, but
+   doubts they have the willpower to actually quit. This reflects low:
+
+   a. Perceived susceptibility
+   b. Perceived severity
+   c. Self-efficacy
+   d. Perceived barriers
+
+4. Which health education approach offers the widest reach but the least
+   personalization?
+
+   a. Individual counselling
+   b. Group demonstration
+   c. Mass approach (radio, TV, social media)
+   d. Home visits
+
+5. Street theatre (nukkad natak) and folk songs as a health-education
+   medium are especially valued because they are:
+
+   a. Faster to produce than a poster
+   b. Culturally embedded and trusted, reaching rural/low-literacy audiences mass media may not penetrate as well
+   c. A substitute for the Health Belief Model
+   d. Only usable for mass approaches
+
+6. A small group method in which four to eight experts talk before a large audience with a chairperson and free conversation is called
+
+   a. A workshop
+   b. A lecture
+   c. A panel discussion
+   d. A symposium
+
+7. A series of prepared speeches on a selected subject, with no discussion among the speakers, is a
+
+   a. Buzz session
+   b. Symposium
+   c. Role play
+   d. Panel discussion
+
+8. In the Health Belief Model, a reminder message from an ASHA acts as
+
+   a. A cue to action
+   b. Self-efficacy
+   c. Perceived barrier
+   d. Perceived severity
+
+9. Edgar Dale's cone of experience suggests that learning is most concrete with
+
+   a. Visual symbols
+   b. Recordings
+   c. Verbal symbols
+   d. Direct, purposeful experience
+
+10. The last step in the communication process that shows whether the message was understood is
+
+    a. Source
+    b. Encoding
+    c. Feedback
+    d. Channel
+
+11. A flannel graph is an example of a
+
+    a. Mass medium
+    b. Visual aid
+    c. Auditory aid
+    d. Audio-visual aid
+
+12. Health education given to a single patient in the clinic is an example of the
+
+    a. Individual approach
+    b. Group approach
+    c. Mass approach
+    d. Community organisation approach
+
+13. A workshop is a method in which
+
+    a. Messages are broadcast on radio
+    b. Posters are displayed only
+    c. One expert lectures for hours
+    d. Participants work in small groups on tasks with resource persons
+
+14. In the stages-of-change model, a smoker who says "I will quit next month" is in
+
+    a. Preparation
+    b. Maintenance
+    c. Contemplation
+    d. Pre-contemplation
+
+15. The main drawback of mass media in health education is that they
+
+    a. Are always expensive per person
+    b. Reach few people
+    c. Cannot carry pictures
+    d. Allow little feedback
+
+**B. Multiple Correct Answer (MCMA) — select all that apply**
+
+16. Which are principles of health education?
+
+    a. Delivering all information in one session
+    b. Credibility of the source
+    c. Using fear as the only motivator
+    d. Moving from the known to the unknown
+    e. Participation of the learner
+
+17. Which are barriers to communication?
+
+    a. Cultural beliefs that conflict with the message
+    b. Unfamiliar language
+    c. Use of local examples
+    d. Active listening
+    e. Noise in the room
+
+### Answers
+
+**MCQs:** 1-c, 2-b, 3-c, 4-c, 5-b, 6-c, 7-b, 8-a, 9-d, 10-c, 11-b, 12-a, 13-d, 14-a, 15-d, 16-bde, 17-abe
+
+<!-- qb-expl:start -->
+```{=html}
+<script type="application/json" id="qb-expl">{"inthebasiccommunicationmodeltheelementthatallowsthesendertoknowwhetheramessagewasunderstoodcorrectlyis":"Feedback is the receiver's response back to the sender, which is what turns communication into a two-way cycle rather than a one-shot transmission.","comparedtoiecbccisdistinguishedmainlybybeing":"BCC moves beyond IEC's one-way information broadcast to a two-way process grounded in behavioural theory, explicitly addressing barriers to change.","apersonbelievesquittingsmokingwouldreducetheirhealthriskbutdoubtstheyhavethewillpowertoactuallyquitthisreflectslow":"Self-efficacy is confidence in one's own ability to carry out the action — distinct from perceived benefits, which this person already holds.","whichhealtheducationapproachoffersthewidestreachbuttheleastpersonalization":"Mass approaches maximize reach at the cost of personalization, the opposite trade-off from individual counselling.","streettheatrenukkadnatakandfolksongsasahealtheducationmediumareespeciallyvaluedbecausetheyare":"Traditional/folk media leverage existing cultural trust and don't require literacy, making them effective where printed or broadcast mass media may have limited reach or credibility.","asmallgroupmethodinwhichfourtoeightexpertstalkbeforealargeaudiencewithachairpersonandfreeconversationiscalled":"In a symposium experts give set speeches in turn without discussion among themselves.","aseriesofpreparedspeechesonaselectedsubjectwithnodiscussionamongthespeakersisa":"The audience may ask questions at the end.","inthehealthbeliefmodelaremindermessagefromanashaactsas":"Cues to action trigger behaviour in a person who is already ready.","edgardalesconeofexperiencesuggeststhatlearningismostconcretewith":"Experiences at the base of the cone are concrete; words are the most abstract.","thelaststepinthecommunicationprocessthatshowswhetherthemessagewasunderstoodis":"Without feedback communication is one-way.","aflannelgraphisanexampleofa":"Radio is auditory and television audio-visual.","healtheducationgiventoasinglepatientintheclinicisanexampleofthe":"It allows questions and tailoring.","aworkshopisamethodinwhich":"Learning is by doing.","inthestagesofchangemodelasmokerwhosaysiwillquitnextmonthisin":"Preparation means intending to act within about a month.","themaindrawbackofmassmediainhealtheducationisthatthey":"Communication is mostly one-way.","whichareprinciplesofhealtheducation":"Interest, participation, known to unknown, comprehension, reinforcement and motivation are standard principles.","whicharebarrierstocommunication":"The last two help communication."}</script>
+```
+<!-- qb-expl:end -->

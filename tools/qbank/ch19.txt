@@ -1,0 +1,26 @@
+%out environment/occupational-health-question-bank.qmd
+%title Occupational Health (Chapter 19)
+%intro Companion to Chapter 19: occupational hazards and diseases, prevention and law. Note: from 21 November 2025 the four Labour Codes replaced the Factories Act 1948 and merged earlier social security laws; older questions that name those Acts refer to the previous law.
+## Occupational health | environment/occupational-health.qmd | CM11
+LE: Classify occupational diseases. Describe the measures for their prevention.
+LE: Describe silicosis, its epidemiology and control.
+SE: Describe the benefits under the Employees' State Insurance scheme.
+SE: Describe the main health and safety provisions of the Occupational Safety, Health and Working Conditions Code, 2020.
+SN: Lead poisoning
+SN: Pre-placement examination
+SN: Ergonomics
+R: Why does asbestos exposure call for life-long surveillance?
+CS: A stone-quarry worker presents with cough and breathlessness after 12 years of work. a. What is the likely diagnosis? b. What will the chest radiograph show? c. Which preventive measures will you advise the employer?
+S: Since 21 November 2025, the Factories Act, 1948 has been replaced by the | Occupational Safety, Health and Working Conditions Code, 2020 | Industrial Relations Code, 2020 | Code on Wages, 2019 | Public Liability Insurance Act, 1991 | The OSH Code subsumed 13 labour laws including the Factories Act.
+S: Under the OSH Code, 2020, a manufacturing premises counts as a factory when it employs at least | 20 workers with power or 40 without power | 10 workers with power or 20 without power | 50 workers with or without power | 100 workers with power | The Code raised the earlier thresholds of 10 and 20.
+S: Bagassosis is caused by inhalation of dust from | Sugarcane residue | Cotton | Mouldy hay | Silica | Byssinosis is from cotton and farmer's lung from mouldy hay.
+S: Silicosis increases the risk of | Tuberculosis | Malaria | Leptospirosis | Scrub typhus | Silica impairs macrophage function, so silico-tuberculosis is common.
+M: Which are measures of engineering control in industrial hygiene? | *Enclosure of the process | *Local exhaust ventilation | *Substitution by a less harmful material | Periodic medical examination | Health education | Medical examination and education are medical and administrative measures.
+A: Personal protective equipment is considered the last line of defence. | It depends on correct use by every worker and does not remove the hazard. | a | Controls at the source are more reliable.
+S: The Bhopal disaster of 1984 was caused by leakage of | Methyl isocyanate | Chlorine | Ammonia | Carbon monoxide | It led to major changes in industrial safety law.
+S: Byssinosis is associated with exposure to | Cotton dust | Silica | Asbestos | Coal dust | Symptoms are typically worse on the first day of the working week.
+S: Mesothelioma is most strongly linked to exposure to | Asbestos | Lead | Benzene | Mercury | It can appear decades after exposure.
+S: Benzene exposure is associated with | Leukaemia | Mesothelioma | Silicosis | Byssinosis | Benzene is toxic to the bone marrow.
+S: A sign of chronic lead poisoning is | Burtonian line on the gums | Koplik spots | Bitot spots | Trousseau sign | Basophilic stippling and wrist drop are other features.
+S: Employees' State Insurance benefits are financed mainly by | Contributions from employers and employees | Only the employee | Only general taxation | Voluntary donations | State governments share the cost of medical benefit.
+M: Which are types of benefit under the ESI scheme? | *Medical benefit | *Sickness benefit | *Disablement and dependants' benefit | Housing loan benefit | Free higher education for all workers | Maternity benefit and funeral expenses are also provided.

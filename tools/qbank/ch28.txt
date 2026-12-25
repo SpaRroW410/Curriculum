@@ -1,0 +1,19 @@
+%out global/health-talks-question-bank.qmd
+%title Health Talks and Community IEC (Chapter 28)
+%intro Companion to Chapter 28: planning and delivering health talks, menstrual hygiene, stigma and referral.
+## Health talks and IEC | global/health-talks.qmd | CM4
+LE: Plan a health talk for adolescent girls on menstrual hygiene, including objectives, content, aids and evaluation.
+SE: Describe the steps in planning a health talk.
+SN: IEC material design
+SN: Menstrual Hygiene Scheme
+R: Why should every health talk include warning signs and where to seek care?
+S: A well-written learning objective for a health talk should be | Specific, measurable and time-bound | Broad and open-ended | Stated as what the speaker will say | The same for every audience | Objectives state what the audience will know or do by the end.
+S: The best first step before preparing a health talk is to | Find out what the audience already knows and needs | Print posters | Write the full speech | Book a hall | Needs assessment decides content, language and method.
+S: A sanitary pad that is not changed should ordinarily be replaced at least every | 4 to 6 hours | 24 hours | 48 hours | Once a week | Regular changing reduces odour, irritation and infection.
+M: Which are good practices in giving a health talk? | *Use the local language | *Keep to two or three key messages | *Ask the audience to repeat the message back | Use medical jargon to build credibility | Avoid questions | Simple language, few messages and checking understanding improve recall.
+S: A health talk for a village audience should ideally last about | 15 to 20 minutes | 2 hours | 1 minute | A full day | Attention falls with long talks.
+S: The most suitable way to check whether a health talk was understood is | Asking participants to explain or demonstrate the message | Counting the chairs | Noting the speaker's confidence | Printing more copies | This is the teach-back method.
+S: Menarche in Indian girls usually occurs between | 11 and 15 years | 5 and 7 years | 18 and 21 years | 25 and 30 years | Education should start before menarche.
+S: Stigma around a disease is best reduced at community level by | Accurate information, contact with affected persons and involving local leaders | Isolating the patients | Avoiding any discussion | Publishing their names | Contact and information together work best.
+S: A poster is most effective when it | Carries one clear message readable at a glance | Contains long paragraphs | Uses very small print | Has no pictures | Posters reinforce, they do not replace talks.
+M: Which are warning signs related to menstruation that need referral? | *Very heavy bleeding causing weakness | *Severe pain not relieved by usual measures | *Absence of periods by 16 years of age | A cycle of 28 days | Mild discomfort on the first day | These may indicate anaemia or other disorders.

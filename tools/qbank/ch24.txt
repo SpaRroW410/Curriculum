@@ -1,0 +1,25 @@
+%out global/health-planning-question-bank.qmd
+%title Health Planning and Management (Chapter 24)
+%intro Companion to Chapter 24: the planning cycle, management methods, committees and health financing.
+## Planning, management and financing | global/health-planning.qmd | CM16
+LE: Describe the health planning cycle with an example.
+SE: Describe the network analysis techniques PERT and CPM.
+SE: Describe the recommendations of the Bhore and Mudaliar committees.
+SN: Cost-effectiveness and cost-benefit analysis
+SN: NITI Aayog
+SN: Span of control
+R: Why is monitoring different from evaluation?
+CS: A district wants to raise full immunisation from 70% to 90%. a. State the steps of planning. b. Write one SMART objective. c. How will you monitor and evaluate?
+S: In a PERT/CPM network, the critical path is | The longest path, which determines the minimum project duration | The shortest path | The path with the lowest cost | The path with the most slack | A delay in any activity on it delays the whole project; its slack is zero.
+S: The committee that recommended the multipurpose worker scheme was the | Kartar Singh Committee | Bhore Committee | Mudaliar Committee | Shrivastav Committee | Kartar Singh (1973) proposed multipurpose workers; Shrivastav (1975) proposed village health guides.
+S: The Bhore Committee (1946) recommended | Integration of preventive and curative services | Abolition of medical colleges | A purely private system | Vertical programmes for every disease | It proposed primary health units as the basis of rural care.
+S: The analysis that compares costs in money with outcomes in natural units, such as deaths averted, is | Cost-effectiveness analysis | Cost-benefit analysis | Cost-minimisation analysis | Cost-utility analysis | Cost-benefit values outcomes in money and cost-utility in DALYs or QALYs.
+M: Which are among the WHO health system building blocks? | *Service delivery | *Health workforce | *Health information systems | *Leadership and governance | Weather forecasting | The other two blocks are medical products and financing.
+S: The first step of the health planning cycle is | Analysis of the health situation | Evaluation | Writing the budget | Implementation | It is followed by setting objectives and assessing resources.
+S: The "O" in POSDCORB stands for | Organising | Observing | Ordering | Optimising | Planning, organising, staffing, directing, coordinating, reporting and budgeting.
+S: A Gantt chart mainly shows | Activities against time | Costs against benefits | Disease rates by age | The chain of command | It is a simple bar chart of the schedule.
+S: The Mudaliar Committee (1962) recommended that one PHC should serve not more than | 40,000 population | 10,000 population | 1 lakh population | 5000 population | It asked for consolidation before expansion.
+S: The Jungalwalla Committee (1967) is known for recommending | Integrated health services | Village health guides | Multipurpose workers | Abolition of PHCs | It defined integration with unified cadre and common seniority.
+S: NITI Aayog replaced the Planning Commission in | 2015 | 2005 | 2010 | 2019 | The Twelfth Five-Year Plan (2012–17) was the last.
+S: A system of budgeting that requires every item to be justified afresh each year is | Zero-based budgeting | Line-item budgeting | Performance budgeting | Incremental budgeting | Nothing is carried forward automatically.
+M: Which are quantitative management techniques? | *Network analysis | *Cost-benefit analysis | *Input–output analysis | Building staff morale by talking | Leadership style | The last two belong to behavioural sciences.

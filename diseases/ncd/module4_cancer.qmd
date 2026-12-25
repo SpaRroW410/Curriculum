@@ -224,6 +224,44 @@ HPV vaccination is most effective when given:
 
 ---
 
+<!-- qb-new:start -->
+
+## Self-Check: Question 5 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 5
+
+Under India's population-based NCD screening, the primary screening method for cervical cancer at the sub-health-centre level is
+
+- Conisation
+- [Visual inspection with acetic acid (VIA)]{.correct data-explanation="Operational guidelines use VIA for women aged 30 to 65 years, every five years."}
+- Colposcopy
+- Liquid-based cytology
+:::
+
+---
+
+## Self-Check: Question 6 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 6
+
+A hospital-based cancer registry is mainly useful for
+
+- Calculating population incidence rates
+- Measuring the prevalence of tobacco use
+- Estimating the population at risk
+- [Describing patient care, stage at diagnosis and treatment outcomes]{.correct data-explanation="Incidence rates need a population-based registry with a defined denominator."}
+:::
+
+---
+
+<!-- qb-new:end -->
+
 ## References {background-color="#FFF6DA"}
 
 1. National Centre for Disease Informatics and Research, Indian

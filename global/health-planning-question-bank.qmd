@@ -1,0 +1,206 @@
+---
+title: "Health Planning and Management (Chapter 24) — Question Bank"
+format:
+  html:
+    include-after-body: ../assets/qb_test.html
+    toc: true
+    toc-depth: 2
+    page-layout: full
+---
+
+# Health Planning and Management (Chapter 24): Question Bank
+
+Companion to Chapter 24: the planning cycle, management methods, committees and health financing.
+
+Descriptive questions are for written practice. MCQs are followed by a lettered
+answer key; try them before checking. The same 19 MCQs appear as interactive
+Self-Check slides in the deck(s).
+
+**Assertion–reason options:** a. Both A and R are true, and R is the correct
+explanation of A · b. Both A and R are true, but R is NOT the correct
+explanation of A · c. A is true, R is false · d. A is false, R is true.
+
+------------------------------------------------------------------------
+
+## Planning, management and financing
+
+*CM16 · slides and interactive versions: [open the deck](health-planning.qmd)*
+
+### Descriptive Questions
+
+**Long Essay**
+
+1. Describe the health planning cycle with an example.
+
+**Short Essay**
+
+2. Describe the network analysis techniques PERT and CPM.
+3. Describe the recommendations of the Bhore and Mudaliar committees.
+
+**Short Notes**
+
+4. Cost-effectiveness and cost-benefit analysis
+5. NITI Aayog
+6. Span of control
+
+**Reasoning**
+
+7. Why is monitoring different from evaluation?
+
+**Case Scenario**
+
+8. A district wants to raise full immunisation from 70% to 90%. a. State the steps of planning. b. Write one SMART objective. c. How will you monitor and evaluate?
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. In the health planning cycle, "situation analysis" primarily involves:
+
+   a. Writing the final budget
+   b. Collecting and interpreting data on population, disease distribution, resources, and community attitudes
+   c. Evaluating a completed programme
+   d. Assigning staff to roles
+
+2. Which of the following is NOT one of the standard criteria for setting
+   health priorities?
+
+   a. Burden of disease
+   b. Cost-effectiveness
+   c. Alphabetical order of disease name
+   d. Equity
+
+3. India's Planning Commission was replaced in 2015 by:
+
+   a. The Ministry of Health & Family Welfare
+   b. NITI Aayog
+   c. The National Health Mission
+   d. The Bhore Committee
+
+4. In Gulick's POSDCORB framework, "CO" stands for:
+
+   a. Consultation
+   b. Coordinating
+   c. Compliance
+   d. Communication
+
+5. A programme completes all its planned activities on schedule, but the
+   target health outcome does not improve. This scenario illustrates that:
+
+   a. Monitoring and evaluation always agree
+   b. Passing monitoring checkpoints (process fidelity) does not guarantee a positive evaluation (impact)
+   c. Evaluation should be skipped if monitoring looks good
+   d. The programme's objectives were never defined
+
+6. Which platform is specifically the case-based surveillance and
+   treatment-tracking system for tuberculosis under NTEP?
+
+   a. HMIS
+   b. RCH Portal
+   c. Ni-kshay
+   d. ABDM
+
+7. In a PERT/CPM network, the critical path is
+
+   a. The path with the most slack
+   b. The path with the lowest cost
+   c. The shortest path
+   d. The longest path, which determines the minimum project duration
+
+8. The committee that recommended the multipurpose worker scheme was the
+
+   a. Mudaliar Committee
+   b. Shrivastav Committee
+   c. Kartar Singh Committee
+   d. Bhore Committee
+
+9. The Bhore Committee (1946) recommended
+
+   a. Integration of preventive and curative services
+   b. Abolition of medical colleges
+   c. A purely private system
+   d. Vertical programmes for every disease
+
+10. The analysis that compares costs in money with outcomes in natural units, such as deaths averted, is
+
+    a. Cost-utility analysis
+    b. Cost-effectiveness analysis
+    c. Cost-minimisation analysis
+    d. Cost-benefit analysis
+
+11. The first step of the health planning cycle is
+
+    a. Analysis of the health situation
+    b. Writing the budget
+    c. Evaluation
+    d. Implementation
+
+12. The "O" in POSDCORB stands for
+
+    a. Optimising
+    b. Observing
+    c. Ordering
+    d. Organising
+
+13. A Gantt chart mainly shows
+
+    a. Costs against benefits
+    b. The chain of command
+    c. Activities against time
+    d. Disease rates by age
+
+14. The Mudaliar Committee (1962) recommended that one PHC should serve not more than
+
+    a. 10,000 population
+    b. 40,000 population
+    c. 5000 population
+    d. 1 lakh population
+
+15. The Jungalwalla Committee (1967) is known for recommending
+
+    a. Village health guides
+    b. Abolition of PHCs
+    c. Multipurpose workers
+    d. Integrated health services
+
+16. NITI Aayog replaced the Planning Commission in
+
+    a. 2005
+    b. 2019
+    c. 2015
+    d. 2010
+
+17. A system of budgeting that requires every item to be justified afresh each year is
+
+    a. Zero-based budgeting
+    b. Performance budgeting
+    c. Line-item budgeting
+    d. Incremental budgeting
+
+**B. Multiple Correct Answer (MCMA) — select all that apply**
+
+18. Which are among the WHO health system building blocks?
+
+    a. Health information systems
+    b. Health workforce
+    c. Service delivery
+    d. Leadership and governance
+    e. Weather forecasting
+
+19. Which are quantitative management techniques?
+
+    a. Building staff morale by talking
+    b. Cost-benefit analysis
+    c. Leadership style
+    d. Network analysis
+    e. Input–output analysis
+
+### Answers
+
+**MCQs:** 1-b, 2-c, 3-b, 4-b, 5-b, 6-c, 7-d, 8-c, 9-a, 10-b, 11-a, 12-d, 13-c, 14-b, 15-d, 16-c, 17-a, 18-abcd, 19-bde
+
+<!-- qb-expl:start -->
+```{=html}
+<script type="application/json" id="qb-expl">{"inthehealthplanningcyclesituationanalysisprimarilyinvolves":"Situation analysis is the data-gathering and interpretation phase that precedes objective-setting, priority-setting, and implementation.","whichofthefollowingisnotoneofthestandardcriteriaforsettinghealthpriorities":"Standard prioritization criteria are burden of disease, equity, feasibility, and cost-effectiveness -- not an arbitrary ordering like alphabetical listing.","indiasplanningcommissionwasreplacedin2015by":"NITI Aayog (National Institution for Transforming India) replaced the Planning Commission in 2015, and took over health-sector planning after the 12th Five-Year Plan concluded in 2017.","ingulicksposdcorbframeworkcostandsfor":"In POSDCORB, CO stands for Coordinating -- one of the seven functions alongside Planning, Organizing, Staffing, Directing, Reporting, and Budgeting.","aprogrammecompletesallitsplannedactivitiesonschedulebutthetargethealthoutcomedoesnotimprovethisscenarioillustratesthat":"Monitoring tracks whether planned activities happened; evaluation judges whether objectives were actually achieved. A programme can be monitored as fully on-track while still failing evaluation, since process completion is not the same as impact.","whichplatformisspecificallythecasebasedsurveillanceandtreatmenttrackingsystemfortuberculosisunderntep":"Ni-kshay is the case-based digital surveillance and treatment-tracking platform specifically for tuberculosis under NTEP, distinct from HMIS (general facility-level reporting) and the RCH Portal (reproductive and child health service tracking).","inapertcpmnetworkthecriticalpathis":"A delay in any activity on it delays the whole project; its slack is zero.","thecommitteethatrecommendedthemultipurposeworkerschemewasthe":"Kartar Singh (1973) proposed multipurpose workers; Shrivastav (1975) proposed village health guides.","thebhorecommittee1946recommended":"It proposed primary health units as the basis of rural care.","theanalysisthatcomparescostsinmoneywithoutcomesinnaturalunitssuchasdeathsavertedis":"Cost-benefit values outcomes in money and cost-utility in DALYs or QALYs.","thefirststepofthehealthplanningcycleis":"It is followed by setting objectives and assessing resources.","theoinposdcorbstandsfor":"Planning, organising, staffing, directing, coordinating, reporting and budgeting.","aganttchartmainlyshows":"It is a simple bar chart of the schedule.","themudaliarcommittee1962recommendedthatonephcshouldservenotmorethan":"It asked for consolidation before expansion.","thejungalwallacommittee1967isknownforrecommending":"It defined integration with unified cadre and common seniority.","nitiaayogreplacedtheplanningcommissionin":"The Twelfth Five-Year Plan (2012–17) was the last.","asystemofbudgetingthatrequireseveryitemtobejustifiedafresheachyearis":"Nothing is carried forward automatically.","whichareamongthewhohealthsystembuildingblocks":"The other two blocks are medical products and financing.","whicharequantitativemanagementtechniques":"The last two belong to behavioural sciences."}</script>
+```
+<!-- qb-expl:end -->

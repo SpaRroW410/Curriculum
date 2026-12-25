@@ -236,6 +236,46 @@ unsupervised ponds is best described as:
 
 ---
 
+<!-- qb-new:start -->
+
+## Self-Check: Question 5 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 5
+
+In the Haddon matrix, wearing a seat belt acts on which phase of a road crash?
+
+- Pre-crash phase
+- Rehabilitation phase
+- [Crash (event) phase]{.correct data-explanation="A seat belt does not prevent the crash; it reduces injury during the event."}
+- Post-crash phase
+:::
+
+---
+
+## Self-Check: Question 6 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 6
+
+**Assertion (A):** Helmet laws are an important injury-prevention measure in India.
+
+**Reason (R):** Head injury is a leading cause of death among two-wheeler riders.
+
+- [Both A and R are true, and R is the correct explanation of A]{.correct data-explanation="Helmets reduce the risk of death and serious head injury, which explains why the law matters."}
+- Both A and R are true, but R is NOT the correct explanation of A
+- A is true, R is false
+- A is false, R is true
+:::
+
+---
+
+<!-- qb-new:end -->
+
 ## References {background-color="#FFF6DA"}
 
 1. World Health Organization. *Global Status Report on Road Safety*;

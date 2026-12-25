@@ -1,0 +1,204 @@
+---
+title: "Health Care of the Community (Chapter 25) — Question Bank"
+format:
+  html:
+    include-after-body: ../assets/qb_test.html
+    toc: true
+    toc-depth: 2
+    page-layout: full
+---
+
+# Health Care of the Community (Chapter 25): Question Bank
+
+Companion to Chapter 25: levels of care, primary health care, rural infrastructure and rehabilitation.
+
+Descriptive questions are for written practice. MCQs are followed by a lettered
+answer key; try them before checking. The same 18 MCQs appear as interactive
+Self-Check slides in the deck(s).
+
+**Assertion–reason options:** a. Both A and R are true, and R is the correct
+explanation of A · b. Both A and R are true, but R is NOT the correct
+explanation of A · c. A is true, R is false · d. A is false, R is true.
+
+------------------------------------------------------------------------
+
+## Health care delivery
+
+*CM17 · slides and interactive versions: [open the deck](community-health.qmd)*
+
+### Descriptive Questions
+
+**Long Essay**
+
+1. Describe primary health care: its elements and principles and its application in India.
+2. Describe the rural health infrastructure in India with population norms.
+
+**Short Essay**
+
+3. Describe the roles of the ASHA.
+4. Describe community-based rehabilitation.
+
+**Short Notes**
+
+5. Community diagnosis
+6. Referral system
+7. Community Health Officer
+
+**Reasoning**
+
+8. Why is primary health care called the key to Health for All?
+
+**Case Scenario**
+
+9. A sub-centre area of 5000 people has many home deliveries. a. Which workers are available? b. How will you make a community diagnosis? c. What actions will you plan?
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. "Levels of health care" (primary/secondary/tertiary as facility tiers)
+   should NOT be confused with:
+
+   a. Types of screening
+   b. Levels of prevention (primordial/primary/secondary/tertiary prevention)
+   c. Modes of transmission
+   d. The health planning cycle
+
+2. Under India's rural health infrastructure norms, a Community Health
+   Centre (CHC) serves as a referral unit for how many Primary Health
+   Centres?
+
+   a. 2
+   b. 4
+   c. 6
+   d. 10
+
+3. Which facility is the "most peripheral" first point of contact between
+   India's formal health system and the community?
+
+   a. Community Health Centre
+   b. Primary Health Centre
+   c. Sub-Centre
+   d. District hospital
+
+4. Patients skipping the primary care tier to go directly to secondary or
+   tertiary facilities, even for manageable conditions, is known as:
+
+   a. Referral
+   b. Bypassing
+   c. Task-shifting
+   d. Triage
+
+5. The social disadvantage a person experiences as a result of a
+   disability, which varies depending on the surrounding environment and
+   support available, is termed:
+
+   a. Impairment
+   b. Disability
+   c. Handicap
+   d. Rehabilitation
+
+6. The Declaration of Alma-Ata on primary health care was made in
+
+   a. 2000
+   b. 1978
+   c. 1986
+   d. 1948
+
+7. The population norm for one ASHA in rural plain areas is
+
+   a. 30,000
+   b. 5000
+   c. 1000
+   d. 300
+
+8. A Community Health Centre serves as a referral centre for how many Primary Health Centres?
+
+   a. Ten
+   b. Fifteen
+   c. One
+   d. Four
+
+9. Which of the following is a principle of primary health care?
+
+   a. Equitable distribution
+   b. Specialist-led delivery
+   c. Fee for every service
+   d. Hospital-centred care
+
+10. The population covered by one sub-centre in plain areas is
+
+    a. 1000
+    b. 30,000
+    c. 5000
+    d. 120,000
+
+11. The population covered by a Community Health Centre in plain areas is
+
+    a. 120,000
+    b. 5000
+    c. 30,000
+    d. 500,000
+
+12. A referral from a PHC to a district hospital and back to the PHC for follow-up shows
+
+    a. Self-care
+    b. A two-way referral system
+    c. Quaternary prevention
+    d. Vertical programming
+
+13. The levels of health care are
+
+    a. Public, private and voluntary
+    b. Primordial, primary and secondary
+    c. Preventive, curative and social
+    d. Primary, secondary and tertiary
+
+14. A temporary or permanent loss of function at the level of the organ is termed
+
+    a. Impairment
+    b. Disease
+    c. Handicap
+    d. Disability
+
+15. The law on disability rights currently in force in India is the
+
+    a. National Trust Act only
+    b. Rights of Persons with Disabilities Act, 2016
+    c. Persons with Disabilities Act, 1995
+    d. Mental Health Act, 1987
+
+16. Which worker is in charge of a sub-centre level Ayushman Arogya Mandir?
+
+    a. Anganwadi helper
+    b. Block Development Officer
+    c. Gram Sevak
+    d. Community Health Officer
+
+**B. Multiple Correct Answer (MCMA) — select all that apply**
+
+17. Which are elements of primary health care listed at Alma-Ata?
+
+    a. Organ transplantation
+    b. Cardiac surgery
+    c. Adequate supply of safe water and basic sanitation
+    d. Immunisation against major infectious diseases
+    e. Provision of essential drugs
+
+18. Which are types of rehabilitation?
+
+    a. Medical
+    b. Vocational
+    c. Surgical sterilisation
+    d. Social
+    e. Census enumeration
+
+### Answers
+
+**MCQs:** 1-b, 2-b, 3-c, 4-b, 5-c, 6-b, 7-c, 8-d, 9-a, 10-c, 11-a, 12-b, 13-d, 14-a, 15-b, 16-d, 17-cde, 18-abd
+
+<!-- qb-expl:start -->
+```{=html}
+<script type="application/json" id="qb-expl">{"levelsofhealthcareprimarysecondarytertiaryasfacilitytiersshouldnotbeconfusedwith":"Despite sharing terminology, levels of health care (facility/referral tiers) and levels of prevention (Chapter 2's disease-timeline framework) are distinct concepts.","underindiasruralhealthinfrastructurenormsacommunityhealthcentrechcservesasareferralunitforhowmanyprimaryhealthcentres":"A CHC is designed as a 30-bed referral unit for 4 PHCs, per India's public health facility norms.","whichfacilityisthemostperipheralfirstpointofcontactbetweenindiasformalhealthsystemandthecommunity":"The Sub-Centre is explicitly designed as the most peripheral, first-contact point between the formal health system and the community.","patientsskippingtheprimarycaretiertogodirectlytosecondaryortertiaryfacilitiesevenformanageableconditionsisknownas":"Bypassing describes patients skipping lower tiers of care, undermining the referral system's efficiency and contributing to overcrowding at higher tiers.","thesocialdisadvantageapersonexperiencesasaresultofadisabilitywhichvariesdependingonthesurroundingenvironmentandsupportavailableistermed":"In the WHO sequence, impairment is the loss of structure/function, disability is the resulting activity restriction, and handicap is the social disadvantage that results -- the same impairment can produce a different handicap depending on the environment.","thedeclarationofalmaataonprimaryhealthcarewasmadein":"It set the goal of Health for All; it was reaffirmed at Astana in 2018.","thepopulationnormforoneashainruralplainareasis":"In tribal, hilly and desert areas the norm can be one per habitation.","acommunityhealthcentreservesasareferralcentreforhowmanyprimaryhealthcentres":"A CHC covers about 120,000 people in plain areas and 80,000 in hilly and tribal areas.","whichofthefollowingisaprincipleofprimaryhealthcare":"The principles are equity, community participation, intersectoral coordination and appropriate technology.","thepopulationcoveredbyonesubcentreinplainareasis":"In hilly and tribal areas it is 3000.","thepopulationcoveredbyacommunityhealthcentreinplainareasis":"In hilly and tribal areas it is 80,000.","areferralfromaphctoadistricthospitalandbacktothephcforfollowupshows":"Feedback to the referring unit completes it.","thelevelsofhealthcareare":"Levels of care differ from levels of prevention.","atemporaryorpermanentlossoffunctionattheleveloftheorganistermed":"Disability is restriction of activity; handicap is social disadvantage.","thelawondisabilityrightscurrentlyinforceinindiaisthe":"The 2016 Act lists 21 disabilities.","whichworkerisinchargeofasubcentrelevelayushmanarogyamandir":"CHOs lead the primary health care team there.","whichareelementsofprimaryhealthcarelistedatalmaata":"Alma-Ata listed eight essential components.","whicharetypesofrehabilitation":"Psychological rehabilitation is another type."}</script>
+```
+<!-- qb-expl:end -->

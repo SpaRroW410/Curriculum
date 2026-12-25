@@ -263,6 +263,44 @@ with rat urine. This presentation is most consistent with:
 
 ---
 
+<!-- qb-new:start -->
+
+## Self-Check: Question 5 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 5
+
+The updated Thai Red Cross intradermal schedule for rabies post-exposure prophylaxis used in India is given on days
+
+- 0, 14 and 28
+- 0, 7 and 21
+- [0, 3, 7 and 28]{.correct data-explanation="Two sites are injected with 0.1 mL on each of the four days."}
+- 0, 3, 7, 14, 28 and 90
+:::
+
+---
+
+## Self-Check: Question 6 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 6
+
+A single transdermal bite with bleeding from a dog is classified as exposure
+
+- Category IV
+- [Category III]{.correct data-explanation="Category III needs wound washing, vaccine and rabies immunoglobulin."}
+- Category II
+- Category I
+:::
+
+---
+
+<!-- qb-new:end -->
+
 ## References {background-color="#FFF6DA"}
 
 1. National Centre for Disease Control, Ministry of Health & Family

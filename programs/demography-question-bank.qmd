@@ -1,0 +1,235 @@
+---
+title: "Demography and Family Planning (Chapter 13) — Question Bank"
+format:
+  html:
+    include-after-body: ../assets/qb_test.html
+    toc: true
+    toc-depth: 2
+    page-layout: full
+---
+
+# Demography and Family Planning (Chapter 13): Question Bank
+
+Companion to Chapter 13: demographic cycle, indicators, census, population policy and contraception.
+
+Descriptive questions are for written practice. MCQs are followed by a lettered
+answer key; try them before checking. The same 22 MCQs appear as interactive
+Self-Check slides in the deck(s).
+
+**Assertion–reason options:** a. Both A and R are true, and R is the correct
+explanation of A · b. Both A and R are true, but R is NOT the correct
+explanation of A · c. A is true, R is false · d. A is false, R is true.
+
+------------------------------------------------------------------------
+
+## Demography, census and family planning
+
+*CM9 / CM10 · slides and interactive versions: [open the deck](demography.qmd)*
+
+### Descriptive Questions
+
+**Long Essay**
+
+1. Describe the demographic cycle. Where does India stand, and what is meant by demographic dividend?
+2. Classify contraceptive methods. Describe intrauterine devices with their advantages, side effects and contraindications.
+
+**Short Essay**
+
+3. Describe the Medical Termination of Pregnancy Act as amended in 2021.
+4. Describe the sources of demographic data in India.
+
+**Short Notes**
+
+5. Couple protection rate
+6. Unmet need for family planning
+7. Emergency contraception
+8. Pearl index
+
+**Reasoning**
+
+9. Why does population continue to grow after replacement fertility is reached?
+
+**Case Scenario**
+
+10. A 24-year-old woman, breastfeeding a 2-month-old infant, asks for contraception. a. Which methods are suitable? b. Which should be avoided now? c. Counsel her using a cafeteria approach.
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. In the demographic transition model, rapid population growth occurs
+   primarily during which stage?
+
+   a. Stage 1
+   b. Stage 2
+   c. Stage 3
+   d. Stage 4
+
+2. Which measure represents the average number of children a woman would
+   bear over her lifetime at current age-specific fertility rates?
+
+   a. Crude Birth Rate
+   b. Total Fertility Rate
+   c. Net Reproduction Rate
+   d. Crude Death Rate
+
+3. The key difference between Gross Reproduction Rate (GRR) and Net
+   Reproduction Rate (NRR) is that NRR additionally accounts for:
+
+   a. Male births
+   b. Mortality — the probability daughters survive to childbearing age
+   c. Migration
+   d. Marriage age
+
+4. India launched its national family planning programme in:
+
+   a. 1946
+   b. 1952
+   c. 1966
+   d. 2000
+
+5. Following the coercive sterilization controversies of the Emergency
+   period, India's 1977 population policy shift was to:
+
+   a. Increase government targets for sterilization
+   b. Rule out compulsion and make the programme purely voluntary
+   c. End the family planning programme entirely
+   d. Transfer family planning to state governments only
+
+6. A couple who has completed their desired family size and wants a
+   permanent method would most likely choose:
+
+   a. Oral contraceptive pills
+   b. An intrauterine device (IUD)
+   c. Tubectomy or vasectomy
+   d. The lactational amenorrhoea method
+
+7. From 1941 onward, the Indian census method is officially described as:
+
+   a. A one-night de facto count
+   b. A pure de jure householder-filled census
+   c. The extended (modified) de facto canvasser method
+   d. A non-synchronous count, with each province counted in a different year
+
+8. Compared with Census 2011, what is new in Census 2027?
+
+   a. A switch from de facto to de jure counting
+   b. A single-night count
+   c. Digital data collection with online self-enumeration, and caste counted for the first time since 1931
+   d. Dropping the house-listing phase
+
+9. India's total fertility rate in NFHS-6 (2023–24) was
+
+   a. 2.0
+   b. 1.2
+   c. 2.7
+   d. 3.4
+
+10. The Pearl index expresses contraceptive failure as
+
+    a. Pregnancies per 100 couples ever using the method
+    b. Failures per 1000 women
+    c. Live births per 100 acts of intercourse
+    d. Failures per 100 woman-years of exposure
+
+11. Centchroman (Chhaya), the non-steroidal oral pill in the national programme, is taken
+
+    a. Daily for 21 days
+    b. Twice a week for three months, then once a week
+    c. Only after intercourse
+    d. Once a month
+
+12. A net reproduction rate of 1 means that
+
+    a. Each woman has one child
+    b. Birth rate equals one per thousand
+    c. Each generation of mothers exactly replaces itself
+    d. Population growth is zero immediately
+
+13. The stage of the demographic cycle with a high birth rate and a rapidly falling death rate is
+
+    a. High stationary
+    b. Early expanding
+    c. Low stationary
+    d. Late expanding
+
+14. The dependency ratio relates the population aged under 15 and 65 and over to the population aged
+
+    a. 15 to 64 years
+    b. 15 to 44 years
+    c. 20 to 59 years
+    d. 25 to 70 years
+
+15. The general fertility rate uses as its denominator
+
+    a. Married women only
+    b. All women of all ages
+    c. Mid-year female population aged 15–49 years
+    d. Total mid-year population
+
+16. Under the MTP Act as amended in 2021, termination up to 20 weeks requires the opinion of
+
+    a. Two registered medical practitioners
+    b. A magistrate
+    c. A Medical Board
+    d. One registered medical practitioner
+
+17. The Copper T 380A is effective for up to
+
+    a. 15 years
+    b. 3 years
+    c. 5 years
+    d. 10 years
+
+18. The most effective method of emergency contraception among the following is
+
+    a. A single condom
+    b. Withdrawal
+    c. A copper IUCD inserted within 5 days
+    d. Lactational amenorrhoea
+
+19. The National Population Policy 2000 set the long-term objective of a stable population by
+
+    a. 2070
+    b. 2045
+    c. 2015
+    d. 2030
+
+**B. Multiple Correct Answer (MCMA) — select all that apply**
+
+20. Which are spacing methods of contraception?
+
+    a. Vasectomy
+    b. Tubectomy
+    c. Condom
+    d. Injectable DMPA
+    e. Copper IUCD
+
+21. Which are conditions for the lactational amenorrhoea method to be reliable?
+
+    a. Mother is above 35 years
+    b. Exclusive or near-exclusive breastfeeding
+    c. Infant takes complementary feeds
+    d. Mother's periods have not returned
+    e. Infant less than 6 months old
+
+**C. Assertion–Reason (A-R)**
+
+22. **Assertion (A):** The injectable contraceptive DMPA is given every three months. 
+    
+    **Reason (R):** Its action depends on a sustained release of progestogen that suppresses ovulation.
+
+    a. Both A and R are true, and R is the correct explanation of A
+    b. Both A and R are true, but R is NOT the correct explanation of A
+    c. A is true, R is false
+    d. A is false, R is true
+
+### Answers
+
+**MCQs:** 1-b, 2-b, 3-b, 4-b, 5-b, 6-c, 7-c, 8-c, 9-a, 10-d, 11-b, 12-c, 13-b, 14-a, 15-c, 16-d, 17-d, 18-c, 19-b, 20-cde, 21-bde, 22-a
+
+<!-- qb-expl:start -->
+```{=html}
+<script type="application/json" id="qb-expl">{"inthedemographictransitionmodelrapidpopulationgrowthoccursprimarilyduringwhichstage":"In Stage 2, the death rate falls (due to improved sanitation and medicine) while the birth rate remains high, producing rapid population growth.","whichmeasurerepresentstheaveragenumberofchildrenawomanwouldbearoverherlifetimeatcurrentagespecificfertilityrates":"Total Fertility Rate (TFR) is defined as the average number of children a woman would have if she experienced the current age-specific fertility rates throughout her reproductive years.","thekeydifferencebetweengrossreproductionrategrrandnetreproductionratenrristhatnrradditionallyaccountsfor":"NRR refines GRR by adjusting for survival probability, while GRR simply counts daughters born without regard to whether they survive to reproductive age.","indialauncheditsnationalfamilyplanningprogrammein":"India launched its family planning programme in 1952, becoming the first country in the world to adopt an official national programme.","followingthecoercivesterilizationcontroversiesoftheemergencyperiodindias1977populationpolicyshiftwasto":"The 1977 policy shift explicitly ruled out compulsion, making participation in family planning voluntary — a lasting change to Indian population policy.","acouplewhohascompletedtheirdesiredfamilysizeandwantsapermanentmethodwouldmostlikelychoose":"Tubectomy and vasectomy are terminal (permanent) methods, suited to couples who have completed childbearing -- distinct from spacing methods like pills, IUDs, or condoms, which are temporary and reversible.","from1941onwardtheindiancensusmethodisofficiallydescribedas":"Since 1941 there is no single census night. People are assigned by normal residence over an enumeration period and the count is updated to the census moment, which the Census of India calls the extended de facto canvasser method.","comparedwithcensus2011whatisnewincensus2027":"The counting rules (extended de facto, two phases) are unchanged. What is new is smartphone-app enumeration, online self-enumeration, and caste in the decennial census.","indiastotalfertilityrateinnfhs6202324was":"NFHS-6 reports 2.0, unchanged from NFHS-5 and below the replacement level of 2.1.","thepearlindexexpressescontraceptivefailureas":"A lower Pearl index means a more effective method.","centchromanchhayathenonsteroidaloralpillinthenationalprogrammeistaken":"Ormeloxifene is a selective oestrogen receptor modulator.","anetreproductionrateof1meansthat":"NRR of 1 is replacement-level reproduction after allowing for female mortality.","thestageofthedemographiccyclewithahighbirthrateandarapidlyfallingdeathrateis":"Population grows fastest as death rates fall before birth rates.","thedependencyratiorelatesthepopulationagedunder15and65andovertothepopulationaged":"It is expressed per 100 of the working-age group.","thegeneralfertilityrateusesasitsdenominator":"The crude birth rate uses the total population.","underthemtpactasamendedin2021terminationupto20weeksrequirestheopinionof":"Two opinions are needed from 20 to 24 weeks for specified categories.","thecoppert380aiseffectiveforupto":"The Cu 375 is used for up to 5 years.","themosteffectivemethodofemergencycontraceptionamongthefollowingis":"Levonorgestrel 1.5 mg is used within 72 hours.","thenationalpopulationpolicy2000setthelongtermobjectiveofastablepopulationby":"The date was later discussed as needing revision.","whicharespacingmethodsofcontraception":"Vasectomy and tubectomy are terminal methods.","whichareconditionsforthelactationalamenorrhoeamethodtobereliable":"All three of the first conditions must be met.","assertionatheinjectablecontraceptivedmpaisgiveneverythreemonthsreasonritsactiondependsonasustainedreleaseofprogestogenthatsuppressesovulation":"The depot lasts about three months, hence the interval."}</script>
+```
+<!-- qb-expl:end -->

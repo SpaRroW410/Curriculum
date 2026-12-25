@@ -421,6 +421,237 @@ out of stock would be classified, under VED analysis, as:
 
 ---
 
+<!-- qb-new:start -->
+
+## Self-Check: Question 8 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 8
+
+India's National List of Essential Medicines currently in force (2022 edition) contains
+
+- 1000 medicines
+- 250 medicines
+- 523 medicines
+- [384 medicines]{.correct data-explanation="NLEM 2022 lists 384 medicines; it had not been revised up to December 2026."}
+:::
+
+---
+
+## Self-Check: Question 9 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 9
+
+In ABC analysis, "A" items are those which
+
+- [Are few in number but account for most of the annual expenditure]{.correct data-explanation="ABC analysis ranks items by annual consumption value; VED ranks them by criticality."}
+- Are life-saving
+- Have the longest lead time
+- Move fastest off the shelf
+:::
+
+---
+
+## Self-Check: Question 10 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 10
+
+In VED analysis, the letters stand for
+
+- Valuable, expensive and durable
+- [Vital, essential and desirable]{.correct data-explanation="VED classifies drugs by how serious their absence would be."}
+- Verified, expired and damaged
+- Volume, economy and demand
+:::
+
+---
+
+## Self-Check: Question 11 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 11
+
+The price ceiling of scheduled formulations in India is fixed by the
+
+- Indian Pharmacopoeia Commission
+- Indian Council of Medical Research
+- [National Pharmaceutical Pricing Authority]{.correct data-explanation="NPPA implements the Drugs (Prices Control) Order, 2013."}
+- Drugs Controller General of India
+:::
+
+---
+
+## Self-Check: Question 12 {background-color="#FDE8E8"}
+
+🧡 **QUESTION (select ALL that apply)**
+
+::: {.quiz-question .quiz-multiple}
+### Question 12
+
+Which are examples of irrational use of medicines?
+
+- Choosing the drug from the essential medicines list
+- [Prescribing several drugs where one would do]{.correct data-explanation="Over-use, unnecessary injections and polypharmacy are the classic forms."}
+- [Injections when oral treatment is adequate]{.correct}
+- Oral rehydration solution for acute watery diarrhoea
+- [Antibiotics for an uncomplicated viral cold]{.correct}
+:::
+
+---
+
+## Self-Check: Question 13 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 13
+
+**Assertion (A):** Generic medicines usually cost less than branded medicines.
+
+**Reason (R):** Generic manufacturers do not repeat the original discovery research and compete on price.
+
+- [Both A and R are true, and R is the correct explanation of A]{.correct data-explanation="Lower research and marketing costs with competition explain the price difference."}
+- Both A and R are true, but R is NOT the correct explanation of A
+- A is true, R is false
+- A is false, R is true
+:::
+
+---
+
+## Self-Check: Question 14 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 14
+
+Essential medicines are defined by WHO as those that
+
+- Are used only in tertiary hospitals
+- Are under patent
+- Are the cheapest available
+- [Satisfy the priority health care needs of the population]{.correct data-explanation="Selection considers disease prevalence, efficacy, safety and comparative cost-effectiveness."}
+:::
+
+---
+
+## Self-Check: Question 15 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 15
+
+The WHO Model List of Essential Medicines was first published in
+
+- 1995
+- 1948
+- [1977]{.correct data-explanation="The first list appeared in 1977 and it is revised about every two years."}
+- 2005
+:::
+
+---
+
+## Self-Check: Question 16 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 16
+
+Buffer stock is
+
+- [The reserve kept to meet unexpected demand or delay in supply]{.correct data-explanation="It protects against stock-outs during the lead time."}
+- The total annual requirement
+- The quantity ordered each time
+- Stock that has expired
+:::
+
+---
+
+## Self-Check: Question 17 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 17
+
+Lead time in inventory management is the interval between
+
+- Manufacture and expiry
+- [Placing an order and receiving the supply]{.correct data-explanation="A longer lead time needs a higher reorder level."}
+- Two physical stock checks
+- Dispensing and consumption
+:::
+
+---
+
+## Self-Check: Question 18 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 18
+
+The FSN analysis classifies items by
+
+- Unit cost
+- Criticality
+- [Rate of consumption or movement]{.correct data-explanation="F, S and N stand for fast-moving, slow-moving and non-moving."}
+- Source of supply
+:::
+
+---
+
+## Self-Check: Question 19 {background-color="#FDE8E8"}
+
+🧡 **QUESTION (select ALL that apply)**
+
+::: {.quiz-question .quiz-multiple}
+### Question 19
+
+Which steps promote rational use of medicines?
+
+- [Prescription audit]{.correct data-explanation="Guidelines, committees, audit and education are core WHO measures."}
+- Free samples from companies to guide prescribing
+- [An active drug and therapeutics committee]{.correct}
+- Selling antibiotics without prescription
+- [Standard treatment guidelines]{.correct}
+:::
+
+---
+
+## Self-Check: Question 20 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 20
+
+**Assertion (A):** An essential medicines list helps to contain cost.
+
+**Reason (R):** It concentrates procurement on a limited number of cost-effective medicines.
+
+- [Both A and R are true, and R is the correct explanation of A]{.correct data-explanation="Pooled procurement of fewer items lowers price and simplifies supply."}
+- Both A and R are true, but R is NOT the correct explanation of A
+- A is true, R is false
+- A is false, R is true
+:::
+
+---
+
+<!-- qb-new:end -->
+
 ## References {background-color="#FFF6DA"}
 
 1. World Health Organization. *WHO Model Lists of Essential Medicines*

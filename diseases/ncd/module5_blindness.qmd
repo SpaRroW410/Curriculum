@@ -183,6 +183,44 @@ School eye-screening programmes under NPCBVI primarily aim to detect:
 
 ---
 
+<!-- qb-new:start -->
+
+## Self-Check: Question 4 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 4
+
+The leading cause of blindness in India is
+
+- Diabetic retinopathy
+- Trachoma
+- [Cataract]{.correct data-explanation="National surveys consistently find cataract to be the largest cause of blindness in people aged 50 years and above."}
+- Glaucoma
+:::
+
+---
+
+## Self-Check: Question 5 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 5
+
+Under the definition adopted by India's programme since 2017, a person is blind when presenting visual acuity in the better eye is
+
+- Less than 6/12
+- [Less than 3/60]{.correct data-explanation="India aligned its definition with the WHO cut-off of less than 3/60 in the better eye."}
+- Less than 6/18
+- Less than 6/60
+:::
+
+---
+
+<!-- qb-new:end -->
+
 ## References {background-color="#FFF6DA"}
 
 1. National Programme for Control of Blindness and Visual Impairment

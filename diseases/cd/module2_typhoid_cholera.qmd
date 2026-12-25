@@ -291,6 +291,44 @@ and:
 
 ---
 
+<!-- qb-new:start -->
+
+## Self-Check: Question 5 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 5
+
+The most sensitive method to confirm typhoid fever in the first week of illness among the following is
+
+- [Blood culture]{.correct data-explanation="Blood culture yield is highest in the first week; stool and urine cultures become positive later."}
+- Stool culture
+- Widal test
+- Urine culture
+:::
+
+---
+
+## Self-Check: Question 6 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 6
+
+The single most important step in treating a patient with cholera is
+
+- Antimotility drugs
+- Cholera vaccine
+- Fasting until diarrhoea stops
+- [Prompt replacement of fluid and electrolytes]{.correct data-explanation="Death is from dehydration, so rehydration comes first; antibiotics only shorten illness."}
+:::
+
+---
+
+<!-- qb-new:end -->
+
 ## References {background-color="#FFF6DA"}
 
 1. World Health Organization. *Typhoid Fever Vaccines: WHO Position

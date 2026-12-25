@@ -9,26 +9,16 @@ It also makes sure each bank's YAML loads assets/qb_test.html.
 Run from the repository root after changing a bank or a deck:   python3 tools/qb_explanations.py
 Then re-render the bank pages with Quarto.
 """
+import glob
 import html
 import json
 import re
 import sys
 
-BANKS = [
-    "foundations/man-and-medicine-question-bank.qmd",
-    "foundations/concept-health-disease-question-bank.qmd",
-    "foundations/epidemiology-question-bank.qmd",
-    "global/aetcom-question-bank.qmd",
-]
-DECKS = [
-    "foundations/man-and-medicine.qmd",
-    "foundations/concept-health-disease.qmd",
-    "foundations/principles-epidemiology.qmd",
-    "foundations/epidemiologic-methods.qmd",
-    "foundations/screening.qmd",
-    "diseases/communicable-diseases.qmd",
-    "global/aetcom.qmd",
-]
+BANKS = sorted(glob.glob("*/*question-bank.qmd"))
+DECKS = sorted(f for f in glob.glob("**/*.qmd", recursive=True)
+               if not f.endswith("question-bank.qmd") and not f.startswith("docs/")
+               and ".quiz-question" in open(f, encoding="utf-8").read())
 START, END = "<!-- qb-expl:start -->", "<!-- qb-expl:end -->"
 INCLUDE = "    include-after-body: ../assets/qb_test.html\n"
 
@@ -42,9 +32,9 @@ def deck_explanations():
     out = {}
     for path in DECKS:
         src = open(path, encoding="utf-8").read()
-        for m in re.finditer(r"::: \{\.quiz-question[^}]*\}\n(.*?)\n:::\n", src, flags=re.S):
-            block = m.group(1)
-            q = re.search(r"^### Question[^\n]*\n\n(.*?)\n\n- ", block, flags=re.S | re.M)
+        for m in re.finditer(r"^::: *\{\.quiz-question[^}]*\}\n(.*?)^:::\s*$", src, flags=re.S | re.M):
+            block = re.sub(r"^### [^\n]*\n", "", m.group(1).lstrip("\n"), count=1).strip("\n")
+            q = re.match(r"(.*?)\n\n?- ", block, flags=re.S)
             e = re.findall(r'data-explanation="([^"]*)"', block)
             if q and e:
                 out.setdefault(norm(q.group(1)), html.unescape(e[0]))
@@ -52,12 +42,14 @@ def deck_explanations():
 
 
 def bank_stems(src):
+    """Full stem of every MCQ: from "N. " up to the first lettered option."""
     stems = []
     for sec in re.split(r"^## ", src, flags=re.M)[1:]:
         if "### Multiple Choice Questions" not in sec:
             continue
         mc = sec.split("### Multiple Choice Questions", 1)[1].split("### Answers", 1)[0]
-        stems += [norm(m.group(1)) for m in re.finditer(r"^\d+\. (.+)$", mc, flags=re.M)]
+        for m in re.finditer(r"^\d+\. (.*?)\n\s+a\. ", mc, flags=re.M | re.S):
+            stems.append(norm(m.group(1)))
     return stems
 
 

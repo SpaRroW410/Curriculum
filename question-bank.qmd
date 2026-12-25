@@ -16,10 +16,34 @@ shuffled so you can test yourself, or you can read the bank as a document.
 |------|--------|-----:|
 | [Man and Medicine](foundations/man-and-medicine-question-bank.qmd) | Chapter 1 | 53 |
 | [Concept of Health and Disease (CM1)](foundations/concept-health-disease-question-bank.qmd) | Chapter 2 | 81 |
-| [Epidemiology (CM7)](foundations/epidemiology-question-bank.qmd) | Chapters 3, 4, 5 and 6: all 15 CM7 lectures | 287 |
+| [Epidemiology (CM7)](foundations/epidemiology-question-bank.qmd) | Chapters 3–6: all 15 CM7 lectures | 287 |
+| [Selected Communicable Diseases](diseases/cd-question-bank.qmd) | Chapter 6 disease modules | 80 |
+| [Non-Communicable Diseases](diseases/ncd-question-bank.qmd) | Chapter 7 | 54 |
+| [Essential and Counterfeit Medicines](diseases/essential-medicines-question-bank.qmd) | Chapter 8 | 20 |
+| [Nutrition and Health](diseases/nutrition-question-bank.qmd) | Chapter 9 | 22 |
+| [Mental Health](diseases/mental-health-question-bank.qmd) | Chapter 10 | 18 |
+| [Health Programmes in India](programs/health-programmes-question-bank.qmd) | Chapter 11 | 17 |
+| [Millennium and Sustainable Development Goals](programs/mdg-sdg-question-bank.qmd) | Chapter 12 | 18 |
+| [Demography and Family Planning](programs/demography-question-bank.qmd) | Chapter 13 | 22 |
+| [Preventive Medicine in Obstetrics, Paediatrics and Geriatrics](programs/preventive-medicine-question-bank.qmd) | Chapter 14 | 24 |
+| [Tribal Health in India](programs/tribal-health-question-bank.qmd) | Chapter 15 | 16 |
+| [Environment and Health](environment/environment-question-bank.qmd) | Chapter 16 | 146 |
+| [Hospital Waste Management](environment/waste-management-question-bank.qmd) | Chapter 17 | 18 |
+| [Disaster Management](environment/disaster-management-question-bank.qmd) | Chapter 18 | 17 |
+| [Occupational Health](environment/occupational-health-question-bank.qmd) | Chapter 19 | 18 |
+| [Genetics and Health](environment/genetics-question-bank.qmd) | Chapter 20 | 15 |
+| [Health Information and Basic Medical Statistics](global/health-information-question-bank.qmd) | Chapter 21 | 17 |
+| [Communication for Health Education](global/health-education-question-bank.qmd) | Chapter 22 | 17 |
+| [Medicine and Social Sciences](global/social-sciences-question-bank.qmd) | Chapter 23 | 18 |
+| [Health Planning and Management](global/health-planning-question-bank.qmd) | Chapter 24 | 19 |
+| [Health Care of the Community](global/community-health-question-bank.qmd) | Chapter 25 | 18 |
+| [International Health](global/international-health-question-bank.qmd) | Chapter 26 | 18 |
 | [AETCOM and Health Laws (CM20.4)](global/aetcom-question-bank.qmd) | Chapter 27 | 127 |
+| [Health Talks and Community IEC](global/health-talks-question-bank.qmd) | Chapter 28 | 13 |
+| [Basic Biostatistics](foundations/biostatistics-question-bank.qmd) | Chapter 29 | 22 |
 
-More banks will be added as the other chapters are completed. Chapters
-without a bank have Self-Check questions inside their decks.
+Every chapter now has a bank: **1195 MCQs** in all. Banks for Chapters 7–26, 28
+and 29 are first editions, built from the deck questions and standard and
+official sources; more department questions will be added.
 
 Back to the [Contents](intro.qmd) or the [Topic Index](topic-index.qmd).

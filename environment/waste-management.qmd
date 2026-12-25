@@ -306,6 +306,216 @@ waste must be treated or disposed of within:
 
 ---
 
+<!-- qb-new:start -->
+
+## Self-Check: Question 7 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 7
+
+Under the Bio-Medical Waste Management Rules, 2016, used needles and scalpels are collected in
+
+- Red non-chlorinated bags
+- Blue cardboard boxes
+- Yellow non-chlorinated bags
+- [White translucent puncture-proof containers]{.correct data-explanation="Sharps go into white containers; contaminated glassware goes into blue."}
+:::
+
+---
+
+## Self-Check: Question 8 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 8
+
+Contaminated recyclable plastic such as IV tubing and catheters goes into the
+
+- [Red category]{.correct data-explanation="Red-category waste is autoclaved or microwaved and then sent for recycling."}
+- Yellow category
+- Blue category
+- White category
+:::
+
+---
+
+## Self-Check: Question 9 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 9
+
+Untreated human anatomical waste should not be stored beyond
+
+- 12 hours
+- [48 hours]{.correct data-explanation="The 2016 Rules limit untreated storage to 48 hours."}
+- 7 days
+- 30 days
+:::
+
+---
+
+## Self-Check: Question 10 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 10
+
+The Bio-Medical Waste Management Rules, 2016 are notified under the
+
+- Factories Act, 1948
+- Clinical Establishments Act, 2010
+- [Environment (Protection) Act, 1986]{.correct data-explanation="The Ministry of Environment, Forest and Climate Change notifies and the pollution control boards enforce them."}
+- Epidemic Diseases Act, 1897
+:::
+
+---
+
+## Self-Check: Question 11 {background-color="#FDE8E8"}
+
+🧡 **QUESTION (select ALL that apply)**
+
+::: {.quiz-question .quiz-multiple}
+### Question 11
+
+Which of these belong in the yellow category?
+
+- [Soiled dressings and plaster casts]{.correct data-explanation="Syringes are red-category and glass is blue-category."}
+- Used syringes without needles
+- Glass ampoules that are not contaminated with cytotoxics
+- [Human anatomical waste]{.correct}
+- [Expired cytotoxic drugs]{.correct}
+:::
+
+---
+
+## Self-Check: Question 12 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 12
+
+The approximate proportion of health-care waste that is hazardous, according to WHO, is
+
+- [15%]{.correct data-explanation="About 85% is general non-hazardous waste."}
+- 50%
+- 100%
+- 85%
+:::
+
+---
+
+## Self-Check: Question 13 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 13
+
+The biohazard symbol and labels on waste bags are needed mainly for
+
+- Improving the colour of the bag
+- [Identifying the waste and tracking it safely]{.correct data-explanation="Barcoded labels allow the waste to be traced."}
+- Reducing the weight
+- Calculating the hospital budget
+:::
+
+---
+
+## Self-Check: Question 14 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 14
+
+Autoclaving kills microorganisms mainly by
+
+- Burial
+- Ultraviolet light
+- Dry heat at 1200 degrees
+- [Moist heat under pressure]{.correct data-explanation="Typical cycles run at 121 °C at about 15 psi."}
+:::
+
+---
+
+## Self-Check: Question 15 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 15
+
+Deep burial is permitted only in
+
+- Any private clinic in a city
+- Every district hospital
+- [Rural or remote areas without access to a common treatment facility]{.correct data-explanation="It needs approval from the prescribed authority."}
+- Metropolitan areas
+:::
+
+---
+
+## Self-Check: Question 16 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 16
+
+A health-care worker injured by a used needle should first
+
+- Ignore it if the patient looks healthy
+- Wait for symptoms
+- [Wash the site with soap and water and report]{.correct data-explanation="Then assess the source and start post-exposure prophylaxis if indicated."}
+- Squeeze the wound hard and apply bleach
+:::
+
+---
+
+## Self-Check: Question 17 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 17
+
+Vaccination strongly advised for health-care workers who handle biomedical waste is against
+
+- [Hepatitis B and tetanus]{.correct data-explanation="The 2016 Rules require immunisation of staff."}
+- Yellow fever and typhoid
+- Japanese encephalitis and plague
+- Rabies and cholera
+:::
+
+---
+
+## Self-Check: Question 18 {background-color="#FDE8E8"}
+
+🧡 **QUESTION (select ALL that apply)**
+
+::: {.quiz-question .quiz-multiple}
+### Question 18
+
+Which are the responsibilities of an occupier of a health-care facility?
+
+- [Submitting an annual report to the pollution control board]{.correct data-explanation="Occupiers must train, segregate, keep records and report."}
+- Selling untreated plastic to scrap dealers
+- Mixing sharps with general waste
+- [Segregation at source]{.correct}
+- [Training of all staff]{.correct}
+:::
+
+---
+
+<!-- qb-new:end -->
+
 ## References {background-color="#FFF6DA"}
 
 1. Ministry of Environment, Forest and Climate Change, Government of

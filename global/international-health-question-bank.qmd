@@ -1,0 +1,195 @@
+---
+title: "International Health (Chapter 26) — Question Bank"
+format:
+  html:
+    include-after-body: ../assets/qb_test.html
+    toc: true
+    toc-depth: 2
+    page-layout: full
+---
+
+# International Health (Chapter 26): Question Bank
+
+Companion to Chapter 26: international organisations, the International Health Regulations and global health security.
+
+Descriptive questions are for written practice. MCQs are followed by a lettered
+answer key; try them before checking. The same 18 MCQs appear as interactive
+Self-Check slides in the deck(s).
+
+**Assertion–reason options:** a. Both A and R are true, and R is the correct
+explanation of A · b. Both A and R are true, but R is NOT the correct
+explanation of A · c. A is true, R is false · d. A is false, R is true.
+
+------------------------------------------------------------------------
+
+## International health
+
+*CM18 · slides and interactive versions: [open the deck](international-health.qmd)*
+
+### Descriptive Questions
+
+**Long Essay**
+
+1. Describe the structure and functions of the World Health Organization.
+
+**Short Essay**
+
+2. Describe the International Health Regulations (2005) and the 2024 amendments.
+3. Describe the role of UNICEF and other UN agencies in health.
+
+**Short Notes**
+
+4. Public health emergency of international concern
+5. WHO Pandemic Agreement
+6. Gavi
+
+**Reasoning**
+
+7. Why do diseases need international regulations and not only national laws?
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. India falls under which WHO regional office?
+
+   a. WHO-AFRO
+   b. WHO-SEARO
+   c. WHO-EURO
+   d. WHO-EMRO
+
+2. The International Health Regulations (2005) primarily aim to:
+
+   a. Set global drug prices
+   b. Prevent, control, and respond to the international spread of disease while minimizing unnecessary trade/travel interference
+   c. Fund national health insurance schemes
+   d. Replace national immunization programmes
+
+3. Which organization is primarily known for procuring the majority of
+   vaccine commodities used in global immunization support programmes?
+
+   a. World Bank
+   b. UNICEF
+   c. Global Fund
+   d. WHO Regional Office
+
+4. Global health security, as formally linked by a 2001 World Health
+   Assembly resolution, is most closely associated with:
+
+   a. National drug pricing policy
+   b. Epidemic alert and response across borders
+   c. Hospital accreditation standards
+   d. Individual patient consent laws
+
+5. A Public Health Emergency of International Concern (PHEIC) is formally
+   declared by:
+
+   a. The United Nations Security Council
+   b. The affected country's health ministry
+   c. The WHO Director-General, on advice from an Emergency Committee
+   d. The World Bank
+
+6. World Health Day, 7 April, marks
+
+   a. The signing of the Alma-Ata Declaration
+   b. The day the WHO constitution came into force in 1948
+   c. The founding of the United Nations
+   d. The eradication of smallpox
+
+7. The regional office of WHO for South-East Asia is located in
+
+   a. Bangkok
+   b. Dhaka
+   c. Colombo
+   d. New Delhi
+
+8. The amendments to the International Health Regulations that entered into force on 19 September 2025 introduced the alert level called
+
+   a. Pandemic emergency
+   b. Global red alert
+   c. Level 3 disaster
+   d. Phase 6
+
+9. The WHO Pandemic Agreement was adopted by the World Health Assembly in
+
+   a. September 2015
+   b. January 2023
+   c. May 2025
+   d. May 2020
+
+10. The supreme decision-making body of WHO is the
+
+    a. Secretariat
+    b. World Health Assembly
+    c. Executive Board
+    d. UN Security Council
+
+11. The number of regional offices of WHO is
+
+    a. Four
+    b. Ten
+    c. Six
+    d. Eight
+
+12. The International Labour Organization is mainly concerned with
+
+    a. Child survival
+    b. Food standards
+    c. Refugees
+    d. Working conditions and workers' welfare
+
+13. Codex Alimentarius standards are set jointly by WHO and
+
+    a. FAO
+    b. ILO
+    c. UNICEF
+    d. World Bank
+
+14. Which agency has the eradication of hunger and improvement of agriculture as its chief aim?
+
+    a. UNESCO
+    b. UNDP
+    c. UNFPA
+    d. FAO
+
+15. Under the IHR (2005), a potential public health emergency of international concern is assessed with a decision instrument in Annex
+
+    a. 2
+    b. 7
+    c. 9
+    d. 1
+
+16. The agency that supplies population and reproductive health support is
+
+    a. UNHCR
+    b. UNFPA
+    c. WFP
+    d. ILO
+
+**B. Multiple Correct Answer (MCMA) — select all that apply**
+
+17. Which require notification or assessment under the IHR (2005) decision instrument?
+
+    a. SARS
+    b. Smallpox
+    c. Human influenza caused by a new subtype
+    d. Poliomyelitis due to wild poliovirus
+    e. Seasonal common cold
+
+18. Which are non-governmental or philanthropic actors in global health?
+
+    a. UN General Assembly
+    b. Bill & Melinda Gates Foundation (now the Gates Foundation)
+    c. Rockefeller Foundation
+    d. World Health Assembly
+    e. Red Cross movement
+
+### Answers
+
+**MCQs:** 1-b, 2-b, 3-b, 4-b, 5-c, 6-b, 7-d, 8-a, 9-c, 10-b, 11-c, 12-d, 13-a, 14-d, 15-a, 16-b, 17-abcd, 18-bce
+
+<!-- qb-expl:start -->
+```{=html}
+<script type="application/json" id="qb-expl">{"indiafallsunderwhichwhoregionaloffice":"India falls under WHO's South-East Asia Regional Office (SEARO), one of WHO's six regional offices.","theinternationalhealthregulations2005primarilyaimto":"IHR (2005)'s explicit purpose is a proportionate public health response to international disease spread, avoiding unnecessary interference with international traffic and trade.","whichorganizationisprimarilyknownforprocuringthemajorityofvaccinecommoditiesusedinglobalimmunizationsupportprogrammes":"UNICEF centrally procures the large majority of vaccine commodities distributed through programmes like Gavi's support.","globalhealthsecurityasformallylinkedbya2001worldhealthassemblyresolutionismostcloselyassociatedwith":"The 2001 WHA resolution 'Global health security: epidemic alert and response' formally linked health security to preventing cross-border spread of communicable disease.","apublichealthemergencyofinternationalconcernpheicisformallydeclaredby":"Under IHR (2005), the WHO Director-General declares a PHEIC based on advice from an Emergency Committee of independent experts -- the mechanism that triggers coordinated international response and WHO Temporary Recommendations.","worldhealthday7aprilmarks":"It is celebrated every year with a theme.","theregionalofficeofwhoforsoutheastasiaislocatedin":"India belongs to the South-East Asia Region.","theamendmentstotheinternationalhealthregulationsthatenteredintoforceon19september2025introducedthealertlevelcalled":"It is a level above a public health emergency of international concern.","thewhopandemicagreementwasadoptedbytheworldhealthassemblyin":"It will open for signature after the annex on pathogen access and benefit sharing is adopted.","thesupremedecisionmakingbodyofwhoisthe":"The Executive Board and Secretariat carry out its decisions.","thenumberofregionalofficesofwhois":"Africa, Americas, South-East Asia, Europe, Eastern Mediterranean and Western Pacific.","theinternationallabourorganizationismainlyconcernedwith":"It is based in Geneva.","codexalimentariusstandardsaresetjointlybywhoand":"They protect consumer health and fair trade.","whichagencyhastheeradicationofhungerandimprovementofagricultureasitschiefaim":"FAO was established in 1945.","undertheihr2005apotentialpublichealthemergencyofinternationalconcernisassessedwithadecisioninstrumentinannex":"Annex 1 sets core capacities.","theagencythatsuppliespopulationandreproductivehealthsupportis":"UNFPA began operations in 1969.","whichrequirenotificationorassessmentundertheihr2005decisioninstrument":"These four are always notifiable; other events are assessed with the decision instrument.","whicharenongovernmentalorphilanthropicactorsinglobalhealth":"The last two are intergovernmental bodies."}</script>
+```
+<!-- qb-expl:end -->

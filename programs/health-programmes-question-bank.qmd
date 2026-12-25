@@ -1,0 +1,194 @@
+---
+title: "Health Programmes in India (Chapter 11) — Question Bank"
+format:
+  html:
+    include-after-body: ../assets/qb_test.html
+    toc: true
+    toc-depth: 2
+    page-layout: full
+---
+
+# Health Programmes in India (Chapter 11): Question Bank
+
+Companion to Chapter 11: the National Health Mission, National Health Policy 2017 and Ayushman Bharat.
+
+Descriptive questions are for written practice. MCQs are followed by a lettered
+answer key; try them before checking. The same 17 MCQs appear as interactive
+Self-Check slides in the deck(s).
+
+**Assertion–reason options:** a. Both A and R are true, and R is the correct
+explanation of A · b. Both A and R are true, but R is NOT the correct
+explanation of A · c. A is true, R is false · d. A is false, R is true.
+
+------------------------------------------------------------------------
+
+## National programmes, policy and financing
+
+*CM8 · slides and interactive versions: [open the deck](health-programmes.qmd)*
+
+### Descriptive Questions
+
+**Long Essay**
+
+1. Describe the National Health Mission: its goals, components and institutional mechanisms.
+
+**Short Essay**
+
+2. Describe the two pillars of Ayushman Bharat.
+3. Compare vertical and horizontal programme designs.
+
+**Short Notes**
+
+4. National Health Policy 2017 targets
+5. Village Health, Sanitation and Nutrition Committee
+6. Rogi Kalyan Samiti
+
+**Reasoning**
+
+7. Why is public health expenditure linked to out-of-pocket spending?
+
+**Case Scenario**
+
+8. A family without any insurance spends heavily on a parent's cardiac surgery. a. Which scheme could have covered them and how is eligibility decided? b. What is the annual cover? c. Which services remain the responsibility of Ayushman Arogya Mandirs?
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. The National Health Mission (NHM) unified which two sub-missions in
+   2013?
+
+   a. ICDS and POSHAN Abhiyaan
+   b. NMHP and DMHP
+   c. NRHM and NUHM
+   d. PM-JAY and HWCs
+
+2. Which pillar of Ayushman Bharat provides financial protection for
+   secondary and tertiary hospitalization?
+
+   a. Health and Wellness Centres
+   b. Pradhan Mantri Jan Arogya Yojana (PM-JAY)
+   c. ASHA workers
+   d. RMNCH+A
+
+3. The "+A" in RMNCH+A specifically adds which life stage as a distinct
+   focus?
+
+   a. Infancy
+   b. Adolescence
+   c. Old age
+   d. Fetal life
+
+4. A single programme delivering maternal care, NCD screening, and
+   nutrition support through the same primary health worker and facility is
+   best described as:
+
+   a. A vertical programme
+   b. A horizontally integrated programme
+   c. An emergency response programme
+   d. A tertiary-care-only programme
+
+5. National Health Policy 2017 set a target of raising public health
+   expenditure to what share of GDP by 2025?
+
+   a. 1%
+   b. 2.5%
+   c. 5%
+   d. 10%
+
+6. The National Health Policy 2017 aims to raise public health expenditure to
+
+   a. 5% of GDP by 2025
+   b. 2.5% of GDP by 2025
+   c. 6% of GDP by 2030
+   d. 1% of GDP by 2020
+
+7. The annual health cover per family under Ayushman Bharat PM-JAY is
+
+   a. Rs 5 lakh
+   b. Rs 10 lakh
+   c. Rs 1 lakh
+   d. Rs 3 lakh
+
+8. In 2024, PM-JAY was extended to all citizens aged
+
+   a. 50 years and above
+   b. 80 years and above only in rural areas
+   c. 70 years and above irrespective of income
+   d. 60 years and above below the poverty line only
+
+9. The National Urban Health Mission was made a sub-mission of the National Health Mission in
+
+   a. 2020
+   b. 2005
+   c. 2017
+   d. 2013
+
+10. The National Rural Health Mission was launched in
+
+    a. 2002
+    b. 2013
+    c. 2005
+    d. 2017
+
+11. The strategic approach summed up as RMNCH+A was introduced in
+
+    a. 1997
+    b. 2013
+    c. 2018
+    d. 2005
+
+12. Under Janani Shishu Suraksha Karyakram, a pregnant woman delivering in a public health facility is entitled to
+
+    a. Free care only for the first child
+    b. Cash of Rs 6000 only
+    c. Free delivery but paid transport
+    d. Free delivery including caesarean section, drugs, diagnostics, diet and transport
+
+13. Janani Suraksha Yojana is mainly a
+
+    a. Conditional cash transfer to promote institutional delivery
+    b. Nutrition scheme for school children
+    c. Health insurance for the elderly
+    d. Scheme for free spectacles
+
+14. The ambulance toll-free number commonly used for emergency response under the NHM is
+
+    a. 108
+    b. 14416
+    c. 1800
+    d. 1098
+
+15. District health planning under the NHM is consolidated into the
+
+    a. Five-Year Plan
+    b. Census report
+    c. Programme Implementation Plan
+    d. Sample Registration report
+
+**B. Multiple Correct Answer (MCMA) — select all that apply**
+
+16. Which are components of the Ayushman Bharat programme?
+
+    a. Ayushman Arogya Mandirs for comprehensive primary care
+    b. PM-JAY for hospitalisation cover
+    c. Integrated Child Development Services
+    d. Mid-day meal scheme
+
+17. Which are free services under Rashtriya Bal Swasthya Karyakram screening?
+
+    a. Screening for cataract in the elderly
+    b. Screening for deficiencies
+    c. Screening for developmental delays
+    d. Screening for prostate cancer
+    e. Screening for defects at birth
+
+### Answers
+
+**MCQs:** 1-c, 2-b, 3-b, 4-b, 5-b, 6-b, 7-a, 8-c, 9-d, 10-c, 11-b, 12-d, 13-a, 14-a, 15-c, 16-ab, 17-bce
+
+<!-- qb-expl:start -->
+```{=html}
+<script type="application/json" id="qb-expl">{"thenationalhealthmissionnhmunifiedwhichtwosubmissionsin2013":"NHM brought the National Rural Health Mission (2005) and National Urban Health Mission together under one unified governance structure in 2013.","whichpillarofayushmanbharatprovidesfinancialprotectionforsecondaryandtertiaryhospitalization":"PM-JAY is the second pillar, providing hospitalization cost coverage; HWCs (the first pillar) deliver comprehensive primary care instead.","theainrmnchaspecificallyaddswhichlifestageasadistinctfocus":"The '+A' explicitly adds adolescence as its own distinct life stage within the reproductive-maternal-newborn-child continuum.","asingleprogrammedeliveringmaternalcarencdscreeningandnutritionsupportthroughthesameprimaryhealthworkerandfacilityisbestdescribedas":"Horizontal integration delivers multiple services through the same general health system infrastructure, as opposed to separate vertical, disease-specific programmes.","nationalhealthpolicy2017setatargetofraisingpublichealthexpendituretowhatshareofgdpby2025":"NHP 2017 targets raising public health expenditure to 2.5% of GDP by 2025, from a historically low base -- the financing goal behind the subsequent scale-up of NHM and Ayushman Bharat.","thenationalhealthpolicy2017aimstoraisepublichealthexpenditureto":"The policy set 2.5% of GDP in a time-bound manner by 2025.","theannualhealthcoverperfamilyunderayushmanbharatpmjayis":"PM-JAY covers secondary and tertiary hospitalisation up to Rs 5 lakh per family per year.","in2024pmjaywasextendedtoallcitizensaged":"The extension was approved in September 2024 and launched in October 2024.","thenationalurbanhealthmissionwasmadeasubmissionofthenationalhealthmissionin":"NRHM began in 2005; NUHM was approved in 2013 under the overarching NHM.","thenationalruralhealthmissionwaslaunchedin":"It was launched in April 2005.","thestrategicapproachsummedupasrmnchawasintroducedin":"The \"plus\" stresses adolescence and the continuum of care.","underjananishishusurakshakaryakramapregnantwomandeliveringinapublichealthfacilityisentitledto":"JSSK removes out-of-pocket expenditure for mothers and sick infants.","jananisurakshayojanaismainlya":"It was launched in 2005.","theambulancetollfreenumbercommonlyusedforemergencyresponseunderthenhmis":"102 is used mainly for maternal and child transport.","districthealthplanningunderthenhmisconsolidatedintothe":"States submit annual Programme Implementation Plans for approval.","whicharecomponentsoftheayushmanbharatprogramme":"ICDS and school meals are run by other ministries.","whicharefreeservicesunderrashtriyabalswasthyakaryakramscreening":"RBSK covers the 4 Ds: defects, deficiencies, diseases and developmental delays."}</script>
+```
+<!-- qb-expl:end -->

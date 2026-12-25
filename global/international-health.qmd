@@ -345,6 +345,233 @@ declared by:
 
 ---
 
+<!-- qb-new:start -->
+
+## Self-Check: Question 6 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 6
+
+World Health Day, 7 April, marks
+
+- The signing of the Alma-Ata Declaration
+- [The day the WHO constitution came into force in 1948]{.correct data-explanation="It is celebrated every year with a theme."}
+- The founding of the United Nations
+- The eradication of smallpox
+:::
+
+---
+
+## Self-Check: Question 7 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 7
+
+The regional office of WHO for South-East Asia is located in
+
+- Bangkok
+- Dhaka
+- Colombo
+- [New Delhi]{.correct data-explanation="India belongs to the South-East Asia Region."}
+:::
+
+---
+
+## Self-Check: Question 8 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 8
+
+The amendments to the International Health Regulations that entered into force on 19 September 2025 introduced the alert level called
+
+- [Pandemic emergency]{.correct data-explanation="It is a level above a public health emergency of international concern."}
+- Global red alert
+- Level 3 disaster
+- Phase 6
+:::
+
+---
+
+## Self-Check: Question 9 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 9
+
+The WHO Pandemic Agreement was adopted by the World Health Assembly in
+
+- September 2015
+- January 2023
+- [May 2025]{.correct data-explanation="It will open for signature after the annex on pathogen access and benefit sharing is adopted."}
+- May 2020
+:::
+
+---
+
+## Self-Check: Question 10 {background-color="#FDE8E8"}
+
+🧡 **QUESTION (select ALL that apply)**
+
+::: {.quiz-question .quiz-multiple}
+### Question 10
+
+Which require notification or assessment under the IHR (2005) decision instrument?
+
+- [SARS]{.correct data-explanation="These four are always notifiable; other events are assessed with the decision instrument."}
+- [Smallpox]{.correct}
+- [Human influenza caused by a new subtype]{.correct}
+- [Poliomyelitis due to wild poliovirus]{.correct}
+- Seasonal common cold
+:::
+
+---
+
+## Self-Check: Question 11 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 11
+
+The supreme decision-making body of WHO is the
+
+- Secretariat
+- [World Health Assembly]{.correct data-explanation="The Executive Board and Secretariat carry out its decisions."}
+- Executive Board
+- UN Security Council
+:::
+
+---
+
+## Self-Check: Question 12 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 12
+
+The number of regional offices of WHO is
+
+- Four
+- Ten
+- [Six]{.correct data-explanation="Africa, Americas, South-East Asia, Europe, Eastern Mediterranean and Western Pacific."}
+- Eight
+:::
+
+---
+
+## Self-Check: Question 13 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 13
+
+The International Labour Organization is mainly concerned with
+
+- Child survival
+- Food standards
+- Refugees
+- [Working conditions and workers' welfare]{.correct data-explanation="It is based in Geneva."}
+:::
+
+---
+
+## Self-Check: Question 14 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 14
+
+Codex Alimentarius standards are set jointly by WHO and
+
+- [FAO]{.correct data-explanation="They protect consumer health and fair trade."}
+- ILO
+- UNICEF
+- World Bank
+:::
+
+---
+
+## Self-Check: Question 15 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 15
+
+Which agency has the eradication of hunger and improvement of agriculture as its chief aim?
+
+- UNESCO
+- UNDP
+- UNFPA
+- [FAO]{.correct data-explanation="FAO was established in 1945."}
+:::
+
+---
+
+## Self-Check: Question 16 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 16
+
+Under the IHR (2005), a potential public health emergency of international concern is assessed with a decision instrument in Annex
+
+- [2]{.correct data-explanation="Annex 1 sets core capacities."}
+- 7
+- 9
+- 1
+:::
+
+---
+
+## Self-Check: Question 17 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 17
+
+The agency that supplies population and reproductive health support is
+
+- UNHCR
+- [UNFPA]{.correct data-explanation="UNFPA began operations in 1969."}
+- WFP
+- ILO
+:::
+
+---
+
+## Self-Check: Question 18 {background-color="#FDE8E8"}
+
+🧡 **QUESTION (select ALL that apply)**
+
+::: {.quiz-question .quiz-multiple}
+### Question 18
+
+Which are non-governmental or philanthropic actors in global health?
+
+- UN General Assembly
+- [Bill & Melinda Gates Foundation (now the Gates Foundation)]{.correct data-explanation="The last two are intergovernmental bodies."}
+- [Rockefeller Foundation]{.correct}
+- World Health Assembly
+- [Red Cross movement]{.correct}
+:::
+
+---
+
+<!-- qb-new:end -->
+
 ## References {background-color="#FFF6DA"}
 
 1. World Health Organization. *International Health Regulations (2005)*

@@ -307,6 +307,216 @@ measures covered in the Communicable Diseases chapter?
 
 ---
 
+<!-- qb-new:start -->
+
+## Self-Check: Question 7 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 7
+
+The SDG target for the global maternal mortality ratio by 2030 is less than
+
+- [70 per 100,000 live births]{.correct data-explanation="SDG 3.1."}
+- 100 per 100,000 live births
+- 140 per 100,000 live births
+- 25 per 100,000 live births
+:::
+
+---
+
+## Self-Check: Question 8 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 8
+
+The SDG target for neonatal mortality by 2030 is at least as low as
+
+- 5 per 1000 live births
+- [12 per 1000 live births]{.correct data-explanation="SDG 3.2 asks for neonatal mortality of 12 or lower and under-five mortality of 25 or lower."}
+- 25 per 1000 live births
+- 30 per 1000 live births
+:::
+
+---
+
+## Self-Check: Question 9 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 9
+
+India's maternal mortality ratio for 2022–24, as reported by the Sample Registration System, was
+
+- 45 per 100,000 live births
+- 130 per 100,000 live births
+- 167 per 100,000 live births
+- [87 per 100,000 live births]{.correct data-explanation="It fell from 88 in 2021–23; the SDG target of below 70 is not yet met."}
+:::
+
+---
+
+## Self-Check: Question 10 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 10
+
+The number of targets in the 2030 Agenda for Sustainable Development is
+
+- 232
+- 48
+- [169]{.correct data-explanation="There are 17 goals and 169 targets; 232 was the original number of indicators."}
+- 100
+:::
+
+---
+
+## Self-Check: Question 11 {background-color="#FDE8E8"}
+
+🧡 **QUESTION (select ALL that apply)**
+
+::: {.quiz-question .quiz-multiple}
+### Question 11
+
+Which of the following were Millennium Development Goals?
+
+- [Combat HIV/AIDS, malaria and other diseases]{.correct data-explanation="The last two are SDGs 10 and 13."}
+- Climate action
+- Reduce inequality within and among countries
+- [Reduce child mortality]{.correct}
+- [Improve maternal health]{.correct}
+:::
+
+---
+
+## Self-Check: Question 12 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 12
+
+The Millennium Development Goals were to be achieved by
+
+- 2020
+- [2015]{.correct data-explanation="They were adopted in 2000 with 1990 as the baseline."}
+- 2000
+- 2030
+:::
+
+---
+
+## Self-Check: Question 13 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 13
+
+The Sustainable Development Goals came into effect on
+
+- [1 January 2016]{.correct data-explanation="The UN General Assembly adopted the agenda in September 2015."}
+- 1 April 2020
+- 7 April 2015
+- 1 January 2000
+:::
+
+---
+
+## Self-Check: Question 14 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 14
+
+The SDG target date for ending the epidemics of AIDS, tuberculosis and malaria is
+
+- 2025
+- 2035
+- 2050
+- [2030]{.correct data-explanation="This is target 3.3."}
+:::
+
+---
+
+## Self-Check: Question 15 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 15
+
+Target 3.8 of the SDGs concerns
+
+- Tobacco control
+- Pollution deaths
+- [Universal health coverage]{.correct data-explanation="Road traffic deaths are 3.6 and pollution 3.9."}
+- Road traffic deaths
+:::
+
+---
+
+## Self-Check: Question 16 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 16
+
+Universal health coverage has how many dimensions in the WHO cube?
+
+- [Three]{.correct data-explanation="Population covered, services covered and the share of costs covered."}
+- Four
+- Six
+- Two
+:::
+
+---
+
+## Self-Check: Question 17 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 17
+
+Which SDG is about clean water and sanitation?
+
+- Goal 2
+- Goal 11
+- [Goal 6]{.correct data-explanation="Goal 2 is zero hunger, 5 gender equality and 11 sustainable cities."}
+- Goal 5
+:::
+
+---
+
+## Self-Check: Question 18 {background-color="#FDE8E8"}
+
+🧡 **QUESTION (select ALL that apply)**
+
+::: {.quiz-question .quiz-multiple}
+### Question 18
+
+Which are targets under SDG 3?
+
+- Protect life below water
+- [Strengthen implementation of the WHO Framework Convention on Tobacco Control]{.correct data-explanation="The last two are Goals 1 and 14."}
+- [Halve deaths and injuries from road traffic accidents]{.correct}
+- [Ensure universal access to sexual and reproductive health care services]{.correct}
+- End poverty in all its forms everywhere
+:::
+
+---
+
+<!-- qb-new:end -->
+
 ## References {background-color="#FFF6DA"}
 
 1. World Health Organization. *Millennium Development Goals (MDGs)* —

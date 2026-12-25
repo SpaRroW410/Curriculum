@@ -1,0 +1,24 @@
+%out global/social-sciences-question-bank.qmd
+%title Medicine and Social Sciences (Chapter 23)
+%intro Companion to Chapter 23: sociology, culture, family, socioeconomic status and social security.
+## Social and behavioural sciences in health | global/social-sciences.qmd | CM2
+LE: Describe the social determinants of health with examples from India.
+SE: Describe the types and functions of the family and its role in health and disease.
+SE: Describe the scales used to measure socioeconomic status.
+SN: Sick role
+SN: Culture and health-seeking behaviour
+SN: Social security measures in India
+R: Why does social stratification produce health inequity?
+CS: A mother delays taking her child with fever to the PHC and first visits a local healer. a. Which social and cultural factors may explain this? b. How will you assess them? c. How will you work with the community?
+S: A family consisting of a married couple and their unmarried children is called | A nuclear family | A joint family | An extended three-generation family | A communal family | Joint families have several couples living together with common property.
+S: The Modified Kuppuswamy scale measures socioeconomic status using | Education of the head, occupation of the head and total family monthly income | Land holding and caste only | Per-capita income only | Type of house and ownership of vehicles | The B G Prasad scale uses per-capita monthly income alone.
+S: The B G Prasad classification is based on | Per-capita monthly income | Education of the head of family | Occupation of all members | Total family assets | It is updated using the consumer price index.
+S: The process by which a person learns the culture of a society from childhood is | Socialisation | Acculturation | Stratification | Secularisation | Acculturation is change from contact between cultures.
+M: According to Parsons' sick role, the sick person | *Is exempted from normal social duties | *Is not held responsible for the illness | *Is expected to want to get well | *Is expected to seek competent help | May continue the sick role indefinitely by choice | The role gives two rights and two obligations.
+S: The study of human societies, their structure and institutions is | Sociology | Anthropology | Psychology | Economics | Anthropology studies humankind, including culture and biology.
+S: "Acculturation" means | Change in culture from contact between groups | Learning one's own culture as a child | Ranking of people in society | Rejection of all culture | It can change diet and health behaviour.
+S: The poverty line in India has been estimated chiefly on the basis of | Household consumption expenditure | Height and weight | Number of children | Type of school attended | Expenditure estimates come from household surveys.
+S: A joint family is characterised by | Several married couples sharing a common kitchen and property | A single parent and children | A couple without children | Unrelated persons living together | Authority usually rests with the eldest male.
+S: The social gradient in health means that | Health improves step by step with higher social position | Only the very poorest have worse health | Health is unrelated to income | The rich have worse health | The gradient runs across the whole society.
+S: Folkways that are considered essential to group welfare and carry strong sanctions are | Mores | Customs of dress | Fashions | Fads | Mores carry moral weight.
+M: Which are agents of socialisation? | *Family | *School | *Peer group | A blood test | A census schedule | Mass media are another agent.

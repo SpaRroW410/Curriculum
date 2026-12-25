@@ -1,0 +1,25 @@
+%out diseases/mental-health-question-bank.qmd
+%title Mental Health (Chapter 10)
+%intro Companion to Chapter 10: mental health, mental disorders, substance use, law and programmes.
+## Mental health and mental disorders | diseases/mental-health.qmd | CM15
+LE: Describe the burden of mental disorders in India and the National and District Mental Health Programmes.
+SE: Describe the salient provisions of the Mental Healthcare Act, 2017.
+SE: Apply the levels of prevention to alcohol dependence.
+SN: Warning signals of poor mental health
+SN: Tele-MANAS
+SN: Gatekeeper training for suicide prevention
+R: Why is stigma called a barrier to the public health control of mental illness?
+CS: A college student has stopped attending classes, sleeps poorly and speaks of life not being worth living. a. What will you do first? b. Which services can you refer to? c. How will you involve the family?
+S: Under the Mental Healthcare Act, 2017, a person who attempts suicide is | Presumed to have severe stress and is not to be punished, and is to receive care | Punishable with imprisonment | To be reported to a magistrate | Compulsorily admitted for one year | Section 115 creates this presumption and places a duty on government to provide care and rehabilitation.
+S: The toll-free number of Tele-MANAS is | 14416 | 1075 | 104 | 1098 | Tele-MANAS, launched in October 2022, can be reached at 14416.
+S: The CAGE questionnaire is used to screen for | Alcohol use problems | Depression | Dementia | Anxiety | CAGE asks about cutting down, annoyance, guilt and an eye-opener.
+S: According to the National Mental Health Survey 2015–16, the current prevalence of mental disorders among adults in India was about | 10.6% | 1% | 25% | 40% | The survey found a current morbidity of 10.6% and a lifetime morbidity of 13.7% among adults.
+M: Which are rights guaranteed under the Mental Healthcare Act, 2017? | *Right to make an advance directive | *Right to appoint a nominated representative | *Right to access mental healthcare | Right to be treated without consent in all cases | Right to have records published | The Act is rights-based: access to care, advance directive, nominated representative and confidentiality.
+A: Task-sharing with trained non-specialists is recommended for common mental disorders. | There are too few psychiatrists to meet the need in most low- and middle-income countries. | a | WHO mhGAP is built on this reasoning.
+S: The first National Mental Health Programme of India was launched in | 1982 | 1975 | 1996 | 2014 | The District Mental Health Programme was added in 1996.
+S: The National Mental Health Policy of India was released in | 2014 | 1987 | 2002 | 2022 | It was followed by the Mental Healthcare Act, 2017.
+S: The Act that deals with the offence of possession and trafficking of narcotic drugs is the | NDPS Act, 1985 | Drugs and Cosmetics Act, 1940 | COTPA, 2003 | Mental Healthcare Act, 2017 | The Narcotic Drugs and Psychotropic Substances Act was passed in 1985.
+S: The single most common mental disorder contributing to disability worldwide among the following is | Depression | Schizophrenia | Dementia | Autism | Depression is a leading cause of years lived with disability.
+S: A delusion is | A fixed false belief not shared by the culture and not changed by evidence | A false perception without a stimulus | A misinterpretation of a real stimulus | A lack of motivation | A hallucination is a false perception without a stimulus; an illusion is a misinterpretation.
+S: The AUDIT questionnaire was developed by WHO to identify | Hazardous and harmful alcohol use | Tobacco dependence | Postnatal depression | Cognitive impairment | AUDIT has ten items.
+M: Which are primary prevention measures in mental health? | *Life skills education in schools | *Iodisation of salt | *Good antenatal and intranatal care | Long-term antipsychotic treatment | Vocational rehabilitation | Treatment is secondary and rehabilitation tertiary prevention.

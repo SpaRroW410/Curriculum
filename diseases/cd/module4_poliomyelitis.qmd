@@ -269,6 +269,44 @@ polio, is best explained by:
 
 ---
 
+<!-- qb-new:start -->
+
+## Self-Check: Question 5 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 5
+
+India was certified polio-free by the WHO South-East Asia Region in
+
+- 2012
+- 2011
+- [2014]{.correct data-explanation="The last wild poliovirus case was in January 2011 and the Region was certified in March 2014."}
+- 2016
+:::
+
+---
+
+## Self-Check: Question 6 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 6
+
+Surveillance is considered adequately sensitive when the non-polio AFP rate is at least
+
+- [1 per 100,000 children under 15 years]{.correct data-explanation="The global minimum is 1 per 100,000 aged under 15; India and other countries aim higher, usually 2 or more."}
+- 1 per 1000 children under 5 years
+- 1 per million population
+- 10 per 100,000 adults
+:::
+
+---
+
+<!-- qb-new:end -->
+
 ## References {background-color="#FFF6DA"}
 
 1. World Health Organization. *Polio Eradication and Endgame Strategic

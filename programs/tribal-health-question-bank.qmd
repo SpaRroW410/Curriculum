@@ -1,0 +1,181 @@
+---
+title: "Tribal Health in India (Chapter 15) — Question Bank"
+format:
+  html:
+    include-after-body: ../assets/qb_test.html
+    toc: true
+    toc-depth: 2
+    page-layout: full
+---
+
+# Tribal Health in India (Chapter 15): Question Bank
+
+Companion to Chapter 15: tribal health determinants, sickle cell disease and health services.
+
+Descriptive questions are for written practice. MCQs are followed by a lettered
+answer key; try them before checking. The same 16 MCQs appear as interactive
+Self-Check slides in the deck(s).
+
+**Assertion–reason options:** a. Both A and R are true, and R is the correct
+explanation of A · b. Both A and R are true, but R is NOT the correct
+explanation of A · c. A is true, R is false · d. A is false, R is true.
+
+------------------------------------------------------------------------
+
+## Tribal health and sickle cell disease
+
+*CM · slides and interactive versions: [open the deck](tribal-health.qmd)*
+
+### Descriptive Questions
+
+**Long Essay**
+
+1. Describe the health problems of tribal populations in India and measures to address them.
+
+**Short Essay**
+
+2. Describe the National Sickle Cell Anaemia Elimination Mission.
+
+**Short Notes**
+
+3. Particularly Vulnerable Tribal Groups
+4. PM JANMAN
+
+**Reasoning**
+
+5. Why do the usual population norms for health facilities differ in tribal and hilly areas?
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. Approximately what share of Indians carrying the sickle haemoglobin gene
+   (HbS) are from tribal communities?
+
+   a. 8.6%
+   b. 25%
+   c. 50%
+   d. 73%
+
+2. The National Sickle Cell Anaemia Elimination Mission aims to eliminate
+   sickle cell disease as a public health problem in India by:
+
+   a. 2025
+   b. 2030
+   c. 2047
+   d. 2050
+
+3. India's first comprehensive tribal health report, examining social
+   determinants alongside healthcare infrastructure, was led by:
+
+   a. Sir Joseph Bhore
+   b. Dr. Abhay Bang
+   c. Geoffrey Rose
+   d. John Last
+
+4. Which of the following is a documented structural barrier to healthcare
+   access specific to tribal areas, beyond infrastructure shortages?
+
+   a. Excess of Primary Health Centres
+   b. Geographical isolation and cultural norms not aligned with mainstream health-system practices
+   c. Overuse of tertiary care facilities
+   d. Excess healthcare staffing
+
+5. A person who inherits one normal haemoglobin gene and one HbS gene,
+   and is usually asymptomatic but can pass the gene to offspring, has:
+
+   a. Sickle cell disease (HbSS)
+   b. Sickle cell trait (HbAS)
+   c. G6PD deficiency
+   d. Thalassemia major
+
+6. The National Sickle Cell Anaemia Elimination Mission, launched in 2023, aims to eliminate sickle cell disease as a public health problem by
+
+   a. 2035
+   b. 2047
+   c. 2030
+   d. 2025
+
+7. Under the national norms, the population covered by a Primary Health Centre in hilly and tribal areas is
+
+   a. 20,000
+   b. 120,000
+   c. 5000
+   d. 30,000
+
+8. Sickle cell disease is inherited as
+
+   a. A mitochondrial condition
+   b. An autosomal dominant condition
+   c. An autosomal recessive condition
+   d. An X-linked recessive condition
+
+9. The share of Scheduled Tribes in India's population in the 2011 Census was about
+
+   a. 2%
+   b. 16.6%
+   c. 25%
+   d. 8.6%
+
+10. The screening test commonly used for sickle cell disease in mass campaigns, followed by confirmation, is
+
+    a. Widal test
+    b. Mantoux test
+    c. The solubility test or a point-of-care rapid test
+    d. Bone marrow biopsy
+
+11. The drug used to reduce painful crises in sickle cell disease is
+
+    a. Isoniazid
+    b. Hydroxyurea
+    c. Metformin
+    d. Chloroquine
+
+12. The committee report "Tribal Health in India: Bridging the gap and a roadmap for the future" was submitted in
+
+    a. 2018
+    b. 2023
+    c. 2005
+    d. 1999
+
+13. Sickle cell crisis is precipitated by
+
+    a. A high-protein diet
+    b. Rest
+    c. Vitamin C
+    d. Hypoxia, infection and dehydration
+
+14. Integrated Tribal Development Project areas in India are planned mainly to
+
+    a. Focus development spending where tribal population is concentrated
+    b. Collect census data
+    c. Replace gram panchayats
+    d. Run medical colleges
+
+**B. Multiple Correct Answer (MCMA) — select all that apply**
+
+15. Which statements about sickle cell trait are correct?
+
+    a. Premarital screening and counselling are preventive tools
+    b. The trait turns into disease in adulthood
+    c. Two carriers have a 25% risk of an affected child in each pregnancy
+    d. The person usually has no symptoms
+    e. It spreads through blood contact
+
+16. Which factors commonly limit access to health care in tribal areas?
+
+    a. High density of specialists
+    b. Language and cultural barriers
+    c. Vacant posts of health staff
+    d. Difficult terrain
+    e. Very short travel time to hospitals
+
+### Answers
+
+**MCQs:** 1-d, 2-c, 3-b, 4-b, 5-b, 6-b, 7-a, 8-c, 9-d, 10-c, 11-b, 12-a, 13-d, 14-a, 15-acd, 16-bcd
+
+<!-- qb-expl:start -->
+```{=html}
+<script type="application/json" id="qb-expl">{"approximatelywhatshareofindianscarryingthesicklehaemoglobingenehbsarefromtribalcommunities":"Roughly 73% of Indians with the HbS gene are from tribal communities, even though Scheduled Tribes make up only about 8.6% of India's total population — a striking concentration.","thenationalsicklecellanaemiaeliminationmissionaimstoeliminatesicklecelldiseaseasapublichealthprobleminindiaby":"NSCAEM's target year for elimination is 2047, marking 100 years of India's independence, with universal screening of 7 crore people aged 0-40 as an interim milestone.","indiasfirstcomprehensivetribalhealthreportexaminingsocialdeterminantsalongsidehealthcareinfrastructurewasledby":"The Expert Committee on Tribal Health, led by Dr. Abhay Bang, produced India's first comprehensive tribal health report after a four-year study.","whichofthefollowingisadocumentedstructuralbarriertohealthcareaccessspecifictotribalareasbeyondinfrastructureshortages":"The Xaxa Commission identified geographic isolation, lack of awareness, and cultural norms/beliefs as access barriers distinct from, and in addition to, raw infrastructure shortages.","apersonwhoinheritsonenormalhaemoglobingeneandonehbsgeneandisusuallyasymptomaticbutcanpassthegenetooffspringhas":"Sickle cell trait (HbAS) results from one normal and one HbS gene -- usually asymptomatic, but able to transmit the gene, which is exactly why carrier screening (not symptom-based detection) is needed to catch it.","thenationalsicklecellanaemiaeliminationmissionlaunchedin2023aimstoeliminatesicklecelldiseaseasapublichealthproblemby":"It was launched in July 2023 in Shahdol, Madhya Pradesh.","underthenationalnormsthepopulationcoveredbyaprimaryhealthcentreinhillyandtribalareasis":"Plain areas have one PHC per 30,000; hilly and tribal areas one per 20,000.","sicklecelldiseaseisinheritedas":"A person with one abnormal gene has the trait and is usually well.","theshareofscheduledtribesinindiaspopulationinthe2011censuswasabout":"Scheduled Castes were 16.6%.","thescreeningtestcommonlyusedforsicklecelldiseaseinmasscampaignsfollowedbyconfirmationis":"Confirmation is by haemoglobin electrophoresis or HPLC.","thedrugusedtoreducepainfulcrisesinsicklecelldiseaseis":"It raises fetal haemoglobin.","thecommitteereporttribalhealthinindiabridgingthegapandaroadmapforthefuturewassubmittedin":"It was chaired by Dr Abhay Bang.","sicklecellcrisisisprecipitatedby":"These promote polymerisation of haemoglobin S.","integratedtribaldevelopmentprojectareasinindiaareplannedmainlyto":"They are part of the tribal sub-plan strategy.","whichstatementsaboutsicklecelltraitarecorrect":"Carriers do not progress to disease, but can pass the gene on.","whichfactorscommonlylimitaccesstohealthcareintribalareas":"Remoteness and staff shortage are the usual barriers."}</script>
+```
+<!-- qb-expl:end -->

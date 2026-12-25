@@ -312,6 +312,215 @@ expenditure to what share of GDP by 2025?
 
 ---
 
+<!-- qb-new:start -->
+
+## Self-Check: Question 6 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 6
+
+The National Health Policy 2017 aims to raise public health expenditure to
+
+- 5% of GDP by 2025
+- [2.5% of GDP by 2025]{.correct data-explanation="The policy set 2.5% of GDP in a time-bound manner by 2025."}
+- 6% of GDP by 2030
+- 1% of GDP by 2020
+:::
+
+---
+
+## Self-Check: Question 7 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 7
+
+The annual health cover per family under Ayushman Bharat PM-JAY is
+
+- [Rs 5 lakh]{.correct data-explanation="PM-JAY covers secondary and tertiary hospitalisation up to Rs 5 lakh per family per year."}
+- Rs 10 lakh
+- Rs 1 lakh
+- Rs 3 lakh
+:::
+
+---
+
+## Self-Check: Question 8 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 8
+
+In 2024, PM-JAY was extended to all citizens aged
+
+- 50 years and above
+- 80 years and above only in rural areas
+- [70 years and above irrespective of income]{.correct data-explanation="The extension was approved in September 2024 and launched in October 2024."}
+- 60 years and above below the poverty line only
+:::
+
+---
+
+## Self-Check: Question 9 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 9
+
+The National Urban Health Mission was made a sub-mission of the National Health Mission in
+
+- 2020
+- 2005
+- 2017
+- [2013]{.correct data-explanation="NRHM began in 2005; NUHM was approved in 2013 under the overarching NHM."}
+:::
+
+---
+
+## Self-Check: Question 10 {background-color="#FDE8E8"}
+
+🧡 **QUESTION (select ALL that apply)**
+
+::: {.quiz-question .quiz-multiple}
+### Question 10
+
+Which are components of the Ayushman Bharat programme?
+
+- [Ayushman Arogya Mandirs for comprehensive primary care]{.correct data-explanation="ICDS and school meals are run by other ministries."}
+- [PM-JAY for hospitalisation cover]{.correct}
+- Integrated Child Development Services
+- Mid-day meal scheme
+:::
+
+---
+
+## Self-Check: Question 11 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 11
+
+The National Rural Health Mission was launched in
+
+- 2002
+- 2013
+- [2005]{.correct data-explanation="It was launched in April 2005."}
+- 2017
+:::
+
+---
+
+## Self-Check: Question 12 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 12
+
+The strategic approach summed up as RMNCH+A was introduced in
+
+- 1997
+- [2013]{.correct data-explanation="The &quot;plus&quot; stresses adolescence and the continuum of care."}
+- 2018
+- 2005
+:::
+
+---
+
+## Self-Check: Question 13 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 13
+
+Under Janani Shishu Suraksha Karyakram, a pregnant woman delivering in a public health facility is entitled to
+
+- Free care only for the first child
+- Cash of Rs 6000 only
+- Free delivery but paid transport
+- [Free delivery including caesarean section, drugs, diagnostics, diet and transport]{.correct data-explanation="JSSK removes out-of-pocket expenditure for mothers and sick infants."}
+:::
+
+---
+
+## Self-Check: Question 14 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 14
+
+Janani Suraksha Yojana is mainly a
+
+- [Conditional cash transfer to promote institutional delivery]{.correct data-explanation="It was launched in 2005."}
+- Nutrition scheme for school children
+- Health insurance for the elderly
+- Scheme for free spectacles
+:::
+
+---
+
+## Self-Check: Question 15 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 15
+
+The ambulance toll-free number commonly used for emergency response under the NHM is
+
+- [108]{.correct data-explanation="102 is used mainly for maternal and child transport."}
+- 14416
+- 1800
+- 1098
+:::
+
+---
+
+## Self-Check: Question 16 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 16
+
+District health planning under the NHM is consolidated into the
+
+- Five-Year Plan
+- Census report
+- [Programme Implementation Plan]{.correct data-explanation="States submit annual Programme Implementation Plans for approval."}
+- Sample Registration report
+:::
+
+---
+
+## Self-Check: Question 17 {background-color="#FDE8E8"}
+
+🧡 **QUESTION (select ALL that apply)**
+
+::: {.quiz-question .quiz-multiple}
+### Question 17
+
+Which are free services under Rashtriya Bal Swasthya Karyakram screening?
+
+- Screening for cataract in the elderly
+- [Screening for deficiencies]{.correct data-explanation="RBSK covers the 4 Ds: defects, deficiencies, diseases and developmental delays."}
+- [Screening for developmental delays]{.correct}
+- Screening for prostate cancer
+- [Screening for defects at birth]{.correct}
+:::
+
+---
+
+<!-- qb-new:end -->
+
 ## References {background-color="#FFF6DA"}
 
 1. Ministry of Health & Family Welfare, Government of India. *National

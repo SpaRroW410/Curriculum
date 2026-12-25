@@ -341,6 +341,199 @@ family support, is best described as:
 
 ---
 
+<!-- qb-new:start -->
+
+## Self-Check: Question 5 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 5
+
+When both parents carry an autosomal recessive gene, the chance that a given child is affected is
+
+- [25%]{.correct data-explanation="There is also a 50% chance of a carrier child and 25% of a normal non-carrier."}
+- 100%
+- 50%
+- 75%
+:::
+
+---
+
+## Self-Check: Question 6 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 6
+
+Down syndrome is most commonly caused by
+
+- Deletion of the X chromosome
+- [Trisomy 21 from meiotic non-disjunction]{.correct data-explanation="Risk rises with maternal age."}
+- A single gene mutation
+- Balanced translocation in all cases
+:::
+
+---
+
+## Self-Check: Question 7 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 7
+
+Anti-D immunoglobulin is given to
+
+- Every Rh-positive mother
+- The Rh-positive newborn
+- An already sensitised Rh-negative mother
+- [An Rh-negative mother who has not been sensitised, after delivery of an Rh-positive baby]{.correct data-explanation="It should be given within 72 hours of delivery."}
+:::
+
+---
+
+## Self-Check: Question 8 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 8
+
+"Positive eugenics" means
+
+- Preventing reproduction by force
+- Treating genetic disease with drugs
+- [Encouraging reproduction among those with desirable traits]{.correct data-explanation="Coercive eugenics is rejected on ethical grounds."}
+- Improving the environment of the child
+:::
+
+---
+
+## Self-Check: Question 9 {background-color="#FDE8E8"}
+
+🧡 **QUESTION (select ALL that apply)**
+
+::: {.quiz-question .quiz-multiple}
+### Question 9
+
+Which conditions are X-linked recessive?
+
+- [Duchenne muscular dystrophy]{.correct data-explanation="Huntington disease is autosomal dominant and cystic fibrosis autosomal recessive."}
+- [Red–green colour blindness]{.correct}
+- Cystic fibrosis
+- Huntington disease
+- [Haemophilia A]{.correct}
+:::
+
+---
+
+## Self-Check: Question 10 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 10
+
+The pattern of inheritance in which an affected father passes the gene to all daughters but no sons is
+
+- Autosomal recessive
+- X-linked recessive
+- [X-linked dominant]{.correct data-explanation="Fathers pass their X chromosome only to daughters."}
+- Autosomal dominant
+:::
+
+---
+
+## Self-Check: Question 11 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 11
+
+Klinefelter syndrome has the karyotype
+
+- [47,XXY]{.correct data-explanation="Turner syndrome is 45,X."}
+- 45,X
+- 47,XY,+21
+- 47,XXX
+:::
+
+---
+
+## Self-Check: Question 12 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 12
+
+Phenylketonuria is detected early by
+
+- Urine sugar test at school age
+- [Newborn screening of a heel-prick blood sample]{.correct data-explanation="Early diet control prevents intellectual disability."}
+- Chest radiograph
+- Vision testing
+:::
+
+---
+
+## Self-Check: Question 13 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 13
+
+Chorionic villus sampling is usually done at
+
+- 4 to 6 weeks
+- 24 to 28 weeks
+- 34 to 36 weeks
+- [10 to 13 weeks of gestation]{.correct data-explanation="Amniocentesis is usually after 15 weeks."}
+:::
+
+---
+
+## Self-Check: Question 14 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 14
+
+The law that prohibits prenatal sex determination in India is the
+
+- Mental Healthcare Act, 2017
+- MTP Act, 1971
+- [PC-PNDT Act, 1994]{.correct data-explanation="It was amended in 2003 to include preconception techniques."}
+- Clinical Establishments Act, 2010
+:::
+
+---
+
+## Self-Check: Question 15 {background-color="#FDE8E8"}
+
+🧡 **QUESTION (select ALL that apply)**
+
+::: {.quiz-question .quiz-multiple}
+### Question 15
+
+Which measures reduce the burden of genetic disorders?
+
+- [Discouraging consanguineous marriage where risk is high]{.correct data-explanation="These are preventive genetic measures."}
+- [Carrier screening in high-risk groups]{.correct}
+- [Genetic counselling]{.correct}
+- Sex selection for all births
+- Routine radiation of parents
+:::
+
+---
+
+<!-- qb-new:end -->
+
 ## References {background-color="#FFF6DA"}
 
 1. NCBI Bookshelf. *Understanding Genetics — Inheritance Patterns*.
