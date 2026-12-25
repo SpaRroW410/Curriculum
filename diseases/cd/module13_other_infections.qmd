@@ -318,6 +318,44 @@ associated with which disease?
 
 ---
 
+<!-- qb-new:start -->
+
+## Self-Check: Question 5 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 5
+
+Under the Universal Immunisation Programme, the Td vaccine given to pregnant women protects against
+
+- [Tetanus and diphtheria]{.correct data-explanation="Td replaced tetanus toxoid to maintain protection against diphtheria as well."}
+- Diphtheria and tuberculosis
+- Tetanus and pertussis
+- Tetanus and typhoid
+:::
+
+---
+
+## Self-Check: Question 6 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 6
+
+A child with measles should receive, as part of case management,
+
+- Aciclovir
+- Routine corticosteroids
+- [Vitamin A supplementation]{.correct data-explanation="Vitamin A reduces complications and deaths in measles."}
+- Iron therapy during fever
+:::
+
+---
+
+<!-- qb-new:end -->
+
 ## References {background-color="#FFF6DA"}
 
 1. Government of India, Universal Immunization Programme — MR vaccine,

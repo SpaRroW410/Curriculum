@@ -1,0 +1,238 @@
+---
+title: "Nutrition and Health (Chapter 9) — Question Bank"
+format:
+  html:
+    include-after-body: ../assets/qb_test.html
+    toc: true
+    toc-depth: 2
+    page-layout: full
+---
+
+# Nutrition and Health (Chapter 9): Question Bank
+
+Companion to Chapter 9: nutrients, deficiency and excess, assessment, food safety and programmes.
+
+Descriptive questions are for written practice. MCQs are followed by a lettered
+answer key; try them before checking. The same 22 MCQs appear as interactive
+Self-Check slides in the deck(s).
+
+**Assertion–reason options:** a. Both A and R are true, and R is the correct
+explanation of A · b. Both A and R are true, but R is NOT the correct
+explanation of A · c. A is true, R is false · d. A is false, R is true.
+
+------------------------------------------------------------------------
+
+## Nutrients and balanced diet
+
+*CM5 · slides and interactive versions: [open the deck](nutrition.qmd)*
+
+### Descriptive Questions
+
+**Long Essay**
+
+1. Describe protein-energy malnutrition: its causes, clinical forms, assessment and prevention.
+2. Describe nutritional anaemia in India and the Anaemia Mukt Bharat strategy.
+
+**Short Essay**
+
+3. Describe the methods of nutritional assessment of a community.
+4. Explain food fortification with examples from India.
+
+**Short Notes**
+
+5. Protein quality indices
+6. Vitamin A deficiency and the WHO classification of xerophthalmia
+7. Food adulteration and FSSAI
+8. PM POSHAN
+
+**Reasoning**
+
+9. Why is pulse–cereal combination advised in vegetarian diets?
+10. Why is iron given with vitamin C but not with tea?
+
+**Case Scenario**
+
+11. A 2-year-old child has a mid-upper arm circumference of 11 cm and bilateral pitting oedema. a. Classify the nutritional status. b. What is the next step? c. How will you prevent relapse after discharge?
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. A child presents with peripheral edema, a "moon face," and hepatomegaly,
+   but near-normal energy intake with severe protein deficiency. This
+   describes:
+
+   a. Marasmus
+   b. Kwashiorkor
+   c. Stunting
+   d. Wasting
+
+2. A child with low height-for-age (below −2 SD) is classified as:
+
+   a. Wasted
+   b. Underweight
+   c. Stunted
+   d. Overnourished
+
+3. The double burden of malnutrition refers to:
+
+   a. Two children in the same family being undernourished
+   b. The coexistence of undernutrition and overnutrition within a population, household, or individual
+   c. Malnutrition caused by two separate diseases
+   d. A country with two separate nutrition ministries
+
+4. Which micronutrient deficiency is the leading cause of preventable
+   childhood blindness?
+
+   a. Iron deficiency
+   b. Iodine deficiency
+   c. Vitamin A deficiency
+   d. Vitamin D deficiency
+
+5. India's current umbrella nutrition scheme, integrating ICDS, POSHAN
+   Abhiyaan, the Scheme for Adolescent Girls, and the National Crèche
+   Scheme, is called:
+
+   a. National Health Mission
+   b. Saksham Anganwadi & Poshan 2.0
+   c. Ayushman Bharat
+   d. National Iron Plus Initiative
+
+6. Which nutrient category is fat-soluble, meaning it is stored in the
+   body and can accumulate with excess intake?
+
+   a. Vitamin B-complex and Vitamin C
+   b. Vitamins A, D, E, and K
+   c. Dietary fibre
+   d. Trace minerals
+
+7. Epidemic dropsy, presenting with bilateral leg oedema in outbreak
+   clusters, is caused by:
+
+   a. Aflatoxin contamination of stored grain
+   b. Argemone oil adulterating mustard/edible oil
+   c. Excess consumption of Lathyrus sativus (khesari dal)
+   d. Iodine deficiency in the diet
+
+8. Severe acute malnutrition in a child aged 6 to 59 months is indicated by a mid-upper arm circumference below
+
+   a. 145 mm
+   b. 125 mm
+   c. 115 mm
+   d. 135 mm
+
+9. The limiting essential amino acid in most pulses is
+
+   a. Lysine
+   b. Methionine
+   c. Isoleucine
+   d. Threonine
+
+10. The earliest symptom of vitamin A deficiency is usually
+
+    a. Keratomalacia
+    b. Corneal scar
+    c. Bitot spots
+    d. Night blindness
+
+11. One iodised-salt standard under Indian food safety rules requires at consumer level at least
+
+    a. 15 ppm iodine
+    b. 50 ppm iodine
+    c. 5 ppm iodine
+    d. 30 ppm iodine
+
+12. Neurolathyrism is caused by excessive consumption of
+
+    a. Mouldy groundnuts
+    b. Argemone oil
+    c. Polished rice
+    d. Khesari dal (Lathyrus sativus)
+
+13. The energy yield of 1 g of fat is about
+
+    a. 9 kcal
+    b. 7 kcal
+    c. 2 kcal
+    d. 4 kcal
+
+14. Which vitamin deficiency causes beriberi?
+
+    a. Riboflavin (B2)
+    b. Pyridoxine (B6)
+    c. Thiamine (B1)
+    d. Niacin (B3)
+
+15. Pellagra is classically associated with a staple diet of
+
+    a. Ragi
+    b. Maize or jowar
+    c. Rice
+    d. Wheat
+
+16. A body mass index of 27 kg/m² in an Indian adult is classified under the Indian consensus cut-offs as
+
+    a. Normal
+    b. Underweight
+    c. Overweight
+    d. Obesity
+
+17. The indicator used to assess iodine nutrition of a population is the
+
+    a. Serum albumin
+    b. Serum ferritin
+    c. Median urinary iodine concentration
+    d. Blood haemoglobin
+
+18. Epidemic dropsy is caused by contamination of mustard oil with
+
+    a. Aflatoxin
+    b. Argemone oil
+    c. Metanil yellow
+    d. Lathyrus seeds
+
+19. Stunting in a child reflects
+
+    a. Chronic undernutrition
+    b. Dehydration
+    c. Acute undernutrition
+    d. Obesity
+
+**B. Multiple Correct Answer (MCMA) — select all that apply**
+
+20. Which of the following are features of kwashiorkor rather than marasmus?
+
+    a. Moon face
+    b. Hair changes such as flag sign
+    c. Severe wasting without oedema
+    d. Voracious appetite
+    e. Bilateral pitting oedema
+
+21. Which foods are good sources of vitamin A or its precursors?
+
+    a. Polished rice
+    b. Green leafy vegetables
+    c. Refined sugar
+    d. Liver and egg yolk
+    e. Carrot and ripe papaya
+
+**C. Assertion–Reason (A-R)**
+
+22. **Assertion (A):** Kwashiorkor causes oedema. 
+    
+    **Reason (R):** Low serum albumin reduces plasma oncotic pressure, among other mechanisms.
+
+    a. Both A and R are true, and R is the correct explanation of A
+    b. Both A and R are true, but R is NOT the correct explanation of A
+    c. A is true, R is false
+    d. A is false, R is true
+
+### Answers
+
+**MCQs:** 1-b, 2-c, 3-b, 4-c, 5-b, 6-b, 7-b, 8-c, 9-b, 10-d, 11-a, 12-d, 13-a, 14-c, 15-b, 16-d, 17-c, 18-b, 19-a, 20-abe, 21-bde, 22-a
+
+<!-- qb-expl:start -->
+```{=html}
+<script type="application/json" id="qb-expl">{"achildpresentswithperipheraledemaamoonfaceandhepatomegalybutnearnormalenergyintakewithsevereproteindeficiencythisdescribes":"Kwashiorkor is PEM with edema, caused primarily by protein deficiency despite near-adequate calorie intake — matching the edema, moon facies, and hepatomegaly described.","achildwithlowheightforagebelow2sdisclassifiedas":"Stunting is specifically defined as low height-for-age, reflecting chronic undernutrition.","thedoubleburdenofmalnutritionrefersto":"The double burden of malnutrition describes undernutrition and overnutrition/obesity occurring together, at any level from population down to a single individual across their life course.","whichmicronutrientdeficiencyistheleadingcauseofpreventablechildhoodblindness":"Vitamin A deficiency causes xerophthalmia and is the leading cause of preventable blindness in children globally.","indiascurrentumbrellanutritionschemeintegratingicdsposhanabhiyaantheschemeforadolescentgirlsandthenationalcrcheschemeiscalled":"Saksham Anganwadi & Poshan 2.0 (2021-26) is the current integrated umbrella scheme merging ICDS, POSHAN Abhiyaan, and related child/maternal welfare programmes.","whichnutrientcategoryisfatsolublemeaningitisstoredinthebodyandcanaccumulatewithexcessintake":"Fat-soluble vitamins (A, D, E, K) are stored in body tissue and can accumulate to excess, unlike water-soluble vitamins (B-complex, C), which are not stored and need regular dietary intake.","epidemicdropsypresentingwithbilaterallegoedemainoutbreakclustersiscausedby":"Epidemic dropsy is caused by argemone oil (from Argemone mexicana) adulterating mustard or other edible oil, producing bilateral pitting leg oedema in outbreak clusters traced to a contaminated oil batch.","severeacutemalnutritioninachildaged6to59monthsisindicatedbyamidupperarmcircumferencebelow":"A MUAC below 115 mm, weight-for-height below -3 SD, or bilateral pitting oedema defines SAM.","thelimitingessentialaminoacidinmostpulsesis":"Pulses are low in sulphur amino acids; cereals are low in lysine, so they complement each other.","theearliestsymptomofvitaminadeficiencyisusually":"Night blindness (XN) precedes conjunctival and corneal signs.","oneiodisedsaltstandardunderindianfoodsafetyrulesrequiresatconsumerlevelatleast":"Iodised salt should have at least 30 ppm at production and 15 ppm at consumption.","neurolathyrismiscausedbyexcessiveconsumptionof":"The neurotoxin is BOAA; argemone oil causes epidemic dropsy.","theenergyyieldof1goffatisabout":"Protein and carbohydrate give about 4 kcal and alcohol about 7 kcal per gram.","whichvitamindeficiencycausesberiberi":"Niacin deficiency causes pellagra.","pellagraisclassicallyassociatedwithastapledietof":"Maize has bound niacin and little tryptophan; excess leucine in jowar interferes with niacin synthesis.","abodymassindexof27kgminanindianadultisclassifiedundertheindianconsensuscutoffsas":"The consensus uses 23–24.9 as overweight and 25 or more as obesity for Asian Indians.","theindicatorusedtoassessiodinenutritionofapopulationisthe":"A median of 100–199 micrograms per litre in school children indicates adequate intake.","epidemicdropsyiscausedbycontaminationofmustardoilwith":"The toxic alkaloid is sanguinarine.","stuntinginachildreflects":"Stunting is low height-for-age; wasting is low weight-for-height.","whichofthefollowingarefeaturesofkwashiorkorratherthanmarasmus":"Oedema, moon face, flaky-paint skin and flag sign point to kwashiorkor.","whichfoodsaregoodsourcesofvitaminaoritsprecursors":"Carotenoids come from plants and retinol from animal foods.","assertionakwashiorkorcausesoedemareasonrlowserumalbuminreducesplasmaoncoticpressureamongothermechanisms":"Hypoalbuminaemia is an important contributor to the oedema."}</script>
+```
+<!-- qb-expl:end -->

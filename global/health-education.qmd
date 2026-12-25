@@ -344,6 +344,216 @@ medium are especially valued because they are:
 
 ---
 
+<!-- qb-new:start -->
+
+## Self-Check: Question 6 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 6
+
+A small group method in which four to eight experts talk before a large audience with a chairperson and free conversation is called
+
+- A workshop
+- A lecture
+- [A panel discussion]{.correct data-explanation="In a symposium experts give set speeches in turn without discussion among themselves."}
+- A symposium
+:::
+
+---
+
+## Self-Check: Question 7 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 7
+
+A series of prepared speeches on a selected subject, with no discussion among the speakers, is a
+
+- Buzz session
+- [Symposium]{.correct data-explanation="The audience may ask questions at the end."}
+- Role play
+- Panel discussion
+:::
+
+---
+
+## Self-Check: Question 8 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 8
+
+In the Health Belief Model, a reminder message from an ASHA acts as
+
+- [A cue to action]{.correct data-explanation="Cues to action trigger behaviour in a person who is already ready."}
+- Self-efficacy
+- Perceived barrier
+- Perceived severity
+:::
+
+---
+
+## Self-Check: Question 9 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 9
+
+Edgar Dale's cone of experience suggests that learning is most concrete with
+
+- Visual symbols
+- Recordings
+- Verbal symbols
+- [Direct, purposeful experience]{.correct data-explanation="Experiences at the base of the cone are concrete; words are the most abstract."}
+:::
+
+---
+
+## Self-Check: Question 10 {background-color="#FDE8E8"}
+
+🧡 **QUESTION (select ALL that apply)**
+
+::: {.quiz-question .quiz-multiple}
+### Question 10
+
+Which are principles of health education?
+
+- Delivering all information in one session
+- [Credibility of the source]{.correct data-explanation="Interest, participation, known to unknown, comprehension, reinforcement and motivation are standard principles."}
+- Using fear as the only motivator
+- [Moving from the known to the unknown]{.correct}
+- [Participation of the learner]{.correct}
+:::
+
+---
+
+## Self-Check: Question 11 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 11
+
+The last step in the communication process that shows whether the message was understood is
+
+- Source
+- Encoding
+- [Feedback]{.correct data-explanation="Without feedback communication is one-way."}
+- Channel
+:::
+
+---
+
+## Self-Check: Question 12 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 12
+
+A flannel graph is an example of a
+
+- Mass medium
+- [Visual aid]{.correct data-explanation="Radio is auditory and television audio-visual."}
+- Auditory aid
+- Audio-visual aid
+:::
+
+---
+
+## Self-Check: Question 13 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 13
+
+Health education given to a single patient in the clinic is an example of the
+
+- [Individual approach]{.correct data-explanation="It allows questions and tailoring."}
+- Group approach
+- Mass approach
+- Community organisation approach
+:::
+
+---
+
+## Self-Check: Question 14 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 14
+
+A workshop is a method in which
+
+- Messages are broadcast on radio
+- Posters are displayed only
+- One expert lectures for hours
+- [Participants work in small groups on tasks with resource persons]{.correct data-explanation="Learning is by doing."}
+:::
+
+---
+
+## Self-Check: Question 15 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 15
+
+In the stages-of-change model, a smoker who says "I will quit next month" is in
+
+- [Preparation]{.correct data-explanation="Preparation means intending to act within about a month."}
+- Maintenance
+- Contemplation
+- Pre-contemplation
+:::
+
+---
+
+## Self-Check: Question 16 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 16
+
+The main drawback of mass media in health education is that they
+
+- Are always expensive per person
+- Reach few people
+- Cannot carry pictures
+- [Allow little feedback]{.correct data-explanation="Communication is mostly one-way."}
+:::
+
+---
+
+## Self-Check: Question 17 {background-color="#FDE8E8"}
+
+🧡 **QUESTION (select ALL that apply)**
+
+::: {.quiz-question .quiz-multiple}
+### Question 17
+
+Which are barriers to communication?
+
+- [Cultural beliefs that conflict with the message]{.correct data-explanation="The last two help communication."}
+- [Unfamiliar language]{.correct}
+- Use of local examples
+- Active listening
+- [Noise in the room]{.correct}
+:::
+
+---
+
+<!-- qb-new:end -->
+
 ## References {background-color="#FFF6DA"}
 
 1. StatPearls. *The Health Belief Model of Behavior Change*.

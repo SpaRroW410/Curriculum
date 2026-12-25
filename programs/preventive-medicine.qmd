@@ -753,6 +753,286 @@ Palliative care is best described as:
 
 ---
 
+<!-- qb-new:start -->
+
+## Self-Check: Question 9 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 9
+
+The recommended minimum number of antenatal contacts in the WHO 2016 model is
+
+- Twelve
+- Four
+- Six
+- [Eight]{.correct data-explanation="WHO moved from the four-visit focused model to eight contacts."}
+:::
+
+---
+
+## Self-Check: Question 10 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 10
+
+A newborn is of low birth weight if the weight at birth is less than
+
+- [2500 g]{.correct data-explanation="Less than 1500 g is very low and less than 1000 g extremely low birth weight."}
+- 1800 g
+- 2000 g
+- 3000 g
+:::
+
+---
+
+## Self-Check: Question 11 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 11
+
+The open-vial policy of the Universal Immunisation Programme does NOT apply to
+
+- Pentavalent vaccine
+- Bivalent oral polio vaccine
+- [BCG and measles-rubella vaccines]{.correct data-explanation="Reconstituted vaccines must be discarded after four hours or at the end of the session."}
+- Hepatitis B vaccine
+:::
+
+---
+
+## Self-Check: Question 12 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 12
+
+The HPV vaccination campaign launched in India in February 2026 offers
+
+- Three doses to women aged 30 years
+- [A single dose to girls aged 14 years]{.correct data-explanation="It is free and voluntary with parental consent, and moves to routine sessions after the campaign."}
+- Two doses to boys and girls aged 5 years
+- A single dose to all adults
+:::
+
+---
+
+## Self-Check: Question 13 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 13
+
+Under the national guideline on iron and folic acid supplementation in pregnancy (Anaemia Mukt Bharat), a non-anaemic woman takes
+
+- [One IFA tablet daily from the fourth month for at least 180 days]{.correct data-explanation="The same is continued for 180 days after delivery."}
+- One tablet daily only in the last month
+- One tablet weekly throughout pregnancy
+- Two tablets daily from conception
+:::
+
+---
+
+## Self-Check: Question 14 {background-color="#FDE8E8"}
+
+🧡 **QUESTION (select ALL that apply)**
+
+::: {.quiz-question .quiz-multiple}
+### Question 14
+
+Which are signs that need urgent referral of a young infant under IMNCI?
+
+- Passing stool after every feed
+- [Convulsions]{.correct data-explanation="Danger signs of possible serious bacterial infection need referral."}
+- Sneezing once or twice
+- [Severe chest indrawing]{.correct}
+- [Not able to feed]{.correct}
+:::
+
+---
+
+## Self-Check: Question 15 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 15
+
+**Assertion (A):** Vaccines such as hepatitis B and DPT-containing vaccines must not be frozen.
+
+**Reason (R):** Freezing damages aluminium-adjuvanted vaccines.
+
+- [Both A and R are true, and R is the correct explanation of A]{.correct data-explanation="The shake test detects freeze damage in adjuvanted vaccines."}
+- Both A and R are true, but R is NOT the correct explanation of A
+- A is true, R is false
+- A is false, R is true
+:::
+
+---
+
+## Self-Check: Question 16 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 16
+
+The perinatal mortality rate, as used for international comparison, covers late fetal deaths and
+
+- All infant deaths
+- Under-five deaths
+- Deaths up to 28 days only
+- [Early neonatal deaths within the first 7 days]{.correct data-explanation="Late fetal deaths are counted from 28 weeks of gestation."}
+:::
+
+---
+
+## Self-Check: Question 17 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 17
+
+The most common direct cause of maternal death in India is
+
+- Sepsis
+- [Haemorrhage]{.correct data-explanation="SRS causes-of-death analyses place haemorrhage first."}
+- Unsafe abortion
+- Hypertensive disorders
+:::
+
+---
+
+## Self-Check: Question 18 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 18
+
+The temperature recommended for storing vaccines in an ice-lined refrigerator is
+
+- -15 to -25 °C
+- +10 to +15 °C
+- [+2 to +8 °C]{.correct data-explanation="Oral polio vaccine is kept frozen at district and higher levels."}
+- -2 to 0 °C
+:::
+
+---
+
+## Self-Check: Question 19 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 19
+
+The vaccine given at birth under the Universal Immunisation Programme includes
+
+- Td and Japanese encephalitis
+- DPT and measles
+- [BCG, oral polio zero dose and hepatitis B]{.correct data-explanation="These three are the birth doses."}
+- Rotavirus and PCV
+:::
+
+---
+
+## Self-Check: Question 20 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 20
+
+The pentavalent vaccine protects against
+
+- [Diphtheria, pertussis, tetanus, hepatitis B and Haemophilus influenzae type b]{.correct data-explanation="It is given at 6, 10 and 14 weeks."}
+- Diphtheria, pertussis, tetanus, polio and measles
+- Rotavirus, pneumococcus, polio, tetanus and rubella
+- Measles, mumps, rubella, typhoid and hepatitis A
+:::
+
+---
+
+## Self-Check: Question 21 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 21
+
+Comprehensive abortion care, antenatal care and newborn care together across life stages is described as the
+
+- Risk approach
+- Vertical approach
+- Referral chain
+- [Continuum of care]{.correct data-explanation="It links stages of life and levels of service."}
+:::
+
+---
+
+## Self-Check: Question 22 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 22
+
+Complementary feeding should be started at
+
+- 9 months
+- [Completion of 6 months]{.correct data-explanation="Breastfeeding continues up to 2 years or beyond."}
+- 4 months
+- 1 year
+:::
+
+---
+
+## Self-Check: Question 23 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 23
+
+The WHO-UN Decade of Healthy Ageing runs from
+
+- [2021 to 2030]{.correct data-explanation="It focuses on attitudes, environments, integrated care and long-term care."}
+- 2015 to 2025
+- 2000 to 2010
+- 2030 to 2040
+:::
+
+---
+
+## Self-Check: Question 24 {background-color="#FDE8E8"}
+
+🧡 **QUESTION (select ALL that apply)**
+
+::: {.quiz-question .quiz-multiple}
+### Question 24
+
+Which make a pregnancy high risk?
+
+- [Severe anaemia]{.correct data-explanation="Such women need referral and care by a specialist."}
+- [Twin pregnancy]{.correct}
+- [Previous caesarean section]{.correct}
+- Height of 160 cm
+- Age 25 years with a normal first pregnancy
+:::
+
+---
+
+<!-- qb-new:end -->
+
 ## References {background-color="#FFF6DA"}
 
 1. World Health Organization (2016). *WHO Recommendations on Antenatal

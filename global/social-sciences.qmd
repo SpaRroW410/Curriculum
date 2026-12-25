@@ -450,6 +450,216 @@ monthly family income, and is used in both urban and rural India?
 
 ---
 
+<!-- qb-new:start -->
+
+## Self-Check: Question 7 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 7
+
+A family consisting of a married couple and their unmarried children is called
+
+- [A nuclear family]{.correct data-explanation="Joint families have several couples living together with common property."}
+- A communal family
+- A joint family
+- An extended three-generation family
+:::
+
+---
+
+## Self-Check: Question 8 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 8
+
+The Modified Kuppuswamy scale measures socioeconomic status using
+
+- Type of house and ownership of vehicles
+- [Education of the head, occupation of the head and total family monthly income]{.correct data-explanation="The B G Prasad scale uses per-capita monthly income alone."}
+- Land holding and caste only
+- Per-capita income only
+:::
+
+---
+
+## Self-Check: Question 9 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 9
+
+The B G Prasad classification is based on
+
+- Education of the head of family
+- Total family assets
+- Occupation of all members
+- [Per-capita monthly income]{.correct data-explanation="It is updated using the consumer price index."}
+:::
+
+---
+
+## Self-Check: Question 10 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 10
+
+The process by which a person learns the culture of a society from childhood is
+
+- Secularisation
+- Acculturation
+- [Socialisation]{.correct data-explanation="Acculturation is change from contact between cultures."}
+- Stratification
+:::
+
+---
+
+## Self-Check: Question 11 {background-color="#FDE8E8"}
+
+🧡 **QUESTION (select ALL that apply)**
+
+::: {.quiz-question .quiz-multiple}
+### Question 11
+
+According to Parsons' sick role, the sick person
+
+- [Is not held responsible for the illness]{.correct data-explanation="The role gives two rights and two obligations."}
+- [Is exempted from normal social duties]{.correct}
+- May continue the sick role indefinitely by choice
+- [Is expected to seek competent help]{.correct}
+- [Is expected to want to get well]{.correct}
+:::
+
+---
+
+## Self-Check: Question 12 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 12
+
+The study of human societies, their structure and institutions is
+
+- Economics
+- Anthropology
+- [Sociology]{.correct data-explanation="Anthropology studies humankind, including culture and biology."}
+- Psychology
+:::
+
+---
+
+## Self-Check: Question 13 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 13
+
+"Acculturation" means
+
+- Ranking of people in society
+- [Change in culture from contact between groups]{.correct data-explanation="It can change diet and health behaviour."}
+- Learning one's own culture as a child
+- Rejection of all culture
+:::
+
+---
+
+## Self-Check: Question 14 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 14
+
+The poverty line in India has been estimated chiefly on the basis of
+
+- Number of children
+- Height and weight
+- Type of school attended
+- [Household consumption expenditure]{.correct data-explanation="Expenditure estimates come from household surveys."}
+:::
+
+---
+
+## Self-Check: Question 15 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 15
+
+A joint family is characterised by
+
+- [Several married couples sharing a common kitchen and property]{.correct data-explanation="Authority usually rests with the eldest male."}
+- Unrelated persons living together
+- A single parent and children
+- A couple without children
+:::
+
+---
+
+## Self-Check: Question 16 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 16
+
+The social gradient in health means that
+
+- Health is unrelated to income
+- The rich have worse health
+- Only the very poorest have worse health
+- [Health improves step by step with higher social position]{.correct data-explanation="The gradient runs across the whole society."}
+:::
+
+---
+
+## Self-Check: Question 17 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 17
+
+Folkways that are considered essential to group welfare and carry strong sanctions are
+
+- Fashions
+- Fads
+- [Mores]{.correct data-explanation="Mores carry moral weight."}
+- Customs of dress
+:::
+
+---
+
+## Self-Check: Question 18 {background-color="#FDE8E8"}
+
+🧡 **QUESTION (select ALL that apply)**
+
+::: {.quiz-question .quiz-multiple}
+### Question 18
+
+Which are agents of socialisation?
+
+- [Peer group]{.correct data-explanation="Mass media are another agent."}
+- [Family]{.correct}
+- A census schedule
+- [School]{.correct}
+- A blood test
+:::
+
+---
+
+<!-- qb-new:end -->
+
 ## References {background-color="#FFF6DA"}
 
 1. Wikipedia / EBSCO Research Starters. "Sick role (medical sociology)"

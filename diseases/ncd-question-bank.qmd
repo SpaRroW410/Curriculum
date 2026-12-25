@@ -1,0 +1,651 @@
+---
+title: "Non-Communicable Diseases (Chapter 7) — Question Bank"
+format:
+  html:
+    include-after-body: ../assets/qb_test.html
+    toc: true
+    toc-depth: 2
+    page-layout: full
+---
+
+# Non-Communicable Diseases (Chapter 7): Question Bank
+
+Companion to Chapter 7: general NCD epidemiology and the seven disease modules.
+
+Descriptive questions are for written practice. MCQs are followed by a lettered
+answer key; try them before checking. The same 54 MCQs appear as interactive
+Self-Check slides in the deck(s).
+
+**Assertion–reason options:** a. Both A and R are true, and R is the correct
+explanation of A · b. Both A and R are true, but R is NOT the correct
+explanation of A · c. A is true, R is false · d. A is false, R is true.
+
+------------------------------------------------------------------------
+
+## General epidemiology of NCDs
+
+*CM8 · slides and interactive versions: [open the deck](ncd.qmd)*
+
+### Descriptive Questions
+
+**Long Essay**
+
+1. Describe the epidemiology of non-communicable diseases in India, their common risk factors and the national response.
+
+**Short Essay**
+
+2. Explain the population strategy and the high-risk strategy of NCD prevention with examples.
+3. Describe the WHO STEPS approach to NCD risk factor surveillance.
+
+**Short Notes**
+
+4. Double burden of disease
+5. Best buys for NCD prevention
+
+**Reasoning**
+
+6. Why are the four behavioural risk factors targeted together rather than disease by disease?
+
+**Case Scenario**
+
+7. A PHC survey of adults aged 30 years and above finds that 28% have raised blood pressure and 40% use tobacco. a. How will you screen under NP-NCD? b. Which population-level actions will you propose? c. Which indicators will you monitor?
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. Which of the following is one of the four major NCDs?
+
+   a. Tuberculosis
+   b. Malaria
+   c. Chronic respiratory disease
+   d. Cholera
+
+2. Which of the following is NOT one of the four shared behavioural risk
+   factors for NCDs?
+
+   a. Tobacco use
+   b. Physical inactivity
+   c. Genetic mutation
+   d. Harmful use of alcohol
+
+3. The SDG 3.4 target aims to reduce premature NCD mortality by:
+
+   a. 10% by 2020
+   b. 25% by 2025
+   c. One-third by 2030
+   d. 50% by 2035
+
+4. In the WHO STEPS surveillance approach, which step involves collecting
+   blood glucose and lipid levels?
+
+   a. Step 1 (Questionnaire)
+   b. Step 2 (Physical measurements)
+   c. Step 3 (Biochemical measurements)
+   d. There is no biochemical step
+
+5. According to Rose's prevention paradox, most cases of a common disease in
+   a population arise from:
+
+   a. The small number of people at extremely high risk
+   b. The large number of people at moderate risk
+   c. People with no risk factors at all
+   d. Only genetically predisposed individuals
+
+6. A country facing both a continuing burden of infectious/maternal/
+   nutritional disease and a rising burden of NCDs at the same time is said
+   to be experiencing:
+
+   a. The prevention paradox
+   b. The iceberg phenomenon
+   c. A double burden of disease
+   d. Herd immunity
+
+7. The NCD target in Sustainable Development Goal 3.4 is, by 2030, to reduce premature NCD mortality by
+
+   a. One third
+   b. One half
+   c. One quarter
+   d. Two thirds
+
+8. "Premature" NCD mortality in global monitoring refers to deaths between the ages of
+
+   a. Birth and 60 years
+   b. 45 and 80 years
+   c. 15 and 49 years
+   d. 30 and 70 years
+
+9. In the WHO STEPS approach, Step 3 consists of
+
+   a. Questionnaire on risk behaviours
+   b. Physical measurements
+   c. Biochemical measurements
+   d. Verbal autopsy
+
+**B. Multiple Correct Answer (MCMA) — select all that apply**
+
+10. Which of the following are among the four shared behavioural risk factors of major NCDs?
+
+    a. Unhealthy diet
+    b. Vector exposure
+    c. Harmful use of alcohol
+    d. Tobacco use
+    e. Physical inactivity
+
+### Answers
+
+**MCQs:** 1-c, 2-c, 3-c, 4-c, 5-b, 6-c, 7-a, 8-d, 9-c, 10-acde
+
+------------------------------------------------------------------------
+
+## Module 1: Diabetes mellitus
+
+*CM8 · slides and interactive versions: [open the deck](ncd/module1_diabetes.qmd)*
+
+### Descriptive Questions
+
+**Short Essay**
+
+1. Describe the diagnostic criteria for diabetes mellitus and the levels of prevention.
+
+**Short Notes**
+
+2. Gestational diabetes screening by DIPSI
+
+**Reasoning**
+
+3. Why is diabetic foot care part of tertiary prevention?
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. According to WHO criteria, an HbA1c of 6.0% indicates:
+
+   a. Normoglycaemia
+   b. Prediabetes
+   c. Diabetes
+   d. Requires OGTT regardless of the result
+
+2. Which of the following is considered the strongest modifiable risk
+   factor for type 2 diabetes?
+
+   a. Genetic predisposition
+   b. Obesity
+   c. Male sex
+   d. Age under 40
+
+3. A patient with type 2 diabetes and obesity would typically be started
+   on which first-line oral agent?
+
+   a. Sulfonylurea
+   b. Metformin (a biguanide)
+   c. Insulin
+   d. Alpha-glucosidase inhibitor
+
+4. Diabetic ketoacidosis is an acute complication seen predominantly in
+   which type of diabetes?
+
+   a. Type 2 diabetes, due to insulin resistance
+   b. Type 1 diabetes, due to absolute insulin deficiency
+   c. Gestational diabetes only
+   d. It occurs equally regardless of type
+
+5. Diabetic retinopathy, nephropathy, and neuropathy are grouped together
+   as:
+
+   a. Macrovascular complications
+   b. Acute complications
+   c. Microvascular complications
+   d. Screening indications only
+
+6. Using WHO criteria, diabetes is diagnosed when fasting plasma glucose is at least
+
+   a. 110 mg/dL
+   b. 126 mg/dL
+   c. 100 mg/dL
+   d. 140 mg/dL
+
+7. In the DIPSI single-step test for gestational diabetes, the diagnostic 2-hour plasma glucose after 75 g glucose, taken irrespective of the last meal, is at least
+
+   a. 140 mg/dL
+   b. 200 mg/dL
+   c. 120 mg/dL
+   d. 180 mg/dL
+
+**C. Assertion–Reason (A-R)**
+
+8. **Assertion (A):** HbA1c may give a misleading result in a person with haemolytic anaemia. 
+   
+   **Reason (R):** HbA1c reflects glycation over the life span of the red cell.
+
+   a. Both A and R are true, and R is the correct explanation of A
+   b. Both A and R are true, but R is NOT the correct explanation of A
+   c. A is true, R is false
+   d. A is false, R is true
+
+### Answers
+
+**MCQs:** 1-b, 2-b, 3-b, 4-b, 5-c, 6-b, 7-a, 8-a
+
+------------------------------------------------------------------------
+
+## Module 2: Hypertension
+
+*CM8 · slides and interactive versions: [open the deck](ncd/module2_hypertension.qmd)*
+
+### Descriptive Questions
+
+**Short Essay**
+
+1. Describe the tracking of blood pressure and the rule of halves in hypertension.
+
+**Short Notes**
+
+2. Lifestyle measures to control blood pressure
+
+**Case Scenario**
+
+3. A 45-year-old man is found to have a blood pressure of 150/96 mmHg at a health camp. a. How will you confirm the diagnosis? b. Which non-drug measures will you advise? c. How will you ensure follow-up under NP-NCD?
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. A diagnosis of hypertension requires elevated readings measured:
+
+   a. Once, at any single visit
+   b. On two separate days
+   c. Only in the morning
+   d. After a 12-hour fast
+
+2. Hypertension is often called the "silent killer" because:
+
+   a. It always causes sudden death
+   b. Most affected people have no symptoms and are unaware of their condition
+   c. It is untreatable
+   d. Symptoms only appear after death
+
+3. Reducing population salt intake to lower hypertension incidence is an
+   example of:
+
+   a. Secondary prevention
+   b. Tertiary prevention
+   c. Primary prevention
+   d. Screening
+
+4. The most common identifiable cause of secondary hypertension is:
+
+   a. Coarctation of the aorta
+   b. Renal disease
+   c. Endocrine tumours
+   d. Genetic factors
+
+5. Sustained BP control in a patient already diagnosed with hypertension,
+   aimed at preventing target-organ damage, is an example of:
+
+   a. Primary prevention
+   b. Secondary prevention
+   c. Tertiary prevention
+   d. Health promotion
+
+6. The "rule of halves" in hypertension states that
+
+   a. Half of all adults are hypertensive
+   b. Blood pressure doubles the risk of stroke every half decade
+   c. Half of hypertension is secondary
+   d. Only about half of hypertensives are aware, half of those are treated and half of those treated are controlled
+
+7. "Tracking" of blood pressure means that
+
+   a. Blood pressure follows the season
+   b. A person's blood pressure rank in childhood tends to persist into adult life
+   c. Treatment is followed by digital monitoring
+   d. Blood pressure must be recorded every hour
+
+### Answers
+
+**MCQs:** 1-b, 2-b, 3-c, 4-b, 5-c, 6-d, 7-b
+
+------------------------------------------------------------------------
+
+## Module 3: Stroke
+
+*CM8 · slides and interactive versions: [open the deck](ncd/module3_stroke.qmd)*
+
+### Descriptive Questions
+
+**Short Notes**
+
+1. BE-FAST warning signs of stroke
+
+**Reasoning**
+
+2. Why is brain imaging essential before giving thrombolytic therapy?
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. The single most important risk factor for stroke is:
+
+   a. Diabetes mellitus
+   b. Hypertension
+   c. Polycythaemia
+   d. Oral contraceptive use
+
+2. Thrombolysis is an appropriate emergency treatment for which type of
+   stroke?
+
+   a. Subarachnoid haemorrhage
+   b. Intracerebral haemorrhage
+   c. Ischaemic stroke
+   d. All types equally
+
+3. Stroke risk factors most closely overlap with those of which other
+   condition?
+
+   a. Malaria
+   b. Type 1 diabetes only
+   c. Coronary artery disease (CAD)
+   d. Viral hepatitis
+
+4. Which statement about stroke screening is correct?
+
+   a. A validated population-wide screening test exists and should be applied to all adults
+   b. No definitive early-detection test exists; prevention relies primarily on controlling upstream risk factors
+   c. Screening is only useful after age 75
+   d. Carotid bruit auscultation replaces the need for risk factor control
+
+5. The most common type of stroke is
+
+   a. Intracerebral haemorrhage
+   b. Subarachnoid haemorrhage
+   c. Ischaemic stroke
+   d. Venous sinus thrombosis
+
+6. The single most important modifiable risk factor for stroke is
+
+   a. Hypertension
+   b. Short stature
+   c. Obesity
+   d. Hyperuricaemia
+
+### Answers
+
+**MCQs:** 1-b, 2-c, 3-c, 4-b, 5-c, 6-a
+
+------------------------------------------------------------------------
+
+## Module 4: Cancer
+
+*CM8 · slides and interactive versions: [open the deck](ncd/module4_cancer.qmd)*
+
+### Descriptive Questions
+
+**Short Essay**
+
+1. Describe the National Cancer Registry Programme and the types of cancer registry.
+
+**Short Notes**
+
+2. Screening for oral, breast and cervical cancer at the primary level
+
+**Case Scenario**
+
+3. A 40-year-old woman attends an Ayushman Arogya Mandir for NCD screening. a. Which three cancers will you screen for and by what method? b. At what interval? c. What will you do if VIA is positive?
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. The single largest modifiable risk factor for cancer worldwide is:
+
+   a. Alcohol use
+   b. Tobacco use
+   c. Physical inactivity
+   d. Genetic predisposition
+
+2. A national programme offering Pap smear testing to detect early
+   cervical cell changes is an example of which level of prevention?
+
+   a. Primary prevention
+   b. Secondary prevention
+   c. Tertiary prevention
+   d. Primordial prevention
+
+3. Which type of cancer registry can generate true population-based
+   cancer incidence rates?
+
+   a. Hospital-Based Cancer Registry only
+   b. Population-Based Cancer Registry
+   c. Both registry types equally
+   d. Neither registry type
+
+4. HPV vaccination is most effective when given:
+
+   a. After a woman's first Pap smear
+   b. After menopause
+   c. Before sexual debut, typically ages 9-14
+   d. Only to women with a family history of cervical cancer
+
+5. Under India's population-based NCD screening, the primary screening method for cervical cancer at the sub-health-centre level is
+
+   a. Conisation
+   b. Visual inspection with acetic acid (VIA)
+   c. Colposcopy
+   d. Liquid-based cytology
+
+6. A hospital-based cancer registry is mainly useful for
+
+   a. Calculating population incidence rates
+   b. Measuring the prevalence of tobacco use
+   c. Estimating the population at risk
+   d. Describing patient care, stage at diagnosis and treatment outcomes
+
+### Answers
+
+**MCQs:** 1-b, 2-b, 3-b, 4-c, 5-b, 6-d
+
+------------------------------------------------------------------------
+
+## Module 5: Blindness
+
+*CM8 · slides and interactive versions: [open the deck](ncd/module5_blindness.qmd)*
+
+### Descriptive Questions
+
+**Short Notes**
+
+1. Vision 2020 and the National Programme for Control of Blindness and Visual Impairment
+
+**Reasoning**
+
+2. Why is cataract surgical coverage used to monitor blindness programmes?
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. WHO defines blindness as visual acuity, with best correction, of:
+
+   a. Less than 6/18
+   b. Less than 3/60
+   c. Less than 6/6
+   d. Any uncorrected refractive error
+
+2. The single largest cause of blindness in India, and a key reason
+   India's blindness-control strategy prioritizes it, is:
+
+   a. Glaucoma
+   b. Diabetic retinopathy
+   c. Cataract
+   d. Corneal blindness
+
+3. School eye-screening programmes under NPCBVI primarily aim to detect:
+
+   a. Glaucoma
+   b. Uncorrected refractive error
+   c. Diabetic retinopathy
+   d. Corneal ulcers
+
+4. The leading cause of blindness in India is
+
+   a. Diabetic retinopathy
+   b. Trachoma
+   c. Cataract
+   d. Glaucoma
+
+5. Under the definition adopted by India's programme since 2017, a person is blind when presenting visual acuity in the better eye is
+
+   a. Less than 6/12
+   b. Less than 3/60
+   c. Less than 6/18
+   d. Less than 6/60
+
+### Answers
+
+**MCQs:** 1-b, 2-c, 3-b, 4-c, 5-b
+
+------------------------------------------------------------------------
+
+## Module 6: Injuries
+
+*CM8 · slides and interactive versions: [open the deck](ncd/module6_injuries.qmd)*
+
+### Descriptive Questions
+
+**Short Essay**
+
+1. Apply the Haddon matrix to the prevention of road traffic injuries.
+
+**Short Notes**
+
+2. Golden hour
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. Modern injury epidemiology avoids the term "accident" because:
+
+   a. Injuries are rare events not worth studying
+   b. Injuries follow identifiable, preventable patterns rather than being random
+   c. Only intentional injuries are a public health concern
+   d. The word is offensive to victims
+
+2. The "Golden Hour" concept in trauma care refers to:
+
+   a. The first hour of a driver's journey being highest-risk
+   b. The first hour after severe injury, during which prompt care dramatically improves survival
+   c. The hour of day with the most road traffic crashes
+   d. The first hour of a burns patient's hospital stay only
+
+3. In the Haddon Matrix, installing median barriers and guard rails on a
+   highway addresses which cell?
+
+   a. Pre-event / Host
+   b. Event / Environment
+   c. Post-event / Agent
+   d. Pre-event / Agent
+
+4. The most effective approach to preventing childhood drowning near
+   unsupervised ponds is best described as:
+
+   a. Health education alone
+   b. Environmental modification (fencing water bodies) alongside supervision and swimming skills
+   c. Waiting for children to learn caution naturally
+   d. Banning children from all outdoor play
+
+5. In the Haddon matrix, wearing a seat belt acts on which phase of a road crash?
+
+   a. Pre-crash phase
+   b. Rehabilitation phase
+   c. Crash (event) phase
+   d. Post-crash phase
+
+**C. Assertion–Reason (A-R)**
+
+6. **Assertion (A):** Helmet laws are an important injury-prevention measure in India. 
+   
+   **Reason (R):** Head injury is a leading cause of death among two-wheeler riders.
+
+   a. Both A and R are true, and R is the correct explanation of A
+   b. Both A and R are true, but R is NOT the correct explanation of A
+   c. A is true, R is false
+   d. A is false, R is true
+
+### Answers
+
+**MCQs:** 1-b, 2-b, 3-b, 4-b, 5-c, 6-a
+
+------------------------------------------------------------------------
+
+## Module 7: Other NCDs
+
+*CM8 · slides and interactive versions: [open the deck](ncd/module7_other_ncds.qmd)*
+
+### Descriptive Questions
+
+**Short Notes**
+
+1. Chronic obstructive pulmonary disease prevention
+2. Primordial prevention of rheumatic heart disease
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. Rheumatic heart disease results from:
+
+   a. Atherosclerotic narrowing of coronary arteries
+   b. Autoimmune damage to heart valves following untreated streptococcal throat infection
+   c. Chronic tobacco exposure
+   d. Diabetic complications
+
+2. In India specifically, which additional exposure (beyond tobacco
+   smoking) raises COPD risk, especially among women?
+
+   a. Excess dietary salt
+   b. Indoor air pollution from solid-fuel cooking
+   c. High-altitude living
+   d. Excess physical activity
+
+3. The two leading causes of chronic kidney disease are:
+
+   a. Tobacco use and alcohol
+   b. Diabetes and hypertension
+   c. Rheumatic fever and COPD
+   d. Cancer and cataract
+
+4. India's core tobacco-control legislation, banning smoking in public
+   places and mandating pictorial warnings, is:
+
+   a. NTCP
+   b. WHO FCTC
+   c. COTPA (Cigarettes and Other Tobacco Products Act)
+   d. NPPCD
+
+5. The most important preventive measure for chronic obstructive pulmonary disease is
+
+   a. Annual chest radiography
+   b. Routine spirometry in children
+   c. Long-term antibiotics
+   d. Stopping tobacco smoking and reducing household air pollution
+
+6. Secondary prevention of rheumatic heart disease relies mainly on
+
+   a. Regular benzathine penicillin G injections
+   b. Annual influenza vaccine
+   c. Valve replacement
+   d. Low-salt diet
+
+### Answers
+
+**MCQs:** 1-b, 2-b, 3-b, 4-c, 5-d, 6-a
+
+<!-- qb-expl:start -->
+```{=html}
+<script type="application/json" id="qb-expl">{"whichofthefollowingisoneofthefourmajorncds":"The four major NCDs are cardiovascular disease, cancer, chronic respiratory disease, and diabetes mellitus.","whichofthefollowingisnotoneofthefoursharedbehaviouralriskfactorsforncds":"Genetic mutation is a non-modifiable factor, not one of the four shared behavioural (modifiable) risk factors — tobacco use, unhealthy diet, physical inactivity, and harmful alcohol use.","thesdg34targetaimstoreduceprematurencdmortalityby":"SDG Target 3.4 aims to reduce premature NCD mortality by one-third by 2030, relative to 2015 levels. (The WHO 25x25 target is the separate 25% reduction by 2025 goal.)","inthewhostepssurveillanceapproachwhichstepinvolvescollectingbloodglucoseandlipidlevels":"Step 3 of WHO STEPS covers biochemical measurements, specifically blood glucose and lipid levels.","accordingtorosespreventionparadoxmostcasesofacommondiseaseinapopulationarisefrom":"Rose's key insight was that because moderate-risk individuals vastly outnumber high-risk individuals, they collectively contribute more total cases — which is why population-wide strategies often prevent more disease overall.","acountryfacingbothacontinuingburdenofinfectiousmaternalnutritionaldiseaseandarisingburdenofncdsatthesametimeissaidtobeexperiencing":"The double burden of disease describes the simultaneous, unresolved burden of communicable/maternal/nutritional conditions alongside a rising NCD burden, common in many LMICs.","thencdtargetinsustainabledevelopmentgoal34isby2030toreduceprematurencdmortalityby":"SDG 3.4 asks for a one-third reduction in premature mortality from NCDs through prevention and treatment and promotion of mental health.","prematurencdmortalityinglobalmonitoringreferstodeathsbetweentheagesof":"The global monitoring framework measures the probability of dying between exact ages 30 and 70 from the four main NCDs.","inthewhostepsapproachstep3consistsof":"Step 1 is the questionnaire, Step 2 physical measurements and Step 3 biochemical measurements.","whichofthefollowingareamongthefoursharedbehaviouralriskfactorsofmajorncds":"WHO groups the major NCDs around tobacco use, harmful alcohol use, unhealthy diet and physical inactivity.","accordingtowhocriteriaanhba1cof60indicates":"An HbA1c of 5.7-6.4% falls in the prediabetes range; diabetes requires HbA1c ≥6.5%.","whichofthefollowingisconsideredthestrongestmodifiableriskfactorfortype2diabetes":"Obesity is repeatedly identified as the strongest modifiable risk factor for type 2 diabetes, reducing insulin receptor sensitivity on target cells.","apatientwithtype2diabetesandobesitywouldtypicallybestartedonwhichfirstlineoralagent":"Metformin is the drug of choice in obese type 2 diabetics — it reduces hepatic gluconeogenesis without causing weight gain or significant hypoglycaemia, unlike sulfonylureas.","diabeticketoacidosisisanacutecomplicationseenpredominantlyinwhichtypeofdiabetes":"DKA arises from absolute insulin deficiency driving fat breakdown and ketone production, which is characteristic of type 1 diabetes; type 2 more commonly presents acutely with hyperosmolar hyperglycaemic state.","diabeticretinopathynephropathyandneuropathyaregroupedtogetheras":"Retinopathy, nephropathy, and neuropathy result from small-vessel (microvascular) damage from sustained hyperglycaemia, distinct from macrovascular complications like coronary artery disease and stroke.","usingwhocriteriadiabetesisdiagnosedwhenfastingplasmaglucoseisatleast":"Fasting plasma glucose of 126 mg/dL (7.0 mmol/L) or more, or 2-hour value of 200 mg/dL or more, or HbA1c of 6.5% or more.","inthedipsisinglesteptestforgestationaldiabetesthediagnostic2hourplasmaglucoseafter75gglucosetakenirrespectiveofthelastmealisatleast":"DIPSI, used in India's national guideline, takes a 2-hour value of 140 mg/dL or more after 75 g oral glucose as diagnostic.","assertionahba1cmaygiveamisleadingresultinapersonwithhaemolyticanaemiareasonrhba1creflectsglycationoverthelifespanoftheredcell":"A shortened red cell life span lowers HbA1c independently of glycaemia.","adiagnosisofhypertensionrequireselevatedreadingsmeasured":"Hypertension is diagnosed only when systolic ≥140 and/or diastolic ≥90 mmHg is confirmed on two separate days — a single elevated reading is not diagnostic.","hypertensionisoftencalledthesilentkillerbecause":"The majority of people with hypertension have no warning signs or symptoms, which is exactly why routine BP screening — not symptom-based detection — is the public health strategy.","reducingpopulationsaltintaketolowerhypertensionincidenceisanexampleof":"Reducing salt intake population-wide targets the risk factor before disease develops, the definition of primary prevention — distinct from secondary prevention (early detection) or tertiary (managing established disease).","themostcommonidentifiablecauseofsecondaryhypertensionis":"Among the identifiable causes of secondary hypertension (renal disease, endocrine disorders, coarctation of the aorta), renal disease is the most common.","sustainedbpcontrolinapatientalreadydiagnosedwithhypertensionaimedatpreventingtargetorgandamageisanexampleof":"Once hypertension is established, ongoing control aimed at preventing or limiting complications (heart failure, CKD, stroke) is tertiary prevention -- distinct from primary (preventing the disease) or secondary (early detection).","theruleofhalvesinhypertensionstatesthat":"It describes the successive losses between prevalence, awareness, treatment and control.","trackingofbloodpressuremeansthat":"Children in the upper percentiles tend to remain there as adults, which helps identify those at risk.","thesinglemostimportantriskfactorforstrokeis":"Hypertension is identified as the major risk factor for stroke, which is why stroke prevention strategy places such heavy emphasis on blood pressure control.","thrombolysisisanappropriateemergencytreatmentforwhichtypeofstroke":"Thrombolysis dissolves a clot blocking a vessel, which is appropriate only for ischaemic stroke (~85% of cases); giving it in a haemorrhagic stroke would worsen the bleeding, which is why imaging to distinguish the two precedes any treatment decision.","strokeriskfactorsmostcloselyoverlapwiththoseofwhichothercondition":"Stroke and CAD share nearly identical major risk factors — hypertension, smoking, hyperlipidaemia, diabetes, and heart disease — reflecting their shared vascular pathology.","whichstatementaboutstrokescreeningiscorrect":"Unlike some cancers or diabetes, there is no established screening test for stroke — this is why primary prevention (risk factor control) carries so much of the preventive burden.","themostcommontypeofstrokeis":"Ischaemic strokes form the large majority of strokes worldwide and in India.","thesinglemostimportantmodifiableriskfactorforstrokeis":"Raised blood pressure carries the largest population attributable risk for both ischaemic and haemorrhagic stroke.","thesinglelargestmodifiableriskfactorforcancerworldwideis":"Tobacco use (smoked and smokeless) is the single largest modifiable cancer risk factor globally, linked especially to oral cavity and lung cancers.","anationalprogrammeofferingpapsmeartestingtodetectearlycervicalcellchangesisanexampleofwhichlevelofprevention":"Pap smear screening detects pre-cancerous or early cancerous changes before symptoms develop, which is the definition of secondary prevention -- distinct from HPV vaccination, which is primary prevention.","whichtypeofcancerregistrycangeneratetruepopulationbasedcancerincidencerates":"A Population-Based Cancer Registry captures all cases in a defined geographic population with a known denominator, enabling true incidence rate calculation -- a Hospital-Based Registry's catchment population is not well-defined, so it cannot.","hpvvaccinationismosteffectivewhengiven":"HPV vaccine prevents initial infection rather than treating existing infection, so it is most effective when given before sexual debut, typically at ages 9-14.","underindiaspopulationbasedncdscreeningtheprimaryscreeningmethodforcervicalcanceratthesubhealthcentrelevelis":"Operational guidelines use VIA for women aged 30 to 65 years, every five years.","ahospitalbasedcancerregistryismainlyusefulfor":"Incidence rates need a population-based registry with a defined denominator.","whodefinesblindnessasvisualacuitywithbestcorrectionof":"WHO defines blindness as visual acuity less than 3/60 in the better eye with best possible correction; 3/60 to 6/18 defines low vision instead.","thesinglelargestcauseofblindnessinindiaandakeyreasonindiasblindnesscontrolstrategyprioritizesitis":"Cataract is both the largest cause of blindness in India and fully treatable via surgery, which is exactly why cataract surgical coverage is the centrepiece of NPCBVI's strategy.","schooleyescreeningprogrammesundernpcbviprimarilyaimtodetect":"School eye-screening focuses on identifying uncorrected refractive error in children early, since undetected poor vision directly affects a child's learning.","theleadingcauseofblindnessinindiais":"National surveys consistently find cataract to be the largest cause of blindness in people aged 50 years and above.","underthedefinitionadoptedbyindiasprogrammesince2017apersonisblindwhenpresentingvisualacuityinthebettereyeis":"India aligned its definition with the WHO cut-off of less than 3/60 in the better eye.","moderninjuryepidemiologyavoidsthetermaccidentbecause":"Framing injuries as patterned and preventable, rather than random accidents, is exactly what justifies applying the same epidemiological and prevention tools used for infectious and chronic disease.","thegoldenhourconceptintraumacarerefersto":"The Golden Hour is the critical window after a severe injury during which rapid emergency care meaningfully improves survival odds, underscoring the importance of trauma response systems.","inthehaddonmatrixinstallingmedianbarriersandguardrailsonahighwayaddresseswhichcell":"Median barriers and guard rails reduce harm during the crash itself (the 'event' phase) and are a feature of the road environment, placing this intervention in the Event/Environment cell of the matrix.","themosteffectiveapproachtopreventingchildhooddrowningnearunsupervisedpondsisbestdescribedas":"Fencing water bodies and improving supervision protect all children regardless of whether they received a specific health message -- the same population-strategy logic (Chapter 7) of changing the environment rather than relying on individual behaviour change alone.","inthehaddonmatrixwearingaseatbeltactsonwhichphaseofaroadcrash":"A seat belt does not prevent the crash; it reduces injury during the event.","assertionahelmetlawsareanimportantinjurypreventionmeasureinindiareasonrheadinjuryisaleadingcauseofdeathamongtwowheelerriders":"Helmets reduce the risk of death and serious head injury, which explains why the law matters.","rheumaticheartdiseaseresultsfrom":"RHD arises from an autoimmune reaction to rheumatic fever, itself a consequence of untreated strep throat -- a fundamentally different mechanism from coronary heart disease's atherosclerotic process.","inindiaspecificallywhichadditionalexposurebeyondtobaccosmokingraisescopdriskespeciallyamongwomen":"Household air pollution from solid-fuel cooking is a major COPD risk factor in India, disproportionately affecting women who do most of the cooking -- connecting directly to the household air pollution content in the Environment section.","thetwoleadingcausesofchronickidneydiseaseare":"Diabetes and hypertension are the leading causes of CKD, making it less a standalone disease than a downstream consequence of the same metabolic risk factors covered in the diabetes and hypertension modules.","indiascoretobaccocontrollegislationbanningsmokinginpublicplacesandmandatingpictorialwarningsis":"COTPA is India's domestic tobacco-control law implementing bans on public smoking, advertising restrictions, and mandatory pictorial health warnings -- distinct from NTCP (the programme) and WHO FCTC (the international treaty).","themostimportantpreventivemeasureforchronicobstructivepulmonarydiseaseis":"Tobacco smoke and biomass fuel smoke are the main causes, so exposure control prevents most disease.","secondarypreventionofrheumaticheartdiseasereliesmainlyon":"Long-term penicillin prevents recurrent attacks of rheumatic fever in people who have already had one."}</script>
+```
+<!-- qb-expl:end -->

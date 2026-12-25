@@ -1,0 +1,23 @@
+%out global/health-information-question-bank.qmd
+%title Health Information and Basic Medical Statistics (Chapter 21)
+%intro Companion to Chapter 21: sources of health data, vital rates, mortality and summary measures.
+## Health information and indicators | global/health-information.qmd | CM9
+LE: Describe the sources of health information in India with the merits and limitations of each.
+SE: Describe the Sample Registration System and compare it with the Civil Registration System.
+SN: Health Management Information System
+SN: DALY and QALY
+SN: National Family Health Survey
+R: Why is the infant mortality rate considered a sensitive indicator of community health?
+CS: A district reports 30,000 live births and 36 maternal deaths in a year. a. Calculate the maternal mortality ratio. b. Why is it called a ratio? c. Which delays will you examine in the death audit?
+S: A district reports 30,000 live births and 36 maternal deaths in a year. The maternal mortality ratio per 100,000 live births is | 120 | 36 | 12 | 1200 | 36 divided by 30,000, multiplied by 100,000, equals 120.
+S: The denominator of the infant mortality rate is | Live births in the same year | Mid-year population | All pregnancies | Total deaths | IMR is deaths under one year per 1000 live births.
+S: The registration of births and deaths in India must ordinarily be done within | 21 days | 7 days | 30 days | 90 days | The Registration of Births and Deaths Act, 1969 fixes 21 days.
+S: In the DALY, one DALY represents | One lost year of healthy life | One year of life gained | One death averted | One year lived in full health | DALY = years of life lost plus years lived with disability.
+M: Which are limitations of hospital records as a source of community health data? | *They miss people who do not attend | *The population at risk is not clearly defined | *Admission policies differ between hospitals | They contain no diagnostic information | They are never kept in India | Hospital data suffer from selection and an unknown denominator.
+S: The maternal mortality ratio and the maternal mortality rate differ in that the rate uses as denominator | Women of reproductive age | Live births | All deaths | Pregnant women only | The ratio uses live births.
+S: Life expectancy at birth is derived from | A life table | The crude birth rate | A census count alone | Hospital admissions | It uses current age-specific death rates.
+S: The Sample Registration System is run by the | Office of the Registrar General, India | Indian Council of Medical Research | National Sample Survey Office | Central Bureau of Health Intelligence | It gives yearly birth and death rates.
+S: The annual publication "National Health Profile" is brought out by the | Central Bureau of Health Intelligence | NITI Aayog | UNICEF | Census Commissioner | CBHI is under the Directorate General of Health Services.
+S: Neonatal mortality counts deaths in the first | 28 days of life | 7 days of life | Year of life | 24 hours only | Early neonatal is the first 7 days.
+S: Which of the following is a positive health indicator? | Life expectancy | Case fatality rate | Infant mortality rate | Crude death rate | The others count death.
+M: Which data does the Sample Registration System yield? | *Birth rate | *Death rate | *Infant mortality rate | Village-wise literacy | Household caste composition | Literacy and caste come from the census.

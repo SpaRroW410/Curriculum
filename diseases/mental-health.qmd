@@ -400,6 +400,235 @@ through:
 
 ---
 
+<!-- qb-new:start -->
+
+## Self-Check: Question 6 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 6
+
+Under the Mental Healthcare Act, 2017, a person who attempts suicide is
+
+- Punishable with imprisonment
+- Compulsorily admitted for one year
+- [Presumed to have severe stress and is not to be punished, and is to receive care]{.correct data-explanation="Section 115 creates this presumption and places a duty on government to provide care and rehabilitation."}
+- To be reported to a magistrate
+:::
+
+---
+
+## Self-Check: Question 7 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 7
+
+The toll-free number of Tele-MANAS is
+
+- [14416]{.correct data-explanation="Tele-MANAS, launched in October 2022, can be reached at 14416."}
+- 1075
+- 104
+- 1098
+:::
+
+---
+
+## Self-Check: Question 8 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 8
+
+The CAGE questionnaire is used to screen for
+
+- Dementia
+- [Alcohol use problems]{.correct data-explanation="CAGE asks about cutting down, annoyance, guilt and an eye-opener."}
+- Depression
+- Anxiety
+:::
+
+---
+
+## Self-Check: Question 9 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 9
+
+According to the National Mental Health Survey 2015–16, the current prevalence of mental disorders among adults in India was about
+
+- 25%
+- 1%
+- 40%
+- [10.6%]{.correct data-explanation="The survey found a current morbidity of 10.6% and a lifetime morbidity of 13.7% among adults."}
+:::
+
+---
+
+## Self-Check: Question 10 {background-color="#FDE8E8"}
+
+🧡 **QUESTION (select ALL that apply)**
+
+::: {.quiz-question .quiz-multiple}
+### Question 10
+
+Which are rights guaranteed under the Mental Healthcare Act, 2017?
+
+- [Right to access mental healthcare]{.correct data-explanation="The Act is rights-based: access to care, advance directive, nominated representative and confidentiality."}
+- Right to be treated without consent in all cases
+- Right to have records published
+- [Right to make an advance directive]{.correct}
+- [Right to appoint a nominated representative]{.correct}
+:::
+
+---
+
+## Self-Check: Question 11 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 11
+
+**Assertion (A):** Task-sharing with trained non-specialists is recommended for common mental disorders.
+
+**Reason (R):** There are too few psychiatrists to meet the need in most low- and middle-income countries.
+
+- [Both A and R are true, and R is the correct explanation of A]{.correct data-explanation="WHO mhGAP is built on this reasoning."}
+- Both A and R are true, but R is NOT the correct explanation of A
+- A is true, R is false
+- A is false, R is true
+:::
+
+---
+
+## Self-Check: Question 12 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 12
+
+The first National Mental Health Programme of India was launched in
+
+- [1982]{.correct data-explanation="The District Mental Health Programme was added in 1996."}
+- 1996
+- 1975
+- 2014
+:::
+
+---
+
+## Self-Check: Question 13 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 13
+
+The National Mental Health Policy of India was released in
+
+- 2022
+- 2002
+- [2014]{.correct data-explanation="It was followed by the Mental Healthcare Act, 2017."}
+- 1987
+:::
+
+---
+
+## Self-Check: Question 14 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 14
+
+The Act that deals with the offence of possession and trafficking of narcotic drugs is the
+
+- Mental Healthcare Act, 2017
+- COTPA, 2003
+- Drugs and Cosmetics Act, 1940
+- [NDPS Act, 1985]{.correct data-explanation="The Narcotic Drugs and Psychotropic Substances Act was passed in 1985."}
+:::
+
+---
+
+## Self-Check: Question 15 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 15
+
+The single most common mental disorder contributing to disability worldwide among the following is
+
+- Autism
+- [Depression]{.correct data-explanation="Depression is a leading cause of years lived with disability."}
+- Dementia
+- Schizophrenia
+:::
+
+---
+
+## Self-Check: Question 16 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 16
+
+A delusion is
+
+- A lack of motivation
+- A misinterpretation of a real stimulus
+- [A fixed false belief not shared by the culture and not changed by evidence]{.correct data-explanation="A hallucination is a false perception without a stimulus; an illusion is a misinterpretation."}
+- A false perception without a stimulus
+:::
+
+---
+
+## Self-Check: Question 17 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 17
+
+The AUDIT questionnaire was developed by WHO to identify
+
+- [Hazardous and harmful alcohol use]{.correct data-explanation="AUDIT has ten items."}
+- Cognitive impairment
+- Tobacco dependence
+- Postnatal depression
+:::
+
+---
+
+## Self-Check: Question 18 {background-color="#FDE8E8"}
+
+🧡 **QUESTION (select ALL that apply)**
+
+::: {.quiz-question .quiz-multiple}
+### Question 18
+
+Which are primary prevention measures in mental health?
+
+- Vocational rehabilitation
+- [Life skills education in schools]{.correct data-explanation="Treatment is secondary and rehabilitation tertiary prevention."}
+- [Good antenatal and intranatal care]{.correct}
+- Long-term antipsychotic treatment
+- [Iodisation of salt]{.correct}
+:::
+
+---
+
+<!-- qb-new:end -->
+
 ## References {background-color="#FFF6DA"}
 
 1. World Health Organization. *Mental health: strengthening our

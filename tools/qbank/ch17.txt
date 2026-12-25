@@ -1,0 +1,22 @@
+%out environment/waste-management-question-bank.qmd
+%title Hospital Waste Management (Chapter 17)
+%intro Companion to Chapter 17: biomedical waste categories, handling and treatment.
+## Biomedical waste management | environment/waste-management.qmd | CM14
+LE: Describe the categories of biomedical waste, their segregation, treatment and disposal under the 2016 Rules.
+SE: Compare autoclaving with incineration.
+SN: Barcoding and record keeping of biomedical waste
+SN: Duties of the occupier
+R: Why is segregation done at the point of generation?
+CS: A staff nurse finds used needles in a yellow bag in your ward. a. What are the risks? b. What should the correct container have been? c. What corrective steps will you take?
+S: Under the Bio-Medical Waste Management Rules, 2016, used needles and scalpels are collected in | White translucent puncture-proof containers | Yellow non-chlorinated bags | Red non-chlorinated bags | Blue cardboard boxes | Sharps go into white containers; contaminated glassware goes into blue.
+S: Contaminated recyclable plastic such as IV tubing and catheters goes into the | Red category | Yellow category | Blue category | White category | Red-category waste is autoclaved or microwaved and then sent for recycling.
+S: Untreated human anatomical waste should not be stored beyond | 48 hours | 7 days | 12 hours | 30 days | The 2016 Rules limit untreated storage to 48 hours.
+S: The Bio-Medical Waste Management Rules, 2016 are notified under the | Environment (Protection) Act, 1986 | Clinical Establishments Act, 2010 | Epidemic Diseases Act, 1897 | Factories Act, 1948 | The Ministry of Environment, Forest and Climate Change notifies and the pollution control boards enforce them.
+M: Which of these belong in the yellow category? | *Human anatomical waste | *Soiled dressings and plaster casts | *Expired cytotoxic drugs | Used syringes without needles | Glass ampoules that are not contaminated with cytotoxics | Syringes are red-category and glass is blue-category.
+S: The approximate proportion of health-care waste that is hazardous, according to WHO, is | 15% | 50% | 85% | 100% | About 85% is general non-hazardous waste.
+S: The biohazard symbol and labels on waste bags are needed mainly for | Identifying the waste and tracking it safely | Improving the colour of the bag | Calculating the hospital budget | Reducing the weight | Barcoded labels allow the waste to be traced.
+S: Autoclaving kills microorganisms mainly by | Moist heat under pressure | Dry heat at 1200 degrees | Ultraviolet light | Burial | Typical cycles run at 121 °C at about 15 psi.
+S: Deep burial is permitted only in | Rural or remote areas without access to a common treatment facility | Every district hospital | Any private clinic in a city | Metropolitan areas | It needs approval from the prescribed authority.
+S: A health-care worker injured by a used needle should first | Wash the site with soap and water and report | Squeeze the wound hard and apply bleach | Wait for symptoms | Ignore it if the patient looks healthy | Then assess the source and start post-exposure prophylaxis if indicated.
+S: Vaccination strongly advised for health-care workers who handle biomedical waste is against | Hepatitis B and tetanus | Yellow fever and typhoid | Rabies and cholera | Japanese encephalitis and plague | The 2016 Rules require immunisation of staff.
+M: Which are the responsibilities of an occupier of a health-care facility? | *Training of all staff | *Segregation at source | *Submitting an annual report to the pollution control board | Selling untreated plastic to scrap dealers | Mixing sharps with general waste | Occupiers must train, segregate, keep records and report.

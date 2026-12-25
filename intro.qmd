@@ -30,47 +30,47 @@ Index](topic-index.qmd).\
 ---
 
 ## B. Communicable & Non-Communicable Diseases
-- [Chapter 6: Epidemiology of Communicable Diseases (CM7 Lectures 10–13; CM8)](diseases/communicable-diseases.qmd) · [Question Bank](foundations/epidemiology-question-bank.qmd)
-- [Chapter 7: Epidemiology of Chronic Non-Communicable Diseases (CM8)](diseases/ncd.qmd)  
-- [Chapter 8: Essential Medicines and Counterfeit Medicines (CM19)](diseases/essential-medicines.qmd)  
-- [Chapter 9: Nutrition and Health (CM5)](diseases/nutrition.qmd)  
-- [Chapter 10: Mental Health (CM15)](diseases/mental-health.qmd)  
+- [Chapter 6: Epidemiology of Communicable Diseases (CM7 Lectures 10–13; CM8)](diseases/communicable-diseases.qmd) · [Question Bank](foundations/epidemiology-question-bank.qmd) · [Question Bank (Disease Modules)](diseases/cd-question-bank.qmd)
+- [Chapter 7: Epidemiology of Chronic Non-Communicable Diseases (CM8)](diseases/ncd.qmd) · [Question Bank](diseases/ncd-question-bank.qmd)
+- [Chapter 8: Essential Medicines and Counterfeit Medicines (CM19)](diseases/essential-medicines.qmd) · [Question Bank](diseases/essential-medicines-question-bank.qmd)
+- [Chapter 9: Nutrition and Health (CM5)](diseases/nutrition.qmd) · [Question Bank](diseases/nutrition-question-bank.qmd)
+- [Chapter 10: Mental Health (CM15)](diseases/mental-health.qmd) · [Question Bank](diseases/mental-health-question-bank.qmd)
 
 ---
 
 ## C. Health Programs & Populations
-- [Chapter 11: Health Programmes in India](programs/health-programmes.qmd)  
-- [Chapter 12: Millennium Development Goals to SDGs (CM1/CM17)](programs/mdg-sdg.qmd)  
-- [Chapter 13: Demography and Family Planning (CM9/CM10)](programs/demography.qmd)  
-- [Chapter 14: Preventive Medicine in Obstetrics, Paediatrics & Geriatrics (CM10/CM12)](programs/preventive-medicine.qmd)  
-- [Chapter 15: Tribal Health in India](programs/tribal-health.qmd)  
+- [Chapter 11: Health Programmes in India](programs/health-programmes.qmd) · [Question Bank](programs/health-programmes-question-bank.qmd)
+- [Chapter 12: Millennium Development Goals to SDGs (CM1/CM17)](programs/mdg-sdg.qmd) · [Question Bank](programs/mdg-sdg-question-bank.qmd)
+- [Chapter 13: Demography and Family Planning (CM9/CM10)](programs/demography.qmd) · [Question Bank](programs/demography-question-bank.qmd)
+- [Chapter 14: Preventive Medicine in Obstetrics, Paediatrics & Geriatrics (CM10/CM12)](programs/preventive-medicine.qmd) · [Question Bank](programs/preventive-medicine-question-bank.qmd)
+- [Chapter 15: Tribal Health in India](programs/tribal-health.qmd) · [Question Bank](programs/tribal-health-question-bank.qmd)
 
 ---
 
 ## D. Environment, Systems & Emergencies
-- [Chapter 16: Environment and Health (CM3)](environment/environment-health.qmd)  
-- [Chapter 17: Hospital Waste Management (CM14)](environment/waste-management.qmd)  
-- [Chapter 18: Disaster Management (CM13)](environment/disaster-management.qmd)  
-- [Chapter 19: Occupational Health (CM11)](environment/occupational-health.qmd)  
-- [Chapter 20: Genetics and Health (CM8)](environment/genetics.qmd)  
+- [Chapter 16: Environment and Health (CM3)](environment/environment-health.qmd) · [Question Bank](environment/environment-question-bank.qmd)
+- [Chapter 17: Hospital Waste Management (CM14)](environment/waste-management.qmd) · [Question Bank](environment/waste-management-question-bank.qmd)
+- [Chapter 18: Disaster Management (CM13)](environment/disaster-management.qmd) · [Question Bank](environment/disaster-management-question-bank.qmd)
+- [Chapter 19: Occupational Health (CM11)](environment/occupational-health.qmd) · [Question Bank](environment/occupational-health-question-bank.qmd)
+- [Chapter 20: Genetics and Health (CM8)](environment/genetics.qmd) · [Question Bank](environment/genetics-question-bank.qmd)
 
 ---
 
 ## E. Health Information, Education & Global Perspectives
-- [Chapter 21: Health Information and Basic Medical Statistics (CM9)](global/health-information.qmd)
-- [Chapter 22: Communication for Health Education (CM4)](global/health-education.qmd)
-- [Chapter 23: Medicine and Social Sciences (CM2)](global/social-sciences.qmd)
-- [Chapter 24: Health Planning and Management (CM16)](global/health-planning.qmd)
-- [Chapter 25: Health Care of the Community (CM17)](global/community-health.qmd)
-- [Chapter 26: International Health (CM18)](global/international-health.qmd)
+- [Chapter 21: Health Information and Basic Medical Statistics (CM9)](global/health-information.qmd) · [Question Bank](global/health-information-question-bank.qmd)
+- [Chapter 22: Communication for Health Education (CM4)](global/health-education.qmd) · [Question Bank](global/health-education-question-bank.qmd)
+- [Chapter 23: Medicine and Social Sciences (CM2)](global/social-sciences.qmd) · [Question Bank](global/social-sciences-question-bank.qmd)
+- [Chapter 24: Health Planning and Management (CM16)](global/health-planning.qmd) · [Question Bank](global/health-planning-question-bank.qmd)
+- [Chapter 25: Health Care of the Community (CM17)](global/community-health.qmd) · [Question Bank](global/community-health-question-bank.qmd)
+- [Chapter 26: International Health (CM18)](global/international-health.qmd) · [Question Bank](global/international-health-question-bank.qmd)
 
 ---
 
 ## F. Professionalism & Communication
 - [Chapter 27: AETCOM — Attitude, Ethics and Communication (CM20.4)](global/aetcom.qmd) · [Question Bank](global/aetcom-question-bank.qmd)
-- [Chapter 28: Health Talks and Community IEC (CM4)](global/health-talks.qmd)
+- [Chapter 28: Health Talks and Community IEC (CM4)](global/health-talks.qmd) · [Question Bank](global/health-talks-question-bank.qmd)
 
 ---
 
 ## G. Biostatistics
-- [Chapter 29: Basic Biostatistics (CM6)](foundations/biostatistics.qmd)
+- [Chapter 29: Basic Biostatistics (CM6)](foundations/biostatistics.qmd) · [Question Bank](foundations/biostatistics-question-bank.qmd)

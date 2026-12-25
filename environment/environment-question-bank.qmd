@@ -1,0 +1,1333 @@
+---
+title: "Environment and Health (Chapter 16) — Question Bank"
+format:
+  html:
+    include-after-body: ../assets/qb_test.html
+    toc: true
+    toc-depth: 2
+    page-layout: full
+---
+
+# Environment and Health (Chapter 16): Question Bank
+
+Companion to Chapter 16: One Health, environmental components, water, air, light, radiation and noise.
+
+Descriptive questions are for written practice. MCQs are followed by a lettered
+answer key; try them before checking. The same 146 MCQs appear as interactive
+Self-Check slides in the deck(s).
+
+**Assertion–reason options:** a. Both A and R are true, and R is the correct
+explanation of A · b. Both A and R are true, but R is NOT the correct
+explanation of A · c. A is true, R is false · d. A is false, R is true.
+
+------------------------------------------------------------------------
+
+## One Health
+
+*CM3 · slides and interactive versions: [open the deck](env_health/module1_one_health.qmd)*
+
+### Descriptive Questions
+
+**Short Essay**
+
+1. Explain the One Health approach with two examples from India.
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. Which of the following is NOT one of the three pillars of the One Health Triad?
+
+   a. Human Health
+   b. Animal Health
+   c. Economic Health
+   d. Environmental Health
+
+2. India's National One Health Mission focuses on how many key areas?
+
+   a. Three
+   b. Four
+   c. Six
+   d. Eight
+
+3. Which Indian state ranks FIRST in the NITI Aayog Health Index (2021)?
+
+   a. Tamil Nadu
+   b. Maharashtra
+   c. Kerala
+   d. Telangana
+
+4. A village experiences an outbreak of leptospirosis after monsoon flooding. Rats are found near contaminated water sources used for drinking. Which One Health intervention would be MOST effective?
+
+   a. Distribute antibiotics to affected individuals only
+   b. Implement rodent control measures only
+   c. Provide bottled water to the community only
+   d. Integrated approach: rodent control + water treatment + public health education
+
+### Answers
+
+**MCQs:** 1-c, 2-c, 3-c, 4-d
+
+------------------------------------------------------------------------
+
+## Environment and health components
+
+*CM3 · slides and interactive versions: [open the deck](env_health/module2_environment_health.qmd)*
+
+### Descriptive Questions
+
+**Short Notes**
+
+1. Components of the environment and their effect on health
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. Antimicrobial resistance (AMR) spreads through water systems primarily due to:
+
+   a. Inadequate chlorination of drinking water
+   b. Excretion of antibiotics from livestock entering agricultural runoff
+   c. Natural bacterial mutations in water bodies
+   d. Industrial chemical contamination
+
+2. Which of the following is a water-washed disease?
+
+   a. Leptospirosis
+   b. Acute Hepatitis A
+   c. Trachoma
+   d. Legionnaire's Disease
+
+3. The One Health approach to cholera control would include all EXCEPT:
+
+   a. Improving sanitation and hygiene education
+   b. Monitoring aquatic animal health
+   c. Administering antibiotics to all livestock in affected areas
+   d. Protecting water sources from contamination
+
+4. Which component of environment is the MOST difficult to change but often most critical for health outcomes?
+
+   a. Physical environment
+   b. Biological environment
+   c. Social environment
+   d. Built (man-made) environment
+
+5. According to WHO, environmental sanitation is defined as:
+
+   a. Construction of latrines in rural areas
+   b. Control of all factors in man's physical environment that may affect health
+   c. Provision of safe drinking water only
+   d. Waste management programs
+
+6. Which of the following is a water-based disease (pathogen spends part of life cycle in aquatic organism)?
+
+   a. Cholera
+   b. Typhoid
+   c. Schistosomiasis
+   d. Hepatitis A
+
+7. A village has 100% toilet coverage but diarrheal disease rates remain high. Possible reasons include all EXCEPT:
+
+   a. Continued open defecation due to cultural norms
+   b. Lack of water for toilet use and hand washing
+   c. Poor fecal sludge management from toilets
+   d. Inadequate antibiotic availability in the village
+
+8. The malaria parasite both develops and multiplies inside the female
+   *Anopheles* mosquito. This mode of transmission is classified as:
+
+   a. Mechanical transmission
+   b. Biological — propagative
+   c. Biological — cyclodevelopmental
+   d. Biological — cyclopropagative
+
+### Answers
+
+**MCQs:** 1-b, 2-c, 3-c, 4-c, 5-b, 6-c, 7-d, 8-d
+
+------------------------------------------------------------------------
+
+## Water quality standards
+
+*CM3 · slides and interactive versions: [open the deck](env_health/water/module3_water_quality.qmd)*
+
+### Descriptive Questions
+
+**Short Essay**
+
+1. Describe the drinking water quality standards, including bacteriological criteria.
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. The 1972 UN Conference focused worldwide attention on:
+
+   a. Waterborne disease epidemics
+   b. Environmental hazards threatening human beings
+   c. Nuclear radiation risks
+   d. Industrial accidents
+
+2. Which professional is NOT typically involved in modern environmental health programs?
+
+   a. Epidemiologist
+   b. Public health engineer
+   c. Town planner
+   d. Veterinary surgeon
+
+3. Water quantity is as important as water quality because:
+
+   a. Large volume dilutes contaminants
+   b. Adequate water enables hygiene practices like hand washing
+   c. People drink more water when it's available
+   d. Storage tanks require significant volumes
+
+4. The WHO guideline value for arsenic in drinking water is:
+
+   a. 0.05 mg/L
+   b. 0.01 mg/L
+   c. 0.001 mg/L
+   d. 0.1 mg/L
+
+5. Which of the following is a water quality indicator used to detect REMOTE or intermittent fecal contamination?
+
+   a. E. coli
+   b. Total coliforms
+   c. Clostridium perfringens
+   d. Fecal streptococci
+
+6. The formula for calculating Tolerable Daily Intake (TDI) is:
+
+   a. TDI = NOAEL × UF
+   b. TDI = NOAEL / UF
+   c. TDI = (NOAEL / UF) × body weight
+   d. TDI = NOAEL - UF
+
+7. Gross alpha activity in drinking water should not exceed:
+
+   a. 0.1 Bq/L
+   b. 0.5 Bq/L
+   c. 1.0 Bq/L
+   d. 5.0 Bq/L
+
+8. A contaminant has NOAEL = 0.5 mg/kg bw/day, UF = 100, P = 0.1, bw = 60 kg, C = 2 L/day. Calculate the guideline value:
+
+   a. 0.05 mg/L
+   b. 0.025 mg/L
+   c. 0.015 mg/L
+   d. 0.005 mg/L
+
+### Answers
+
+**MCQs:** 1-b, 2-d, 3-b, 4-b, 5-c, 6-b, 7-b, 8-c
+
+------------------------------------------------------------------------
+
+## Water sources
+
+*CM3 · slides and interactive versions: [open the deck](env_health/water/module4_water_sources.qmd)*
+
+### Descriptive Questions
+
+**Short Notes**
+
+1. Sanitary well
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. Which organic contaminant has the LOWEST guideline value due to high carcinogenicity?
+
+   a. Benzene (10 µg/L)
+   b. Vinyl chloride (0.5 µg/L)
+   c. Benzo\[a\]pyrene (0.7 µg/L)
+   d. Carbon tetrachloride (2 µg/L)
+
+2. In the TDI formula GV = (TDI × bw × P) / C, the parameter 'P' represents:
+
+   a. Portion of daily water intake
+   b. Proportion of TDI allocated to drinking water
+   c. Percentage uncertainty factor
+   d. Population body weight average
+
+3. Stochastic effects of radiation differ from non-stochastic effects because:
+
+   a. They have a threshold dose below which no effect occurs
+   b. They are hereditary while non-stochastic are somatic
+   c. Their probability increases with dose but severity remains constant
+   d. They only occur at very high radiation doses
+
+4. The "safe yield" of a water source is defined as:
+
+   a. The maximum quantity that can be extracted without depleting the source
+   b. The yield adequate for 95% of the year
+   c. The volume meeting design period population needs
+   d. The flow rate during lowest rainfall season
+
+5. Which statement about river self-purification is CORRECT?
+
+   a. Rivers completely purify contaminated water within 10-20 km
+   b. Self-purification makes river water safe without treatment
+   c. Self-purification reduces contamination but does not eliminate pathogens or chemicals
+   d. Sunlight-induced UV disinfection is sufficient for potability
+
+6. The MOST important single measure to improve dug well water quality is:
+
+   a. Installing a hand pump
+   b. Constructing a platform and drain
+   c. Covering the well top with concrete slab
+   d. Maintaining 15-meter distance from latrines
+
+7. A village has three water source options: (A) River 2 km away requiring pumping and extensive treatment, (B) Shallow wells with nearby latrines, (C) Deep tube wells requiring drilling and pumps. Which should be prioritized?
+
+   a. Option A - Rivers are most reliable
+   b. Option B - Shallow wells are cheapest
+   c. Option C - Deep tube wells despite higher cost
+   d. Use all three sources together
+
+### Answers
+
+**MCQs:** 1-c, 2-b, 3-c, 4-b, 5-c, 6-c, 7-c
+
+------------------------------------------------------------------------
+
+## Water treatment
+
+*CM3 · slides and interactive versions: [open the deck](env_health/water/module5_water_treatment.qmd)*
+
+### Descriptive Questions
+
+**Long Essay**
+
+1. Describe the large-scale purification of water, including slow and rapid sand filtration and chlorination.
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. Which of the following is NOT a characteristic of deep wells?
+
+   a. Taps water below first impervious layer
+   b. Provides constant supply
+   c. Highly liable to seasonal pollution
+   d. Furnishes safest water
+
+2. Spring water becomes contaminated through:
+
+   a. Inadequate protective structures
+   b. Natural purity only
+   c. Depth alone
+   d. Rainwater mixing
+
+3. A sanitary well lining should extend at least \_\_\_\_\_ meters above ground:
+
+   a. 0.5 meters
+   b. 0.6-0.9 meters (60-90 cm)
+   c. 1.5 meters
+   d. 2 meters
+
+4. Which filter works mainly as a biological process, needs no chemicals and suits small rural communities?
+
+   a. Slow sand filter
+   b. Rapid sand filter
+   c. Activated carbon filter
+   d. Reverse osmosis unit
+
+5. In a slow sand filter, the schmutzdecke is:
+
+   a. A biologically active layer on the surface of the sand bed
+   b. The gravel support layer at the bottom
+   c. The coagulant added before filtration
+   d. The water used for backwashing
+
+6. Which pre-treatment must come before a rapid sand filter?
+
+   a. Coagulation and flocculation, then sedimentation
+   b. Boiling
+   c. Ozonation only
+   d. Reverse osmosis
+
+7. A small village with a shallow borehole has low-turbidity water, a limited budget and no trained operators. The best treatment is:
+
+   a. Slow sand filtration followed by chlorination
+   b. Rapid sand filtration with alum dosing
+   c. Ozonation followed by reverse osmosis
+   d. Activated sludge process
+
+8. Which disinfection method leaves a residual that continues to protect water in the distribution system?
+
+   a. Chlorination
+   b. Ultraviolet radiation
+   c. Ozonation
+   d. Boiling
+
+9. Which household method removes dissolved fluoride, arsenic and nitrate?
+
+   a. Reverse osmosis
+   b. Activated carbon alone
+   c. Cloth straining
+   d. Boiling
+
+10. Solar disinfection (SODIS) uses:
+
+    a. Clear PET bottles exposed to sunlight (UV-A and heat)
+    b. Brown glass bottles kept in shade
+    c. Chlorine tablets dissolved in a bucket
+    d. A UV-C lamp powered by electricity
+
+**B. Multiple Correct Answer (MCMA) — select all that apply**
+
+11. Which of the following are disadvantages of slow sand filters? (select ALL that apply)
+
+    a. They need a large land area
+    b. Filtration is slow
+    c. They cope poorly with highly turbid water
+    d. They need coagulants before filtration
+    e. The surface layer must be scraped periodically
+
+**C. Assertion–Reason (A-R)**
+
+12. **Assertion (A):** Activated carbon alone cannot make water microbiologically safe.
+    
+    **Reason (R):** Activated carbon removes chlorine, odour and organic compounds but does not remove microorganisms.
+
+    a. Both A and R are true, and R is the correct explanation of A
+    b. Both A and R are true, but R is NOT the correct explanation of A
+    c. A is true, R is false
+    d. A is false, R is true
+
+### Answers
+
+**MCQs:** 1-c, 2-a, 3-b, 4-a, 5-a, 6-a, 7-a, 8-a, 9-a, 10-a, 11-abce, 12-a
+
+------------------------------------------------------------------------
+
+## Water pollution and water-related disease
+
+*CM3 · slides and interactive versions: [open the deck](env_health/water/module6_pollution_diseases.qmd)*
+
+### Descriptive Questions
+
+**Short Essay**
+
+1. Classify water-related diseases with examples.
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. The schmutzdecke layer in SSF performs which function?
+
+   a. Biological filtration & predation of pathogens
+   b. Only mechanical straining
+   c. Chemical disinfection
+   d. Neutralising the pH of the water
+
+2. Which disinfection method is most affected by water turbidity?
+
+   a. Chlorination
+   b. UV radiation
+   c. Ozonation
+   d. Boiling
+
+3. For emergency post-flood response, which filtration is better?
+
+   a. Slow Sand Filter (startup 2-3 weeks)
+   b. Rapid Sand Filter (handles high turbidity immediately)
+   c. Both equally
+   d. Neither suitable
+
+4. Which of the following is a water-washed disease, one linked to too little water for hygiene?
+
+   a. Trachoma
+   b. Cholera
+   c. Schistosomiasis
+   d. Typhoid fever
+
+5. Which disease needs an aquatic snail as an intermediate host?
+
+   a. Schistosomiasis
+   b. Cholera
+   c. Hepatitis A
+   d. Trachoma
+
+6. Chronic exposure to arsenic in drinking water typically causes:
+
+   a. Skin lesions with raised risk of skin, lung and bladder cancer
+   b. Mottling of the teeth
+   c. Blue discoloration of infants
+   d. Sudden deafness
+
+7. The fluoride level recommended in India for protection against dental caries is about:
+
+   a. 0.5–0.8 ppm
+   b. 0.1–0.2 ppm
+   c. 1.5–3.0 ppm
+   d. Above 3.0 ppm
+
+8. India's main law for the control of water pollution, which set up the Central and State Pollution Control Boards, is the:
+
+   a. Water (Prevention and Control of Pollution) Act, 1974
+   b. Factories Act, 1948
+   c. Epidemic Diseases Act, 1897
+   d. Indian Easements Act, 1882
+
+9. A high biochemical oxygen demand (BOD) in a river indicates:
+
+   a. A large load of biodegradable organic pollution
+   b. Very clean, oxygen-rich water
+   c. High water hardness
+   d. Radioactive contamination
+
+10. A village's well water has fluoride 3.5 mg/L and many children have mottled teeth. A safe, uncontaminated well exists 300 m away. The cheapest first step is to:
+
+    a. Switch to the uncontaminated source
+    b. Boil the water before drinking
+    c. Add chlorine to the well
+    d. Give children ORS
+
+**B. Multiple Correct Answer (MCMA) — select all that apply**
+
+11. Which of the following are WHO guideline values for drinking water? (select ALL that apply)
+
+    a. Arsenic 0.01 mg/L
+    b. Lead 0.01 mg/L
+    c. Nitrate 50 mg/L (as NO₃)
+    d. Fluoride 1.5 mg/L
+    e. Cadmium 0.03 mg/L
+
+**C. Assertion–Reason (A-R)**
+
+12. **Assertion (A):** Excess fertiliser runoff can cause algal blooms in lakes.
+    
+    **Reason (R):** Excess nitrogen and phosphorus feed algal growth, which later depletes the oxygen in the water.
+
+    a. Both A and R are true, and R is the correct explanation of A
+    b. Both A and R are true, but R is NOT the correct explanation of A
+    c. A is true, R is false
+    d. A is false, R is true
+
+### Answers
+
+**MCQs:** 1-a, 2-b, 3-b, 4-a, 5-a, 6-a, 7-a, 8-a, 9-a, 10-a, 11-abcd, 12-a
+
+------------------------------------------------------------------------
+
+## Water surveillance
+
+*CM3 · slides and interactive versions: [open the deck](env_health/water/module7_surveillance.qmd)*
+
+### Descriptive Questions
+
+**Short Notes**
+
+1. Horrocks apparatus and chlorine demand
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. Which is the most specific indicator of faecal contamination?
+
+   a. Total coliforms
+   b. Escherichia coli
+   c. Physical turbidity
+   d. Colour intensity
+
+2. High nitrate water primarily affects which age group through cyanosis?
+
+   a. Adults
+   b. Infants <6 months
+   c. Elderly
+   d. All ages equally
+
+3. How many Indians are at risk from excess arsenic in water?
+
+   a. 1 million
+   b. 10 million
+   c. 50 million
+   d. 100 million
+
+4. A cross-connection in a water supply is:
+
+   a. An unprotected link between drinking water and a non-potable or sewage system
+   b. Two pipes joined to increase pressure
+   c. A valve that prevents any back flow
+   d. A connection between two storage tanks of safe water
+
+5. Which measure best prevents contamination through cross-connections?
+
+   a. Physical separation of potable and non-potable lines
+   b. Increasing the chlorine dose
+   c. Frequent boiling advisories
+   d. Using wider pipes
+
+6. After collection, a water sample for bacteriological testing should reach the laboratory:
+
+   a. Within about 24 hours, kept chilled
+   b. Within a week, kept at room temperature
+   c. Only after the container is rinsed with tap water
+   d. In a metal container, in sunlight
+
+7. In the multiple-tube presumptive coliform test, gas in a lactose broth tube shows:
+
+   a. Presumptive coliforms, not necessarily of faecal origin, needing confirmation
+   b. Confirmed Escherichia coli
+   c. Free of faecal contamination
+   d. Presence of enteric viruses
+
+8. Which method gives a direct quantitative count after filtering a water sample through a 0.45 µm membrane?
+
+   a. Membrane filtration technique
+   b. Multiple-tube method
+   c. Nephelometry
+   d. EDTA titration
+
+9. Free and total residual chlorine in water is measured by the:
+
+   a. DPD method
+   b. EDTA titration
+   c. Nephelometer
+   d. Atomic absorption spectrophotometry
+
+10. A routine test of a municipal supply shows E. coli in a 100 mL sample. The most appropriate immediate action is to:
+
+    a. Re-test to verify, trace the source, and alert the health and water authorities
+    b. Ignore it, because E. coli is harmless
+    c. Wait for the next monthly report
+    d. Stop all sampling until the next quarter
+
+**B. Multiple Correct Answer (MCMA) — select all that apply**
+
+11. Which of the following are among the 11 recommended surveillance activities? (select ALL that apply)
+
+    a. Sanitary surveys
+    b. Watershed protection
+    c. Certification of operators
+    d. Cross-connection control
+    e. Price regulation of bottled water
+
+**C. Assertion–Reason (A-R)**
+
+12. **Assertion (A):** Positive results from rapid field tests should be confirmed in a laboratory.
+    
+    **Reason (R):** Rapid tests are less specific than laboratory methods and are meant for screening.
+
+    a. Both A and R are true, and R is the correct explanation of A
+    b. Both A and R are true, but R is NOT the correct explanation of A
+    c. A is true, R is false
+    d. A is false, R is true
+
+### Answers
+
+**MCQs:** 1-b, 2-b, 3-b, 4-a, 5-a, 6-a, 7-a, 8-a, 9-a, 10-a, 11-abcd, 12-a
+
+------------------------------------------------------------------------
+
+## Safe water in India
+
+*CM3 · slides and interactive versions: [open the deck](env_health/water/module8_safe_water_india.qmd)*
+
+### Descriptive Questions
+
+**Short Notes**
+
+1. Jal Jeevan Mission
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. What is the primary purpose of Clostridium perfringens testing?
+
+   a. Indicate recent contamination
+   b. Indicate remote/past contamination (spore resistance)
+   c. Diagnose patient infection
+   d. Monitor chlorination effectiveness
+
+2. What should NOT be done during water sample collection?
+
+   a. Use sterile container
+   b. Rinse container with tap water before collection
+   c. Collect aseptically
+   d. Record time & location
+
+3. What is the drinking water standard for E. coli?
+
+   a. Up to 1 CFU/100 mL
+   b. Absent (0 CFU/100 mL)
+   c. <10 CFU/100 mL
+   d. <100 CFU/100 mL
+
+4. The Directive Principle that makes raising the level of nutrition and improving public health a duty of the State is Article:
+
+   a. 47
+   b. 14
+   c. 19
+   d. 32
+
+5. A village is classed as a 'problem village' for distance if no safe water source is available within:
+
+   a. 1.6 km
+   b. 0.5 km
+   c. 3 km
+   d. 5 km
+
+6. A village qualifies as a 'problem village' for depth if safe water is available only at a depth exceeding:
+
+   a. 15 metres
+   b. 5 metres
+   c. 10 metres
+   d. 30 metres
+
+7. Census 2011 reported that about 94% of rural households had access to 'safe' drinking water. The main limitation of this figure is that it:
+
+   a. Counts improved sources and does not verify quality, continuity or quantity
+   b. Included only urban households
+   c. Counted only piped supply
+   d. Was based on bacteriological testing of every source
+
+8. The Jal Jeevan Mission (2019) aims to provide every rural household with:
+
+   a. A functional household tap connection
+   b. A communal hand pump
+   c. Bottled water
+   d. A water tanker once a week
+
+9. The acceptable pH range for drinking water under IS 10500 is:
+
+   a. 6.5–8.5
+   b. 5.0–6.0
+   c. 7.5–9.5
+   d. 9.0–11.0
+
+10. Which method can remove excess fluoride from a community water supply?
+
+    a. Activated alumina or alum precipitation
+    b. Boiling
+    c. Chlorination
+    d. Straining through cloth
+
+**B. Multiple Correct Answer (MCMA) — select all that apply**
+
+11. Which of the following qualify a village as a 'problem village'? (ANY ONE is enough; select ALL that apply)
+
+    a. No safe source within 1.6 km
+    b. Safe water only at depth over 15 m
+    c. Water with excess fluoride, arsenic, iron or salinity
+    d. Source exposed to the risk of cholera
+    e. Population above 5,000
+
+**C. Assertion–Reason (A-R)**
+
+12. **Assertion (A):** Intermittent water supply increases the risk of contamination.
+    
+    **Reason (R):** When pipes empty, low pressure can let contaminated water enter through leaks and joints.
+
+    a. Both A and R are true, and R is the correct explanation of A
+    b. Both A and R are true, but R is NOT the correct explanation of A
+    c. A is true, R is false
+    d. A is false, R is true
+
+### Answers
+
+**MCQs:** 1-b, 2-b, 3-b, 4-a, 5-a, 6-a, 7-a, 8-a, 9-a, 10-a, 11-abcd, 12-a
+
+------------------------------------------------------------------------
+
+## Water revision quiz (Modules 3–8)
+
+*CM3 · slides and interactive versions: [open the deck](env_health/water/module9_quiz.qmd)*
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. A village experiences a leptospirosis outbreak after monsoon flooding. Rats contaminate water sources. Which One Health intervention is MOST effective?
+
+   a. Distribute antibiotics to affected individuals only
+   b. Implement rodent control measures only
+   c. Provide bottled water to the community only
+   d. Integrated approach - rodent control + water treatment + public health education
+
+2. Wastewater-based epidemiology is a One Health surveillance tool because it:
+
+   a. Only detects human pathogens in sewage
+   b. Monitors human, animal, and environmental health indicators simultaneously
+   c. Replaces traditional disease surveillance systems
+   d. Is cheaper than clinical testing
+
+3. The One Health approach to cholera control includes all EXCEPT:
+
+   a. Improving sanitation and hygiene education
+   b. Monitoring aquatic animal health
+   c. Administering antibiotics to all livestock in affected areas
+   d. Protecting water sources from contamination
+
+4. A district reports increased dengue cases coinciding with rising temperatures and irregular rainfall. Which One Health component is MOST relevant?
+
+   a. Human behavioral changes (social determinants)
+   b. Livestock management practices
+   c. Climate change affecting vector habitats (environmental health)
+   d. Food safety regulations
+
+5. The allocation factor 'P' in the TDI guideline value formula represents:
+
+   a. Percentage of population at risk
+   b. Proportion of total daily intake attributed to drinking water
+   c. Portion of body weight in kilograms
+   d. Probability of adverse health effect
+
+6. The 1972 UN Conference on Human Environment focused worldwide attention on:
+
+   a. Waterborne disease epidemics
+   b. Environmental hazards threatening human beings
+   c. Nuclear radiation risks
+   d. Industrial accidents
+
+7. Multi-disciplinary environmental health approach includes all professionals EXCEPT:
+
+   a. Public health physicians
+   b. Epidemiologists
+   c. Town planners
+   d. Commercial marketing specialists
+
+8. The term 'environmental health' replaced 'environmental sanitation' because:
+
+   a. Sanitation programs were completed successfully
+   b. New problems like air pollution and e-waste emerged requiring broader approach
+   c. WHO mandated the terminology change
+   d. Sanitation only refers to toilets
+
+9. A slum has piped water supply (physical environment improved) but waterborne disease rates remain high. Investigation reveals open drains, no hand-washing practice. Which environment component is the bottleneck?
+
+   a. Physical environment (infrastructure)
+   b. Biological environment (pathogens)
+   c. Social environment (behavior and awareness)
+   d. All three equally
+
+10. Which indicator detects REMOTE or intermittent fecal contamination?
+
+    a. E. coli
+    b. Total coliforms
+    c. Clostridium perfringens
+    d. Fecal streptococci
+
+11. A contaminant has NOAEL = 0.5 mg/kg bw/day, UF = 100, P = 0.1, bw = 60 kg, C = 2 L/day. Calculate guideline value:
+
+    a. 0.05 mg/L
+    b. 0.025 mg/L
+    c. 0.015 mg/L
+    d. 0.005 mg/L
+
+12. Turbidity in water is significant because:
+
+    a. It causes cancer
+    b. Particles shield pathogens from disinfection
+    c. It indicates high mineral content
+    d. It makes water taste bad
+
+13. The WHO guideline for nitrate (as NO₃) in drinking water is:
+
+    a. 10 mg/L
+    b. 25 mg/L
+    c. 50 mg/L
+    d. 100 mg/L
+
+14. Stochastic effects of radiation differ from non-stochastic because:
+
+    a. They have a threshold dose below which no effect occurs
+    b. They are hereditary while non-stochastic are somatic
+    c. Their probability increases with dose but severity remains constant
+    d. They only occur at very high radiation doses
+
+15. Which pesticide is banned but persists in environment, with a guideline value of 0.03 µg/L?
+
+    a. DDT
+    b. Aldrin/Dieldrin
+    c. 2,4-D
+    d. Chlorpyrifos
+
+16. Fluoride in drinking water at ~1.0 mg/L provides:
+
+    a. Skeletal fluorosis
+    b. Protection against dental caries
+    c. Methemoglobinemia
+    d. Arsenicosis
+
+17. The 'P' factor in guideline value calculation is typically 0.1 because:
+
+    a. Only 10% of population drinks treated water
+    b. Drinking water contributes ~10% of total exposure for most chemicals
+    c. Uncertainty factor requires 10× safety margin
+    d. 10% of contaminants are absorbed
+
+18. A water source tests positive for E. coli (100/100mL) but negative for Clostridium perfringens. This suggests:
+
+    a. Old contamination that has been remediated
+    b. Recent fecal contamination
+    c. False positive result
+    d. No contamination (safe water)
+
+19. WHO recommends discontinuing coal-tar pipe linings because they:
+
+    a. Cause water hardness
+    b. Release carcinogenic PAHs into water
+    c. Promote bacterial growth
+    d. Corrode easily
+
+20. A village has options - (A) River 2km away requiring pumping and treatment, (B) Shallow wells near latrines, (C) Deep tube wells requiring drilling. Which should be prioritized?
+
+    a. Option A - Rivers are most reliable
+    b. Option B - Shallow wells are cheapest
+    c. Option C - Deep tube wells despite higher cost
+    d. Use all three sources together
+
+21. Rainwater is the 'purest water in nature' yet rarely used as sole source because:
+
+    a. It contains dissolved gases making it unsafe
+    b. Seasonal availability, large collection area needed, storage requirements
+    c. It's too soft and causes health problems
+    d. It lacks essential minerals
+
+22. Shallow wells differ from deep wells in that shallow wells:
+
+    a. Provide higher yield than deep wells
+    b. Tap subsoil water above first impervious layer and are more vulnerable to pollution
+    c. Require electric pumps for water extraction
+    d. Have better water quality than deep wells
+
+23. Impounding reservoirs may develop bad taste and odor due to:
+
+    a. Industrial pollution
+    b. Algae growth from prolonged storage
+    c. High mineral content
+    d. Bacterial decomposition
+
+24. Springs differ from wells in that springs:
+
+    a. Always provide higher quality water than wells
+    b. Are natural groundwater emergence points requiring no pumping
+    c. Are seasonal and dry up in summer
+    d. Don't require protection structures
+
+25. A hill village has a perennial spring 500m uphill and a tank at village center. Both are accessible. Which should be prioritized for drinking water?
+
+    a. Tank (closer, more convenient)
+    b. Spring (gravity flow, better quality if protected)
+    c. Use both equally
+    d. Build tube well instead
+
+26. The biological layer on top of slow sand filter is called:
+
+    a. Biofilm
+    b. Schmutzdecke
+    c. Vital layer
+    d. Zoogleal layer
+
+27. Slow sand filters achieve what percentage bacterial reduction?
+
+    a. 50-70%
+    b. 70-85%
+    c. 90-99%
+    d. 100%
+
+28. Rapid sand filters differ from slow sand filters in that rapid filters:
+
+    a. Use finer sand (0.1-0.2 mm)
+    b. Require chemical pre-treatment and regular backwashing
+    c. Operate at lower filtration rates
+    d. Don't need disinfection after filtration
+
+29. The filtration rate of slow sand filter is typically:
+
+    a. 0.1-0.4 m³/m²/hour
+    b. 1-2 m³/m²/hour
+    c. 5-15 m³/m²/hour
+    d. 20-30 m³/m²/hour
+
+30. A city needs urgent water supply after floods with highly turbid river water. Which filter is more suitable?
+
+    a. Slow sand filter (better pathogen removal)
+    b. Rapid sand filter (can handle high turbidity with chemical treatment)
+    c. Both are equally suitable
+    d. Neither - use only chlorination
+
+31. Storage of water for 10-14 days achieves all EXCEPT:
+
+    a. Sedimentation of 90% suspended solids
+    b. Oxidation of organic matter
+    c. Reduction of bacterial count by 90% in 5-7 days
+    d. Complete removal of all pathogens
+
+32. Chlorination at normal doses does NOT effectively inactivate:
+
+    a. E. coli
+    b. Vibrio cholerae
+    c. Cryptosporidium oocysts
+    d. Salmonella
+
+33. The optimal period of storage for river water is:
+
+    a. 1-2 days
+    b. 5-7 days
+    c. 10-14 days
+    d. >30 days
+
+34. [Image of SODIS water disinfection process]
+    
+    
+    Solar disinfection (SODIS) works by:
+
+    a. Evaporation and condensation purification
+    b. UV radiation and thermal inactivation of pathogens
+    c. Filtration through transparent plastic
+    d. Chemical reaction with plastic bottles
+
+35. Reverse osmosis (RO) systems remove all EXCEPT:
+
+    a. Heavy metals
+    b. Fluoride
+    c. Nitrates
+    d. Dissolved gases
+
+36. A household uses slow sand filter followed by boiling for drinking water. They complain water tastes bland. Why?
+
+    a. Slow sand filter removes all minerals
+    b. Boiling removes dissolved oxygen making water taste flat
+    c. Schmutzdecke adds bad taste
+    d. Over-purification removes essential salts
+
+37. Activated carbon filters are effective for removing:
+
+    a. Bacteria and viruses
+    b. Hardness-causing minerals
+    c. Chlorine, volatile organic compounds (VOCs), and bad taste/odor
+    d. Heavy metals like lead and mercury
+
+38. Which household water treatment method provides residual protection during storage?
+
+    a. Boiling
+    b. Solar disinfection (SODIS)
+    c. Chlorination
+    d. UV disinfection
+
+39. Biochemical Oxygen Demand (BOD) indicates:
+
+    a. Dissolved oxygen concentration
+    b. Amount of organic matter in water
+    c. Chemical contamination level
+    d. Bacterial count
+
+40. Which water-related disease is transmitted by an aquatic snail intermediate host?
+
+    a. Guinea worm disease
+    b. Schistosomiasis
+    c. Cholera
+    d. Giardiasis
+
+41. Methemoglobinemia (blue baby syndrome) in infants is caused by excess:
+
+    a. Fluoride
+    b. Arsenic
+    c. Nitrates
+    d. Lead
+
+42. A river downstream of a textile factory shows high BOD, low dissolved oxygen, and fish kills. The primary cause is:
+
+    a. Chemical toxins killing fish directly
+    b. Organic waste from factory consuming oxygen
+    c. High temperature from factory cooling water
+    d. Nutrient enrichment causing algal bloom
+
+43. The Water (Prevention and Control of Pollution) Act in India was passed in:
+
+    a. 1956
+    b. 1974
+    c. 1986
+    d. 2002
+
+44. Which disease is classified as water-washed (inadequate water for hygiene)?
+
+    a. Cholera
+    b. Trachoma
+    c. Typhoid
+    d. Hepatitis A
+
+45. Fluoride at 1.0 mg/L in water provides protection against:
+
+    a. Dental fluorosis
+    b. Dental caries
+    c. Skeletal fluorosis
+    d. Goiter
+
+46. A village using arsenic-contaminated groundwater (0.05 mg/L) for 10 years reports skin lesions and hyperpigmentation. This condition is called:
+
+    a. Fluorosis
+    b. Arsenicosis
+    c. Plumbism
+    d. Minamata disease
+
+47. Sanitary survey of a water source includes all EXCEPT:
+
+    a. On-site inspection of source and surroundings
+    b. Evaluation of pollution risks
+    c. Laboratory chemical analysis
+    d. Assessment of protective measures
+
+48. The presumptive coliform test uses which method?
+
+    a. Membrane filtration technique
+    b. Multiple tube method
+    c. Agar plate culture
+    d. ELISA
+
+49. A water sample shows 0 E. coli but 50 total coliforms per 100mL. This suggests:
+
+    a. Recent fecal contamination
+    b. Old fecal contamination
+    c. Environmental contamination (soil/vegetation) not fecal contamination
+    d. Safe water (E. coli is only important indicator)
+
+50. WHO guidelines recommend sampling frequency for community water supplies should be:
+
+    a. Once per year
+    b. Monthly for all systems
+    c. Based on population served and risk assessment
+    d. Only when contamination suspected
+
+51. Watershed protection in surveillance activities involves:
+
+    a. Testing water quality at the source
+    b. Land use restrictions and monitoring in catchment area
+    c. Treating water before distribution
+    d. Installing filtration systems
+
+52. According to Census 2011, what percentage of rural population in India has access to safe drinking water?
+
+    a. 74%
+    b. 85%
+    c. 94%
+    d. 99%
+
+53. A village meets the criteria for 'Problem Village' if it has all characteristics EXCEPT:
+
+    a. No safe water source within 1.6 km distance
+    b. Water available at depth >15 meters
+    c. Water source has excess iron content
+    d. Water exposed to risks of cholera outbreaks
+
+### Answers
+
+**MCQs:** 1-d, 2-b, 3-c, 4-c, 5-b, 6-b, 7-d, 8-b, 9-c, 10-c, 11-c, 12-b, 13-c, 14-c, 15-b, 16-b, 17-b, 18-b, 19-b, 20-c, 21-b, 22-b, 23-b, 24-b, 25-b, 26-b, 27-c, 28-b, 29-a, 30-b, 31-d, 32-c, 33-c, 34-b, 35-d, 36-b, 37-c, 38-c, 39-b, 40-b, 41-c, 42-b, 43-b, 44-b, 45-b, 46-b, 47-c, 48-b, 49-c, 50-c, 51-b, 52-c, 53-c
+
+------------------------------------------------------------------------
+
+## Air and health
+
+*CM3 · slides and interactive versions: [open the deck](env_health/air_health.qmd)*
+
+### Descriptive Questions
+
+**Long Essay**
+
+1. Describe the sources of air pollution, its health effects and control.
+
+**Short Notes**
+
+2. Air Quality Index
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. Discomfort in a crowded, poorly ventilated room is primarily attributed
+   to:
+
+   a. Rising CO₂ concentration alone
+   b. Rising temperature, humidity, and reduced air movement
+   c. Falling oxygen concentration alone
+   d. Increased barometric pressure
+
+2. Which ventilation standard is now considered more practically important
+   than cubic space requirements?
+
+   a. Ceiling height above 15 feet
+   b. Air change rate (changes per hour)
+   c. Total building volume
+   d. Number of windows
+
+3. In exhaust ventilation, fresh air enters a room because:
+
+   a. Fans blow air in directly under positive pressure
+   b. Extracting air creates a vacuum that draws fresh air in through inlets
+   c. Windows are mechanically opened on a timer
+   d. Air conditioning units cycle automatically
+
+4. Which particulate matter size fraction penetrates deepest into the
+   respiratory tract and is most strongly linked to health effects?
+
+   a. PM10
+   b. PM2.5
+   c. PM100
+   d. Total suspended particulates only
+
+5. The Air Quality Index (AQI) serves which primary purpose?
+
+   a. It measures indoor CO2 levels
+   b. It translates multiple pollutant concentrations into a single composite number and category for public communication
+   c. It replaces the need for emission standards
+   d. It only applies to industrial zones
+
+6. A person exposed to extreme heat develops confusion and a body
+   temperature above 40°C. This presentation is most consistent with:
+
+   a. Heat cramps
+   b. Heat exhaustion
+   c. Heat stroke
+   d. Normal exertion response
+
+7. Under India's National Air Quality Index, a value of 301 to 400 is categorised as
+
+   a. Poor
+   b. Very poor
+   c. Moderate
+   d. Severe
+
+8. The pollutant particle size that reaches the alveoli most readily is
+
+   a. PM50
+   b. PM100
+   c. PM30
+   d. PM2.5
+
+### Answers
+
+**MCQs:** 1-b, 2-b, 3-b, 4-b, 5-b, 6-c, 7-b, 8-d
+
+------------------------------------------------------------------------
+
+## Light and health
+
+*CM3 · slides and interactive versions: [open the deck](env_health/light_health.qmd)*
+
+### Descriptive Questions
+
+**Short Notes**
+
+1. Effects of poor lighting on health
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. The Daylight Factor is best described as:
+
+   a. The absolute illumination measured in foot-candles
+   b. The ratio of indoor illumination to simultaneous outdoor illumination, expressed as a percentage
+   c. The number of windows per room
+   d. The colour temperature of daylight
+
+2. Which artificial lighting type projects 90–100% of light upward toward
+   the ceiling and walls, giving general room illumination rather than
+   object-specific light?
+
+   a. Direct lighting
+   b. Semi-direct lighting
+   c. Indirect lighting
+   d. Semi-indirect lighting
+
+3. Phototherapy using daylight/blue light is a recognized treatment for:
+
+   a. Vitamin D deficiency rickets
+   b. Neonatal hyperbilirubinaemia in premature infants
+   c. Seasonal affective disorder only
+   d. Xerophthalmia
+
+4. Nystagmus as an occupational eye disorder is classically associated
+   with:
+
+   a. Excessive outdoor sunlight exposure
+   b. Prolonged work in poorly lit conditions, classically in miners
+   c. Use of fluorescent lamps
+   d. High Daylight Factor buildings
+
+### Answers
+
+**MCQs:** 1-b, 2-c, 3-b, 4-b
+
+------------------------------------------------------------------------
+
+## Radiation and noise
+
+*CM3 · slides and interactive versions: [open the deck](env_health/radiation_health.qmd)*
+
+### Descriptive Questions
+
+**Short Essay**
+
+1. Describe the health effects of noise and the measures to control it.
+
+**Short Notes**
+
+2. Principles of radiation protection
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. Alpha particles are considered especially dangerous when:
+
+   a. Encountered externally, from a distance
+   b. A radioactive source has entered the body via inhalation or a wound
+   c. Used in medical X-ray imaging
+   d. Present in cosmic radiation at altitude
+
+2. The largest man-made source of radiation exposure to the general
+   population is:
+
+   a. Nuclear power plants
+   b. Radioactive fallout from weapons testing
+   c. Medical and dental X-rays
+   d. Luminous wristwatches and consumer electronics
+
+3. Noise-induced hearing loss classically shows a characteristic dip on
+   audiogram at which frequency?
+
+   a. 500 Hz
+   b. 1,000 Hz
+   c. 4,000 Hz
+   d. 10,000 Hz
+
+4. A whole-body acute radiation dose of 300–500 rad is associated with:
+
+   a. No observable effect
+   b. Mild, self-limiting blood changes only
+   c. Up to 50% mortality within 60 days without intensive medical care
+   d. Certain death within days
+
+5. Under the ALARA principle, radiation exposure falls off with which
+   relationship to distance from the source?
+
+   a. Directly proportional to distance
+   b. No relationship to distance
+   c. Inverse square of distance
+   d. Directly proportional to the square of distance
+
+6. The three basic principles of radiation protection are justification, optimisation and
+
+   a. Dose limitation
+   b. Decontamination
+   c. Isolation
+   d. Vaccination
+
+### Answers
+
+**MCQs:** 1-b, 2-c, 3-c, 4-c, 5-c, 6-a
+
+<!-- qb-expl:start -->
+```{=html}
+<script type="application/json" id="qb-expl">{"whichofthefollowingisnotoneofthethreepillarsoftheonehealthtriad":"The One Health Triad comprises Human Health, Animal Health, and Environmental Health. Economic health, while important, is not a core pillar of the One Health framework, though health outcomes do have economic implications.","indiasnationalonehealthmissionfocusesonhowmanykeyareas":"The National One Health Mission focuses on six key areas- (1) Zoonotic Disease Surveillance, (2) AMR Control, (3) Food Safety, (4) Laboratory Capacity, (5) Environmental Health, and (6) Research & Development.","whichindianstateranksfirstinthenitiaayoghealthindex2021":"Kerala achieved the highest Overall Index Score of 82.20, followed by Tamil Nadu (72.42), Telangana (69.96), and Andhra Pradesh (69.95). Kerala's strong public health infrastructure, surveillance systems, and inter-sectoral coordination contribute to its top ranking.","avillageexperiencesanoutbreakofleptospirosisaftermonsoonfloodingratsarefoundnearcontaminatedwatersourcesusedfordrinkingwhichonehealthinterventionwouldbemosteffective":"Leptospirosis requires a One Health approach addressing all three components-> (1) Human - treat cases and educate on hygiene, (2) Animal - rodent control to eliminate reservoir, (3) Environment - water source protection and treatment. Single-sector interventions are insufficient for zoonotic disease control.","antimicrobialresistanceamrspreadsthroughwatersystemsprimarilydueto":"75-90% of antibiotics given to livestock are excreted unchanged and enter water systems through manure and agricultural runoff, spreading resistant bacteria and resistance genes (Module 1 content).","whichofthefollowingisawaterwasheddisease":"Trachoma is a water-washed disease caused by inadequate water for hygiene. Leptospirosis is water-borne (through contaminated water), Hepatitis A is feco-oral, and Legionnaire's is water-based (grows in water systems).","theonehealthapproachtocholeracontrolwouldincludeallexcept":"Cholera is a human disease caused by Vibrio cholerae (bacteria in water/food). While aquatic animals can be reservoirs, indiscriminately treating all livestock with antibiotics is not a One Health intervention and would contribute to AMR. The correct approach includes sanitation, water protection, and targeted monitoring.","whichcomponentofenvironmentisthemostdifficulttochangebutoftenmostcriticalforhealthoutcomes":"Social environment (customs, culture, income, education) is hardest to change because it involves deep-rooted behaviors and beliefs. However, it's often most critical—for example, even with toilet infrastructure, open defecation continues if social norms don't change. Physical and biological factors are more amenable to engineering solutions.","accordingtowhoenvironmentalsanitationisdefinedas":"WHO defines environmental sanitation comprehensively as \"the control of all those factors in man's physical environment which exercise or may exercise a deleterious effect on his physical development, health and survival.\" It's not limited to latrines or water supply but encompasses all environmental health factors.","whichofthefollowingisawaterbaseddiseasepathogenspendspartoflifecycleinaquaticorganism":"Schistosomiasis (bilharzia) is a water-based disease where the parasite Schistosoma spends part of its life cycle in aquatic snails. Cholera, typhoid, and hepatitis A are waterborne diseases (transmitted via contaminated water) but don't require an aquatic intermediate host.","avillagehas100toiletcoveragebutdiarrhealdiseaseratesremainhighpossiblereasonsincludeallexcept":"High diarrheal rates despite toilet coverage suggest behavioral issues (not using toilets), inadequate water supply (toilets unusable), or poor waste management (toilets contaminating environment). Antibiotic availability is irrelevant to prevention—antibiotics treat disease, not prevent transmission. This highlights that infrastructure alone doesn't ensure health outcomes.","themalariaparasitebothdevelopsandmultipliesinsidethefemaleanophelesmosquitothismodeoftransmissionisclassifiedas":"Cyclopropagative transmission means the agent both; changes form (develops) and multiplies within the vector — exactly the; malaria parasite's relationship with Anopheles. Propagative means; multiplication only (e.g., plague bacillus in the flea); cyclodevelopmental means development only, without multiplication; (e.g., microfilaria in the mosquito).","the1972unconferencefocusedworldwideattentionon":"The 1972 UN Conference on the Human Environment (Stockholm) brought global attention to environmental hazards affecting human health, leading to increased focus on pollution control, conservation, and sustainable development.","whichprofessionalisnottypicallyinvolvedinmodernenvironmentalhealthprograms":"While veterinarians are critical for One Health (Module 1), traditional environmental health teams include public health physicians, epidemiologists, engineers, town planners, sociologists, economists, and health inspectors. However, modern One Health approaches ARE integrating veterinarians into environmental health programs.","waterquantityisasimportantaswaterqualitybecause":"Without abundant water near the home, hygiene becomes impossible. Hand washing after defecation, bathing, and cleaning require sufficient water quantity. A family conserves water if the source is far, compromising hygiene even if the water is microbiologically safe.","thewhoguidelinevalueforarsenicindrinkingwateris":"WHO guideline for arsenic is 0.01 mg/L (10 µg/L). This is based on cancer risk assessment from epidemiological studies. India also adopted 0.01 mg/L, though some arsenic-affected areas use 0.05 mg/L as interim target.","whichofthefollowingisawaterqualityindicatorusedtodetectremoteorintermittentfecalcontamination":"Clostridium perfringens forms spores that survive harsh conditions and persist longer than vegetative bacteria. Its presence indicates remote or intermittent contamination. E. coli indicates recent contamination; it doesn't survive long in water.","theformulaforcalculatingtolerabledailyintaketdiis":"TDI = NOAEL / UF (or LOAEL / UF if NOAEL unavailable). We divide by uncertainty factor to account for inter/intraspecies variation and study limitations. Example: NOAEL 0.3 mg/kg/day, UF 100 → TDI = 0.003 mg/kg/day.","grossalphaactivityindrinkingwatershouldnotexceed":"WHO guideline: Gross alpha activity \u003c0.5 Bq/L, Gross beta activity \u003c1.0 Bq/L. These are screening levels; if exceeded, identify specific radionuclides (radon, radium, uranium, cesium-137, strontium-90) and assess individual doses.","acontaminanthasnoael05mgkgbwdayuf100p01bw60kgc2ldaycalculatetheguidelinevalue":"TDI = 0.5/100 = 0.005 mg/kg/day; GV = (0.005 × 60 × 0.1) / 2 = 0.03 / 2 = 0.015 mg/L = 15 µg/L; This demonstrates application of the TDI derivation formula.","whichorganiccontaminanthasthelowestguidelinevalueduetohighcarcinogenicity":"Benzo[a]pyrene, a polynuclear aromatic hydrocarbon (PAH), has the strictest guideline (0.7 µg/L) due to its potent carcinogenicity. It forms during incomplete combustion and was historically released from coal-tar pipe linings.","inthetdiformulagvtdibwpctheparameterprepresents":"P is the allocation factor representing the fraction of total daily intake (TDI) attributed to drinking water. Typically P = 0.1 (10%) since most chemicals come from multiple sources (food, air, soil). For water-specific contaminants like disinfection by-products, P may be higher (0.5-0.8).","stochasticeffectsofradiationdifferfromnonstochasticeffectsbecause":"Stochastic effects (like cancer) have NO threshold—probability increases with dose but severity doesn't change (cancer is cancer). Non-stochastic/deterministic effects (cataracts, burns) have thresholds and severity increases with dose. This distinction is crucial for radiation protection.","thesafeyieldofawatersourceisdefinedas":"Safe yield is defined as the yield adequate for 95% of the year, accounting for seasonal variations. This ensures reliability even during dry periods. It's used to assess whether a source can meet demand over the design period (typically 10-50 years).","whichstatementaboutriverselfpurificationiscorrect":"While rivers have natural purification mechanisms (dilution, sedimentation, aeration, oxidation, UV), these processes REDUCE but do NOT eliminate contamination to safe levels. Today's pollution loads far exceed rivers' self-purification capacity. Treatment is always necessary for drinking water.","themostimportantsinglemeasuretoimprovedugwellwaterqualityis":"Studies show that covering wells alone causes marked improvement in bacteriological quality by preventing: (1) direct contamination from objects/animals falling in, (2) mosquito breeding, (3) manual drawing with contaminated ropes/buckets. While all measures are important, covering provides the greatest single impact on water safety.","avillagehasthreewatersourceoptionsariver2kmawayrequiringpumpingandextensivetreatmentbshallowwellswithnearbylatrinescdeeptubewellsrequiringdrillingandpumpswhichshouldbeprioritized":"Deep tube wells (Option C) are best because: (1) Low contamination risk (aquifer isolation), (2) Minimal treatment needed, (3) Reliable year-round, (4) Long-term operational costs lower than treating river water. Initial drilling cost is offset by reduced treatment and water quality reliability. Shallow wells near latrines (Option B) are unsafe. Rivers (Option A) require perpetual treatment costs.","whichofthefollowingisnotacharacteristicofdeepwells":"Deep wells tap water below the first impervious layer, give a constant supply and the safest water. They are far less liable to seasonal pollution than shallow wells, so 'highly liable to seasonal pollution' is the feature that does NOT apply.","springwaterbecomescontaminatedthrough":"Spring water is clean at its source. It becomes contaminated when protective structures (spring box, catchment protection) are inadequate.","asanitarywellliningshouldextendatleastmetersaboveground":"A sanitary well's lining extends 60–90 cm above ground and is finished with a parapet wall of at least 70 cm, to keep surface water and dirt out.","whichfilterworksmainlyasabiologicalprocessneedsnochemicalsandsuitssmallruralcommunities":"The slow sand filter relies on a living layer (the schmutzdecke) on the sand surface and works by gravity without chemicals. The rapid sand filter is mechanical and needs coagulation and backwashing.","inaslowsandfiltertheschmutzdeckeis":"The schmutzdecke ('dirty skin') is a film of algae, protozoa and bacteria on the sand surface. It strains, adsorbs and breaks down organic matter and preys on bacteria and viruses.","whichpretreatmentmustcomebeforearapidsandfilter":"Chemical coagulants such as alum make small particles clump into flocs, which settle during sedimentation. The clearer water then loads the rapid filter lightly.","asmallvillagewithashallowboreholehaslowturbiditywateralimitedbudgetandnotrainedoperatorsthebesttreatmentis":"Slow sand filtration is cheap, gravity-fed and simple to run, and low-turbidity water suits it. Chlorination adds a final barrier and a residual. Rapid filters, ozone and RO need chemicals, power and skilled operators.","whichdisinfectionmethodleavesaresidualthatcontinuestoprotectwaterinthedistributionsystem":"Chlorine remains in the water as a residual, protecting against recontamination in pipes and storage. UV, ozone and boiling act only at the time of treatment.","whichhouseholdmethodremovesdissolvedfluoridearsenicandnitrate":"RO forces water through a semi-permeable membrane that holds back dissolved salts and metals. Activated carbon removes chlorine, odour and organics, cloth only strains particles, and boiling does not remove dissolved chemicals.","solardisinfectionsodisuses":"SODIS fills clear PET bottles with low-turbidity water and leaves them in strong sunlight. UV-A and heat inactivate bacteria and many viruses. It is slow, weather-dependent and limited to small volumes.","whichofthefollowingaredisadvantagesofslowsandfiltersselectallthatapply":"Slow sand filters need land, work slowly, struggle with turbid water and need periodic scraping. They need no chemicals; coagulants are a requirement of rapid sand filters.","assertionaactivatedcarbonalonecannotmakewatermicrobiologicallysafereasonractivatedcarbonremoveschlorineodourandorganiccompoundsbutdoesnotremovemicroorganisms":"Both are true, and the reason explains the assertion. A carbon stage is paired with a disinfection step such as chlorination, UV or boiling.","theschmutzdeckelayerinssfperformswhichfunction":"The schmutzdecke is a biologically active layer on the sand surface. Algae, protozoa and bacteria strain and adsorb particles, break down organic matter and prey on bacteria and viruses, so the slow sand filter is a biological filter.","whichdisinfectionmethodismostaffectedbywaterturbidity":"UV light must reach the microorganisms. Suspended particles shield them and absorb UV, so UV disinfection is the method most affected by turbidity.","foremergencypostfloodresponsewhichfiltrationisbetter":"After a flood the source is very turbid. A slow sand filter needs 2–3 weeks for its biofilm to form and clogs with turbid water, whereas a rapid sand filter with coagulation handles turbid water and can start at once.","whichofthefollowingisawaterwasheddiseaseonelinkedtotoolittlewaterforhygiene":"Water-washed diseases (trachoma, scabies, skin and eye infections) spread through poor hygiene when water is scarce. Cholera and typhoid are water-borne; schistosomiasis is water-based.","whichdiseaseneedsanaquaticsnailasanintermediatehost":"Schistosomiasis is a water-based disease: its cercariae develop in snails and penetrate the skin of people in contaminated water.","chronicexposuretoarsenicindrinkingwatertypicallycauses":"Chronic arsenic poisoning shows as hyperpigmentation and keratosis of the skin, peripheral neuropathy and cancers after a latency of 10–20 years. Mottled teeth point to fluoride; blue infants to nitrate.","thefluoridelevelrecommendedinindiaforprotectionagainstdentalcariesisabout":"Around 0.5–0.8 ppm protects against caries. Above about 1.5 ppm dental fluorosis appears, and long-term high exposure causes skeletal fluorosis.","indiasmainlawforthecontrolofwaterpollutionwhichsetupthecentralandstatepollutioncontrolboardsisthe":"The 1974 Act created the pollution control boards, set standards for discharge, and requires industries to obtain consent before discharging effluent.","ahighbiochemicaloxygendemandbodinariverindicates":"BOD measures the oxygen that bacteria use to decompose organic matter. A high BOD signals organic pollution such as sewage, and leaves less dissolved oxygen for aquatic life.","avillageswellwaterhasfluoride35mglandmanychildrenhavemottledteethasafeuncontaminatedwellexists300mawaythecheapestfirststepisto":"Switching to a safe source is the cheapest fix. Boiling and chlorination do not remove fluoride; boiling even concentrates it.","whichofthefollowingarewhoguidelinevaluesfordrinkingwaterselectallthatapply":"The WHO guideline for cadmium is 0.003 mg/L, ten times lower than the 0.03 mg/L given in this option.","assertionaexcessfertiliserrunoffcancausealgalbloomsinlakesreasonrexcessnitrogenandphosphorusfeedalgalgrowthwhichlaterdepletestheoxygeninthewater":"Both are true, and the reason explains the assertion: nutrient enrichment (eutrophication) drives algal blooms, and their decay uses up dissolved oxygen.","whichisthemostspecificindicatoroffaecalcontamination":"E. coli is the most specific indicator of faecal contamination: it lives almost only in the gut of humans and animals. Total coliforms also include environmental species, and turbidity and colour are physical, non-specific measures.","highnitratewaterprimarilyaffectswhichagegroupthroughcyanosis":"Nitrate is converted to nitrite in the infant gut; nitrite turns haemoglobin into methaemoglobin, which cannot carry oxygen (blue baby syndrome). Infants under 6 months, especially bottle-fed, are most at risk.","howmanyindiansareatriskfromexcessarsenicinwater":"About 10 million people in India, mainly in West Bengal and Assam, are at risk from excess arsenic in groundwater. (About 66 million are at risk from excess fluoride.)","acrossconnectioninawatersupplyis":"A cross-connection lets contaminated water enter the drinking supply, for example through back-siphonage. Physical separation, air gaps and check valves prevent it.","whichmeasurebestpreventscontaminationthroughcrossconnections":"Physical separation is the most reliable barrier. Air gaps, check valves and vacuum breakers are the next best protections.","aftercollectionawatersampleforbacteriologicaltestingshouldreachthelaboratory":"Bacteria multiply in stored samples, so samples are kept cool (about 4 °C) and delivered within 24 hours in a sterile container, with date, time and place recorded.","inthemultipletubepresumptivecoliformtestgasinalactosebrothtubeshows":"Gas from lactose fermentation indicates coliforms but is not specific to faeces. Confirmation uses EMB agar, Gram staining and biochemical tests.","whichmethodgivesadirectquantitativecountafterfilteringawatersamplethrougha045mmembrane":"In membrane filtration, bacteria are trapped on the membrane, which is placed on selective media and incubated, and the colonies are counted directly.","freeandtotalresidualchlorineinwaterismeasuredbythe":"DPD (diethyl-p-phenylenediamine) gives a colour proportional to residual chlorine. EDTA titration measures hardness, a nephelometer turbidity, and AAS metals.","aroutinetestofamunicipalsupplyshowsecoliina100mlsamplethemostappropriateimmediateactionisto":"E. coli should be absent from drinking water. The response is to verify the result, identify the source and population at risk, and notify authorities, with a boil-water notice if needed.","whichofthefollowingareamongthe11recommendedsurveillanceactivitiesselectallthatapply":"The 11 activities cover source approval, watershed protection, approval of construction and operating procedures, sanitary surveys, monitoring, operator certification, regulation of treatment chemicals, cross-connection control, back-flow prevention, leak detection and codes of practice. Pricing is not among them.","assertionapositiveresultsfromrapidfieldtestsshouldbeconfirmedinalaboratoryreasonrrapidtestsarelessspecificthanlaboratorymethodsandaremeantforscreening":"Both are true, and the reason explains the assertion: rapid tests are quick and portable but cannot definitively identify organisms.","whatistheprimarypurposeofclostridiumperfringenstesting":"Clostridium perfringens forms spores that survive longer than vegetative bacteria, so its presence points to remote or past contamination and helps judge treatment efficacy. E. coli indicates recent contamination.","whatshouldnotbedoneduringwatersamplecollection":"A bacteriological sample is collected aseptically in a sterile container, with time and place recorded. The container must not be rinsed, because rinsing can contaminate it or wash out the preservative.","whatisthedrinkingwaterstandardforecoli":"Drinking water must contain no E. coli in 100 mL. Any positive result means faecal contamination and needs immediate action.","thedirectiveprinciplethatmakesraisingthelevelofnutritionandimprovingpublichealthadutyofthestateisarticle":"Article 47 directs the State to raise the standard of living and improve public health. The Supreme Court has also read safe water into the right to life under Article 21.","avillageisclassedasaproblemvillagefordistanceifnosafewatersourceisavailablewithin":"The criterion is that safe water is not available within 1.6 km of the habitation.","avillagequalifiesasaproblemvillagefordepthifsafewaterisavailableonlyatadepthexceeding":"If the safe source lies deeper than 15 m, ordinary hand pumps cannot reach it, so the village is counted as a problem village.","census2011reportedthatabout94ofruralhouseholdshadaccesstosafedrinkingwaterthemainlimitationofthisfigureisthatit":"'Improved source' is not the same as safe water. The census did not test quality, check whether supply was continuous, or measure litres per person.","thejaljeevanmission2019aimstoprovideeveryruralhouseholdwith":"The mission's goal is a functional household tap connection (FHTC) with adequate quantity, safe quality and regular supply, with community participation.","theacceptablephrangefordrinkingwaterunderis10500is":"Both IS 10500 and the WHO acceptability range are 6.5–8.5.","whichmethodcanremoveexcessfluoridefromacommunitywatersupply":"Defluoridation uses activated alumina, alum-based precipitation (the Nalgonda technique) or RO. Boiling, chlorination and cloth do not remove dissolved fluoride.","whichofthefollowingqualifyavillageasaproblemvillageanyoneisenoughselectallthatapply":"The four criteria are distance, depth, chemical contamination and exposure to epidemic disease risk (cholera). Population size is not a criterion.","assertionaintermittentwatersupplyincreasestheriskofcontaminationreasonrwhenpipesemptylowpressurecanletcontaminatedwaterenterthroughleaksandjoints":"Both are true, and the reason explains the assertion. Continuous (24×7) supply keeps pipes under pressure and is the target of the Jal Jeevan Mission.","avillageexperiencesaleptospirosisoutbreakaftermonsoonfloodingratscontaminatewatersourceswhichonehealthinterventionismosteffective":"Leptospirosis requires a One Health approach addressing all components - (1) Human health (treatment and education), (2) Animal health (rodent control), (3) Environmental health (water protection). Single-sector interventions are insufficient.","wastewaterbasedepidemiologyisaonehealthsurveillancetoolbecauseit":"Wastewater surveillance monitors human pathogens (COVID, polio), animal pathogens (avian influenza), and environmental contaminants (AMR genes, heavy metals) simultaneously, providing early warning across all three One Health pillars.","theonehealthapproachtocholeracontrolincludesallexcept":"Cholera is a human disease from Vibrio cholerae in water/food. While aquatic animals can be reservoirs, indiscriminately treating all livestock is not a One Health intervention and would worsen AMR. Correct approach includes sanitation, water protection, and targeted monitoring.","adistrictreportsincreaseddenguecasescoincidingwithrisingtemperaturesandirregularrainfallwhichonehealthcomponentismostrelevant":"Dengue is a vector-borne disease. Climate change (environmental pillar) alters mosquito breeding habitats through temperature, rainfall, and humidity changes. This demonstrates how environmental factors in the One Health framework affect human disease patterns.","theallocationfactorpinthetdiguidelinevalueformularepresents":"P is the allocation factor (typically 0.1 or 10%) representing the fraction of total daily intake (TDI) from drinking water, since most chemicals come from multiple sources (food, air, soil). For water-specific contaminants, P may be higher (0.5-0.8).","the1972unconferenceonhumanenvironmentfocusedworldwideattentionon":"The 1972 UN Conference (Stockholm) brought global attention to environmental hazards affecting human health, leading to increased focus on pollution control, conservation, and sustainable development.","multidisciplinaryenvironmentalhealthapproachincludesallprofessionalsexcept":"Environmental health requires public health physicians, epidemiologists, engineers, town planners, sociologists, economists, and health inspectors. Commercial marketing, while useful for health promotion, is not a core environmental health discipline.","thetermenvironmentalhealthreplacedenvironmentalsanitationbecause":"As old problems (excreta disposal) were addressed, new challenges emerged - air pollution, industrial waste, radioactive pollution, e-waste. 'Environmental health' reflects this broader, more complex scope requiring integrated solutions.","aslumhaspipedwatersupplyphysicalenvironmentimprovedbutwaterbornediseaseratesremainhighinvestigationrevealsopendrainsnohandwashingpracticewhichenvironmentcomponentisthebottleneck":"Despite improved physical infrastructure (piped water), lack of hygiene behavior (social environment - hand washing, drain management) perpetuates disease. This exemplifies how all three environment components must be addressed simultaneously for health outcomes.","whichindicatordetectsremoteorintermittentfecalcontamination":"Clostridium perfringens forms spores surviving harsh conditions and persisting longer than vegetative bacteria. Its presence indicates remote or intermittent contamination. E. coli indicates recent contamination; it doesn't survive long in water.","acontaminanthasnoael05mgkgbwdayuf100p01bw60kgc2ldaycalculateguidelinevalue":"TDI = 0.5/100 = 0.005 mg/kg/day. GV = (0.005 × 60 × 0.1) / 2 = 0.03 / 2 = 0.015 mg/L = 15 µg/L. This demonstrates application of TDI derivation formula.","turbidityinwaterissignificantbecause":"Turbidity is critical because particles shield bacteria from chlorine disinfection. Studies show reducing turbidity from 5 NTU to 1 NTU increases disinfection efficacy by 90%. Turbidity also affects aesthetics, causing consumers to seek unsafe alternatives.","thewhoguidelinefornitrateasnoindrinkingwateris":"Nitrate guideline is 50 mg/L (as NO₃) or 11.3 mg/L (as N). This prevents methemoglobinemia (blue baby syndrome) in infants. Nitrate comes from agricultural fertilizers, animal waste, and septic tank leachate.","stochasticeffectsofradiationdifferfromnonstochasticbecause":"Stochastic effects (cancer) have NO threshold - probability increases with dose but severity doesn't change. Non-stochastic/deterministic effects (cataracts, burns) have thresholds and severity increases with dose.","whichpesticideisbannedbutpersistsinenvironmentwithaguidelinevalueof003gl":"Aldrin/Dieldrin (organochlorine insecticides) have a strict guideline of 0.03 µg/L due to carcinogenicity and endocrine disruption. Though banned, they persist in soil/water for decades. DDT guideline is 2 µg/L; 2,4-D is 30 µg/L.","fluorideindrinkingwaterat10mglprovides":"Fluoride at ~1.0 mg/L protects against dental caries (tooth decay). However, >1.5 mg/L causes dental fluorosis (mottled enamel), and chronic high exposure causes skeletal fluorosis. India has endemic fluorosis in Rajasthan, Andhra Pradesh, and other states.","thepfactoringuidelinevaluecalculationistypically01because":"P = 0.1 (10%) because most chemicals come from multiple sources (food, air, soil, water). Drinking water typically contributes 10-20% of total exposure. For water-specific contaminants like disinfection by-products, P is higher (0.5-0.8).","awatersourcetestspositiveforecoli100100mlbutnegativeforclostridiumperfringensthissuggests":"E. coli positive + C. perfringens negative indicates RECENT fecal contamination. E. coli survives only days in water. C. perfringens spores persist for months/years. If C. perfringens were also positive, it would suggest ongoing or old contamination. The water is unsafe.","whorecommendsdiscontinuingcoaltarpipeliningsbecausethey":"Coal-tar-based pipe linings and tank coatings release polynuclear aromatic hydrocarbons (PAHs) like benzo[a]pyrene, which are potent carcinogens. WHO recommends removing old coal-tar pipes and using alternative materials (cement, PVC, HDPE).","avillagehasoptionsariver2kmawayrequiringpumpingandtreatmentbshallowwellsnearlatrinescdeeptubewellsrequiringdrillingwhichshouldbeprioritized":"Deep tube wells are best - (1) Low contamination risk (aquifer isolation), (2) Minimal treatment needed, (3) Reliable year-round, (4) Long-term operational costs lower than treating river water. Initial drilling cost is offset by reduced treatment. Shallow wells near latrines are unsafe.","rainwateristhepurestwaterinnatureyetrarelyusedassolesourcebecause":"Despite chemical purity (~0.0005% dissolved solids), rainwater is impractical as sole source due to - (1) Seasonal availability, (2) Large collection surface area needed, (3) Massive storage requirements, (4) Atmospheric pollution concerns. However, rainwater harvesting for groundwater recharge is valuable.","shallowwellsdifferfromdeepwellsinthatshallowwells":"Shallow wells tap subsoil water (above first impervious layer), \u003c20m depth, limited yield, liable to pollution from surface infiltration. Deep wells tap confined aquifers (below impervious layer), >50-100m depth, high yield, safer but very hard water.","impoundingreservoirsmaydevelopbadtasteandodordueto":"Prolonged storage (months) leads to algae and other microscopic organism growth, causing bad tastes and odors. This is a disadvantage of impounding reservoirs. Treatment (filtration, copper sulfate algaecide) can control algal blooms.","springsdifferfromwellsinthatsprings":"Springs are groundwater naturally flowing to surface under pressure (no pumping needed). Deep springs (from confined aquifer) are perennial; shallow springs (perched water) are seasonal. Springs require protection at emergence point to prevent contamination.","ahillvillagehasaperennialspring500muphillandatankatvillagecenterbothareaccessiblewhichshouldbeprioritizedfordrinkingwater":"The spring should be prioritized because - (1) Gravity flow (no pumping costs), (2) Better quality if emergence protected, (3) Perennial supply, (4) 500m is acceptable distance. Tank water is highly contaminated (multiple uses, open access). Spring protection + piped distribution is ideal solution.","thebiologicallayerontopofslowsandfilteriscalled":"The biological layer is called Schmutzdecke (German for 'dirt layer'), also known as vital layer or zoogleal layer. It consists of algae, diatoms, protozoa, and bacteria that biologically remove pathogens and organic matter. It takes days to form (ripening period).","slowsandfiltersachievewhatpercentagebacterialreduction":"Slow sand filters achieve 90-99% bacterial reduction through mechanical straining, biological action, and adsorption. While highly effective, they don't achieve 100% removal, so disinfection (chlorination) is typically added as a final barrier.","rapidsandfiltersdifferfromslowsandfiltersinthatrapidfilters":"Rapid sand filters use coarser sand (0.4-0.7 mm), operate at 5-15 m³/m²/hr (vs SSF's 0.1-0.4), require chemical pre-treatment (coagulation/flocculation), and need regular backwashing (every 24-72 hours). SSF needs no chemicals or backwashing.","thefiltrationrateofslowsandfilteristypically":"SSF operates at very slow rate of 0.1-0.4 m³/m²/hour (water takes 2+ hours to percolate through sand bed). This slow rate allows biological action and thorough purification. Rapid sand filters operate at 5-15 m³/m²/hour.","acityneedsurgentwatersupplyafterfloodswithhighlyturbidriverwaterwhichfilterismoresuitable":"Rapid sand filters are suitable for turbid water because - (1) Chemical coagulation clumps particles, (2) Faster flow rate, (3) Backwashing clears clogged filter. SSF would clog rapidly with turbid water, requiring frequent scraping. For emergencies with turbid water, RSF + coagulation is preferred.","storageofwaterfor1014daysachievesallexcept":"Storage achieves - (1) ~90% suspended solids settle in 24hrs, (2) Aerobic bacteria oxidize organic matter, (3) ~90% bacterial count drops in 5-7 days. However, it does NOT completely remove pathogens. Longer storage (>14 days) causes algal growth. Storage is a preliminary step, not complete treatment.","chlorinationatnormaldosesdoesnoteffectivelyinactivate":"Cryptosporidium oocysts (protozoan cysts) are 10-100× more resistant to chlorine than bacteria. The 1993 Milwaukee outbreak (400,000 ill) occurred despite meeting chlorine standards. Cryptosporidium requires filtration or UV disinfection. Bacteria (E. coli, cholera, Salmonella) are effectively inactivated by standard chlorination.","theoptimalperiodofstorageforriverwateris":"Optimal storage period for river water is 10-14 days. This allows sufficient time for - (1) Sedimentation, (2) Bacterial die-off (~90% reduction), (3) Oxidation of organic matter. Longer storage (>14-21 days) promotes algal growth causing taste/odor problems.","imageofsodiswaterdisinfectionprocesssolardisinfectionsodisworksby":"SODIS uses transparent PET bottles exposed to sunlight for 6+ hours. UV-A radiation damages microbial DNA, and if temperature reaches >50°C, thermal inactivation accelerates the process. It's effective on bacteria and viruses, less on protozoa/spores. Simple, free, but weather-dependent.","reverseosmosisrosystemsremoveallexcept":"RO membrane (pore size \u003c0.001 µm) removes dissolved salts, heavy metals, fluoride, nitrates, bacteria, viruses. However, it does NOT remove dissolved gases (CO₂, O₂, H₂S, chlorine gas) which pass through membrane. RO also removes beneficial minerals, making water slightly acidic.","ahouseholdusesslowsandfilterfollowedbyboilingfordrinkingwatertheycomplainwatertastesblandwhy":"Boiling removes dissolved oxygen (DO), making water taste flat/bland. This doesn't affect safety but aesthetics. Slow sand filter doesn't significantly remove minerals (water hardness unchanged). To improve taste - aerate boiled water by pouring between containers, or cool and serve chilled.","activatedcarbonfiltersareeffectiveforremoving":"Activated carbon removes chlorine, VOCs (benzene, toluene), pesticides, and taste/odor compounds via adsorption. It does NOT effectively remove bacteria, viruses (needs UV/chlorine), hardness (needs ion exchange), or most heavy metals (needs RO). Carbon filters improve taste but don't disinfect.","whichhouseholdwatertreatmentmethodprovidesresidualprotectionduringstorage":"Chlorination provides residual protection - free chlorine (0.2-0.5 mg/L) remains in water, preventing recontamination during storage. Boiling, SODIS, and UV provide NO residual protection; recontamination can occur if stored in unclean containers. This is why chlorination is preferred for community water systems.","biochemicaloxygendemandbodindicates":"BOD measures the amount of dissolved oxygen consumed by microorganisms to decompose organic matter in water. High BOD (>5 mg/L) indicates heavy organic pollution (sewage, industrial waste). Rivers with BOD >30 mg/L are considered severely polluted.","whichwaterrelateddiseaseistransmittedbyanaquaticsnailintermediatehost":"Schistosomiasis (bilharzia) is a water-based disease where the parasite Schistosoma spends part of its life cycle in aquatic snails. Humans get infected by contact with contaminated freshwater. Guinea worm involves Cyclops (water flea), not snails.","methemoglobinemiabluebabysyndromeininfantsiscausedbyexcess":"Methemoglobinemia occurs when infants consume water/formula with high nitrate (>50 mg/L as NO₃). Nitrate is reduced to nitrite in infant gut, which converts hemoglobin to methemoglobin (cannot carry oxygen), causing cyanosis (blue skin). Infants \u003c6 months are most vulnerable.","ariverdownstreamofatextilefactoryshowshighbodlowdissolvedoxygenandfishkillstheprimarycauseis":"High BOD + low DO + fish kills indicates organic pollution depleting dissolved oxygen. Aerobic bacteria decompose organic matter, consuming oxygen faster than it's replenished. When DO \u003c2 mg/L, fish suffocate. Textile factories discharge organic dyes and compounds with high BOD.","thewaterpreventionandcontrolofpollutionactinindiawaspassedin":"The Water (Prevention and Control of Pollution) Act was passed in 1974 to provide legal deterrent against water pollution. It established Central and State Pollution Control Boards with powers to monitor, regulate, and enforce pollution standards. The Air Act followed in 1981.","whichdiseaseisclassifiedaswaterwashedinadequatewaterforhygiene":"Trachoma is water-washed - caused by inadequate water for face/hand washing, leading to eye infection by Chlamydia trachomatis. It's the leading cause of preventable blindness globally. Cholera, typhoid, and hepatitis A are waterborne (transmitted via contaminated water).","fluorideat10mglinwaterprovidesprotectionagainst":"Fluoride at ~1.0 mg/L protects against dental caries (tooth decay) by strengthening tooth enamel. However, >1.5 mg/L causes dental fluorosis (mottled enamel), and chronic high exposure (>4 mg/L) causes skeletal fluorosis. India has endemic fluorosis in several states.","avillageusingarseniccontaminatedgroundwater005mglfor10yearsreportsskinlesionsandhyperpigmentationthisconditioniscalled":"Chronic arsenic exposure causes arsenicosis with characteristic signs - hyperkeratosis (thickened skin on palms/soles), hyperpigmentation (dark spots), skin lesions. Long-term exposure increases risk of skin, lung, bladder cancers. West Bengal and Bangladesh face severe arsenic contamination (>0.05 mg/L in many wells).","sanitarysurveyofawatersourceincludesallexcept":"Sanitary survey is on-site inspection and evaluation of the entire water supply system, protection measures, and contamination risks. It does NOT include laboratory analysis (that's sampling/testing, a separate surveillance element). Sanitary survey helps interpret lab results in context.","thepresumptivecoliformtestuseswhichmethod":"The presumptive coliform test uses the multiple tube method (most probable number - MPN technique) where water samples are inoculated into lactose broth tubes. Gas production indicates presumptive coliforms. Confirmatory tests follow using selective media. Membrane filtration is an alternative method.","awatersampleshows0ecolibut50totalcoliformsper100mlthissuggests":"E. coli negative + total coliforms positive suggests environmental contamination from soil, vegetation, or biofilm (non-fecal coliforms like Klebsiella, Enterobacter). While not immediate fecal contamination, the water indicates treatment inadequacy. Follow-up testing and investigation recommended.","whoguidelinesrecommendsamplingfrequencyforcommunitywatersuppliesshouldbe":"WHO recommends risk-based sampling frequency. Small supplies (\u003c5000 people) - quarterly/monthly. Large supplies (>50,000) - daily/weekly. More frequent sampling near source, less in distribution. Emergency/outbreak situations require increased sampling. One-size-fits-all approach is insufficient.","watershedprotectioninsurveillanceactivitiesinvolves":"Watershed/catchment protection involves - (1) Land use restrictions (no habitation, agriculture, industry), (2) Fencing/barriers, (3) Monitoring for encroachments, (4) Forest conservation. This is a surveillance activity to prevent source contamination, not treatment. Protecting source reduces treatment needs.","accordingtocensus2011whatpercentageofruralpopulationinindiahasaccesstosafedrinkingwater":"Census 2011 reported 94% of rural and 91% of urban population having access to 'safe drinking water.' However, this is misleading - it includes unprotected sources and doesn't account for seasonal availability or actual water quality. Many 'improved' sources are contaminated.","avillagemeetsthecriteriaforproblemvillageifithasallcharacteristicsexcept":"Problem Village criteria - (1) No safe water within 1.6 km, (2) Water >15m depth, (3) Excess salinity/fluoride/other toxic elements, (4) Cholera risk. Excess iron is an acceptability aspect (taste, staining) but NOT a Problem Village criterion. It affects aesthetics but not health significantly at typical levels.","discomfortinacrowdedpoorlyventilatedroomisprimarilyattributedto":"\\","whichventilationstandardisnowconsideredmorepracticallyimportantthancubicspacerequirements":"Air change rate is now considered more important than cubic space — 2-3 changes/hour for living rooms, 4-6 for work rooms/assemblies, since more than 6 causes an uncomfortable draught.","inexhaustventilationfreshairentersaroombecause":"Exhaust ventilation extracts air via fans, creating negative pressure that induces fresh air to enter through windows, doors, and other inlets — the opposite mechanism from plenum ventilation.","whichparticulatemattersizefractionpenetratesdeepestintotherespiratorytractandismoststronglylinkedtohealtheffects":"PM2.5 (particles 2.5 micrometres or smaller) penetrate deepest into the respiratory tract, including the alveoli, which is why it is the particulate fraction most strongly associated with respiratory and cardiovascular health effects.","theairqualityindexaqiserveswhichprimarypurpose":"AQI combines several monitored pollutants into one number and category (Good to Severe), making complex air-quality data understandable to the general public -- conceptually similar to how DALYs combine mortality and disability into one comparable measure.","apersonexposedtoextremeheatdevelopsconfusionandabodytemperatureabove40cthispresentationismostconsistentwith":"Heat stroke is the life-threatening form of heat-related illness, marked by very high body temperature (above 40C) combined with central nervous system dysfunction such as confusion or seizures -- it requires immediate rapid cooling.","underindiasnationalairqualityindexavalueof301to400iscategorisedas":"The six categories are good, satisfactory, moderate, poor, very poor and severe.","thepollutantparticlesizethatreachesthealveolimostreadilyis":"Fine particles of 2.5 micrometres or less penetrate deep into the lung.","thedaylightfactorisbestdescribedas":"DF = (indoor illumination / simultaneous outdoor illumination) x 100 — used instead of an absolute foot-candle measure because outdoor daylight intensity constantly changes.","whichartificiallightingtypeprojects90100oflightupwardtowardtheceilingandwallsgivinggeneralroomilluminationratherthanobjectspecificlight":"Indirect lighting projects 90-100% of light upward to be reflected off the ceiling and walls, producing diffuse general illumination without directly lighting any specific object.","phototherapyusingdaylightbluelightisarecognizedtreatmentfor":"Light causes in-vitro degradation of bilirubin, a biological effect exploited therapeutically as phototherapy for hyperbilirubinaemia in premature infants.","nystagmusasanoccupationaleyedisorderisclassicallyassociatedwith":"Occupational nystagmus (rapid involuntary eye movements) is classically described in workers, such as miners, doing prolonged close work under poor illumination.","alphaparticlesareconsideredespeciallydangerouswhen":"Alpha particles have poor external penetration but are about 10 times more harmful than X-rays, beta, or gamma rays if the radioactive substance is internalized through inhalation or a wound.","thelargestmanmadesourceofradiationexposuretothegeneralpopulationis":"Medical and dental X-rays are identified as the greatest man-made source of population radiation exposure — far exceeding fallout or industrial sources for the average person.","noiseinducedhearinglossclassicallyshowsacharacteristicdiponaudiogramatwhichfrequency":"A characteristic dip at 4,000 Hz on the audiogram is the classic finding in noise-induced hearing loss.","awholebodyacuteradiationdoseof300500radisassociatedwith":"At 300-500 rad, up to half of exposed people die within 60 days without intensive medical attention, due to destruction of blood-forming organs (bone marrow).","underthealaraprincipleradiationexposurefallsoffwithwhichrelationshiptodistancefromthesource":"Radiation intensity decreases with the inverse square of distance from the source, which is why even a small increase in distance substantially reduces exposure -- one of the three controllable factors (Time, Distance, Shielding) in ALARA.","thethreebasicprinciplesofradiationprotectionarejustificationoptimisationand":"These are the principles of the International Commission on Radiological Protection."}</script>
+```
+<!-- qb-expl:end -->

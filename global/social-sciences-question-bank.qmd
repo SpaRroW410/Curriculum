@@ -1,0 +1,203 @@
+---
+title: "Medicine and Social Sciences (Chapter 23) — Question Bank"
+format:
+  html:
+    include-after-body: ../assets/qb_test.html
+    toc: true
+    toc-depth: 2
+    page-layout: full
+---
+
+# Medicine and Social Sciences (Chapter 23): Question Bank
+
+Companion to Chapter 23: sociology, culture, family, socioeconomic status and social security.
+
+Descriptive questions are for written practice. MCQs are followed by a lettered
+answer key; try them before checking. The same 18 MCQs appear as interactive
+Self-Check slides in the deck(s).
+
+**Assertion–reason options:** a. Both A and R are true, and R is the correct
+explanation of A · b. Both A and R are true, but R is NOT the correct
+explanation of A · c. A is true, R is false · d. A is false, R is true.
+
+------------------------------------------------------------------------
+
+## Social and behavioural sciences in health
+
+*CM2 · slides and interactive versions: [open the deck](social-sciences.qmd)*
+
+### Descriptive Questions
+
+**Long Essay**
+
+1. Describe the social determinants of health with examples from India.
+
+**Short Essay**
+
+2. Describe the types and functions of the family and its role in health and disease.
+3. Describe the scales used to measure socioeconomic status.
+
+**Short Notes**
+
+4. Sick role
+5. Culture and health-seeking behaviour
+6. Social security measures in India
+
+**Reasoning**
+
+7. Why does social stratification produce health inequity?
+
+**Case Scenario**
+
+8. A mother delays taking her child with fever to the PHC and first visits a local healer. a. Which social and cultural factors may explain this? b. How will you assess them? c. How will you work with the community?
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. According to Talcott Parsons's sick role concept, a sick person's
+   obligations include:
+
+   a. Continuing all normal work responsibilities
+   b. Seeking competent medical help and cooperating with treatment
+   c. Being blamed for causing their illness
+   d. Avoiding all medical consultation
+
+2. Which of the following is one of the five components of health-seeking
+   behaviour?
+
+   a. Vaccination coverage rate
+   b. Lay consultation and referral
+   c. Disability-adjusted life years
+   d. Herd immunity threshold
+
+3. In the WHO Social Determinants of Health framework, governance systems,
+   economic policy, and education systems are examples of:
+
+   a. Intermediary determinants
+   b. Structural determinants
+   c. Biological determinants
+   d. Genetic determinants
+
+4. A patient believes their illness was caused by a supernatural curse,
+   while their doctor explains it in purely biomedical terms. This mismatch
+   is best described as a conflict between:
+
+   a. Sick roles
+   b. Explanatory models
+   c. Structural determinants
+   d. IEC and BCC
+
+5. A financial-protection scheme like PM-JAY addresses which specific
+   barrier to healthcare access?
+
+   a. Caste-based discrimination
+   b. Gender-based restrictions on autonomy
+   c. Financial/economic barriers to accessing care
+   d. Cultural explanatory model mismatches
+
+6. Which socioeconomic classification scale is based solely on per capita
+   monthly family income, and is used in both urban and rural India?
+
+   a. Modified Kuppuswamy Scale
+   b. Pareek's Classification
+   c. BG Prasad Classification
+   d. WHO Social Determinants Framework
+
+7. A family consisting of a married couple and their unmarried children is called
+
+   a. A nuclear family
+   b. A communal family
+   c. A joint family
+   d. An extended three-generation family
+
+8. The Modified Kuppuswamy scale measures socioeconomic status using
+
+   a. Type of house and ownership of vehicles
+   b. Education of the head, occupation of the head and total family monthly income
+   c. Land holding and caste only
+   d. Per-capita income only
+
+9. The B G Prasad classification is based on
+
+   a. Education of the head of family
+   b. Total family assets
+   c. Occupation of all members
+   d. Per-capita monthly income
+
+10. The process by which a person learns the culture of a society from childhood is
+
+    a. Secularisation
+    b. Acculturation
+    c. Socialisation
+    d. Stratification
+
+11. The study of human societies, their structure and institutions is
+
+    a. Economics
+    b. Anthropology
+    c. Sociology
+    d. Psychology
+
+12. "Acculturation" means
+
+    a. Ranking of people in society
+    b. Change in culture from contact between groups
+    c. Learning one's own culture as a child
+    d. Rejection of all culture
+
+13. The poverty line in India has been estimated chiefly on the basis of
+
+    a. Number of children
+    b. Height and weight
+    c. Type of school attended
+    d. Household consumption expenditure
+
+14. A joint family is characterised by
+
+    a. Several married couples sharing a common kitchen and property
+    b. Unrelated persons living together
+    c. A single parent and children
+    d. A couple without children
+
+15. The social gradient in health means that
+
+    a. Health is unrelated to income
+    b. The rich have worse health
+    c. Only the very poorest have worse health
+    d. Health improves step by step with higher social position
+
+16. Folkways that are considered essential to group welfare and carry strong sanctions are
+
+    a. Fashions
+    b. Fads
+    c. Mores
+    d. Customs of dress
+
+**B. Multiple Correct Answer (MCMA) — select all that apply**
+
+17. According to Parsons' sick role, the sick person
+
+    a. Is not held responsible for the illness
+    b. Is exempted from normal social duties
+    c. May continue the sick role indefinitely by choice
+    d. Is expected to seek competent help
+    e. Is expected to want to get well
+
+18. Which are agents of socialisation?
+
+    a. Peer group
+    b. Family
+    c. A census schedule
+    d. School
+    e. A blood test
+
+### Answers
+
+**MCQs:** 1-b, 2-b, 3-b, 4-b, 5-c, 6-c, 7-a, 8-b, 9-d, 10-c, 11-c, 12-b, 13-d, 14-a, 15-d, 16-c, 17-abde, 18-abd
+
+<!-- qb-expl:start -->
+```{=html}
+<script type="application/json" id="qb-expl">{"accordingtotalcottparsonsssickroleconceptasickpersonsobligationsinclude":"The sick role's obligations include wanting to get well, seeking technically competent (medical) help, and cooperating with treatment advice.","whichofthefollowingisoneofthefivecomponentsofhealthseekingbehaviour":"Lay consultation and referral -- discussing symptoms with family or community before/instead of a formal provider -- is one of the five recognized components of health-seeking behaviour.","inthewhosocialdeterminantsofhealthframeworkgovernancesystemseconomicpolicyandeducationsystemsareexamplesof":"Structural determinants are the broader socioeconomic and political context (governance, economic policy, education systems) that unequally distributes power and resources -- distinct from the more immediate intermediary determinants like housing or employment conditions.","apatientbelievestheirillnesswascausedbyasupernaturalcursewhiletheirdoctorexplainsitinpurelybiomedicaltermsthismismatchisbestdescribedasaconflictbetween":"An explanatory model is a person's set of beliefs about the cause, course, and appropriate treatment of an illness; mismatched explanatory models between patient and provider are a recognized cause of poor treatment adherence.","afinancialprotectionschemelikepmjayaddresseswhichspecificbarriertohealthcareaccess":"PM-JAY specifically addresses the financial barrier through hospitalization cost coverage -- caste- and gender-based barriers to care are independent axes of disadvantage that require different, non-financial interventions.","whichsocioeconomicclassificationscaleisbasedsolelyonpercapitamonthlyfamilyincomeandisusedinbothurbanandruralindia":"The BG Prasad Classification, unlike Kuppuswamy (which also weighs education and occupation), is based solely on per capita monthly family income and is applicable to both urban and rural populations, with cut-offs revised against the Consumer Price Index.","afamilyconsistingofamarriedcoupleandtheirunmarriedchildreniscalled":"Joint families have several couples living together with common property.","themodifiedkuppuswamyscalemeasuressocioeconomicstatususing":"The B G Prasad scale uses per-capita monthly income alone.","thebgprasadclassificationisbasedon":"It is updated using the consumer price index.","theprocessbywhichapersonlearnsthecultureofasocietyfromchildhoodis":"Acculturation is change from contact between cultures.","thestudyofhumansocietiestheirstructureandinstitutionsis":"Anthropology studies humankind, including culture and biology.","acculturationmeans":"It can change diet and health behaviour.","thepovertylineinindiahasbeenestimatedchieflyonthebasisof":"Expenditure estimates come from household surveys.","ajointfamilyischaracterisedby":"Authority usually rests with the eldest male.","thesocialgradientinhealthmeansthat":"The gradient runs across the whole society.","folkwaysthatareconsideredessentialtogroupwelfareandcarrystrongsanctionsare":"Mores carry moral weight.","accordingtoparsonssickrolethesickperson":"The role gives two rights and two obligations.","whichareagentsofsocialisation":"Mass media are another agent."}</script>
+```
+<!-- qb-expl:end -->

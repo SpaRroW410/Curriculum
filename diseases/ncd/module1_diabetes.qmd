@@ -296,6 +296,63 @@ as:
 
 ---
 
+<!-- qb-new:start -->
+
+## Self-Check: Question 6 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 6
+
+Using WHO criteria, diabetes is diagnosed when fasting plasma glucose is at least
+
+- 110 mg/dL
+- [126 mg/dL]{.correct data-explanation="Fasting plasma glucose of 126 mg/dL (7.0 mmol/L) or more, or 2-hour value of 200 mg/dL or more, or HbA1c of 6.5% or more."}
+- 100 mg/dL
+- 140 mg/dL
+:::
+
+---
+
+## Self-Check: Question 7 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 7
+
+In the DIPSI single-step test for gestational diabetes, the diagnostic 2-hour plasma glucose after 75 g glucose, taken irrespective of the last meal, is at least
+
+- [140 mg/dL]{.correct data-explanation="DIPSI, used in India&#x27;s national guideline, takes a 2-hour value of 140 mg/dL or more after 75 g oral glucose as diagnostic."}
+- 200 mg/dL
+- 120 mg/dL
+- 180 mg/dL
+:::
+
+---
+
+## Self-Check: Question 8 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 8
+
+**Assertion (A):** HbA1c may give a misleading result in a person with haemolytic anaemia.
+
+**Reason (R):** HbA1c reflects glycation over the life span of the red cell.
+
+- [Both A and R are true, and R is the correct explanation of A]{.correct data-explanation="A shortened red cell life span lowers HbA1c independently of glycaemia."}
+- Both A and R are true, but R is NOT the correct explanation of A
+- A is true, R is false
+- A is false, R is true
+:::
+
+---
+
+<!-- qb-new:end -->
+
 ## References {background-color="#FFF6DA"}
 
 1. World Health Organization. *Global Report on Diabetes*; WHO/IDF

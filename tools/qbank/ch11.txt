@@ -1,0 +1,24 @@
+%out programs/health-programmes-question-bank.qmd
+%title Health Programmes in India (Chapter 11)
+%intro Companion to Chapter 11: the National Health Mission, National Health Policy 2017 and Ayushman Bharat.
+## National programmes, policy and financing | programs/health-programmes.qmd | CM8
+LE: Describe the National Health Mission: its goals, components and institutional mechanisms.
+SE: Describe the two pillars of Ayushman Bharat.
+SE: Compare vertical and horizontal programme designs.
+SN: National Health Policy 2017 targets
+SN: Village Health, Sanitation and Nutrition Committee
+SN: Rogi Kalyan Samiti
+R: Why is public health expenditure linked to out-of-pocket spending?
+CS: A family without any insurance spends heavily on a parent's cardiac surgery. a. Which scheme could have covered them and how is eligibility decided? b. What is the annual cover? c. Which services remain the responsibility of Ayushman Arogya Mandirs?
+S: The National Health Policy 2017 aims to raise public health expenditure to | 2.5% of GDP by 2025 | 1% of GDP by 2020 | 5% of GDP by 2025 | 6% of GDP by 2030 | The policy set 2.5% of GDP in a time-bound manner by 2025.
+S: The annual health cover per family under Ayushman Bharat PM-JAY is | Rs 5 lakh | Rs 1 lakh | Rs 3 lakh | Rs 10 lakh | PM-JAY covers secondary and tertiary hospitalisation up to Rs 5 lakh per family per year.
+S: In 2024, PM-JAY was extended to all citizens aged | 70 years and above irrespective of income | 60 years and above below the poverty line only | 50 years and above | 80 years and above only in rural areas | The extension was approved in September 2024 and launched in October 2024.
+S: The National Urban Health Mission was made a sub-mission of the National Health Mission in | 2013 | 2005 | 2017 | 2020 | NRHM began in 2005; NUHM was approved in 2013 under the overarching NHM.
+M: Which are components of the Ayushman Bharat programme? | *Ayushman Arogya Mandirs for comprehensive primary care | *PM-JAY for hospitalisation cover | Integrated Child Development Services | Mid-day meal scheme | ICDS and school meals are run by other ministries.
+S: The National Rural Health Mission was launched in | 2005 | 2002 | 2013 | 2017 | It was launched in April 2005.
+S: The strategic approach summed up as RMNCH+A was introduced in | 2013 | 2005 | 1997 | 2018 | The "plus" stresses adolescence and the continuum of care.
+S: Under Janani Shishu Suraksha Karyakram, a pregnant woman delivering in a public health facility is entitled to | Free delivery including caesarean section, drugs, diagnostics, diet and transport | Cash of Rs 6000 only | Free delivery but paid transport | Free care only for the first child | JSSK removes out-of-pocket expenditure for mothers and sick infants.
+S: Janani Suraksha Yojana is mainly a | Conditional cash transfer to promote institutional delivery | Health insurance for the elderly | Nutrition scheme for school children | Scheme for free spectacles | It was launched in 2005.
+S: The ambulance toll-free number commonly used for emergency response under the NHM is | 108 | 1800 | 14416 | 1098 | 102 is used mainly for maternal and child transport.
+S: District health planning under the NHM is consolidated into the | Programme Implementation Plan | Five-Year Plan | Census report | Sample Registration report | States submit annual Programme Implementation Plans for approval.
+M: Which are free services under Rashtriya Bal Swasthya Karyakram screening? | *Screening for defects at birth | *Screening for deficiencies | *Screening for developmental delays | Screening for prostate cancer | Screening for cataract in the elderly | RBSK covers the 4 Ds: defects, deficiencies, diseases and developmental delays.

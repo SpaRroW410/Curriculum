@@ -255,6 +255,44 @@ resistant organisms such as MRSA?
 
 ---
 
+<!-- qb-new:start -->
+
+## Self-Check: Question 5 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 5
+
+The single most effective measure to prevent hospital-acquired infections is
+
+- Daily swab cultures of staff
+- [Hand hygiene]{.correct data-explanation="Hands of health workers are the commonest route of transmission."}
+- Fumigation of wards
+- Prophylactic antibiotics for all patients
+:::
+
+---
+
+## Self-Check: Question 6 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 6
+
+A needle-stick injury from an HIV-positive source requires post-exposure prophylaxis to be started preferably within
+
+- 6 weeks
+- 7 days
+- 15 days
+- [2 hours and not later than 72 hours]{.correct data-explanation="PEP is most effective when started early and is generally not recommended after 72 hours."}
+:::
+
+---
+
+<!-- qb-new:end -->
+
 ## References {background-color="#FFF6DA"}
 
 1. World Health Organization. *Guidelines on Core Components of

@@ -241,6 +241,44 @@ The National Kala-azar Elimination Programme defines "elimination" as:
 
 ---
 
+<!-- qb-new:start -->
+
+## Self-Check: Question 5 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 5
+
+The triple-drug regimen (IDA) for lymphatic filariasis consists of
+
+- [Ivermectin, diethylcarbamazine and albendazole]{.correct data-explanation="IDA clears microfilariae faster than the two-drug regimen."}
+- Ivermectin, doxycycline and praziquantel
+- Ivermectin, dapsone and azithromycin
+- Itraconazole, DEC and albendazole
+:::
+
+---
+
+## Self-Check: Question 6 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 6
+
+The vector of kala-azar in India is
+
+- Anopheles culicifacies
+- Aedes aegypti
+- Culex quinquefasciatus
+- [Phlebotomus argentipes]{.correct data-explanation="The sandfly Phlebotomus argentipes breeds in cracks of mud walls and cattle sheds."}
+:::
+
+---
+
+<!-- qb-new:end -->
+
 ## References {background-color="#FFF6DA"}
 
 1. National Centre for Vector Borne Diseases Control (NCVBDC),

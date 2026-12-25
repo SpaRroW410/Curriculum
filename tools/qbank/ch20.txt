@@ -1,0 +1,22 @@
+%out environment/genetics-question-bank.qmd
+%title Genetics and Health (Chapter 20)
+%intro Companion to Chapter 20: inheritance, genetic disorders, counselling and screening.
+## Genetics in public health | environment/genetics.qmd | CM8
+LE: Describe the preventive and social measures against genetic disorders.
+SE: Describe genetic counselling: types, steps and ethical issues.
+SN: Newborn screening
+SN: Consanguinity
+SN: Rh isoimmunisation and its prevention
+R: Why is carrier screening important in thalassaemia control?
+CS: A couple, both with beta-thalassaemia trait, seek advice in early pregnancy. a. What is the risk to the fetus? b. Which prenatal tests are available and when? c. What principles of counselling apply?
+S: When both parents carry an autosomal recessive gene, the chance that a given child is affected is | 25% | 50% | 75% | 100% | There is also a 50% chance of a carrier child and 25% of a normal non-carrier.
+S: Down syndrome is most commonly caused by | Trisomy 21 from meiotic non-disjunction | A single gene mutation | Balanced translocation in all cases | Deletion of the X chromosome | Risk rises with maternal age.
+S: Anti-D immunoglobulin is given to | An Rh-negative mother who has not been sensitised, after delivery of an Rh-positive baby | Every Rh-positive mother | The Rh-positive newborn | An already sensitised Rh-negative mother | It should be given within 72 hours of delivery.
+S: "Positive eugenics" means | Encouraging reproduction among those with desirable traits | Preventing reproduction by force | Treating genetic disease with drugs | Improving the environment of the child | Coercive eugenics is rejected on ethical grounds.
+M: Which conditions are X-linked recessive? | *Haemophilia A | *Duchenne muscular dystrophy | *Red–green colour blindness | Huntington disease | Cystic fibrosis | Huntington disease is autosomal dominant and cystic fibrosis autosomal recessive.
+S: The pattern of inheritance in which an affected father passes the gene to all daughters but no sons is | X-linked dominant | Autosomal recessive | Autosomal dominant | X-linked recessive | Fathers pass their X chromosome only to daughters.
+S: Klinefelter syndrome has the karyotype | 47,XXY | 45,X | 47,XXX | 47,XY,+21 | Turner syndrome is 45,X.
+S: Phenylketonuria is detected early by | Newborn screening of a heel-prick blood sample | Chest radiograph | Urine sugar test at school age | Vision testing | Early diet control prevents intellectual disability.
+S: Chorionic villus sampling is usually done at | 10 to 13 weeks of gestation | 4 to 6 weeks | 24 to 28 weeks | 34 to 36 weeks | Amniocentesis is usually after 15 weeks.
+S: The law that prohibits prenatal sex determination in India is the | PC-PNDT Act, 1994 | MTP Act, 1971 | Clinical Establishments Act, 2010 | Mental Healthcare Act, 2017 | It was amended in 2003 to include preconception techniques.
+M: Which measures reduce the burden of genetic disorders? | *Genetic counselling | *Carrier screening in high-risk groups | *Discouraging consanguineous marriage where risk is high | Routine radiation of parents | Sex selection for all births | These are preventive genetic measures.

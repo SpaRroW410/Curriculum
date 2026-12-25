@@ -221,6 +221,182 @@ requires action at which level(s)?
 
 ---
 
+<!-- qb-new:start -->
+
+## Self-Check: Question 4 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 4
+
+A well-written learning objective for a health talk should be
+
+- The same for every audience
+- [Specific, measurable and time-bound]{.correct data-explanation="Objectives state what the audience will know or do by the end."}
+- Stated as what the speaker will say
+- Broad and open-ended
+:::
+
+---
+
+## Self-Check: Question 5 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 5
+
+The best first step before preparing a health talk is to
+
+- Book a hall
+- Write the full speech
+- [Find out what the audience already knows and needs]{.correct data-explanation="Needs assessment decides content, language and method."}
+- Print posters
+:::
+
+---
+
+## Self-Check: Question 6 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 6
+
+A sanitary pad that is not changed should ordinarily be replaced at least every
+
+- 48 hours
+- Once a week
+- 24 hours
+- [4 to 6 hours]{.correct data-explanation="Regular changing reduces odour, irritation and infection."}
+:::
+
+---
+
+## Self-Check: Question 7 {background-color="#FDE8E8"}
+
+🧡 **QUESTION (select ALL that apply)**
+
+::: {.quiz-question .quiz-multiple}
+### Question 7
+
+Which are good practices in giving a health talk?
+
+- Avoid questions
+- [Keep to two or three key messages]{.correct data-explanation="Simple language, few messages and checking understanding improve recall."}
+- [Use the local language]{.correct}
+- Use medical jargon to build credibility
+- [Ask the audience to repeat the message back]{.correct}
+:::
+
+---
+
+## Self-Check: Question 8 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 8
+
+A health talk for a village audience should ideally last about
+
+- [15 to 20 minutes]{.correct data-explanation="Attention falls with long talks."}
+- 1 minute
+- 2 hours
+- A full day
+:::
+
+---
+
+## Self-Check: Question 9 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 9
+
+The most suitable way to check whether a health talk was understood is
+
+- Noting the speaker's confidence
+- [Asking participants to explain or demonstrate the message]{.correct data-explanation="This is the teach-back method."}
+- Counting the chairs
+- Printing more copies
+:::
+
+---
+
+## Self-Check: Question 10 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 10
+
+Menarche in Indian girls usually occurs between
+
+- 5 and 7 years
+- 18 and 21 years
+- 25 and 30 years
+- [11 and 15 years]{.correct data-explanation="Education should start before menarche."}
+:::
+
+---
+
+## Self-Check: Question 11 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 11
+
+Stigma around a disease is best reduced at community level by
+
+- Avoiding any discussion
+- Publishing their names
+- [Accurate information, contact with affected persons and involving local leaders]{.correct data-explanation="Contact and information together work best."}
+- Isolating the patients
+:::
+
+---
+
+## Self-Check: Question 12 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 12
+
+A poster is most effective when it
+
+- [Carries one clear message readable at a glance]{.correct data-explanation="Posters reinforce, they do not replace talks."}
+- Has no pictures
+- Uses very small print
+- Contains long paragraphs
+:::
+
+---
+
+## Self-Check: Question 13 {background-color="#FDE8E8"}
+
+🧡 **QUESTION (select ALL that apply)**
+
+::: {.quiz-question .quiz-multiple}
+### Question 13
+
+Which are warning signs related to menstruation that need referral?
+
+- [Absence of periods by 16 years of age]{.correct data-explanation="These may indicate anaemia or other disorders."}
+- A cycle of 28 days
+- [Severe pain not relieved by usual measures]{.correct}
+- [Very heavy bleeding causing weakness]{.correct}
+- Mild discomfort on the first day
+:::
+
+---
+
+<!-- qb-new:end -->
+
 ## References {background-color="#FFF6DA"}
 
 1. Ministry of Health and Family Welfare, Government of India.

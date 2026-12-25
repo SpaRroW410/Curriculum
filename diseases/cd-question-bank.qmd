@@ -1,0 +1,915 @@
+---
+title: "Selected Communicable Diseases (Chapter 6 modules) — Question Bank"
+format:
+  html:
+    include-after-body: ../assets/qb_test.html
+    toc: true
+    toc-depth: 2
+    page-layout: full
+---
+
+# Selected Communicable Diseases (Chapter 6 modules): Question Bank
+
+Companion to the 13 disease modules of Chapter 6. General CM7 infectious disease epidemiology is in the Epidemiology bank.
+
+Descriptive questions are for written practice. MCQs are followed by a lettered
+answer key; try them before checking. The same 80 MCQs appear as interactive
+Self-Check slides in the deck(s).
+
+**Assertion–reason options:** a. Both A and R are true, and R is the correct
+explanation of A · b. Both A and R are true, but R is NOT the correct
+explanation of A · c. A is true, R is false · d. A is false, R is true.
+
+------------------------------------------------------------------------
+
+## Module 1: Malaria
+
+*CM8 · slides and interactive versions: [open the deck](cd/module1_malaria.qmd)*
+
+### Descriptive Questions
+
+**Long Essay**
+
+1. Describe the epidemiology of malaria and the strategy for its elimination in India.
+
+**Short Notes**
+
+2. Annual parasite incidence
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. Which Plasmodium species is responsible for the large majority of
+   severe, life-threatening malaria?
+
+   a. P. vivax
+   b. P. falciparum
+   c. P. malariae
+   d. P. ovale
+
+2. Primaquine is given in P. vivax malaria primarily to:
+
+   a. Kill blood-stage parasites and end the fever paroxysm
+   b. Clear liver hypnozoites and prevent relapse
+   c. Provide immediate symptomatic relief
+   d. Sterilize the Anopheles vector
+
+3. Which malariometric indicator is considered the most sensitive marker of
+   active malaria transmission in a community?
+
+   a. Slide Positivity Rate
+   b. Child Spleen Rate
+   c. Infant Parasite Rate
+   d. Annual Blood Examination Rate
+
+4. A patient with confirmed P. falciparum malaria develops impaired
+   consciousness. This finding means the patient:
+
+   a. Has uncomplicated malaria and can continue oral treatment
+   b. Has severe/complicated malaria and requires parenteral treatment such as IV artesunate
+   c. Should be given oral primaquine immediately
+   d. Only needs a repeat RDT to confirm
+
+5. Annual parasite incidence (API) is calculated as
+
+   a. Malaria deaths per 1000 cases
+   b. Confirmed malaria cases in a year per 1000 population under surveillance
+   c. Positive slides per 100 slides examined
+   d. Vector mosquitoes per man-hour
+
+6. India's National Framework for Malaria Elimination aims to eliminate malaria by
+
+   a. 2035
+   b. 2027
+   c. 2030
+   d. 2025
+
+### Answers
+
+**MCQs:** 1-b, 2-b, 3-c, 4-b, 5-b, 6-c
+
+------------------------------------------------------------------------
+
+## Module 2: Typhoid and cholera
+
+*CM8 · slides and interactive versions: [open the deck](cd/module2_typhoid_cholera.qmd)*
+
+### Descriptive Questions
+
+**Short Essay**
+
+1. Compare the control measures for typhoid fever and cholera.
+
+**Reasoning**
+
+2. Why is mass chemoprophylaxis not recommended to control cholera?
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. A patient recovers clinically from typhoid fever but continues to
+   excrete *S. typhi* in stool for over a year, with organisms persisting in
+   the gall bladder. This person is best described as a:
+
+   a. Incubatory carrier
+   b. Convalescent carrier
+   c. Chronic carrier
+   d. Healthy carrier
+
+2. Intestinal perforation as a complication of typhoid fever is classically
+   most likely to occur during which week of illness?
+
+   a. Week 1
+   b. Week 2
+   c. Week 3
+   d. Week 4
+
+3. The primary cause of death in untreated cholera is:
+
+   a. Bacterial invasion of the bloodstream (sepsis)
+   b. Fluid and electrolyte loss leading to dehydration and shock
+   c. Direct toxin-mediated organ failure
+   d. Secondary pneumonia
+
+4. Extensively drug-resistant (XDR) typhoid strains, notably reported from
+   Pakistan, are resistant to first-line antibiotics, fluoroquinolones,
+   and:
+
+   a. Only oral rehydration solutions
+   b. Third-generation cephalosporins
+   c. Vi polysaccharide vaccine
+   d. Widal test reagents
+
+5. The most sensitive method to confirm typhoid fever in the first week of illness among the following is
+
+   a. Blood culture
+   b. Stool culture
+   c. Widal test
+   d. Urine culture
+
+6. The single most important step in treating a patient with cholera is
+
+   a. Antimotility drugs
+   b. Cholera vaccine
+   c. Fasting until diarrhoea stops
+   d. Prompt replacement of fluid and electrolytes
+
+### Answers
+
+**MCQs:** 1-c, 2-c, 3-b, 4-b, 5-a, 6-d
+
+------------------------------------------------------------------------
+
+## Module 3: Viral hepatitis
+
+*CM8 · slides and interactive versions: [open the deck](cd/module3_viral_hepatitis.qmd)*
+
+### Descriptive Questions
+
+**Short Notes**
+
+1. National Viral Hepatitis Control Programme
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. Which hepatitis viruses are transmitted primarily by the faeco-oral
+   route and never cause a chronic carrier state?
+
+   a. B and C
+   b. A and E
+   c. C and D
+   d. B and D
+
+2. Persistence of which marker beyond 6 months defines the chronic hepatitis
+   B carrier state?
+
+   a. Anti-HBs
+   b. HBeAg
+   c. HBsAg
+   d. Anti-HBc IgM
+
+3. A pregnant woman in her third trimester is at particularly high risk of
+   fulminant, potentially fatal hepatitis from which virus?
+
+   a. Hepatitis A
+   b. Hepatitis C
+   c. Hepatitis E
+   d. Hepatitis D
+
+4. A patient with acute hepatitis is often most infectious during which
+   phase, before jaundice is even visible?
+
+   a. Convalescent phase
+   b. Prodromal (pre-icteric) phase
+   c. Icteric phase only
+   d. Infectiousness is equal across all phases
+
+5. The birth dose of hepatitis B vaccine under the Universal Immunisation Programme should ideally be given within
+
+   a. 14 weeks of birth
+   b. 6 weeks of birth
+   c. 7 days of birth
+   d. 24 hours of birth
+
+6. Hepatitis E infection carries a particularly high case fatality in
+
+   a. Persons vaccinated against hepatitis A
+   b. Pregnant women in the third trimester
+   c. Young children
+   d. Adult men
+
+### Answers
+
+**MCQs:** 1-b, 2-c, 3-c, 4-b, 5-d, 6-b
+
+------------------------------------------------------------------------
+
+## Module 4: Poliomyelitis
+
+*CM8 · slides and interactive versions: [open the deck](cd/module4_poliomyelitis.qmd)*
+
+### Descriptive Questions
+
+**Short Notes**
+
+1. Acute flaccid paralysis surveillance
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. Approximately what proportion of poliovirus infections result in
+   paralysis?
+
+   a. 50%
+   b. 10%
+   c. 1%
+   d. 25%
+
+2. Which vaccine induces intestinal (mucosal) immunity and can create herd
+   immunity through community spread of the vaccine virus?
+
+   a. IPV
+   b. OPV
+   c. Fractional IPV alone
+   d. Human normal immunoglobulin
+
+3. The minimum surveillance sensitivity target for AFP case detection is:
+
+   a. At least 1 case per 1,000 children under 15 per year
+   b. At least 1 non-polio AFP case per 100,000 children under 15 per year
+   c. At least 1 case per 10,000 children under 5 per year
+   d. Zero AFP cases reported annually
+
+4. Post-polio syndrome, developing 15-40 years after acute paralytic
+   polio, is best explained by:
+
+   a. Reactivation of latent poliovirus
+   b. Re-infection with a new poliovirus serotype
+   c. Gradual degeneration of overworked motor neurons that had compensated for those originally destroyed
+   d. A vaccine complication in unimmunized adults
+
+5. India was certified polio-free by the WHO South-East Asia Region in
+
+   a. 2012
+   b. 2011
+   c. 2014
+   d. 2016
+
+6. Surveillance is considered adequately sensitive when the non-polio AFP rate is at least
+
+   a. 1 per 100,000 children under 15 years
+   b. 1 per 1000 children under 5 years
+   c. 1 per million population
+   d. 10 per 100,000 adults
+
+### Answers
+
+**MCQs:** 1-c, 2-b, 3-b, 4-c, 5-c, 6-a
+
+------------------------------------------------------------------------
+
+## Module 5: Food poisoning and diarrhoea
+
+*CM8 · slides and interactive versions: [open the deck](cd/module5_food_poisoning.qmd)*
+
+### Descriptive Questions
+
+**Short Essay**
+
+1. How will you investigate an outbreak of food poisoning after a wedding feast?
+
+**Short Notes**
+
+2. Zinc in acute diarrhoea
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. A patient develops vomiting and cramps within 2 hours of eating a milk
+   product. This rapid onset is most characteristic of:
+
+   a. Salmonella food poisoning
+   b. A preformed toxin, such as Staphylococcus aureus enterotoxin
+   c. Clostridium perfringens
+   d. Amoebic dysentery
+
+2. The standard formula for calculating ORS required during the first 4
+   hours of rehydration is:
+
+   a. Body weight (kg) × 10 mL/kg
+   b. Body weight (kg) × 30 mL/kg
+   c. Body weight (kg) × 75 mL/kg
+   d. Age (years) × 100 mL
+
+3. A child with acute diarrhoea has fever, bloody/mucoid stool, and rectal
+   pain, but no vomiting. This clinical picture is most consistent with:
+
+   a. Cholera
+   b. Shigella
+   c. Staphylococcal food poisoning
+   d. Rotavirus gastroenteritis
+
+4. A child is lethargic, has sunken eyes, drinks poorly, and the skin
+   pinch goes back very slowly. This corresponds to which WHO category and
+   treatment plan?
+
+   a. No dehydration; Plan A
+   b. Some dehydration; Plan B
+   c. Severe dehydration; Plan C (urgent IV fluids)
+   d. Severe dehydration; oral ORS only
+
+5. The total osmolarity of the WHO reduced-osmolarity oral rehydration solution is
+
+   a. 245 mOsm/L
+   b. 311 mOsm/L
+   c. 290 mOsm/L
+   d. 200 mOsm/L
+
+6. Vomiting that begins 1 to 6 hours after a meal most strongly suggests
+
+   a. Hepatitis A
+   b. Salmonella infection
+   c. Staphylococcal enterotoxin
+   d. Vibrio cholerae
+
+### Answers
+
+**MCQs:** 1-b, 2-c, 3-b, 4-c, 5-a, 6-c
+
+------------------------------------------------------------------------
+
+## Module 6: Hospital-acquired infections
+
+*CM8 · slides and interactive versions: [open the deck](cd/module6_hospital_acquired_infections.qmd)*
+
+### Descriptive Questions
+
+**Short Essay**
+
+1. Describe the standard precautions and the role of the hospital infection control committee.
+
+**Short Notes**
+
+2. Five moments of hand hygiene
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. By convention, an infection is classified as hospital-acquired
+   (nosocomial) if it becomes apparent:
+
+   a. Within 24 hours of admission
+   b. After 48 hours of admission, and not present or incubating at admission
+   c. Only after discharge
+   d. Only in ICU patients
+
+2. The single most important and most common route of transmission for
+   hospital-acquired infections is:
+
+   a. Airborne particles
+   b. Contaminated hospital dust
+   c. Direct contact via the hands of healthcare workers
+   d. Contaminated food
+
+3. Which of the following is a proven-**ineffective** measure for
+   preventing catheter-associated urinary tract infection?
+
+   a. Limiting catheter duration
+   b. Aseptic technique at insertion
+   c. Maintaining closed drainage
+   d. Systemic antibiotic prophylaxis
+
+4. Why are hospitals particularly prone to concentrating antimicrobial-
+   resistant organisms such as MRSA?
+
+   a. Hospitals use fewer antibiotics than the community
+   b. Dense antibiotic use combined with vulnerable patients and invasive devices creates ideal conditions for resistant strains
+   c. Resistant organisms only exist outside hospitals
+   d. Antimicrobial stewardship increases resistance
+
+5. The single most effective measure to prevent hospital-acquired infections is
+
+   a. Daily swab cultures of staff
+   b. Hand hygiene
+   c. Fumigation of wards
+   d. Prophylactic antibiotics for all patients
+
+6. A needle-stick injury from an HIV-positive source requires post-exposure prophylaxis to be started preferably within
+
+   a. 6 weeks
+   b. 7 days
+   c. 15 days
+   d. 2 hours and not later than 72 hours
+
+### Answers
+
+**MCQs:** 1-b, 2-c, 3-d, 4-b, 5-b, 6-d
+
+------------------------------------------------------------------------
+
+## Module 7: Tuberculosis
+
+*CM8 · slides and interactive versions: [open the deck](cd/module7_tuberculosis.qmd)*
+
+### Descriptive Questions
+
+**Long Essay**
+
+1. Describe the epidemiology of tuberculosis and the National TB Elimination Programme.
+
+**Short Notes**
+
+2. Nikshay Poshan Yojana
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. Tuberculosis is transmitted primarily via:
+
+   a. Contaminated water
+   b. Airborne droplet nuclei from a person with pulmonary TB
+   c. Faeco-oral contamination
+   d. Vector bite
+
+2. The single strongest risk factor for progression from latent TB
+   infection to active disease is:
+
+   a. Smoking
+   b. Diabetes mellitus
+   c. HIV co-infection
+   d. Alcohol use
+
+3. Under NTEP, which diagnostic test simultaneously detects
+   *M. tuberculosis* and screens for rifampicin resistance?
+
+   a. Sputum smear microscopy alone
+   b. Chest X-ray
+   c. CBNAAT/Truenat (molecular testing)
+   d. Tuberculin skin test
+
+4. The intensive phase of standard drug-sensitive TB treatment consists
+   of which drugs, for how long?
+
+   a. Isoniazid and Rifampicin alone, for 4 months
+   b. Isoniazid, Rifampicin, Pyrazinamide, and Ethambutol, for 2 months
+   c. Rifampicin alone, for 6 months
+   d. Ethambutol and Pyrazinamide, for 6 months
+
+5. India's target year for TB elimination under NTEP is:
+
+   a. 2030 (matching the global SDG target)
+   b. 2025
+   c. 2035
+   d. 2047
+
+6. The preferred initial diagnostic test for tuberculosis under the National TB Elimination Programme, where available, is
+
+   a. Tuberculin skin test
+   b. Serological antibody test
+   c. A rapid molecular (NAAT) test
+   d. Erythrocyte sedimentation rate
+
+7. The daily regimen for new drug-sensitive pulmonary tuberculosis under the programme is
+
+   a. 2 months HRZ followed by 4 months HR with streptomycin
+   b. 6 months of HZ
+   c. 3 months HRZE followed by 3 months HE
+   d. 2 months HRZE followed by 4 months HRE
+
+### Answers
+
+**MCQs:** 1-b, 2-c, 3-c, 4-b, 5-b, 6-c, 7-d
+
+------------------------------------------------------------------------
+
+## Module 8: HIV/AIDS and STIs
+
+*CM8 · slides and interactive versions: [open the deck](cd/module8_hiv_stis.qmd)*
+
+### Descriptive Questions
+
+**Short Essay**
+
+1. Describe the syndromic management of sexually transmitted infections.
+
+**Short Notes**
+
+2. 95-95-95 targets
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. HIV primarily damages which component of the immune system?
+
+   a. B-lymphocytes
+   b. CD4+ T-lymphocytes
+   c. Neutrophils
+   d. Platelets
+
+2. A person is HIV-positive but has a normal CD4 count and no
+   opportunistic infections. This person is best described as:
+
+   a. Having AIDS
+   b. Having HIV infection, but not yet AIDS
+   c. Cured of HIV
+   d. Not infectious to others
+
+3. Without any intervention, mother-to-child HIV transmission risk is
+   approximately 25-30%. With effective PMTCT, this risk falls to:
+
+   a. 20%
+   b. 10%
+   c. Under 2%
+   d. 0% is guaranteed in all cases
+
+4. Treating a patient's genital ulcer immediately based on the clinical
+   symptom pattern, without waiting for lab confirmation, is an example
+   of:
+
+   a. Targeted intervention
+   b. Syndromic management
+   c. Post-exposure prophylaxis
+   d. Directly observed therapy
+
+5. The "95-95-95" targets refer to the percentage of people who
+
+   a. Are vaccinated, screened and treated
+   b. Know their HIV status, are on antiretroviral therapy if diagnosed, and are virally suppressed if on therapy
+   c. Use condoms, are tested and are counselled
+   d. Are pregnant women, infants and partners tested
+
+6. In syndromic management in India, the yellow STI/RTI drug kit is mainly used for
+
+   a. Lower abdominal pain in women
+   b. Genital herpes
+   c. Urethral discharge
+   d. Vaginal discharge due to vaginitis
+
+### Answers
+
+**MCQs:** 1-b, 2-b, 3-c, 4-b, 5-b, 6-a
+
+------------------------------------------------------------------------
+
+## Module 9: Leprosy
+
+*CM8 · slides and interactive versions: [open the deck](cd/module9_leprosy.qmd)*
+
+### Descriptive Questions
+
+**Short Notes**
+
+1. Post-exposure prophylaxis for leprosy contacts
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. A patient with 8 skin lesions and a skin-smear-positive result is
+   classified as:
+
+   a. Paucibacillary (PB)
+   b. Multibacillary (MB)
+   c. Grade 0
+   d. Grade 1
+
+2. Standard MDT duration for multibacillary (MB) leprosy is:
+
+   a. 6 months
+   b. 12 months
+   c. 3 months
+   d. 24 months
+
+3. Disability in leprosy is best understood as resulting from:
+
+   a. An inherently untreatable disease
+   b. Delayed diagnosis and treatment, allowing nerve damage to progress
+   c. The MDT regimen itself
+   d. Contact with a treated patient
+
+4. India's SPARSH campaign primarily addresses which barrier to leprosy
+   control?
+
+   a. Drug shortages
+   b. Social stigma surrounding a leprosy diagnosis
+   c. Lack of a curative treatment
+   d. Vector control
+
+5. Under the current national guideline, post-exposure prophylaxis for eligible contacts of a leprosy patient is
+
+   a. Daily dapsone for 6 months
+   b. BCG and clofazimine
+   c. A single dose of rifampicin
+   d. Weekly ofloxacin
+
+6. Elimination of leprosy as a public health problem is defined as a prevalence of less than
+
+   a. 5 cases per 10,000 population
+   b. 1 case per 10,000 population
+   c. 1 case per 1000 population
+   d. 1 case per 100,000 population
+
+### Answers
+
+**MCQs:** 1-b, 2-b, 3-b, 4-b, 5-c, 6-b
+
+------------------------------------------------------------------------
+
+## Module 10: Vector-borne viral fevers
+
+*CM8 · slides and interactive versions: [open the deck](cd/module10_vector_borne_fevers.qmd)*
+
+### Descriptive Questions
+
+**Short Notes**
+
+1. Aedes larval indices
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. A patient with dengue fever develops persistent vomiting and
+   abdominal pain on day 4 of illness. This should prompt:
+
+   a. Reassurance, since these are expected symptoms
+   b. Prompt hospitalization, as these are warning signs of progression to severe dengue
+   c. Aspirin for symptomatic relief
+   d. Discharge with oral antivirals
+
+2. Why should aspirin and NSAIDs be avoided in suspected dengue?
+
+   a. They are ineffective against viral fevers
+   b. They increase bleeding risk in a disease already prone to haemorrhagic complications
+   c. They interact with the dengue vaccine
+   d. They mask the NS1 antigen test result
+
+3. The clinical feature most useful for distinguishing chikungunya from
+   dengue is:
+
+   a. Presence of fever
+   b. Presence of a rash
+   c. Severe, often disabling joint pain
+   d. Vector species
+
+4. Which vector-borne disease in this module is transmitted by *Culex*
+   mosquitoes with pigs and wading birds as amplifying hosts?
+
+   a. Dengue
+   b. Chikungunya
+   c. Japanese Encephalitis
+   d. Zika
+
+5. Monkey deaths in a forested area are a recognized sentinel event for
+   which disease?
+
+   a. Dengue
+   b. Zika
+   c. Kyasanur Forest Disease
+   d. Japanese Encephalitis
+
+6. The Breteau index is the number of
+
+   a. Containers positive for Aedes larvae per 100 houses inspected
+   b. Containers positive per 100 containers inspected
+   c. Houses positive per 100 houses inspected
+   d. Adult mosquitoes per house per hour
+
+7. Japanese encephalitis virus is maintained in nature mainly through a cycle involving
+
+   a. Sandflies and dogs
+   b. Ticks and monkeys
+   c. Aedes mosquitoes and humans only
+   d. Culex mosquitoes, wading birds and pigs
+
+### Answers
+
+**MCQs:** 1-b, 2-b, 3-c, 4-c, 5-c, 6-a, 7-d
+
+------------------------------------------------------------------------
+
+## Module 11: Rabies and zoonoses
+
+*CM8 · slides and interactive versions: [open the deck](cd/module11_rabies_zoonoses.qmd)*
+
+### Descriptive Questions
+
+**Short Essay**
+
+1. Describe the post-exposure management of an animal bite.
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. Once a person develops symptomatic rabies, the expected outcome is:
+
+   a. Full recovery with antiviral treatment
+   b. Death — rabies is essentially 100% fatal once symptoms appear
+   c. Recovery with residual paralysis only
+   d. Recovery, but with lifelong immunity to future exposures
+
+2. A patient presents with a dog bite that broke the skin and caused
+   bleeding. Under the WHO category system, this requires:
+
+   a. No treatment
+   b. Wound care and vaccine only
+   c. Wound care, vaccine, AND rabies immunoglobulin
+   d. Immunoglobulin alone, without vaccine
+
+3. The single most important immediate first-aid step after any
+   rabies-risk animal bite is:
+
+   a. Applying a tourniquet
+   b. Washing the wound thoroughly with soap and water for 15 minutes
+   c. Suturing the wound immediately
+   d. Waiting 24 hours before any intervention
+
+4. A farmer develops fever after wading through floodwater contaminated
+   with rat urine. This presentation is most consistent with:
+
+   a. Brucellosis
+   b. Leptospirosis
+   c. Yellow fever
+   d. Plague
+
+5. The updated Thai Red Cross intradermal schedule for rabies post-exposure prophylaxis used in India is given on days
+
+   a. 0, 14 and 28
+   b. 0, 7 and 21
+   c. 0, 3, 7 and 28
+   d. 0, 3, 7, 14, 28 and 90
+
+6. A single transdermal bite with bleeding from a dog is classified as exposure
+
+   a. Category IV
+   b. Category III
+   c. Category II
+   d. Category I
+
+### Answers
+
+**MCQs:** 1-b, 2-c, 3-b, 4-b, 5-c, 6-b
+
+------------------------------------------------------------------------
+
+## Module 12: Filariasis and kala-azar
+
+*CM8 · slides and interactive versions: [open the deck](cd/module12_filaria_kalaazar.qmd)*
+
+### Descriptive Questions
+
+**Short Notes**
+
+1. Mass drug administration with IDA
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. Blood samples for diagnosing lymphatic filariasis are conventionally
+   collected at night because:
+
+   a. The parasite is only viable in cold blood
+   b. Microfilariae show nocturnal periodicity, circulating in peripheral blood mainly at night
+   c. Daytime samples clot too quickly
+   d. Patients are only available at night
+
+2. Mass Drug Administration for lymphatic filariasis is given to:
+
+   a. Only patients with confirmed elephantiasis
+   b. Only patients with a positive blood test
+   c. The entire at-risk population in endemic districts, regardless of individual infection status
+   d. Only pregnant women
+
+3. Kala-azar is transmitted by which vector?
+
+   a. *Culex* mosquito
+   b. *Aedes* mosquito
+   c. Sandfly
+   d. Tick
+
+4. The National Kala-azar Elimination Programme defines "elimination" as:
+
+   a. Zero cases nationally
+   b. Fewer than 1 case per 10,000 population at the block level
+   c. A 50% reduction from baseline
+   d. Zero deaths, regardless of case count
+
+5. The triple-drug regimen (IDA) for lymphatic filariasis consists of
+
+   a. Ivermectin, diethylcarbamazine and albendazole
+   b. Ivermectin, doxycycline and praziquantel
+   c. Ivermectin, dapsone and azithromycin
+   d. Itraconazole, DEC and albendazole
+
+6. The vector of kala-azar in India is
+
+   a. Anopheles culicifacies
+   b. Aedes aegypti
+   c. Culex quinquefasciatus
+   d. Phlebotomus argentipes
+
+### Answers
+
+**MCQs:** 1-b, 2-c, 3-c, 4-b, 5-a, 6-d
+
+------------------------------------------------------------------------
+
+## Module 13: Other vaccine-preventable infections
+
+*CM8 · slides and interactive versions: [open the deck](cd/module13_other_infections.qmd)*
+
+### Descriptive Questions
+
+**Short Notes**
+
+1. Elimination of maternal and neonatal tetanus
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. Rubella infection is of particular public health concern specifically
+   because:
+
+   a. It is more contagious than measles
+   b. Infection during early pregnancy can cause Congenital Rubella Syndrome
+   c. It has no available vaccine
+   d. It only affects adults
+
+2. India's SAANS initiative specifically targets:
+
+   a. Neonatal tetanus
+   b. Childhood pneumonia
+   c. Measles elimination
+   d. Rabies control
+
+3. Maternal and Neonatal Tetanus Elimination (MNTE) is achieved primarily
+   through:
+
+   a. Antibiotic prophylaxis for all newborns
+   b. Maternal tetanus toxoid vaccination combined with clean delivery and cord-care practices
+   c. Universal newborn surgery
+   d. Isolation of all pregnant women
+
+4. A classic black, crusted skin lesion (eschar) at a mite-bite site is
+   associated with which disease?
+
+   a. Yaws
+   b. Trachoma
+   c. Scrub typhus (rickettsial disease)
+   d. Taeniasis
+
+5. Under the Universal Immunisation Programme, the Td vaccine given to pregnant women protects against
+
+   a. Tetanus and diphtheria
+   b. Diphtheria and tuberculosis
+   c. Tetanus and pertussis
+   d. Tetanus and typhoid
+
+6. A child with measles should receive, as part of case management,
+
+   a. Aciclovir
+   b. Routine corticosteroids
+   c. Vitamin A supplementation
+   d. Iron therapy during fever
+
+### Answers
+
+**MCQs:** 1-b, 2-b, 3-b, 4-c, 5-a, 6-c
+
+<!-- qb-expl:start -->
+```{=html}
+<script type="application/json" id="qb-expl">{"whichplasmodiumspeciesisresponsibleforthelargemajorityofseverelifethreateningmalaria":"P. falciparum causes malignant tertian malaria and is responsible for nearly all severe and fatal malaria, including cerebral malaria.","primaquineisgiveninpvivaxmalariaprimarilyto":"Chloroquine acts on blood stages; primaquine is the only drug that clears dormant liver hypnozoites in P. vivax/ovale, preventing relapse.","whichmalariometricindicatorisconsideredthemostsensitivemarkerofactivemalariatransmissioninacommunity":"Infants have had the shortest possible exposure window, so a positive infant parasite rate indicates recent, active transmission; it is considered interrupted only if zero for 3 consecutive years.","apatientwithconfirmedpfalciparummalariadevelopsimpairedconsciousnessthisfindingmeansthepatient":"Impaired consciousness (a feature of cerebral malaria) is one of the WHO danger signs defining severe malaria, which requires parenteral therapy rather than the oral regimens used for uncomplicated malaria.","annualparasiteincidenceapiiscalculatedas":"Positive slides per 100 examined is the slide positivity rate.","indiasnationalframeworkformalariaeliminationaimstoeliminatemalariaby":"The framework (2016–2030) targets zero indigenous cases by 2027 and elimination certification by 2030.","apatientrecoversclinicallyfromtyphoidfeverbutcontinuestoexcretestyphiinstoolforoverayearwithorganismspersistinginthegallbladderthispersonisbestdescribedasa":"Excretion for more than a year after clinical recovery, often from the biliary tract, defines a chronic carrier — the classic example being 'Typhoid Mary.'","intestinalperforationasacomplicationoftyphoidfeverisclassicallymostlikelytooccurduringwhichweekofillness":"Intestinal perforation classically occurs in the third week of untreated typhoid fever, when Peyer's patch ulceration is most advanced.","theprimarycauseofdeathinuntreatedcholerais":"Cholera toxin does not invade tissue — it drives massive fluid/electrolyte secretion into the gut lumen. Death results from dehydration and hypovolemic shock, which is why rehydration therapy alone reduces mortality to under 1%.","extensivelydrugresistantxdrtyphoidstrainsnotablyreportedfrompakistanareresistanttofirstlineantibioticsfluoroquinolonesand":"XDR typhoid strains are resistant to first-line drugs, fluoroquinolones, and third-generation cephalosporins (e.g. ceftriaxone), leaving very few oral treatment options and strengthening the case for prevention over treatment.","themostsensitivemethodtoconfirmtyphoidfeverinthefirstweekofillnessamongthefollowingis":"Blood culture yield is highest in the first week; stool and urine cultures become positive later.","thesinglemostimportantstepintreatingapatientwithcholerais":"Death is from dehydration, so rehydration comes first; antibiotics only shorten illness.","whichhepatitisvirusesaretransmittedprimarilybythefaecooralrouteandnevercauseachroniccarrierstate":"Hepatitis A and E are transmitted faeco-orally and are self-limiting — neither establishes a chronic carrier state, unlike B, C, and D.","persistenceofwhichmarkerbeyond6monthsdefinesthechronichepatitisbcarrierstate":"The chronic carrier state is defined by HBsAg persisting for more than 6 months, with or without concurrent HBeAg.","apregnantwomaninherthirdtrimesterisatparticularlyhighriskoffulminantpotentiallyfatalhepatitisfromwhichvirus":"Hepatitis E carries a case-fatality rate of up to 20% in pregnant women in the third trimester — the highest severity risk among the five hepatitis viruses in this population.","apatientwithacutehepatitisisoftenmostinfectiousduringwhichphasebeforejaundiceisevenvisible":"Infectiousness typically peaks during the prodromal phase, before jaundice appears — this silent-spread window is a key reason faeco-oral hepatitis outbreaks can be underway before they are recognized.","thebirthdoseofhepatitisbvaccineundertheuniversalimmunisationprogrammeshouldideallybegivenwithin":"The birth dose prevents perinatal transmission and is most effective within 24 hours.","hepatitiseinfectioncarriesaparticularlyhighcasefatalityin":"Fulminant hepatic failure is much more frequent in late pregnancy.","approximatelywhatproportionofpoliovirusinfectionsresultinparalysis":"Only about 1% of poliovirus infections involve the CNS and cause paralysis — the overwhelming majority are subclinical, which is exactly what makes AFP surveillance and environmental surveillance necessary.","whichvaccineinducesintestinalmucosalimmunityandcancreateherdimmunitythroughcommunityspreadofthevaccinevirus":"OPV, as a live attenuated oral vaccine, replicates in the gut, inducing secretory IgA (intestinal immunity) and spreading to contacts — producing herd immunity at roughly 66% coverage. IPV induces only humoral immunity.","theminimumsurveillancesensitivitytargetforafpcasedetectionis":"This is the WHO benchmark used to confirm a surveillance system is sensitive enough to detect a true polio case if one occurred, even in polio-free settings.","postpoliosyndromedeveloping1540yearsafteracuteparalyticpolioisbestexplainedby":"Post-polio syndrome is thought to result from the gradual failure of motor neurons that had been compensating for the ones destroyed during the original acute infection -- not reactivation or re-infection, since poliovirus is not known to persist latently.","indiawascertifiedpoliofreebythewhosoutheastasiaregionin":"The last wild poliovirus case was in January 2011 and the Region was certified in March 2014.","surveillanceisconsideredadequatelysensitivewhenthenonpolioafprateisatleast":"The global minimum is 1 per 100,000 aged under 15; India and other countries aim higher, usually 2 or more.","apatientdevelopsvomitingandcrampswithin2hoursofeatingamilkproductthisrapidonsetismostcharacteristicof":"Preformed toxins (Staph aureus, B. cereus emetic form) act within 1-6 hours because no bacterial multiplication is needed before symptoms appear — unlike Salmonella, which must invade and multiply first.","thestandardformulaforcalculatingorsrequiredduringthefirst4hoursofrehydrationis":"WHO guidelines set the fluid deficit at approximately 75 mL/kg for the first 4 hours of oral rehydration therapy.","achildwithacutediarrhoeahasfeverbloodymucoidstoolandrectalpainbutnovomitingthisclinicalpictureismostconsistentwith":"Shigella classically presents with fever, bloody/mucoid stool, and tenesmus (rectal pain), and typically without vomiting — the opposite pattern from cholera's watery, afebrile, vomiting-predominant picture.","achildislethargichassunkeneyesdrinkspoorlyandtheskinpinchgoesbackveryslowlythiscorrespondstowhichwhocategoryandtreatmentplan":"Lethargy, poor drinking, and a very slow skin pinch (≥2 seconds) are signs of severe dehydration, which requires Plan C -- urgent IV rehydration -- since oral rehydration alone is insufficient at this stage.","thetotalosmolarityofthewhoreducedosmolarityoralrehydrationsolutionis":"The reduced-osmolarity formula contains 75 mEq/L sodium and 75 mmol/L glucose, total 245 mOsm/L.","vomitingthatbegins1to6hoursafteramealmoststronglysuggests":"A preformed toxin causes a very short incubation period.","byconventionaninfectionisclassifiedashospitalacquirednosocomialifitbecomesapparent":"The standard definition requires onset after 48 hours of admission, distinguishing it from a community-acquired infection the patient already had or was incubating on arrival.","thesinglemostimportantandmostcommonrouteoftransmissionforhospitalacquiredinfectionsis":"Hand contact is the most common route of cross-infection in hospitals, which is why hand hygiene is the cornerstone of standard precautions.","whichofthefollowingisaprovenineffectivemeasureforpreventingcatheterassociatedurinarytractinfection":"Systemic antibiotic prophylaxis has not been shown to be effective for preventing catheter-associated UTIs and is not recommended; catheter-duration limitation and aseptic technique are the proven measures.","whyarehospitalsparticularlypronetoconcentratingantimicrobialresistantorganismssuchasmrsa":"The combination of heavy antibiotic exposure, close proximity of susceptible patients, and invasive devices makes hospitals a favourable environment for resistant organisms to emerge and spread -- linking AMR directly to HAI control.","thesinglemosteffectivemeasuretopreventhospitalacquiredinfectionsis":"Hands of health workers are the commonest route of transmission.","aneedlestickinjuryfromanhivpositivesourcerequirespostexposureprophylaxistobestartedpreferablywithin":"PEP is most effective when started early and is generally not recommended after 72 hours.","tuberculosisistransmittedprimarilyvia":"TB spreads through droplet nuclei produced by coughing, sneezing, or talking, with prolonged close contact carrying the highest transmission risk.","thesinglestrongestriskfactorforprogressionfromlatenttbinfectiontoactivediseaseis":"HIV co-infection is the single strongest risk factor for reactivation of latent TB into active disease, due to its profound effect on cell-mediated immunity.","underntepwhichdiagnostictestsimultaneouslydetectsmtuberculosisandscreensforrifampicinresistance":"Molecular tests like CBNAAT and Truenat detect M. tuberculosis DNA directly and simultaneously screen for rifampicin resistance, making them the preferred first-line diagnostic under NTEP.","theintensivephaseofstandarddrugsensitivetbtreatmentconsistsofwhichdrugsforhowlong":"The intensive phase uses all four first-line drugs (HRZE) for 2 months, followed by a 4-month continuation phase of Isoniazid and Rifampicin alone.","indiastargetyearfortbeliminationunderntepis":"NTEP targets TB elimination in India by 2025, five years ahead of the global SDG target of 2030.","thepreferredinitialdiagnostictestfortuberculosisunderthenationaltbeliminationprogrammewhereavailableis":"NAAT detects M. tuberculosis and rifampicin resistance; serological tests are banned for TB diagnosis in India.","thedailyregimenfornewdrugsensitivepulmonarytuberculosisundertheprogrammeis":"India continues ethambutol in the continuation phase.","hivprimarilydamageswhichcomponentoftheimmunesystem":"HIV targets and progressively destroys CD4+ T-lymphocytes, the cells central to cell-mediated immunity, which is why CD4 count is used to stage disease progression.","apersonishivpositivebuthasanormalcd4countandnoopportunisticinfectionsthispersonisbestdescribedas":"HIV infection can exist for years without progressing to AIDS, which is specifically defined by a CD4 count below a threshold or the occurrence of specific opportunistic infections or cancers.","withoutanyinterventionmothertochildhivtransmissionriskisapproximately2530witheffectivepmtctthisriskfallsto":"Effective PMTCT -- ART during pregnancy and delivery plus newborn prophylaxis -- reduces vertical transmission risk from 25-30% to under 2%.","treatingapatientsgenitalulcerimmediatelybasedontheclinicalsymptompatternwithoutwaitingforlabconfirmationisanexampleof":"Syndromic management treats an STI based on a recognizable cluster of symptoms rather than waiting for laboratory confirmation, enabling immediate treatment at first contact.","the959595targetsrefertothepercentageofpeoplewho":"UNAIDS set 95-95-95 as the 2025 targets on the way to ending AIDS as a public health threat by 2030.","insyndromicmanagementinindiatheyellowstirtidrugkitismainlyusedfor":"Kit 6 (yellow) is used for lower abdominal pain or pelvic inflammatory disease.","apatientwith8skinlesionsandaskinsmearpositiveresultisclassifiedas":"6 or more skin lesions with a smear-positive result defines multibacillary (MB) leprosy, requiring the longer 12-month MDT regimen.","standardmdtdurationformultibacillarymbleprosyis":"Multibacillary leprosy requires 12 months of Rifampicin, Clofazimine, and Dapsone, compared to 6 months for paucibacillary disease.","disabilityinleprosyisbestunderstoodasresultingfrom":"Leprosy is fully curable with MDT; disability results from nerve damage that occurs before treatment starts, which is why early active case-finding is so heavily emphasized.","indiassparshcampaignprimarilyaddresseswhichbarriertoleprosycontrol":"SPARSH is a public awareness campaign specifically targeting stigma reduction around leprosy, run annually around World Leprosy Day.","underthecurrentnationalguidelinepostexposureprophylaxisforeligiblecontactsofaleprosypatientis":"Single-dose rifampicin is given to eligible contacts after excluding leprosy and tuberculosis.","eliminationofleprosyasapublichealthproblemisdefinedasaprevalenceoflessthan":"India reached this level nationally in December 2005.","apatientwithdenguefeverdevelopspersistentvomitingandabdominalpainonday4ofillnessthisshouldprompt":"Abdominal pain, persistent vomiting, bleeding, and lethargy are recognized warning signs that a dengue patient may be progressing toward DHF/DSS, requiring urgent hospitalization and monitoring.","whyshouldaspirinandnsaidsbeavoidedinsuspecteddengue":"Dengue carries an inherent bleeding risk (DHF), and NSAIDs/aspirin further increase that risk -- paracetamol is the safe antipyretic choice instead.","theclinicalfeaturemostusefulfordistinguishingchikungunyafromdengueis":"While both cause fever and rash, chikungunya's severe and often prolonged arthralgia -- reflected in the disease's name -- is its key distinguishing feature from dengue.","whichvectorbornediseaseinthismoduleistransmittedbyculexmosquitoeswithpigsandwadingbirdsasamplifyinghosts":"JE is transmitted by Culex mosquitoes, with pigs and wading birds serving as amplifying hosts -- distinct from the Aedes-borne diseases in this module.","monkeydeathsinaforestedareaarearecognizedsentineleventforwhichdisease":"KFD is tick-transmitted in forest areas, and monkey deaths are a recognized sentinel event preceding human outbreaks, since monkeys and humans share exposure to infected ticks.","thebreteauindexisthenumberof":"The house index and container index measure the other two.","japaneseencephalitisvirusismaintainedinnaturemainlythroughacycleinvolving":"Pigs are amplifying hosts and humans are dead-end hosts.","onceapersondevelopssymptomaticrabiestheexpectedoutcomeis":"There is no effective treatment for symptomatic rabies, which is exactly why the entire clinical focus is on post-exposure prophylaxis before symptoms ever begin.","apatientpresentswithadogbitethatbroketheskinandcausedbleedingunderthewhocategorysystemthisrequires":"A bite breaking the skin is a Category III exposure, which requires the full combination of wound care, vaccine, and rabies immunoglobulin (RIG) infiltrated around the wound.","thesinglemostimportantimmediatefirstaidstepafteranyrabiesriskanimalbiteis":"Thorough wound washing with soap and water for a full 15 minutes is the immediate, free, and effective first step that reduces viral load at the inoculation site before any vaccine is given.","afarmerdevelopsfeverafterwadingthroughfloodwatercontaminatedwithraturinethispresentationismostconsistentwith":"Leptospirosis is transmitted through contact with water or soil contaminated by infected animal urine, especially from rats, making floodwater exposure a classic risk scenario.","theupdatedthairedcrossintradermalscheduleforrabiespostexposureprophylaxisusedinindiaisgivenondays":"Two sites are injected with 0.1 mL on each of the four days.","asingletransdermalbitewithbleedingfromadogisclassifiedasexposure":"Category III needs wound washing, vaccine and rabies immunoglobulin.","bloodsamplesfordiagnosinglymphaticfilariasisareconventionallycollectedatnightbecause":"Microfilarial nocturnal periodicity is synchronized with the night-biting Culex vector, which is why diagnostic blood collection is timed to the night.","massdrugadministrationforlymphaticfilariasisisgivento":"Since most infected people are asymptomatic carriers who still transmit the parasite, MDA targets the whole at-risk population rather than relying on case-based treatment alone.","kalaazaristransmittedbywhichvector":"Kala-azar (visceral leishmaniasis) is transmitted by the sandfly (Phlebotomus species) -- a different vector family from the mosquito-borne diseases covered elsewhere in this module.","thenationalkalaazareliminationprogrammedefineseliminationas":"Like lymphatic filariasis and leprosy elimination targets, kala-azar elimination is defined as a measurable threshold (under 1 case per 10,000 population at block level), not literal zero cases.","thetripledrugregimenidaforlymphaticfilariasisconsistsof":"IDA clears microfilariae faster than the two-drug regimen.","thevectorofkalaazarinindiais":"The sandfly Phlebotomus argentipes breeds in cracks of mud walls and cattle sheds.","rubellainfectionisofparticularpublichealthconcernspecificallybecause":"While usually mild in children, rubella infection during early pregnancy can cause Congenital Rubella Syndrome (deafness, cataracts, heart defects), making it a maternal/child health priority.","indiassaansinitiativespecificallytargets":"SAANS (Social Awareness and Action to Neutralize Pneumonia Successfully) targets reducing childhood pneumonia deaths, a leading cause of under-five mortality.","maternalandneonataltetanuseliminationmnteisachievedprimarilythrough":"MNTE relies on maternal vaccination (providing passive antibody transfer to the newborn) plus hygienic delivery and cord care -- India has been validated as having eliminated it as a public health problem using this combined strategy.","aclassicblackcrustedskinlesionescharatamitebitesiteisassociatedwithwhichdisease":"Scrub typhus, transmitted by chigger mite bites, classically presents with an eschar -- a black, crusted skin lesion at the bite site -- which aids clinical diagnosis.","undertheuniversalimmunisationprogrammethetdvaccinegiventopregnantwomenprotectsagainst":"Td replaced tetanus toxoid to maintain protection against diphtheria as well.","achildwithmeaslesshouldreceiveaspartofcasemanagement":"Vitamin A reduces complications and deaths in measles."}</script>
+```
+<!-- qb-expl:end -->

@@ -307,6 +307,199 @@ and is usually asymptomatic but can pass the gene to offspring, has:
 
 ---
 
+<!-- qb-new:start -->
+
+## Self-Check: Question 6 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 6
+
+The National Sickle Cell Anaemia Elimination Mission, launched in 2023, aims to eliminate sickle cell disease as a public health problem by
+
+- 2035
+- [2047]{.correct data-explanation="It was launched in July 2023 in Shahdol, Madhya Pradesh."}
+- 2030
+- 2025
+:::
+
+---
+
+## Self-Check: Question 7 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 7
+
+Under the national norms, the population covered by a Primary Health Centre in hilly and tribal areas is
+
+- [20,000]{.correct data-explanation="Plain areas have one PHC per 30,000; hilly and tribal areas one per 20,000."}
+- 120,000
+- 5000
+- 30,000
+:::
+
+---
+
+## Self-Check: Question 8 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 8
+
+Sickle cell disease is inherited as
+
+- A mitochondrial condition
+- An autosomal dominant condition
+- [An autosomal recessive condition]{.correct data-explanation="A person with one abnormal gene has the trait and is usually well."}
+- An X-linked recessive condition
+:::
+
+---
+
+## Self-Check: Question 9 {background-color="#FDE8E8"}
+
+🧡 **QUESTION (select ALL that apply)**
+
+::: {.quiz-question .quiz-multiple}
+### Question 9
+
+Which statements about sickle cell trait are correct?
+
+- [Premarital screening and counselling are preventive tools]{.correct data-explanation="Carriers do not progress to disease, but can pass the gene on."}
+- The trait turns into disease in adulthood
+- [Two carriers have a 25% risk of an affected child in each pregnancy]{.correct}
+- [The person usually has no symptoms]{.correct}
+- It spreads through blood contact
+:::
+
+---
+
+## Self-Check: Question 10 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 10
+
+The share of Scheduled Tribes in India's population in the 2011 Census was about
+
+- 2%
+- 16.6%
+- 25%
+- [8.6%]{.correct data-explanation="Scheduled Castes were 16.6%."}
+:::
+
+---
+
+## Self-Check: Question 11 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 11
+
+The screening test commonly used for sickle cell disease in mass campaigns, followed by confirmation, is
+
+- Widal test
+- Mantoux test
+- [The solubility test or a point-of-care rapid test]{.correct data-explanation="Confirmation is by haemoglobin electrophoresis or HPLC."}
+- Bone marrow biopsy
+:::
+
+---
+
+## Self-Check: Question 12 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 12
+
+The drug used to reduce painful crises in sickle cell disease is
+
+- Isoniazid
+- [Hydroxyurea]{.correct data-explanation="It raises fetal haemoglobin."}
+- Metformin
+- Chloroquine
+:::
+
+---
+
+## Self-Check: Question 13 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 13
+
+The committee report "Tribal Health in India: Bridging the gap and a roadmap for the future" was submitted in
+
+- [2018]{.correct data-explanation="It was chaired by Dr Abhay Bang."}
+- 2023
+- 2005
+- 1999
+:::
+
+---
+
+## Self-Check: Question 14 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 14
+
+Sickle cell crisis is precipitated by
+
+- A high-protein diet
+- Rest
+- Vitamin C
+- [Hypoxia, infection and dehydration]{.correct data-explanation="These promote polymerisation of haemoglobin S."}
+:::
+
+---
+
+## Self-Check: Question 15 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 15
+
+Integrated Tribal Development Project areas in India are planned mainly to
+
+- [Focus development spending where tribal population is concentrated]{.correct data-explanation="They are part of the tribal sub-plan strategy."}
+- Collect census data
+- Replace gram panchayats
+- Run medical colleges
+:::
+
+---
+
+## Self-Check: Question 16 {background-color="#FDE8E8"}
+
+🧡 **QUESTION (select ALL that apply)**
+
+::: {.quiz-question .quiz-multiple}
+### Question 16
+
+Which factors commonly limit access to health care in tribal areas?
+
+- High density of specialists
+- [Language and cultural barriers]{.correct data-explanation="Remoteness and staff shortage are the usual barriers."}
+- [Vacant posts of health staff]{.correct}
+- [Difficult terrain]{.correct}
+- Very short travel time to hospitals
+:::
+
+---
+
+<!-- qb-new:end -->
+
 ## References {background-color="#FFF6DA"}
 
 1. International Journal of Community Medicine and Public Health.

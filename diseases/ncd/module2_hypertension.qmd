@@ -254,6 +254,44 @@ aimed at preventing target-organ damage, is an example of:
 
 ---
 
+<!-- qb-new:start -->
+
+## Self-Check: Question 6 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 6
+
+The "rule of halves" in hypertension states that
+
+- Half of all adults are hypertensive
+- Blood pressure doubles the risk of stroke every half decade
+- Half of hypertension is secondary
+- [Only about half of hypertensives are aware, half of those are treated and half of those treated are controlled]{.correct data-explanation="It describes the successive losses between prevalence, awareness, treatment and control."}
+:::
+
+---
+
+## Self-Check: Question 7 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 7
+
+"Tracking" of blood pressure means that
+
+- Blood pressure follows the season
+- [A person's blood pressure rank in childhood tends to persist into adult life]{.correct data-explanation="Children in the upper percentiles tend to remain there as adults, which helps identify those at risk."}
+- Treatment is followed by digital monitoring
+- Blood pressure must be recorded every hour
+:::
+
+---
+
+<!-- qb-new:end -->
+
 ## References {background-color="#FFF6DA"}
 
 1. World Health Organization. *Global Report on Hypertension*.

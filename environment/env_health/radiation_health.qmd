@@ -322,6 +322,27 @@ relationship to distance from the source?
 
 ---
 
+<!-- qb-new:start -->
+
+## Self-Check: Question 6 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 6
+
+The three basic principles of radiation protection are justification, optimisation and
+
+- [Dose limitation]{.correct data-explanation="These are the principles of the International Commission on Radiological Protection."}
+- Decontamination
+- Isolation
+- Vaccination
+:::
+
+---
+
+<!-- qb-new:end -->
+
 ## References {background-color="#FFF6DA"}
 
 1. Park, K. *Park's Textbook of Preventive and Social Medicine* —

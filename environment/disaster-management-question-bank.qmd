@@ -1,0 +1,192 @@
+---
+title: "Disaster Management (Chapter 18) — Question Bank"
+format:
+  html:
+    include-after-body: ../assets/qb_test.html
+    toc: true
+    toc-depth: 2
+    page-layout: full
+---
+
+# Disaster Management (Chapter 18): Question Bank
+
+Companion to Chapter 18: the disaster cycle, triage, public health response and law.
+
+Descriptive questions are for written practice. MCQs are followed by a lettered
+answer key; try them before checking. The same 17 MCQs appear as interactive
+Self-Check slides in the deck(s).
+
+**Assertion–reason options:** a. Both A and R are true, and R is the correct
+explanation of A · b. Both A and R are true, but R is NOT the correct
+explanation of A · c. A is true, R is false · d. A is false, R is true.
+
+------------------------------------------------------------------------
+
+## Disaster management
+
+*CM13 · slides and interactive versions: [open the deck](disaster-management.qmd)*
+
+### Descriptive Questions
+
+**Long Essay**
+
+1. Describe the disaster management cycle with the role of the health sector in each phase.
+
+**Short Essay**
+
+2. Describe triage in a mass-casualty incident.
+3. Describe the institutional framework under the Disaster Management Act, 2005 and the changes made in 2025.
+
+**Short Notes**
+
+4. Epidemic control after a flood
+5. Hospital disaster plan
+
+**Reasoning**
+
+6. Why is mass vaccination against cholera or typhoid not routinely the first measure after a disaster?
+
+**Case Scenario**
+
+7. A bus falls into a gorge and 40 casualties reach a community health centre with 4 staff. a. How will you sort the patients? b. Which tag goes to a patient with tension pneumothorax? c. Whom will you inform?
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. An industrial chemical leak is classified as which type of disaster?
+
+   a. Natural
+   b. Man-made
+   c. Epidemiological
+   d. Geological
+
+2. Strengthening building codes and infrastructure before any disaster
+   occurs is an example of which phase of the disaster management cycle?
+
+   a. Mitigation
+   b. Preparedness
+   c. Response
+   d. Recovery
+
+3. Under India's Disaster Management Act 2005, the National Disaster
+   Management Authority (NDMA) is headed by:
+
+   a. The Health Minister
+   b. The Home Minister
+   c. The Prime Minister
+   d. A state Chief Minister
+
+4. Which disaster management cycle phase is most analogous to tertiary
+   prevention (Chapter 2)?
+
+   a. Mitigation
+   b. Preparedness
+   c. Response
+   d. Recovery
+
+5. In mass-casualty triage, a patient with life-threatening but survivable
+   injuries requiring immediate intervention is categorized as:
+
+   a. Green
+   b. Black
+   c. Yellow
+   d. Red
+
+6. In the colour-coded triage used in India, the tag for a patient needing immediate life-saving care is
+
+   a. Yellow
+   b. Black
+   c. Red
+   d. Green
+
+7. The National Disaster Management Authority is chaired by the
+
+   a. Home Minister
+   b. President
+   c. Cabinet Secretary
+   d. Prime Minister
+
+8. The Disaster Management (Amendment) Act, 2025 allows States to set up
+
+   a. Disaster courts
+   b. Urban Disaster Management Authorities for large cities
+   c. A separate National Police force
+   d. District health insurance trusts
+
+9. The phase of the disaster cycle that includes building embankments and earthquake-resistant structures is
+
+   a. Mitigation
+   b. Relief
+   c. Response
+   d. Rehabilitation
+
+10. The Disaster Management Act was enacted in
+
+    a. 1999
+    b. 2001
+    c. 2005
+    d. 2013
+
+11. The District Disaster Management Authority is chaired by the
+
+    a. Member of Parliament
+    b. Chief Medical Officer
+    c. Superintendent of Police
+    d. District Magistrate or Collector
+
+12. The specialised force for disaster response in India is the
+
+    a. CRPF
+    b. NDRF
+    c. CISF
+    d. BSF
+
+13. The most common health problem in the weeks after a flood is
+
+    a. Water-borne and vector-borne disease
+    b. Genetic disorders
+    c. Cancer
+    d. Occupational lung disease
+
+14. The international framework for disaster risk reduction adopted for 2015–2030 is the
+
+    a. Hyogo Framework
+    b. Sendai Framework
+    c. Paris Agreement
+    d. Kyoto Protocol
+
+15. Triage aims to
+
+    a. Treat the most senior person first
+    b. Treat only the dying
+    c. Do the greatest good for the greatest number
+    d. Treat patients in order of arrival
+
+**B. Multiple Correct Answer (MCMA) — select all that apply**
+
+16. Which are part of the pre-disaster (risk reduction) phase?
+
+    a. Mock drills
+    b. Early warning systems
+    c. Reconstruction of damaged houses
+    d. Hazard mapping
+    e. Search and rescue after impact
+
+17. Which are examples of man-made disasters?
+
+    a. Building fire
+    b. Earthquake
+    c. Bioterrorism
+    d. Industrial gas leak
+    e. Cyclone
+
+### Answers
+
+**MCQs:** 1-b, 2-a, 3-c, 4-d, 5-d, 6-c, 7-d, 8-b, 9-a, 10-c, 11-d, 12-b, 13-a, 14-b, 15-c, 16-abd, 17-acd
+
+<!-- qb-expl:start -->
+```{=html}
+<script type="application/json" id="qb-expl">{"anindustrialchemicalleakisclassifiedaswhichtypeofdisaster":"Man-made disasters are directly attributable to human action, including industrial/technological accidents like a chemical leak.","strengtheningbuildingcodesandinfrastructurebeforeanydisasteroccursisanexampleofwhichphaseofthedisastermanagementcycle":"Mitigation is the phase that reduces vulnerability before a disaster occurs, including building codes, zoning, and infrastructure strengthening.","underindiasdisastermanagementact2005thenationaldisastermanagementauthorityndmaisheadedby":"NDMA is headed by the Prime Minister of India, with up to nine other members.","whichdisastermanagementcyclephaseismostanalogoustotertiarypreventionchapter2":"Recovery, which restores and rebuilds function after a disaster, parallels tertiary prevention's focus on limiting long-term impact and disability once an event has already occurred.","inmasscasualtytriageapatientwithlifethreateningbutsurvivableinjuriesrequiringimmediateinterventioniscategorizedas":"Red (Immediate) marks patients with life-threatening but survivable injuries who need immediate intervention -- resources are directed here first in a mass-casualty setting.","inthecolourcodedtriageusedinindiathetagforapatientneedingimmediatelifesavingcareis":"Yellow is delayed, green minor and black dead or expectant.","thenationaldisastermanagementauthorityischairedbythe":"The Prime Minister is the ex officio chairperson under the 2005 Act.","thedisastermanagementamendmentact2025allowsstatestosetup":"These authorities cover State capitals and cities with municipal corporations, apart from Delhi and Chandigarh.","thephaseofthedisastercyclethatincludesbuildingembankmentsandearthquakeresistantstructuresis":"Mitigation reduces the impact of future events.","thedisastermanagementactwasenactedin":"It created NDMA, SDMAs and DDMAs.","thedistrictdisastermanagementauthorityischairedbythe":"An elected local representative is co-chairperson.","thespecialisedforcefordisasterresponseinindiaisthe":"The National Disaster Response Force was raised under the 2005 Act.","themostcommonhealthproblemintheweeksafterafloodis":"Water, sanitation and vector control are priorities.","theinternationalframeworkfordisasterriskreductionadoptedfor20152030isthe":"It succeeded the Hyogo Framework for Action.","triageaimsto":"Priority goes to those likely to benefit most from immediate care.","whicharepartofthepredisasterriskreductionphase":"Prevention, mitigation and preparedness come before the event.","whichareexamplesofmanmadedisasters":"Earthquakes and cyclones are natural disasters."}</script>
+```
+<!-- qb-expl:end -->

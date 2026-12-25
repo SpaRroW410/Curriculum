@@ -1,0 +1,23 @@
+%out environment/disaster-management-question-bank.qmd
+%title Disaster Management (Chapter 18)
+%intro Companion to Chapter 18: the disaster cycle, triage, public health response and law.
+## Disaster management | environment/disaster-management.qmd | CM13
+LE: Describe the disaster management cycle with the role of the health sector in each phase.
+SE: Describe triage in a mass-casualty incident.
+SE: Describe the institutional framework under the Disaster Management Act, 2005 and the changes made in 2025.
+SN: Epidemic control after a flood
+SN: Hospital disaster plan
+R: Why is mass vaccination against cholera or typhoid not routinely the first measure after a disaster?
+CS: A bus falls into a gorge and 40 casualties reach a community health centre with 4 staff. a. How will you sort the patients? b. Which tag goes to a patient with tension pneumothorax? c. Whom will you inform?
+S: In the colour-coded triage used in India, the tag for a patient needing immediate life-saving care is | Red | Yellow | Green | Black | Yellow is delayed, green minor and black dead or expectant.
+S: The National Disaster Management Authority is chaired by the | Prime Minister | Home Minister | Cabinet Secretary | President | The Prime Minister is the ex officio chairperson under the 2005 Act.
+S: The Disaster Management (Amendment) Act, 2025 allows States to set up | Urban Disaster Management Authorities for large cities | A separate National Police force | District health insurance trusts | Disaster courts | These authorities cover State capitals and cities with municipal corporations, apart from Delhi and Chandigarh.
+S: The phase of the disaster cycle that includes building embankments and earthquake-resistant structures is | Mitigation | Response | Rehabilitation | Relief | Mitigation reduces the impact of future events.
+M: Which are part of the pre-disaster (risk reduction) phase? | *Hazard mapping | *Mock drills | *Early warning systems | Search and rescue after impact | Reconstruction of damaged houses | Prevention, mitigation and preparedness come before the event.
+S: The Disaster Management Act was enacted in | 2005 | 1999 | 2001 | 2013 | It created NDMA, SDMAs and DDMAs.
+S: The District Disaster Management Authority is chaired by the | District Magistrate or Collector | Chief Medical Officer | Superintendent of Police | Member of Parliament | An elected local representative is co-chairperson.
+S: The specialised force for disaster response in India is the | NDRF | CRPF | BSF | CISF | The National Disaster Response Force was raised under the 2005 Act.
+S: The most common health problem in the weeks after a flood is | Water-borne and vector-borne disease | Cancer | Occupational lung disease | Genetic disorders | Water, sanitation and vector control are priorities.
+S: The international framework for disaster risk reduction adopted for 2015–2030 is the | Sendai Framework | Hyogo Framework | Kyoto Protocol | Paris Agreement | It succeeded the Hyogo Framework for Action.
+S: Triage aims to | Do the greatest good for the greatest number | Treat patients in order of arrival | Treat the most senior person first | Treat only the dying | Priority goes to those likely to benefit most from immediate care.
+M: Which are examples of man-made disasters? | *Industrial gas leak | *Building fire | *Bioterrorism | Earthquake | Cyclone | Earthquakes and cyclones are natural disasters.

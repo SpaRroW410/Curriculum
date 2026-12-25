@@ -1,0 +1,208 @@
+---
+title: "Occupational Health (Chapter 19) — Question Bank"
+format:
+  html:
+    include-after-body: ../assets/qb_test.html
+    toc: true
+    toc-depth: 2
+    page-layout: full
+---
+
+# Occupational Health (Chapter 19): Question Bank
+
+Companion to Chapter 19: occupational hazards and diseases, prevention and law. Note: from 21 November 2025 the four Labour Codes replaced the Factories Act 1948 and merged earlier social security laws; older questions that name those Acts refer to the previous law.
+
+Descriptive questions are for written practice. MCQs are followed by a lettered
+answer key; try them before checking. The same 18 MCQs appear as interactive
+Self-Check slides in the deck(s).
+
+**Assertion–reason options:** a. Both A and R are true, and R is the correct
+explanation of A · b. Both A and R are true, but R is NOT the correct
+explanation of A · c. A is true, R is false · d. A is false, R is true.
+
+------------------------------------------------------------------------
+
+## Occupational health
+
+*CM11 · slides and interactive versions: [open the deck](occupational-health.qmd)*
+
+### Descriptive Questions
+
+**Long Essay**
+
+1. Classify occupational diseases. Describe the measures for their prevention.
+2. Describe silicosis, its epidemiology and control.
+
+**Short Essay**
+
+3. Describe the benefits under the Employees' State Insurance scheme.
+4. Describe the main health and safety provisions of the Occupational Safety, Health and Working Conditions Code, 2020.
+
+**Short Notes**
+
+5. Lead poisoning
+6. Pre-placement examination
+7. Ergonomics
+
+**Reasoning**
+
+8. Why does asbestos exposure call for life-long surveillance?
+
+**Case Scenario**
+
+9. A stone-quarry worker presents with cough and breathlessness after 12 years of work. a. What is the likely diagnosis? b. What will the chest radiograph show? c. Which preventive measures will you advise the employer?
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. The 1950 ILO/WHO joint definition of occupational health emphasizes
+   adapting:
+
+   a. Only the worker to the job
+   b. Work to the worker, and the worker to the job
+   c. Only wages to productivity
+   d. Only machinery to safety codes
+
+2. Workplace bullying and chronic work-related stress are classified as
+   which type of occupational hazard?
+
+   a. Ergonomic
+   b. Biological
+   c. Psychosocial
+   d. Chemical
+
+3. A textile worker develops lung disease from long-term cotton dust
+   exposure. This is:
+
+   a. Silicosis
+   b. Asbestosis
+   c. Byssinosis
+   d. Bagassosis
+
+4. Periodic chest X-ray screening for workers exposed to silica dust, aimed
+   at detecting silicosis before advanced symptoms develop, is an example
+   of:
+
+   a. Primary prevention
+   b. Secondary prevention
+   c. Tertiary prevention
+   d. Primordial prevention
+
+5. Correct first aid for a snakebite includes immobilizing the bitten limb
+   below heart level and immediate transport to a facility. Which
+   traditional practice should be avoided?
+
+   a. Keeping the patient calm
+   b. Applying a tourniquet or cutting/suctioning the wound
+   c. Transporting the patient to a hospital
+   d. Noting the time of the bite
+
+6. Since 21 November 2025, the Factories Act, 1948 has been replaced by the
+
+   a. Public Liability Insurance Act, 1991
+   b. Code on Wages, 2019
+   c. Occupational Safety, Health and Working Conditions Code, 2020
+   d. Industrial Relations Code, 2020
+
+7. Under the OSH Code, 2020, a manufacturing premises counts as a factory when it employs at least
+
+   a. 10 workers with power or 20 without power
+   b. 100 workers with power
+   c. 50 workers with or without power
+   d. 20 workers with power or 40 without power
+
+8. Bagassosis is caused by inhalation of dust from
+
+   a. Cotton
+   b. Sugarcane residue
+   c. Silica
+   d. Mouldy hay
+
+9. Silicosis increases the risk of
+
+   a. Tuberculosis
+   b. Scrub typhus
+   c. Leptospirosis
+   d. Malaria
+
+10. The Bhopal disaster of 1984 was caused by leakage of
+
+    a. Ammonia
+    b. Methyl isocyanate
+    c. Chlorine
+    d. Carbon monoxide
+
+11. Byssinosis is associated with exposure to
+
+    a. Cotton dust
+    b. Asbestos
+    c. Coal dust
+    d. Silica
+
+12. Mesothelioma is most strongly linked to exposure to
+
+    a. Benzene
+    b. Mercury
+    c. Asbestos
+    d. Lead
+
+13. Benzene exposure is associated with
+
+    a. Mesothelioma
+    b. Silicosis
+    c. Byssinosis
+    d. Leukaemia
+
+14. A sign of chronic lead poisoning is
+
+    a. Burtonian line on the gums
+    b. Bitot spots
+    c. Koplik spots
+    d. Trousseau sign
+
+15. Employees' State Insurance benefits are financed mainly by
+
+    a. Only general taxation
+    b. Voluntary donations
+    c. Only the employee
+    d. Contributions from employers and employees
+
+**B. Multiple Correct Answer (MCMA) — select all that apply**
+
+16. Which are measures of engineering control in industrial hygiene?
+
+    a. Local exhaust ventilation
+    b. Enclosure of the process
+    c. Periodic medical examination
+    d. Substitution by a less harmful material
+    e. Health education
+
+17. Which are types of benefit under the ESI scheme?
+
+    a. Housing loan benefit
+    b. Disablement and dependants' benefit
+    c. Sickness benefit
+    d. Free higher education for all workers
+    e. Medical benefit
+
+**C. Assertion–Reason (A-R)**
+
+18. **Assertion (A):** Personal protective equipment is considered the last line of defence. 
+    
+    **Reason (R):** It depends on correct use by every worker and does not remove the hazard.
+
+    a. Both A and R are true, and R is the correct explanation of A
+    b. Both A and R are true, but R is NOT the correct explanation of A
+    c. A is true, R is false
+    d. A is false, R is true
+
+### Answers
+
+**MCQs:** 1-b, 2-c, 3-c, 4-b, 5-b, 6-c, 7-d, 8-b, 9-a, 10-b, 11-a, 12-c, 13-d, 14-a, 15-d, 16-abd, 17-bce, 18-a
+
+<!-- qb-expl:start -->
+```{=html}
+<script type="application/json" id="qb-expl">{"the1950ilowhojointdefinitionofoccupationalhealthemphasizesadapting":"The definition explicitly includes 'the adaptation of work to man and of each man to his job' -- a two-way adaptation, not adaptation of the worker alone.","workplacebullyingandchronicworkrelatedstressareclassifiedaswhichtypeofoccupationalhazard":"Psychosocial hazards relate to how work is designed, organized, and managed, including stress, bullying, harassment, and burnout.","atextileworkerdevelopslungdiseasefromlongtermcottondustexposurethisis":"Byssinosis is the pneumoconiosis caused specifically by cotton dust exposure, common in the textile industry.","periodicchestxrayscreeningforworkersexposedtosilicadustaimedatdetectingsilicosisbeforeadvancedsymptomsdevelopisanexampleof":"Periodic screening to detect disease early, before it becomes clinically advanced, is secondary prevention -- distinct from primary prevention measures like ventilation or PPE.","correctfirstaidforasnakebiteincludesimmobilizingthebittenlimbbelowheartlevelandimmediatetransporttoafacilitywhichtraditionalpracticeshouldbeavoided":"Tourniquets, cutting, and suction are traditional but harmful practices that are not recommended and can worsen outcomes -- correct first aid is limb immobilization below heart level and rapid transport for ASV.","since21november2025thefactoriesact1948hasbeenreplacedbythe":"The OSH Code subsumed 13 labour laws including the Factories Act.","undertheoshcode2020amanufacturingpremisescountsasafactorywhenitemploysatleast":"The Code raised the earlier thresholds of 10 and 20.","bagassosisiscausedbyinhalationofdustfrom":"Byssinosis is from cotton and farmer's lung from mouldy hay.","silicosisincreasestheriskof":"Silica impairs macrophage function, so silico-tuberculosis is common.","thebhopaldisasterof1984wascausedbyleakageof":"It led to major changes in industrial safety law.","byssinosisisassociatedwithexposureto":"Symptoms are typically worse on the first day of the working week.","mesotheliomaismoststronglylinkedtoexposureto":"It can appear decades after exposure.","benzeneexposureisassociatedwith":"Benzene is toxic to the bone marrow.","asignofchronicleadpoisoningis":"Basophilic stippling and wrist drop are other features.","employeesstateinsurancebenefitsarefinancedmainlyby":"State governments share the cost of medical benefit.","whicharemeasuresofengineeringcontrolinindustrialhygiene":"Medical examination and education are medical and administrative measures.","whicharetypesofbenefitundertheesischeme":"Maternity benefit and funeral expenses are also provided.","assertionapersonalprotectiveequipmentisconsideredthelastlineofdefencereasonritdependsoncorrectusebyeveryworkeranddoesnotremovethehazard":"Controls at the source are more reliable."}</script>
+```
+<!-- qb-expl:end -->

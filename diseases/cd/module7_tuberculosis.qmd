@@ -269,6 +269,44 @@ India's target year for TB elimination under NTEP is:
 
 ---
 
+<!-- qb-new:start -->
+
+## Self-Check: Question 6 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 6
+
+The preferred initial diagnostic test for tuberculosis under the National TB Elimination Programme, where available, is
+
+- Tuberculin skin test
+- Serological antibody test
+- [A rapid molecular (NAAT) test]{.correct data-explanation="NAAT detects M. tuberculosis and rifampicin resistance; serological tests are banned for TB diagnosis in India."}
+- Erythrocyte sedimentation rate
+:::
+
+---
+
+## Self-Check: Question 7 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 7
+
+The daily regimen for new drug-sensitive pulmonary tuberculosis under the programme is
+
+- 2 months HRZ followed by 4 months HR with streptomycin
+- 6 months of HZ
+- 3 months HRZE followed by 3 months HE
+- [2 months HRZE followed by 4 months HRE]{.correct data-explanation="India continues ethambutol in the continuation phase."}
+:::
+
+---
+
+<!-- qb-new:end -->
+
 ## References {background-color="#FFF6DA"}
 
 1. Central TB Division, Ministry of Health & Family Welfare,
