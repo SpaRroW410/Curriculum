@@ -323,8 +323,8 @@ workers (BOCW)*
 The **ESI Act, 1948** was repealed on **21 November 2025**; the scheme
 continues under **Chapter IV of the Code on Social Security, 2020**.
 
-- **Coverage:** establishments with **10 or more** employees (other than
-  seasonal factories); wage ceiling **₹21,000** a month (₹25,000 for
+- **Coverage:** establishments with **10 or more** employees (voluntary
+  below 10), and **even one employee** in hazardous work; wage ceiling **₹21,000** a month (₹25,000 for
   persons with disability)
 - **Contributions:** employer **3.25%** and employee **0.75%** of wages
   (Social Security (Central) Rules, 2026)
@@ -346,8 +346,8 @@ Conditions (OSH) Code, 2020**.
 - **Factory:** now **20 or more** workers with power, or **40 or more**
   without (earlier 10 and 20)
 - **Employer's duties:** a workplace free from hazards; safe disposal of
-  hazardous waste; **free annual health examination** for the classes of
-  employees prescribed (announced for those aged **40 and above**)
+  hazardous waste; **appointment letters** to all workers; a **free annual
+  health check-up** for workers **above 40 years**
 - **Health, safety and welfare:** ventilation, lighting, drinking water,
   sanitation, machine guarding, fire precautions, washing and rest
   facilities
@@ -882,7 +882,8 @@ Which Acts have been subsumed into the OSH and Working Conditions Code, 2020?
    19 selected occupational risk factors... WHO/ILO Joint Estimates."
 5. Government of India. *Occupational Safety, Health and Working
    Conditions Code, 2020* (ss. 2, 6, 143); Ministry of Labour and
-   Employment, PIB release on the four Labour Codes, 21 November 2025.
+   Employment, PIB release on the four Labour Codes (PRID 2192463),
+   21 November 2025.
    Checked December 2026.
 6. Park, K. *Park's Textbook of Preventive and Social Medicine* —
    standard reference for lead poisoning, occupational cancers, and
