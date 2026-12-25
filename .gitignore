@@ -55,3 +55,4 @@ rsconnect/
 _site/
 .quarto/
 
+__pycache__/

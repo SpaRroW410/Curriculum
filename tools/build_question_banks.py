@@ -102,8 +102,8 @@ def deck_questions(src):
     """Existing Self-Check questions in a deck, outside our own marked block."""
     src = re.sub(re.escape(START) + r".*?" + re.escape(END), "", src, flags=re.S)
     out = []
-    for m in re.finditer(r"^::: *\{\.quiz-question([^}]*)\}\n(.*?)^:::\s*$", src, flags=re.S | re.M):
-        attrs, block = m.group(1), m.group(2)
+    for m in re.finditer(r"^::: *(?:\{\.quiz-question([^}]*)\}|quiz-question)[ \t]*\n(.*?)^:::\s*$", src, flags=re.S | re.M):
+        attrs, block = m.group(1) or "", m.group(2)
         block = re.sub(r"^### [^\n]*\n", "", block.lstrip("\n"), count=1).strip("\n")
         lines = block.split("\n")
         first = None

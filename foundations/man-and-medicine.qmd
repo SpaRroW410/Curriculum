@@ -177,7 +177,7 @@ Many of these ideas — the PHC network, integration of services — are still t
 
 Alongside Sir Joseph Bhore, two other figures shaped modern Indian health-care:
 
-- **Dr. Sushila Nayyar** — founded a small dispensary at Sewagram (Wardha) in 1944 that grew into the Mahatma Gandhi Institute of Medical Sciences, known for its focus on holistic rural health-care; later became India's second Union Health Minister
+- **Dr. Sushila Nayyar** — founded a small dispensary at Sewagram (Wardha) in 1944 that grew into the Mahatma Gandhi Institute of Medical Sciences, known for its focus on holistic rural health-care; later served as Union Health Minister
 - **Dr. Bidhan Chandra Roy** — first doctor to become Chief Minister of an Indian state (West Bengal); his birthday, 1 July, is celebrated nationally as **"Doctors' Day"**
 
 ------------------------------------------------------------------------
@@ -508,7 +508,7 @@ Which of the following best describes the primary public-health role of AYUSH sy
 
 Which of the following are potential public-health contributions of AYUSH systems?
 
-- [Low-cost, accessible chronic-disease and wellness care]{.correct}
+- [Low-cost, accessible chronic-disease and wellness care]{.correct data-explanation="AYUSH can widen access to low-cost wellness and chronic-disease care and promote healthy living; it does not replace trauma care or vaccination."}
 - [Promotion of healthy lifestyle practices — yoga, diet, daily regimen]{.correct}
 - Definitive management of major trauma
 - Replacement of vaccination programmes
@@ -565,7 +565,7 @@ The period from approximately 3000 BCE to 500 AD in the history of medicine is g
 
 - Middle Ages
 - Renaissance
-- [Ancient Era]{.correct}
+- [Ancient Era]{.correct data-explanation="The Ancient Era runs from about 3000 BCE to 500 AD; the Middle Ages follow it."}
 - Contemporary Era
 :::
 
@@ -581,7 +581,7 @@ The period from approximately 3000 BCE to 500 AD in the history of medicine is g
 According to Ayurveda, the body's functioning is governed by how many fundamental "doshas" (humors)?
 
 - Two
-- [Three — Vata, Pitta, and Kapha (Tridosha)]{.correct}
+- [Three — Vata, Pitta, and Kapha (Tridosha)]{.correct data-explanation="Ayurveda describes three doshas, Vata, Pitta and Kapha; health is their balance."}
 - Four
 - Five
 :::
@@ -600,7 +600,7 @@ Which is the correct chronological sequence of the ancient Indian medical sages?
 - Charaka, Sushruta, Atreya
 - Sushruta, Charaka, Atreya
 - Charaka, Atreya, Sushruta
-- [Atreya, Sushruta, Charaka]{.correct}
+- [Atreya, Sushruta, Charaka]{.correct data-explanation="The order given in the chapter is Atreya, then Sushruta, then Charaka."}
 :::
 
 ------------------------------------------------------------------------
@@ -616,7 +616,7 @@ The "Father of Medicine," Hippocrates, belonged to which ancient civilization?
 
 - Egyptian
 - Roman
-- [Greek]{.correct}
+- [Greek]{.correct data-explanation="Hippocrates was a Greek physician of the 5th to 4th century BCE."}
 - Mesopotamian
 :::
 
@@ -631,7 +631,7 @@ The "Father of Medicine," Hippocrates, belonged to which ancient civilization?
 
 The classical text *On Airs, Waters, and Places* — one of the earliest works linking environment to disease — was written by:
 
-- [Hippocrates]{.correct}
+- [Hippocrates]{.correct data-explanation="Hippocrates linked climate, water and place to disease in On Airs, Waters, and Places."}
 - Galen
 - Charaka
 - Avicenna
@@ -651,7 +651,7 @@ During the Dark Ages in Europe, medical knowledge was chiefly preserved and adva
 - Greek
 - Roman
 - Egyptian
-- [Arabic (Unani-Tibb)]{.correct}
+- [Arabic (Unani-Tibb)]{.correct data-explanation="While learning declined in Europe, Arabic (Unani-Tibb) scholars preserved and extended Greek medicine."}
 :::
 
 ------------------------------------------------------------------------
@@ -665,7 +665,7 @@ During the Dark Ages in Europe, medical knowledge was chiefly preserved and adva
 
 The *Canon of Medicine* (Al-Qanun fi al-Tibb), a foundational text of which system of medicine, was authored by Avicenna (Ibn Sina)?
 
-- [Unani-Tibb]{.correct}
+- [Unani-Tibb]{.correct data-explanation="Avicenna&#x27;s Canon of Medicine is a foundational text of Unani-Tibb."}
 - Ayurveda
 - Siddha
 - Homeopathy
@@ -684,7 +684,7 @@ Edwin Chadwick, whose 1842 report on sanitary conditions catalyzed the modern pu
 
 - France
 - USA
-- [United Kingdom]{.correct}
+- [United Kingdom]{.correct data-explanation="Chadwick&#x27;s 1842 report on sanitary conditions in Britain led to the Public Health Act of 1848."}
 - Germany
 :::
 
@@ -714,10 +714,10 @@ Besides his epidemiological work on cholera, John Snow was, by profession, a pio
 ::: quiz-question
 ### Question 25
 
-In British India, the Registration of Births and Deaths Act was enacted in the year:
+In British India, the first Births and Deaths Registration Act (Bengal) was passed in the year:
 
 - 1858
-- [1881]{.correct}
+- [1873]{.correct data-explanation="Bengal passed its Births and Deaths Registration Act in 1873; a central Act followed in 1886. The year 1881 is that of the first synchronous census."}
 - 1901
 - 1919
 :::
@@ -735,7 +735,7 @@ The transfer of sanitary/public-health functions to Indian provincial control wa
 
 - Bhore Committee
 - Government of India Act, 1935
-- [Montague–Chelmsford Reforms (1919)]{.correct}
+- [Montague–Chelmsford Reforms (1919)]{.correct data-explanation="The Montague-Chelmsford Reforms of 1919 transferred public health to provincial governments."}
 - Mudaliar Committee
 :::
 
@@ -750,7 +750,7 @@ The transfer of sanitary/public-health functions to Indian provincial control wa
 
 Which committee is regarded as having laid, as early as 1946, the blueprint that would later be echoed internationally by the Alma-Ata Declaration's emphasis on comprehensive, accessible primary care?
 
-- [The Bhore Committee]{.correct}
+- [The Bhore Committee]{.correct data-explanation="The Bhore Committee (1946) proposed comprehensive care through primary health units, decades before Alma-Ata."}
 - The Mudaliar Committee
 - The Kartar Singh Committee
 - The Shrivastava Committee
@@ -767,10 +767,10 @@ Which committee is regarded as having laid, as early as 1946, the blueprint that
 
 Dr Sushila Nayyar is remembered in Indian public health history as:
 
-- India's first woman Union Health Minister
+- A Union Health Minister of India in the 1960s
 - A physician closely associated with Mahatma Gandhi
 - A key figure in India's TB-control efforts
-- [All of the above]{.correct}
+- [All of the above]{.correct data-explanation="Dr Sushila Nayyar was Gandhi&#x27;s physician, worked against tuberculosis and later served as Union Health Minister."}
 :::
 
 ------------------------------------------------------------------------
@@ -786,7 +786,7 @@ The world was officially declared free of smallpox by the WHO in the year:
 
 - 1975
 - 1977
-- [1980]{.correct}
+- [1980]{.correct data-explanation="WHO declared smallpox eradicated in May 1980; the last natural case was in 1977."}
 - 1985
 :::
 
@@ -803,7 +803,7 @@ India's National Family Planning Programme — among the earliest government-run
 
 - 1947
 - 1951
-- [1952]{.correct}
+- [1952]{.correct data-explanation="India launched its national family planning programme in 1952."}
 - 1961
 :::
 
@@ -819,7 +819,7 @@ India's National Family Planning Programme — among the earliest government-run
 India's first National Health Policy was formulated in the year:
 
 - 1978
-- [1983]{.correct}
+- [1983]{.correct data-explanation="India&#x27;s first National Health Policy was adopted in 1983."}
 - 1990
 - 2000
 :::
@@ -835,7 +835,7 @@ India's first National Health Policy was formulated in the year:
 
 India recorded its last case of wild poliovirus in January of which year?
 
-- [2011]{.correct}
+- [2011]{.correct data-explanation="India&#x27;s last wild poliovirus case was reported in January 2011, in West Bengal."}
 - 2012
 - 2014
 - 2009
@@ -855,7 +855,7 @@ NITI Aayog, established in 2015, replaced which earlier body?
 - National Development Council
 - Finance Commission
 - Bhore Committee
-- [The Planning Commission]{.correct}
+- [The Planning Commission]{.correct data-explanation="NITI Aayog replaced the Planning Commission in January 2015."}
 :::
 
 ------------------------------------------------------------------------
@@ -871,7 +871,7 @@ The Ayushman Bharat–PM-JAY scheme, launched in 2018, aims to provide health co
 
 - 10 crore
 - 25 crore
-- [50 crore]{.correct}
+- [50 crore]{.correct data-explanation="At launch, PM-JAY targeted about 10.74 crore families, roughly 50 crore people."}
 - 100 crore
 :::
 
@@ -887,7 +887,7 @@ The Ayushman Bharat–PM-JAY scheme, launched in 2018, aims to provide health co
 The WHO declared COVID-19 a Public Health Emergency of International Concern (PHEIC) on:
 
 - 31 December 2019
-- [30 January 2020]{.correct}
+- [30 January 2020]{.correct data-explanation="WHO declared COVID-19 a Public Health Emergency of International Concern on 30 January 2020; it was described as a pandemic on 11 March 2020."}
 - 11 March 2020
 - 1 January 2021
 :::
@@ -903,7 +903,7 @@ The WHO declared COVID-19 a Public Health Emergency of International Concern (PH
 
 Among the WHO's 21st-century Health-for-All targets, the target for maternal mortality was to reduce it to:
 
-- [Less than 1 per 1,000 live births]{.correct}
+- [Less than 1 per 1,000 live births]{.correct data-explanation="The 21st-century Health-for-All target was a maternal mortality ratio below 100 per 100,000 live births, that is less than 1 per 1,000."}
 - Less than 10 per 1,000 live births
 - Less than 50 per 1,000 live births
 - Zero, with no numerical target
@@ -921,7 +921,7 @@ Among the WHO's 21st-century Health-for-All targets, the target for maternal mor
 The Millennium Development Goals (MDGs) set targets to be achieved by the year:
 
 - 2010
-- [2015]{.correct}
+- [2015]{.correct data-explanation="The Millennium Development Goals ran to 2015."}
 - 2020
 - 2030
 :::
@@ -937,7 +937,7 @@ The Millennium Development Goals (MDGs) set targets to be achieved by the year:
 
 The Millennium Development Goals were laid down by:
 
-- [The United Nations Organization]{.correct}
+- [The United Nations Organization]{.correct data-explanation="The goals came from the United Nations Millennium Declaration of 2000."}
 - The World Health Organization
 - The World Bank
 - UNICEF
@@ -955,7 +955,7 @@ The Millennium Development Goals were laid down by:
 World Health Day 2018 was observed with the theme/focus of:
 
 - Malaria elimination
-- [Universal Health Coverage]{.correct}
+- [Universal Health Coverage]{.correct data-explanation="World Health Day 2018 took universal health coverage as its theme."}
 - Mental health
 - Climate change and health
 :::

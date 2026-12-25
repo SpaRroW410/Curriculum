@@ -620,7 +620,7 @@ Community Medicine contributes most directly to national health development by:
 
 Which of the following are recognized functions of Community Medicine?
 
-- [Prevention and control of disease in populations]{.correct}
+- [Prevention and control of disease in populations]{.correct data-explanation="Community Medicine prevents and controls disease and promotes health in populations, including through intersectoral action."}
 - Marketing pharmaceutical products
 - [Promotion of health through education and intersectoral action]{.correct}
 - Maximizing hospital revenue
@@ -637,7 +637,7 @@ Which of the following are recognized functions of Community Medicine?
 
 Community Medicine integrates knowledge and methods from which of the following disciplines?
 
-- [Epidemiology and biostatistics]{.correct}
+- [Epidemiology and biostatistics]{.correct data-explanation="It draws on epidemiology, biostatistics and the social and behavioural sciences."}
 - [Social and behavioural sciences]{.correct}
 - Corporate financial accounting
 - Automotive engineering
@@ -692,7 +692,7 @@ The physical, mental, and social aspects within the WHO's definition of health a
 
 - Determinants
 - Indicators
-- [Dimensions (subdomains) of health]{.correct}
+- [Dimensions (subdomains) of health]{.correct data-explanation="Physical, mental and social well-being are the dimensions, or subdomains, named in the WHO definition."}
 - Indices
 :::
 
@@ -724,7 +724,7 @@ Many scholars argue that the original WHO definition of health omits a dimension
 
 The most widely cited standard definition of Public Health was given by:
 
-- [C.E.A. Winslow]{.correct}
+- [C.E.A. Winslow]{.correct data-explanation="C.E.A. Winslow&#x27;s 1920 definition describes public health as the science and art of preventing disease, prolonging life and promoting health through organised community efforts."}
 - Hippocrates
 - John Snow
 - Edwin Chadwick
@@ -741,7 +741,7 @@ The most widely cited standard definition of Public Health was given by:
 
 The discipline of "Social Medicine" is chiefly associated with the pioneering work of:
 
-- [Alfred Grotjahn]{.correct}
+- [Alfred Grotjahn]{.correct data-explanation="Alfred Grotjahn developed social medicine, stressing the social causes of disease."}
 - John Snow
 - Edwin Chadwick
 - C.E.A. Winslow
@@ -760,7 +760,7 @@ A health-care system in which the government funds and provides medical care to 
 
 - Community medicine
 - Private insurance-based medicine
-- [Socialized (state) medicine]{.correct}
+- [Socialized (state) medicine]{.correct data-explanation="Socialized (state) medicine is financed and provided by government, free at the point of use."}
 - Family medicine
 :::
 
@@ -792,7 +792,7 @@ Which of the following best describes Community Medicine?
 
 Which of the following belong to the **extended taxonomy** of health dimensions (beyond the six core dimensions)?
 
-- [Philosophical]{.correct}
+- [Philosophical]{.correct data-explanation="Philosophical and cultural dimensions belong to the extended list; physical and mental are core dimensions."}
 - Physical
 - [Cultural]{.correct}
 - Mental
@@ -912,7 +912,7 @@ Which article of the Indian Constitution, under the Directive Principles of Stat
 The concept of health that views disease as resulting from an imbalance between man, agent, and environment is termed the:
 
 - Biomedical model
-- [Ecological model]{.correct}
+- [Ecological model]{.correct data-explanation="The ecological model sees disease as an imbalance between man, agent and environment."}
 - Psychosocial model
 - Holistic model
 :::
@@ -964,7 +964,7 @@ A composite index that combines life expectancy, education (literacy/schooling),
 
 - PQLI
 - DALY
-- [Human Development Index (HDI)]{.correct}
+- [Human Development Index (HDI)]{.correct data-explanation="The Human Development Index combines life expectancy, education and per-capita income."}
 - Crude Death Rate
 :::
 
@@ -981,7 +981,7 @@ The WHO's definition of health primarily emphasizes:
 
 - Absence of disease alone
 - Access to health-care services
-- [A positive, holistic state of complete well-being]{.correct}
+- [A positive, holistic state of complete well-being]{.correct data-explanation="The WHO definition is positive and holistic: complete well-being, not merely the absence of disease."}
 - Genetic normalcy
 :::
 
@@ -998,7 +998,7 @@ The statement "Health is a resource for everyday life, not the objective of livi
 
 - WHO Constitution (1948)
 - Alma-Ata Declaration (1978)
-- [Ottawa Charter for Health Promotion (1986)]{.correct}
+- [Ottawa Charter for Health Promotion (1986)]{.correct data-explanation="The Ottawa Charter calls health a resource for everyday life, not the objective of living."}
 - Bangkok Charter (2005)
 :::
 
@@ -1015,7 +1015,7 @@ Which single composite indicator is most widely used to reflect a population's o
 
 - Crude Birth Rate
 - Literacy Rate alone
-- [Human Development Index]{.correct}
+- [Human Development Index]{.correct data-explanation="The Human Development Index is a widely used composite measure of how people live; it includes health, education and income."}
 - Bed-occupancy rate
 :::
 
@@ -1032,7 +1032,7 @@ The ability to form and maintain harmonious relationships with others in society
 
 - Physical dimension
 - Mental dimension
-- [Social dimension]{.correct}
+- [Social dimension]{.correct data-explanation="The social dimension concerns harmonious relationships with others and with society."}
 - Spiritual dimension
 :::
 
@@ -1047,7 +1047,7 @@ The ability to form and maintain harmonious relationships with others in society
 
 Which of the following are recognized dimensions of health?
 
-- [Physical]{.correct}
+- [Physical]{.correct data-explanation="Physical, mental and social well-being are recognised dimensions; political is not one of them."}
 - [Mental]{.correct}
 - Political
 - [Social]{.correct}
@@ -1064,7 +1064,7 @@ Which of the following are recognized dimensions of health?
 
 Which of the following are recognized determinants of health?
 
-- [Heredity / biology]{.correct}
+- [Heredity / biology]{.correct data-explanation="Heredity, environment and lifestyle are determinants of health; astrological sign is not."}
 - [Environment]{.correct}
 - [Lifestyle / behaviour]{.correct}
 - Astrological sign
@@ -1082,7 +1082,7 @@ Which of the following are recognized determinants of health?
 Which of the following are commonly considered components of "quality of life"?
 
 - Gross national product alone
-- [Physical and psychological well-being]{.correct}
+- [Physical and psychological well-being]{.correct data-explanation="Quality of life covers physical and psychological well-being, independence, social relations, environment and beliefs, not national output alone."}
 - [Level of independence and social relationships]{.correct}
 - [Environment and personal beliefs]{.correct}
 :::
@@ -1100,7 +1100,7 @@ Which of the following are commonly considered components of "quality of life"?
 
 **Reason (R):** PQLI is composed of infant mortality rate, life expectancy at age one, and literacy rate.
 
-- [Both A and R are true, and R is the correct explanation of A]{.correct}
+- [Both A and R are true, and R is the correct explanation of A]{.correct data-explanation="PQLI uses infant mortality, life expectancy at age one and literacy, so it has no income component."}
 - Both A and R are true, but R is not the correct explanation of A
 - A is true, R is false
 - A is false, R is true
@@ -1674,7 +1674,7 @@ In a community screening programme, for every one clinically diagnosed case of d
 
 **Reason (R):** Many cases of disease exist in subclinical, undiagnosed, or presymptomatic stages that never come to medical attention.
 
-- [Both A and R are true, and R is the correct explanation of A]{.correct}
+- [Both A and R are true, and R is the correct explanation of A]{.correct data-explanation="Most cases lie below the surface as subclinical or undiagnosed disease, so those diagnosed are only the tip."}
 - Both A and R are true, but R is not the correct explanation of A
 - A is true, R is false
 - A is false, R is true
@@ -1727,7 +1727,7 @@ Screening, case-finding, and prompt treatment to halt disease progression is the
 
 - Health promotion
 - Specific protection
-- [Early diagnosis and treatment]{.correct}
+- [Early diagnosis and treatment]{.correct data-explanation="Screening, case-finding and prompt treatment are early diagnosis and treatment, the core of secondary prevention."}
 - Rehabilitation
 :::
 
@@ -1760,7 +1760,7 @@ The permanent, worldwide reduction of a disease's incidence to zero, such that i
 Surveillance based on a selected sample of reporting sites, rather than the whole population, is called:
 
 - Monitoring
-- [Sentinel surveillance]{.correct}
+- [Sentinel surveillance]{.correct data-explanation="Sentinel surveillance collects data from selected reporting sites instead of the whole population."}
 - Evaluation of control
 - Eradication
 :::
@@ -1777,7 +1777,7 @@ Surveillance based on a selected sample of reporting sites, rather than the whol
 India's simultaneous experience of a continuing communicable-disease burden alongside a fast-rising non-communicable-disease burden is termed:
 
 - Epidemiological transition
-- [Double burden of disease]{.correct}
+- [Double burden of disease]{.correct data-explanation="The double burden is unfinished communicable disease alongside rising non-communicable disease."}
 - Triple burden
 - Syndemic
 :::
@@ -2260,7 +2260,7 @@ The Declaration of Alma-Ata, which established Primary Health Care as the key st
 
 - 1946
 - 1974
-- [1978]{.correct}
+- [1978]{.correct data-explanation="The Declaration of Alma-Ata was adopted in 1978."}
 - 1990
 :::
 
@@ -2276,7 +2276,7 @@ The Declaration of Alma-Ata, which established Primary Health Care as the key st
 Which of the following is commonly used as an indicator of health equity within a population?
 
 - Gross Domestic Product
-- [Prevalence of childhood stunting]{.correct}
+- [Prevalence of childhood stunting]{.correct data-explanation="Stunting differs sharply between social groups and reflects long-term deprivation, so it shows inequity well."}
 - Number of hospital beds
 - Literacy rate of health workers
 :::
@@ -2292,7 +2292,7 @@ Which of the following is commonly used as an indicator of health equity within 
 
 The deployment of trained Village Health Guides (VHGs) drawn from within the community is best regarded as an example of which pillar of Primary Health Care?
 
-- [Community participation]{.correct}
+- [Community participation]{.correct data-explanation="Village Health Guides chosen from the community are a form of community participation."}
 - Appropriate technology
 - Intersectoral coordination
 - Equitable distribution
@@ -2310,7 +2310,7 @@ The deployment of trained Village Health Guides (VHGs) drawn from within the com
 India's health-care delivery system is organized into how many graded tiers/levels?
 
 - Two
-- [Three — Primary, Secondary, and Tertiary]{.correct}
+- [Three — Primary, Secondary, and Tertiary]{.correct data-explanation="Care is organised as primary, secondary and tertiary levels."}
 - Four
 - Five
 :::
@@ -2345,7 +2345,7 @@ Of the various strategies proposed to achieve "Health for All," which was identi
 
 - Vertical disease-control programmes
 - Hospital expansion
-- [Primary Health Care]{.correct}
+- [Primary Health Care]{.correct data-explanation="Alma-Ata named primary health care as the key to Health for All."}
 - Medical research funding
 :::
 
@@ -2360,7 +2360,7 @@ Of the various strategies proposed to achieve "Health for All," which was identi
 
 The Integrated Child Development Services (ICDS) scheme, which combines health, nutrition, and early-education inputs across ministries, exemplifies which principle?
 
-- [Intersectoral coordination]{.correct}
+- [Intersectoral coordination]{.correct data-explanation="ICDS brings health, nutrition and early education together across departments: intersectoral coordination."}
 - Appropriate technology
 - Equitable distribution
 - Community participation
@@ -2378,7 +2378,7 @@ The Integrated Child Development Services (ICDS) scheme, which combines health, 
 Community participation, intersectoral coordination, appropriate technology, and equitable distribution are together known as the four pillars of:
 
 - The Bhore Committee report
-- [Primary Health Care]{.correct}
+- [Primary Health Care]{.correct data-explanation="These four are the principles, or pillars, of primary health care."}
 - The National Health Policy
 - The Sustainable Development Goals
 :::
@@ -2395,7 +2395,7 @@ Community participation, intersectoral coordination, appropriate technology, and
 "Appropriate treatment of common diseases and injuries" is one of the:
 
 - Determinants of health
-- [Essential elements/components of Primary Health Care]{.correct}
+- [Essential elements/components of Primary Health Care]{.correct data-explanation="Appropriate treatment of common diseases and injuries is one of the essential elements of primary health care."}
 - SDG targets
 - Functions of the Bhore Committee
 :::
@@ -2413,7 +2413,7 @@ The original Alma-Ata Declaration set the target of "Health for All" to be achie
 
 - 1990
 - 1995
-- [2000]{.correct}
+- [2000]{.correct data-explanation="The goal was Health for All by the year 2000."}
 - 2010
 :::
 
@@ -2462,7 +2462,7 @@ Which of the following is **NOT** typically used as a health-care delivery/utili
 
 Indicators of health are useful for:
 
-- [Assessing the health status of a community]{.correct}
+- [Assessing the health status of a community]{.correct data-explanation="Indicators assess a community&#x27;s health, allow comparison and help to monitor and evaluate programmes; they do not diagnose individuals."}
 - Diagnosing an individual patient's illness
 - [Comparing health status across regions/countries]{.correct}
 - [Monitoring and evaluating health programmes]{.correct}
@@ -2481,7 +2481,7 @@ Indicators of health are useful for:
 
 **Reason (R):** IMR reflects the combined effects of maternal health, nutrition, sanitation, and access to health services on the most vulnerable age group.
 
-- [Both A and R are true, and R is the correct explanation of A]{.correct}
+- [Both A and R are true, and R is the correct explanation of A]{.correct data-explanation="Infant mortality responds to maternal health, nutrition, sanitation and health care, which makes it a sensitive indicator."}
 - Both A and R are true, but R is not the correct explanation of A
 - A is true, R is false
 - A is false, R is true
@@ -2499,7 +2499,7 @@ Indicators of health are useful for:
 A health service that is physically present but unaffordable to most of the population it serves fails which principle of health service philosophy?
 
 - Available
-- [Affordable]{.correct}
+- [Affordable]{.correct data-explanation="A service people cannot pay for fails the test of affordability."}
 - Appropriate
 - Feasible
 :::
@@ -2515,7 +2515,7 @@ A health service that is physically present but unaffordable to most of the popu
 
 Which cadre of community-level health worker in India is most directly responsible for linking the community to the formal health system at the village level?
 
-- [ASHA (Accredited Social Health Activist)]{.correct}
+- [ASHA (Accredited Social Health Activist)]{.correct data-explanation="The ASHA is the village-level link between the community and the health system."}
 - A specialist physician
 - A hospital administrator
 - A pharmacist
@@ -2532,7 +2532,7 @@ Which cadre of community-level health worker in India is most directly responsib
 
 The three underlying strategies that run through all five of the Ottawa Charter's action areas are:
 
-- [Enable, mediate, advocate]{.correct}
+- [Enable, mediate, advocate]{.correct data-explanation="The Ottawa Charter&#x27;s three strategies are to enable, mediate and advocate."}
 - Plan, implement, evaluate
 - Promote, prevent, treat
 - Fund, train, regulate
@@ -2601,7 +2601,7 @@ Research conducted within an ongoing immunization programme, specifically to fin
 Combining a stem code with one or more extension codes to build a precise diagnostic entity in ICD-11 is called:
 
 - Linearization
-- [Cluster coding (post-coordination)]{.correct}
+- [Cluster coding (post-coordination)]{.correct data-explanation="In ICD-11, joining a stem code with extension codes is called cluster coding, or post-coordination."}
 - Foundation mapping
 - Sentinel coding
 :::
@@ -2618,7 +2618,7 @@ Combining a stem code with one or more extension codes to build a precise diagno
 Unlike ICD-11, which classifies diseases, the ICF primarily classifies:
 
 - Drug interactions
-- [Functioning, disability, and health]{.correct}
+- [Functioning, disability, and health]{.correct data-explanation="The ICF classifies functioning, disability and health; ICD classifies diseases."}
 - Hospital administration
 - Health insurance claims
 :::
@@ -2635,7 +2635,7 @@ Unlike ICD-11, which classifies diseases, the ICF primarily classifies:
 WHO's 2018 Global Reference List organizes its 100 core health indicators into which four domains?
 
 - Input, process, output, impact
-- [Health status, risk factors, service coverage, health systems]{.correct}
+- [Health status, risk factors, service coverage, health systems]{.correct data-explanation="The 2018 list groups indicators into health status, risk factors, service coverage and health systems."}
 - Mortality, morbidity, disability, nutrition
 - National, state, district, community
 :::
