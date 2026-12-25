@@ -267,12 +267,13 @@ residence rules.
 | **Phase I** — house-listing | April–September 2026 (a 30-day window per State/UT) |
 | **Phase II** — Goa, Punjab, Uttar Pradesh, non-snow-bound Uttarakhand | Enumeration **1 Dec 2026 – 4 Jan 2027**; revisional round 5–9 Jan; reference moment **00:00, 5 Jan 2027** |
 | **Phase II** — rest of India | Self-enumeration 10–24 Jan; enumeration **25 Jan – 28 Feb 2027**; revisional round 1–5 Mar; reference moment **00:00, 1 Mar 2027** |
-| Ladakh and snow-bound areas | Reference moment **1 Oct 2026** |
+| Ladakh and snow-bound areas of J&K, Himachal Pradesh and Uttarakhand | Reference moment **00:00, 1 Oct 2026** |
 
-*Dates from Government of India (PIB) releases, checked 15 December 2026.
-One PIB release gives 1 March 2027 for the four early States; the
-gazette notification and other releases give 5 January 2027. Confirm
-against ORGI before quoting in an exam.*
+*Reference dates are fixed by the Registrar General's notification **S.O. 4919(E)** of
+5 September 2026 (Gazette of India, Extraordinary). Enumeration dates are
+from PIB releases. Checked 24 December 2026. One PIB release quoted
+1 March 2027 for the four early States; that does not match the
+notification, which gives **5 January 2027**.*
 
 ---
 
@@ -905,8 +906,11 @@ Which are conditions for the lactational amenorrhoea method to be reliable?
 5. Government of India. *Medical Termination of Pregnancy Act, 1971*
    (as amended, 2021).
 6. Press Information Bureau, Government of India. *Census 2027* releases
-   (Phase I and Phase II schedules, self-enumeration, reference dates);
-   retrieved 15 December 2026.
+   (Phase I and Phase II schedules, self-enumeration); retrieved
+   15 December 2026.
+   Ministry of Home Affairs (Office of the Registrar General, India).
+   Notification S.O. 4919(E), 5 September 2026, *Gazette of India
+   (Extraordinary)* — census reference dates; checked 24 December 2026.
 7. Office of the Registrar General & Census Commissioner, India. *Census
    of India 2011* and earlier census reports — enumeration method
    ("extended de facto canvasser method").
