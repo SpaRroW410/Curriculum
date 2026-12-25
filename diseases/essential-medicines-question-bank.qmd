@@ -1,0 +1,223 @@
+---
+title: "Essential and Counterfeit Medicines (Chapter 8) — Question Bank"
+format:
+  html:
+    include-after-body: ../assets/qb_test.html
+    toc: true
+    toc-depth: 2
+    page-layout: full
+---
+
+# Essential and Counterfeit Medicines (Chapter 8): Question Bank
+
+Companion to Chapter 8: essential medicines, rational use, falsified products and inventory management.
+
+Descriptive questions are for written practice. MCQs are followed by a lettered
+answer key; try them before checking. The same 20 MCQs appear as interactive
+Self-Check slides in the deck(s).
+
+**Assertion–reason options:** a. Both A and R are true, and R is the correct
+explanation of A · b. Both A and R are true, but R is NOT the correct
+explanation of A · c. A is true, R is false · d. A is false, R is true.
+
+------------------------------------------------------------------------
+
+## Essential medicines, quality and inventory
+
+*CM19 · slides and interactive versions: [open the deck](essential-medicines.qmd)*
+
+### Descriptive Questions
+
+**Long Essay**
+
+1. Define essential medicines. Describe the criteria for their selection and the measures to promote rational use of medicines.
+
+**Short Essay**
+
+2. Describe ABC and VED analysis and how they are combined.
+3. Explain the role of the Jan Aushadhi scheme in access to medicines.
+
+**Short Notes**
+
+4. Substandard and falsified medical products
+5. Drug Price Control Order
+
+**Reasoning**
+
+6. Why does irrational use of antibiotics raise the cost of health care?
+
+**Case Scenario**
+
+7. A district hospital repeatedly runs out of life-saving drugs while expensive items expire on the shelf. a. Which inventory techniques will you apply? b. How will you classify items? c. What review system will you set up?
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. According to WHO, essential medicines are selected based on disease
+   prevalence, evidence of efficacy and safety, and:
+
+   a. Manufacturer reputation
+   b. Comparative cost and cost-effectiveness
+   c. Brand recognition
+   d. Country of origin
+
+2. In India, the National List of Essential Medicines (NLEM) is maintained
+   by:
+
+   a. The Ministry of Finance
+   b. The Central Drugs Standard Control Organisation (CDSCO)
+   c. The World Health Organization directly
+   d. State governments independently, with no central list
+
+3. A patient is prescribed three overlapping antibiotics for a viral cold.
+   This is an example of:
+
+   a. Rational use of medicines
+   b. Irrational use of medicines
+   c. Generic substitution
+   d. A falsified medical product
+
+4. WHO replaced the term "counterfeit medicines" with "Substandard and
+   Falsified (SF) medical products" in 2017 primarily because:
+
+   a. Counterfeit medicines no longer exist
+   b. "Counterfeit" is a trademark/IP concept and doesn't necessarily indicate a health risk
+   c. SF is a shorter acronym
+   d. Falsified medicines are always more dangerous than substandard ones
+
+5. An authorized medicine that fails to meet its approved quality
+   specifications due to a manufacturing defect, without any intent to
+   deceive, is classified as:
+
+   a. Falsified
+   b. Substandard
+   c. Counterfeit
+   d. Generic
+
+6. In India, ceiling prices for NLEM-listed medicines are fixed and
+   monitored under which mechanism?
+
+   a. CDSCO licensing
+   b. The Drug Price Control Order (DPCO), enforced by NPPA
+   c. WHO Model List classification
+   d. Generic substitution laws
+
+7. A low-cost drug that is nonetheless life-saving and must never be
+   out of stock would be classified, under VED analysis, as:
+
+   a. Category A
+   b. Desirable
+   c. Vital
+   d. Category C
+
+8. India's National List of Essential Medicines currently in force (2022 edition) contains
+
+   a. 1000 medicines
+   b. 250 medicines
+   c. 523 medicines
+   d. 384 medicines
+
+9. In ABC analysis, "A" items are those which
+
+   a. Are few in number but account for most of the annual expenditure
+   b. Are life-saving
+   c. Have the longest lead time
+   d. Move fastest off the shelf
+
+10. In VED analysis, the letters stand for
+
+    a. Valuable, expensive and durable
+    b. Vital, essential and desirable
+    c. Verified, expired and damaged
+    d. Volume, economy and demand
+
+11. The price ceiling of scheduled formulations in India is fixed by the
+
+    a. Indian Pharmacopoeia Commission
+    b. Indian Council of Medical Research
+    c. National Pharmaceutical Pricing Authority
+    d. Drugs Controller General of India
+
+12. Essential medicines are defined by WHO as those that
+
+    a. Are used only in tertiary hospitals
+    b. Are under patent
+    c. Are the cheapest available
+    d. Satisfy the priority health care needs of the population
+
+13. The WHO Model List of Essential Medicines was first published in
+
+    a. 1995
+    b. 1948
+    c. 1977
+    d. 2005
+
+14. Buffer stock is
+
+    a. The reserve kept to meet unexpected demand or delay in supply
+    b. The total annual requirement
+    c. The quantity ordered each time
+    d. Stock that has expired
+
+15. Lead time in inventory management is the interval between
+
+    a. Manufacture and expiry
+    b. Placing an order and receiving the supply
+    c. Two physical stock checks
+    d. Dispensing and consumption
+
+16. The FSN analysis classifies items by
+
+    a. Unit cost
+    b. Criticality
+    c. Rate of consumption or movement
+    d. Source of supply
+
+**B. Multiple Correct Answer (MCMA) — select all that apply**
+
+17. Which are examples of irrational use of medicines?
+
+    a. Choosing the drug from the essential medicines list
+    b. Prescribing several drugs where one would do
+    c. Injections when oral treatment is adequate
+    d. Oral rehydration solution for acute watery diarrhoea
+    e. Antibiotics for an uncomplicated viral cold
+
+18. Which steps promote rational use of medicines?
+
+    a. Prescription audit
+    b. Free samples from companies to guide prescribing
+    c. An active drug and therapeutics committee
+    d. Selling antibiotics without prescription
+    e. Standard treatment guidelines
+
+**C. Assertion–Reason (A-R)**
+
+19. **Assertion (A):** Generic medicines usually cost less than branded medicines. 
+    
+    **Reason (R):** Generic manufacturers do not repeat the original discovery research and compete on price.
+
+    a. Both A and R are true, and R is the correct explanation of A
+    b. Both A and R are true, but R is NOT the correct explanation of A
+    c. A is true, R is false
+    d. A is false, R is true
+
+20. **Assertion (A):** An essential medicines list helps to contain cost. 
+    
+    **Reason (R):** It concentrates procurement on a limited number of cost-effective medicines.
+
+    a. Both A and R are true, and R is the correct explanation of A
+    b. Both A and R are true, but R is NOT the correct explanation of A
+    c. A is true, R is false
+    d. A is false, R is true
+
+### Answers
+
+**MCQs:** 1-b, 2-b, 3-b, 4-b, 5-b, 6-b, 7-c, 8-d, 9-a, 10-b, 11-c, 12-d, 13-c, 14-a, 15-b, 16-c, 17-bce, 18-ace, 19-a, 20-a
+
+<!-- qb-expl:start -->
+```{=html}
+<script type="application/json" id="qb-expl">{"accordingtowhoessentialmedicinesareselectedbasedondiseaseprevalenceevidenceofefficacyandsafetyand":"WHO's three selection criteria are disease prevalence/public health relevance, evidence of clinical efficacy and safety, and comparative cost/cost-effectiveness.","inindiathenationallistofessentialmedicinesnlemismaintainedby":"CDSCO, under the Directorate General of Health Services, Ministry of Health & Family Welfare, is India's National Regulatory Authority and maintains the NLEM.","apatientisprescribedthreeoverlappingantibioticsforaviralcoldthisisanexampleof":"Inappropriate antimicrobial use for a non-bacterial (viral) infection, along with unnecessary polypharmacy, is a classic example of irrational medicine use.","whoreplacedthetermcounterfeitmedicineswithsubstandardandfalsifiedsfmedicalproductsin2017primarilybecause":"The 2017 World Health Assembly decision reframed the issue as a public health concern, separate from intellectual-property/trademark law, which is what 'counterfeit' legally refers to.","anauthorizedmedicinethatfailstomeetitsapprovedqualityspecificationsduetoamanufacturingdefectwithoutanyintenttodeceiveisclassifiedas":"Substandard medical products are authorized products that fail to meet quality standards or specifications — distinct from falsified products, which involve deliberate misrepresentation.","inindiaceilingpricesfornlemlistedmedicinesarefixedandmonitoredunderwhichmechanism":"NPPA (National Pharmaceutical Pricing Authority) fixes ceiling prices for scheduled/essential medicines under the Drug Price Control Order (most recently DPCO 2013) -- the price-control counterpart to NLEM's selection of which medicines are essential.","alowcostdrugthatisnonethelesslifesavingandmustneverbeoutofstockwouldbeclassifiedundervedanalysisas":"VED classifies by criticality, not cost -- a Vital item must never stock out regardless of its low cost under ABC (consumption-value) classification, since the two axes are independent and criticality overrides cost when they disagree.","indiasnationallistofessentialmedicinescurrentlyinforce2022editioncontains":"NLEM 2022 lists 384 medicines; it had not been revised up to December 2026.","inabcanalysisaitemsarethosewhich":"ABC analysis ranks items by annual consumption value; VED ranks them by criticality.","invedanalysisthelettersstandfor":"VED classifies drugs by how serious their absence would be.","thepriceceilingofscheduledformulationsinindiaisfixedbythe":"NPPA implements the Drugs (Prices Control) Order, 2013.","essentialmedicinesaredefinedbywhoasthosethat":"Selection considers disease prevalence, efficacy, safety and comparative cost-effectiveness.","thewhomodellistofessentialmedicineswasfirstpublishedin":"The first list appeared in 1977 and it is revised about every two years.","bufferstockis":"It protects against stock-outs during the lead time.","leadtimeininventorymanagementistheintervalbetween":"A longer lead time needs a higher reorder level.","thefsnanalysisclassifiesitemsby":"F, S and N stand for fast-moving, slow-moving and non-moving.","whichareexamplesofirrationaluseofmedicines":"Over-use, unnecessary injections and polypharmacy are the classic forms.","whichstepspromoterationaluseofmedicines":"Guidelines, committees, audit and education are core WHO measures.","assertionagenericmedicinesusuallycostlessthanbrandedmedicinesreasonrgenericmanufacturersdonotrepeattheoriginaldiscoveryresearchandcompeteonprice":"Lower research and marketing costs with competition explain the price difference.","assertionaanessentialmedicineslisthelpstocontaincostreasonritconcentratesprocurementonalimitednumberofcosteffectivemedicines":"Pooled procurement of fewer items lowers price and simplifies supply."}</script>
+```
+<!-- qb-expl:end -->

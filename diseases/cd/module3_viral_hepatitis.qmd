@@ -283,6 +283,44 @@ phase, before jaundice is even visible?
 
 ---
 
+<!-- qb-new:start -->
+
+## Self-Check: Question 5 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 5
+
+The birth dose of hepatitis B vaccine under the Universal Immunisation Programme should ideally be given within
+
+- 14 weeks of birth
+- 6 weeks of birth
+- 7 days of birth
+- [24 hours of birth]{.correct data-explanation="The birth dose prevents perinatal transmission and is most effective within 24 hours."}
+:::
+
+---
+
+## Self-Check: Question 6 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 6
+
+Hepatitis E infection carries a particularly high case fatality in
+
+- Persons vaccinated against hepatitis A
+- [Pregnant women in the third trimester]{.correct data-explanation="Fulminant hepatic failure is much more frequent in late pregnancy."}
+- Young children
+- Adult men
+:::
+
+---
+
+<!-- qb-new:end -->
+
 ## References {background-color="#FFF6DA"}
 
 1. World Health Organization. Fact sheets: *Hepatitis A*, *Hepatitis B*,

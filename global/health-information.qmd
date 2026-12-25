@@ -411,6 +411,216 @@ Crude Birth Rate and Crude Death Rate are called "crude" because they:
 
 ---
 
+<!-- qb-new:start -->
+
+## Self-Check: Question 6 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 6
+
+A district reports 30,000 live births and 36 maternal deaths in a year. The maternal mortality ratio per 100,000 live births is
+
+- 1200
+- [120]{.correct data-explanation="36 divided by 30,000, multiplied by 100,000, equals 120."}
+- 36
+- 12
+:::
+
+---
+
+## Self-Check: Question 7 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 7
+
+The denominator of the infant mortality rate is
+
+- [Live births in the same year]{.correct data-explanation="IMR is deaths under one year per 1000 live births."}
+- Mid-year population
+- Total deaths
+- All pregnancies
+:::
+
+---
+
+## Self-Check: Question 8 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 8
+
+The registration of births and deaths in India must ordinarily be done within
+
+- 7 days
+- 90 days
+- [21 days]{.correct data-explanation="The Registration of Births and Deaths Act, 1969 fixes 21 days."}
+- 30 days
+:::
+
+---
+
+## Self-Check: Question 9 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 9
+
+In the DALY, one DALY represents
+
+- One year lived in full health
+- One death averted
+- One year of life gained
+- [One lost year of healthy life]{.correct data-explanation="DALY = years of life lost plus years lived with disability."}
+:::
+
+---
+
+## Self-Check: Question 10 {background-color="#FDE8E8"}
+
+🧡 **QUESTION (select ALL that apply)**
+
+::: {.quiz-question .quiz-multiple}
+### Question 10
+
+Which are limitations of hospital records as a source of community health data?
+
+- They contain no diagnostic information
+- They are never kept in India
+- [The population at risk is not clearly defined]{.correct data-explanation="Hospital data suffer from selection and an unknown denominator."}
+- [Admission policies differ between hospitals]{.correct}
+- [They miss people who do not attend]{.correct}
+:::
+
+---
+
+## Self-Check: Question 11 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 11
+
+The maternal mortality ratio and the maternal mortality rate differ in that the rate uses as denominator
+
+- All deaths
+- Live births
+- [Women of reproductive age]{.correct data-explanation="The ratio uses live births."}
+- Pregnant women only
+:::
+
+---
+
+## Self-Check: Question 12 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 12
+
+Life expectancy at birth is derived from
+
+- Hospital admissions
+- [A life table]{.correct data-explanation="It uses current age-specific death rates."}
+- The crude birth rate
+- A census count alone
+:::
+
+---
+
+## Self-Check: Question 13 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 13
+
+The Sample Registration System is run by the
+
+- National Sample Survey Office
+- Central Bureau of Health Intelligence
+- Indian Council of Medical Research
+- [Office of the Registrar General, India]{.correct data-explanation="It gives yearly birth and death rates."}
+:::
+
+---
+
+## Self-Check: Question 14 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 14
+
+The annual publication "National Health Profile" is brought out by the
+
+- [Central Bureau of Health Intelligence]{.correct data-explanation="CBHI is under the Directorate General of Health Services."}
+- NITI Aayog
+- UNICEF
+- Census Commissioner
+:::
+
+---
+
+## Self-Check: Question 15 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 15
+
+Neonatal mortality counts deaths in the first
+
+- Year of life
+- 7 days of life
+- 24 hours only
+- [28 days of life]{.correct data-explanation="Early neonatal is the first 7 days."}
+:::
+
+---
+
+## Self-Check: Question 16 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 16
+
+Which of the following is a positive health indicator?
+
+- [Life expectancy]{.correct data-explanation="The others count death."}
+- Crude death rate
+- Infant mortality rate
+- Case fatality rate
+:::
+
+---
+
+## Self-Check: Question 17 {background-color="#FDE8E8"}
+
+🧡 **QUESTION (select ALL that apply)**
+
+::: {.quiz-question .quiz-multiple}
+### Question 17
+
+Which data does the Sample Registration System yield?
+
+- Village-wise literacy
+- [Birth rate]{.correct data-explanation="Literacy and caste come from the census."}
+- [Death rate]{.correct}
+- Household caste composition
+- [Infant mortality rate]{.correct}
+:::
+
+---
+
+<!-- qb-new:end -->
+
 ## References {background-color="#FFF6DA"}
 
 1. Office of the Registrar General, India. *Sample Registration System

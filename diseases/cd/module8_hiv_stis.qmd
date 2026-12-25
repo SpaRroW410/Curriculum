@@ -250,6 +250,44 @@ of:
 
 ---
 
+<!-- qb-new:start -->
+
+## Self-Check: Question 5 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 5
+
+The "95-95-95" targets refer to the percentage of people who
+
+- Are vaccinated, screened and treated
+- [Know their HIV status, are on antiretroviral therapy if diagnosed, and are virally suppressed if on therapy]{.correct data-explanation="UNAIDS set 95-95-95 as the 2025 targets on the way to ending AIDS as a public health threat by 2030."}
+- Use condoms, are tested and are counselled
+- Are pregnant women, infants and partners tested
+:::
+
+---
+
+## Self-Check: Question 6 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 6
+
+In syndromic management in India, the yellow STI/RTI drug kit is mainly used for
+
+- [Lower abdominal pain in women]{.correct data-explanation="Kit 6 (yellow) is used for lower abdominal pain or pelvic inflammatory disease."}
+- Genital herpes
+- Urethral discharge
+- Vaginal discharge due to vaginitis
+:::
+
+---
+
+<!-- qb-new:end -->
+
 ## References {background-color="#FFF6DA"}
 
 1. National AIDS Control Organisation (NACO), Ministry of Health &

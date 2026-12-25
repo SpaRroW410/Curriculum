@@ -230,6 +230,44 @@ control?
 
 ---
 
+<!-- qb-new:start -->
+
+## Self-Check: Question 5 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 5
+
+Under the current national guideline, post-exposure prophylaxis for eligible contacts of a leprosy patient is
+
+- Daily dapsone for 6 months
+- BCG and clofazimine
+- [A single dose of rifampicin]{.correct data-explanation="Single-dose rifampicin is given to eligible contacts after excluding leprosy and tuberculosis."}
+- Weekly ofloxacin
+:::
+
+---
+
+## Self-Check: Question 6 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 6
+
+Elimination of leprosy as a public health problem is defined as a prevalence of less than
+
+- 5 cases per 10,000 population
+- [1 case per 10,000 population]{.correct data-explanation="India reached this level nationally in December 2005."}
+- 1 case per 1000 population
+- 1 case per 100,000 population
+:::
+
+---
+
+<!-- qb-new:end -->
+
 ## References {background-color="#FFF6DA"}
 
 1. Central Leprosy Division, Ministry of Health & Family Welfare,

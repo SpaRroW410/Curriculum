@@ -1,0 +1,24 @@
+%out global/health-education-question-bank.qmd
+%title Communication for Health Education (Chapter 22)
+%intro Companion to Chapter 22: communication, health education methods, counselling and behaviour change.
+## Communication and health education | global/health-education.qmd | CM4
+LE: Define health education. Describe its principles, methods and aids.
+SE: Describe the barriers to effective communication and how to overcome them.
+SE: Explain social and behaviour change communication with an example.
+SN: Group discussion
+SN: GATHER approach to counselling
+SN: Role play
+R: Why does information alone often fail to change behaviour?
+CS: You must improve the use of iron tablets among pregnant women in a village. a. Which methods and aids will you choose? b. Apply the Health Belief Model. c. How will you evaluate the effect?
+S: A small group method in which four to eight experts talk before a large audience with a chairperson and free conversation is called | A panel discussion | A symposium | A workshop | A lecture | In a symposium experts give set speeches in turn without discussion among themselves.
+S: A series of prepared speeches on a selected subject, with no discussion among the speakers, is a | Symposium | Panel discussion | Buzz session | Role play | The audience may ask questions at the end.
+S: In the Health Belief Model, a reminder message from an ASHA acts as | A cue to action | Perceived severity | Perceived barrier | Self-efficacy | Cues to action trigger behaviour in a person who is already ready.
+S: Edgar Dale's cone of experience suggests that learning is most concrete with | Direct, purposeful experience | Verbal symbols | Visual symbols | Recordings | Experiences at the base of the cone are concrete; words are the most abstract.
+M: Which are principles of health education? | *Participation of the learner | *Credibility of the source | *Moving from the known to the unknown | Using fear as the only motivator | Delivering all information in one session | Interest, participation, known to unknown, comprehension, reinforcement and motivation are standard principles.
+S: The last step in the communication process that shows whether the message was understood is | Feedback | Encoding | Channel | Source | Without feedback communication is one-way.
+S: A flannel graph is an example of a | Visual aid | Auditory aid | Audio-visual aid | Mass medium | Radio is auditory and television audio-visual.
+S: Health education given to a single patient in the clinic is an example of the | Individual approach | Group approach | Mass approach | Community organisation approach | It allows questions and tailoring.
+S: A workshop is a method in which | Participants work in small groups on tasks with resource persons | One expert lectures for hours | Posters are displayed only | Messages are broadcast on radio | Learning is by doing.
+S: In the stages-of-change model, a smoker who says "I will quit next month" is in | Preparation | Pre-contemplation | Contemplation | Maintenance | Preparation means intending to act within about a month.
+S: The main drawback of mass media in health education is that they | Allow little feedback | Reach few people | Cannot carry pictures | Are always expensive per person | Communication is mostly one-way.
+M: Which are barriers to communication? | *Unfamiliar language | *Noise in the room | *Cultural beliefs that conflict with the message | Active listening | Use of local examples | The last two help communication.

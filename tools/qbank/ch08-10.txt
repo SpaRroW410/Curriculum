@@ -1,0 +1,24 @@
+%out diseases/essential-medicines-question-bank.qmd
+%title Essential and Counterfeit Medicines (Chapter 8)
+%intro Companion to Chapter 8: essential medicines, rational use, falsified products and inventory management.
+## Essential medicines, quality and inventory | diseases/essential-medicines.qmd | CM19
+LE: Define essential medicines. Describe the criteria for their selection and the measures to promote rational use of medicines.
+SE: Describe ABC and VED analysis and how they are combined.
+SE: Explain the role of the Jan Aushadhi scheme in access to medicines.
+SN: Substandard and falsified medical products
+SN: Drug Price Control Order
+R: Why does irrational use of antibiotics raise the cost of health care?
+CS: A district hospital repeatedly runs out of life-saving drugs while expensive items expire on the shelf. a. Which inventory techniques will you apply? b. How will you classify items? c. What review system will you set up?
+S: India's National List of Essential Medicines currently in force (2022 edition) contains | 384 medicines | 250 medicines | 523 medicines | 1000 medicines | NLEM 2022 lists 384 medicines; it had not been revised up to December 2026.
+S: In ABC analysis, "A" items are those which | Are few in number but account for most of the annual expenditure | Are life-saving | Move fastest off the shelf | Have the longest lead time | ABC analysis ranks items by annual consumption value; VED ranks them by criticality.
+S: In VED analysis, the letters stand for | Vital, essential and desirable | Valuable, expensive and durable | Verified, expired and damaged | Volume, economy and demand | VED classifies drugs by how serious their absence would be.
+S: The price ceiling of scheduled formulations in India is fixed by the | National Pharmaceutical Pricing Authority | Drugs Controller General of India | Indian Pharmacopoeia Commission | Indian Council of Medical Research | NPPA implements the Drugs (Prices Control) Order, 2013.
+M: Which are examples of irrational use of medicines? | *Antibiotics for an uncomplicated viral cold | *Injections when oral treatment is adequate | *Prescribing several drugs where one would do | Oral rehydration solution for acute watery diarrhoea | Choosing the drug from the essential medicines list | Over-use, unnecessary injections and polypharmacy are the classic forms.
+A: Generic medicines usually cost less than branded medicines. | Generic manufacturers do not repeat the original discovery research and compete on price. | a | Lower research and marketing costs with competition explain the price difference.
+S: Essential medicines are defined by WHO as those that | Satisfy the priority health care needs of the population | Are the cheapest available | Are used only in tertiary hospitals | Are under patent | Selection considers disease prevalence, efficacy, safety and comparative cost-effectiveness.
+S: The WHO Model List of Essential Medicines was first published in | 1977 | 1948 | 1995 | 2005 | The first list appeared in 1977 and it is revised about every two years.
+S: Buffer stock is | The reserve kept to meet unexpected demand or delay in supply | The total annual requirement | Stock that has expired | The quantity ordered each time | It protects against stock-outs during the lead time.
+S: Lead time in inventory management is the interval between | Placing an order and receiving the supply | Manufacture and expiry | Two physical stock checks | Dispensing and consumption | A longer lead time needs a higher reorder level.
+S: The FSN analysis classifies items by | Rate of consumption or movement | Unit cost | Criticality | Source of supply | F, S and N stand for fast-moving, slow-moving and non-moving.
+M: Which steps promote rational use of medicines? | *Standard treatment guidelines | *An active drug and therapeutics committee | *Prescription audit | Free samples from companies to guide prescribing | Selling antibiotics without prescription | Guidelines, committees, audit and education are core WHO measures.
+A: An essential medicines list helps to contain cost. | It concentrates procurement on a limited number of cost-effective medicines. | a | Pooled procurement of fewer items lowers price and simplifies supply.

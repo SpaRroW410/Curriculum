@@ -1,0 +1,30 @@
+%out diseases/nutrition-question-bank.qmd
+%title Nutrition and Health (Chapter 9)
+%intro Companion to Chapter 9: nutrients, deficiency and excess, assessment, food safety and programmes.
+## Nutrients and balanced diet | diseases/nutrition.qmd | CM5
+LE: Describe protein-energy malnutrition: its causes, clinical forms, assessment and prevention.
+LE: Describe nutritional anaemia in India and the Anaemia Mukt Bharat strategy.
+SE: Describe the methods of nutritional assessment of a community.
+SE: Explain food fortification with examples from India.
+SN: Protein quality indices
+SN: Vitamin A deficiency and the WHO classification of xerophthalmia
+SN: Food adulteration and FSSAI
+SN: PM POSHAN
+R: Why is pulse–cereal combination advised in vegetarian diets?
+R: Why is iron given with vitamin C but not with tea?
+CS: A 2-year-old child has a mid-upper arm circumference of 11 cm and bilateral pitting oedema. a. Classify the nutritional status. b. What is the next step? c. How will you prevent relapse after discharge?
+S: Severe acute malnutrition in a child aged 6 to 59 months is indicated by a mid-upper arm circumference below | 115 mm | 125 mm | 135 mm | 145 mm | A MUAC below 115 mm, weight-for-height below -3 SD, or bilateral pitting oedema defines SAM.
+S: The limiting essential amino acid in most pulses is | Methionine | Lysine | Threonine | Isoleucine | Pulses are low in sulphur amino acids; cereals are low in lysine, so they complement each other.
+S: The earliest symptom of vitamin A deficiency is usually | Night blindness | Bitot spots | Keratomalacia | Corneal scar | Night blindness (XN) precedes conjunctival and corneal signs.
+S: One iodised-salt standard under Indian food safety rules requires at consumer level at least | 15 ppm iodine | 5 ppm iodine | 30 ppm iodine | 50 ppm iodine | Iodised salt should have at least 30 ppm at production and 15 ppm at consumption.
+S: Neurolathyrism is caused by excessive consumption of | Khesari dal (Lathyrus sativus) | Argemone oil | Mouldy groundnuts | Polished rice | The neurotoxin is BOAA; argemone oil causes epidemic dropsy.
+M: Which of the following are features of kwashiorkor rather than marasmus? | *Bilateral pitting oedema | *Moon face | *Hair changes such as flag sign | Voracious appetite | Severe wasting without oedema | Oedema, moon face, flaky-paint skin and flag sign point to kwashiorkor.
+A: Kwashiorkor causes oedema. | Low serum albumin reduces plasma oncotic pressure, among other mechanisms. | a | Hypoalbuminaemia is an important contributor to the oedema.
+S: The energy yield of 1 g of fat is about | 9 kcal | 4 kcal | 7 kcal | 2 kcal | Protein and carbohydrate give about 4 kcal and alcohol about 7 kcal per gram.
+S: Which vitamin deficiency causes beriberi? | Thiamine (B1) | Riboflavin (B2) | Niacin (B3) | Pyridoxine (B6) | Niacin deficiency causes pellagra.
+S: Pellagra is classically associated with a staple diet of | Maize or jowar | Rice | Wheat | Ragi | Maize has bound niacin and little tryptophan; excess leucine in jowar interferes with niacin synthesis.
+S: A body mass index of 27 kg/m² in an Indian adult is classified under the Indian consensus cut-offs as | Obesity | Normal | Overweight | Underweight | The consensus uses 23–24.9 as overweight and 25 or more as obesity for Asian Indians.
+S: The indicator used to assess iodine nutrition of a population is the | Median urinary iodine concentration | Serum ferritin | Blood haemoglobin | Serum albumin | A median of 100–199 micrograms per litre in school children indicates adequate intake.
+S: Epidemic dropsy is caused by contamination of mustard oil with | Argemone oil | Aflatoxin | Lathyrus seeds | Metanil yellow | The toxic alkaloid is sanguinarine.
+S: Stunting in a child reflects | Chronic undernutrition | Acute undernutrition | Obesity | Dehydration | Stunting is low height-for-age; wasting is low weight-for-height.
+M: Which foods are good sources of vitamin A or its precursors? | *Green leafy vegetables | *Carrot and ripe papaya | *Liver and egg yolk | Polished rice | Refined sugar | Carotenoids come from plants and retinol from animal foods.

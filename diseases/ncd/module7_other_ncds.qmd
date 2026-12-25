@@ -275,6 +275,44 @@ places and mandating pictorial warnings, is:
 
 ---
 
+<!-- qb-new:start -->
+
+## Self-Check: Question 5 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 5
+
+The most important preventive measure for chronic obstructive pulmonary disease is
+
+- Annual chest radiography
+- Routine spirometry in children
+- Long-term antibiotics
+- [Stopping tobacco smoking and reducing household air pollution]{.correct data-explanation="Tobacco smoke and biomass fuel smoke are the main causes, so exposure control prevents most disease."}
+:::
+
+---
+
+## Self-Check: Question 6 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 6
+
+Secondary prevention of rheumatic heart disease relies mainly on
+
+- [Regular benzathine penicillin G injections]{.correct data-explanation="Long-term penicillin prevents recurrent attacks of rheumatic fever in people who have already had one."}
+- Annual influenza vaccine
+- Valve replacement
+- Low-salt diet
+:::
+
+---
+
+<!-- qb-new:end -->
+
 ## References {background-color="#FFF6DA"}
 
 1. Ministry of Health & Family Welfare, Government of India. *National

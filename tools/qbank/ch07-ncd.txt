@@ -1,0 +1,54 @@
+%out diseases/ncd-question-bank.qmd
+%title Non-Communicable Diseases (Chapter 7)
+%intro Companion to Chapter 7: general NCD epidemiology and the seven disease modules.
+## General epidemiology of NCDs | diseases/ncd.qmd | CM8
+LE: Describe the epidemiology of non-communicable diseases in India, their common risk factors and the national response.
+SE: Explain the population strategy and the high-risk strategy of NCD prevention with examples.
+SE: Describe the WHO STEPS approach to NCD risk factor surveillance.
+SN: Double burden of disease
+SN: Best buys for NCD prevention
+R: Why are the four behavioural risk factors targeted together rather than disease by disease?
+CS: A PHC survey of adults aged 30 years and above finds that 28% have raised blood pressure and 40% use tobacco. a. How will you screen under NP-NCD? b. Which population-level actions will you propose? c. Which indicators will you monitor?
+S: The NCD target in Sustainable Development Goal 3.4 is, by 2030, to reduce premature NCD mortality by | One third | One half | One quarter | Two thirds | SDG 3.4 asks for a one-third reduction in premature mortality from NCDs through prevention and treatment and promotion of mental health.
+S: "Premature" NCD mortality in global monitoring refers to deaths between the ages of | 30 and 70 years | 15 and 49 years | 45 and 80 years | Birth and 60 years | The global monitoring framework measures the probability of dying between exact ages 30 and 70 from the four main NCDs.
+S: In the WHO STEPS approach, Step 3 consists of | Biochemical measurements | Questionnaire on risk behaviours | Physical measurements | Verbal autopsy | Step 1 is the questionnaire, Step 2 physical measurements and Step 3 biochemical measurements.
+M: Which of the following are among the four shared behavioural risk factors of major NCDs? | *Tobacco use | *Harmful use of alcohol | *Physical inactivity | *Unhealthy diet | Vector exposure | WHO groups the major NCDs around tobacco use, harmful alcohol use, unhealthy diet and physical inactivity.
+## Module 1: Diabetes mellitus | diseases/ncd/module1_diabetes.qmd | CM8
+SE: Describe the diagnostic criteria for diabetes mellitus and the levels of prevention.
+SN: Gestational diabetes screening by DIPSI
+R: Why is diabetic foot care part of tertiary prevention?
+S: Using WHO criteria, diabetes is diagnosed when fasting plasma glucose is at least | 126 mg/dL | 100 mg/dL | 110 mg/dL | 140 mg/dL | Fasting plasma glucose of 126 mg/dL (7.0 mmol/L) or more, or 2-hour value of 200 mg/dL or more, or HbA1c of 6.5% or more.
+S: In the DIPSI single-step test for gestational diabetes, the diagnostic 2-hour plasma glucose after 75 g glucose, taken irrespective of the last meal, is at least | 140 mg/dL | 120 mg/dL | 180 mg/dL | 200 mg/dL | DIPSI, used in India's national guideline, takes a 2-hour value of 140 mg/dL or more after 75 g oral glucose as diagnostic.
+A: HbA1c may give a misleading result in a person with haemolytic anaemia. | HbA1c reflects glycation over the life span of the red cell. | a | A shortened red cell life span lowers HbA1c independently of glycaemia.
+## Module 2: Hypertension | diseases/ncd/module2_hypertension.qmd | CM8
+SE: Describe the tracking of blood pressure and the rule of halves in hypertension.
+SN: Lifestyle measures to control blood pressure
+CS: A 45-year-old man is found to have a blood pressure of 150/96 mmHg at a health camp. a. How will you confirm the diagnosis? b. Which non-drug measures will you advise? c. How will you ensure follow-up under NP-NCD?
+S: The "rule of halves" in hypertension states that | Only about half of hypertensives are aware, half of those are treated and half of those treated are controlled | Half of all adults are hypertensive | Half of hypertension is secondary | Blood pressure doubles the risk of stroke every half decade | It describes the successive losses between prevalence, awareness, treatment and control.
+S: "Tracking" of blood pressure means that | A person's blood pressure rank in childhood tends to persist into adult life | Blood pressure must be recorded every hour | Blood pressure follows the season | Treatment is followed by digital monitoring | Children in the upper percentiles tend to remain there as adults, which helps identify those at risk.
+## Module 3: Stroke | diseases/ncd/module3_stroke.qmd | CM8
+SN: BE-FAST warning signs of stroke
+R: Why is brain imaging essential before giving thrombolytic therapy?
+S: The most common type of stroke is | Ischaemic stroke | Intracerebral haemorrhage | Subarachnoid haemorrhage | Venous sinus thrombosis | Ischaemic strokes form the large majority of strokes worldwide and in India.
+S: The single most important modifiable risk factor for stroke is | Hypertension | Obesity | Hyperuricaemia | Short stature | Raised blood pressure carries the largest population attributable risk for both ischaemic and haemorrhagic stroke.
+## Module 4: Cancer | diseases/ncd/module4_cancer.qmd | CM8
+SE: Describe the National Cancer Registry Programme and the types of cancer registry.
+SN: Screening for oral, breast and cervical cancer at the primary level
+CS: A 40-year-old woman attends an Ayushman Arogya Mandir for NCD screening. a. Which three cancers will you screen for and by what method? b. At what interval? c. What will you do if VIA is positive?
+S: Under India's population-based NCD screening, the primary screening method for cervical cancer at the sub-health-centre level is | Visual inspection with acetic acid (VIA) | Liquid-based cytology | Colposcopy | Conisation | Operational guidelines use VIA for women aged 30 to 65 years, every five years.
+S: A hospital-based cancer registry is mainly useful for | Describing patient care, stage at diagnosis and treatment outcomes | Calculating population incidence rates | Estimating the population at risk | Measuring the prevalence of tobacco use | Incidence rates need a population-based registry with a defined denominator.
+## Module 5: Blindness | diseases/ncd/module5_blindness.qmd | CM8
+SN: Vision 2020 and the National Programme for Control of Blindness and Visual Impairment
+R: Why is cataract surgical coverage used to monitor blindness programmes?
+S: The leading cause of blindness in India is | Cataract | Glaucoma | Trachoma | Diabetic retinopathy | National surveys consistently find cataract to be the largest cause of blindness in people aged 50 years and above.
+S: Under the definition adopted by India's programme since 2017, a person is blind when presenting visual acuity in the better eye is | Less than 3/60 | Less than 6/60 | Less than 6/18 | Less than 6/12 | India aligned its definition with the WHO cut-off of less than 3/60 in the better eye.
+## Module 6: Injuries | diseases/ncd/module6_injuries.qmd | CM8
+SE: Apply the Haddon matrix to the prevention of road traffic injuries.
+SN: Golden hour
+S: In the Haddon matrix, wearing a seat belt acts on which phase of a road crash? | Crash (event) phase | Pre-crash phase | Post-crash phase | Rehabilitation phase | A seat belt does not prevent the crash; it reduces injury during the event.
+A: Helmet laws are an important injury-prevention measure in India. | Head injury is a leading cause of death among two-wheeler riders. | a | Helmets reduce the risk of death and serious head injury, which explains why the law matters.
+## Module 7: Other NCDs | diseases/ncd/module7_other_ncds.qmd | CM8
+SN: Chronic obstructive pulmonary disease prevention
+SN: Primordial prevention of rheumatic heart disease
+S: The most important preventive measure for chronic obstructive pulmonary disease is | Stopping tobacco smoking and reducing household air pollution | Annual chest radiography | Long-term antibiotics | Routine spirometry in children | Tobacco smoke and biomass fuel smoke are the main causes, so exposure control prevents most disease.
+S: Secondary prevention of rheumatic heart disease relies mainly on | Regular benzathine penicillin G injections | Annual influenza vaccine | Low-salt diet | Valve replacement | Long-term penicillin prevents recurrent attacks of rheumatic fever in people who have already had one.

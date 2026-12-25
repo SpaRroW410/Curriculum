@@ -356,6 +356,79 @@ to be experiencing:
 
 ---
 
+<!-- qb-new:start -->
+
+## Self-Check: Question 7 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 7
+
+The NCD target in Sustainable Development Goal 3.4 is, by 2030, to reduce premature NCD mortality by
+
+- [One third]{.correct data-explanation="SDG 3.4 asks for a one-third reduction in premature mortality from NCDs through prevention and treatment and promotion of mental health."}
+- One half
+- One quarter
+- Two thirds
+:::
+
+---
+
+## Self-Check: Question 8 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 8
+
+"Premature" NCD mortality in global monitoring refers to deaths between the ages of
+
+- Birth and 60 years
+- 45 and 80 years
+- 15 and 49 years
+- [30 and 70 years]{.correct data-explanation="The global monitoring framework measures the probability of dying between exact ages 30 and 70 from the four main NCDs."}
+:::
+
+---
+
+## Self-Check: Question 9 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 9
+
+In the WHO STEPS approach, Step 3 consists of
+
+- Questionnaire on risk behaviours
+- Physical measurements
+- [Biochemical measurements]{.correct data-explanation="Step 1 is the questionnaire, Step 2 physical measurements and Step 3 biochemical measurements."}
+- Verbal autopsy
+:::
+
+---
+
+## Self-Check: Question 10 {background-color="#FDE8E8"}
+
+🧡 **QUESTION (select ALL that apply)**
+
+::: {.quiz-question .quiz-multiple}
+### Question 10
+
+Which of the following are among the four shared behavioural risk factors of major NCDs?
+
+- [Unhealthy diet]{.correct data-explanation="WHO groups the major NCDs around tobacco use, harmful alcohol use, unhealthy diet and physical inactivity."}
+- Vector exposure
+- [Harmful use of alcohol]{.correct}
+- [Tobacco use]{.correct}
+- [Physical inactivity]{.correct}
+:::
+
+---
+
+<!-- qb-new:end -->
+
 ## References {background-color="#FFF6DA"}
 
 1. World Health Organization. *Global Action Plan for the Prevention and

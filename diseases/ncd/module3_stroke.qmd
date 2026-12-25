@@ -240,6 +240,44 @@ Which statement about stroke screening is correct?
 
 ---
 
+<!-- qb-new:start -->
+
+## Self-Check: Question 4 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 4
+
+The most common type of stroke is
+
+- Intracerebral haemorrhage
+- Subarachnoid haemorrhage
+- [Ischaemic stroke]{.correct data-explanation="Ischaemic strokes form the large majority of strokes worldwide and in India."}
+- Venous sinus thrombosis
+:::
+
+---
+
+## Self-Check: Question 5 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 5
+
+The single most important modifiable risk factor for stroke is
+
+- [Hypertension]{.correct data-explanation="Raised blood pressure carries the largest population attributable risk for both ischaemic and haemorrhagic stroke."}
+- Short stature
+- Obesity
+- Hyperuricaemia
+:::
+
+---
+
+<!-- qb-new:end -->
+
 ## References {background-color="#FFF6DA"}
 
 1. Park, K. *Park's Textbook of Preventive and Social Medicine* —

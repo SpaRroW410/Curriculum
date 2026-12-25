@@ -1,0 +1,31 @@
+%out environment/environment-question-bank.qmd
+%title Environment and Health (Chapter 16)
+%intro Companion to Chapter 16: One Health, environmental components, water, air, light, radiation and noise.
+## One Health | environment/env_health/module1_one_health.qmd | CM3
+SE: Explain the One Health approach with two examples from India.
+## Environment and health components | environment/env_health/module2_environment_health.qmd | CM3
+SN: Components of the environment and their effect on health
+## Water quality standards | environment/env_health/water/module3_water_quality.qmd | CM3
+SE: Describe the drinking water quality standards, including bacteriological criteria.
+## Water sources | environment/env_health/water/module4_water_sources.qmd | CM3
+SN: Sanitary well
+## Water treatment | environment/env_health/water/module5_water_treatment.qmd | CM3
+LE: Describe the large-scale purification of water, including slow and rapid sand filtration and chlorination.
+## Water pollution and water-related disease | environment/env_health/water/module6_pollution_diseases.qmd | CM3
+SE: Classify water-related diseases with examples.
+## Water surveillance | environment/env_health/water/module7_surveillance.qmd | CM3
+SN: Horrocks apparatus and chlorine demand
+## Safe water in India | environment/env_health/water/module8_safe_water_india.qmd | CM3
+SN: Jal Jeevan Mission
+## Water revision quiz (Modules 3–8) | environment/env_health/water/module9_quiz.qmd | CM3
+## Air and health | environment/env_health/air_health.qmd | CM3
+LE: Describe the sources of air pollution, its health effects and control.
+SN: Air Quality Index
+S: Under India's National Air Quality Index, a value of 301 to 400 is categorised as | Very poor | Moderate | Poor | Severe | The six categories are good, satisfactory, moderate, poor, very poor and severe.
+S: The pollutant particle size that reaches the alveoli most readily is | PM2.5 | PM100 | PM50 | PM30 | Fine particles of 2.5 micrometres or less penetrate deep into the lung.
+## Light and health | environment/env_health/light_health.qmd | CM3
+SN: Effects of poor lighting on health
+## Radiation and noise | environment/env_health/radiation_health.qmd | CM3
+SE: Describe the health effects of noise and the measures to control it.
+SN: Principles of radiation protection
+S: The three basic principles of radiation protection are justification, optimisation and | Dose limitation | Decontamination | Isolation | Vaccination | These are the principles of the International Commission on Radiological Protection.

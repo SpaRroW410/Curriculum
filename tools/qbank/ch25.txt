@@ -1,0 +1,26 @@
+%out global/community-health-question-bank.qmd
+%title Health Care of the Community (Chapter 25)
+%intro Companion to Chapter 25: levels of care, primary health care, rural infrastructure and rehabilitation.
+## Health care delivery | global/community-health.qmd | CM17
+LE: Describe primary health care: its elements and principles and its application in India.
+LE: Describe the rural health infrastructure in India with population norms.
+SE: Describe the roles of the ASHA.
+SE: Describe community-based rehabilitation.
+SN: Community diagnosis
+SN: Referral system
+SN: Community Health Officer
+R: Why is primary health care called the key to Health for All?
+CS: A sub-centre area of 5000 people has many home deliveries. a. Which workers are available? b. How will you make a community diagnosis? c. What actions will you plan?
+S: The Declaration of Alma-Ata on primary health care was made in | 1978 | 1948 | 1986 | 2000 | It set the goal of Health for All; it was reaffirmed at Astana in 2018.
+S: The population norm for one ASHA in rural plain areas is | 1000 | 300 | 5000 | 30,000 | In tribal, hilly and desert areas the norm can be one per habitation.
+S: A Community Health Centre serves as a referral centre for how many Primary Health Centres? | Four | One | Ten | Fifteen | A CHC covers about 120,000 people in plain areas and 80,000 in hilly and tribal areas.
+S: Which of the following is a principle of primary health care? | Equitable distribution | Hospital-centred care | Fee for every service | Specialist-led delivery | The principles are equity, community participation, intersectoral coordination and appropriate technology.
+M: Which are elements of primary health care listed at Alma-Ata? | *Immunisation against major infectious diseases | *Adequate supply of safe water and basic sanitation | *Provision of essential drugs | Organ transplantation | Cardiac surgery | Alma-Ata listed eight essential components.
+S: The population covered by one sub-centre in plain areas is | 5000 | 1000 | 30,000 | 120,000 | In hilly and tribal areas it is 3000.
+S: The population covered by a Community Health Centre in plain areas is | 120,000 | 30,000 | 5000 | 500,000 | In hilly and tribal areas it is 80,000.
+S: A referral from a PHC to a district hospital and back to the PHC for follow-up shows | A two-way referral system | Vertical programming | Self-care | Quaternary prevention | Feedback to the referring unit completes it.
+S: The levels of health care are | Primary, secondary and tertiary | Primordial, primary and secondary | Preventive, curative and social | Public, private and voluntary | Levels of care differ from levels of prevention.
+S: A temporary or permanent loss of function at the level of the organ is termed | Impairment | Disability | Handicap | Disease | Disability is restriction of activity; handicap is social disadvantage.
+S: The law on disability rights currently in force in India is the | Rights of Persons with Disabilities Act, 2016 | Persons with Disabilities Act, 1995 | National Trust Act only | Mental Health Act, 1987 | The 2016 Act lists 21 disabilities.
+S: Which worker is in charge of a sub-centre level Ayushman Arogya Mandir? | Community Health Officer | Block Development Officer | Anganwadi helper | Gram Sevak | CHOs lead the primary health care team there.
+M: Which are types of rehabilitation? | *Medical | *Vocational | *Social | Surgical sterilisation | Census enumeration | Psychological rehabilitation is another type.

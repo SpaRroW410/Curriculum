@@ -487,6 +487,235 @@ traditional practice should be avoided?
 
 ---
 
+<!-- qb-new:start -->
+
+## Self-Check: Question 6 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 6
+
+Since 21 November 2025, the Factories Act, 1948 has been replaced by the
+
+- Public Liability Insurance Act, 1991
+- Code on Wages, 2019
+- [Occupational Safety, Health and Working Conditions Code, 2020]{.correct data-explanation="The OSH Code subsumed 13 labour laws including the Factories Act."}
+- Industrial Relations Code, 2020
+:::
+
+---
+
+## Self-Check: Question 7 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 7
+
+Under the OSH Code, 2020, a manufacturing premises counts as a factory when it employs at least
+
+- 10 workers with power or 20 without power
+- 100 workers with power
+- 50 workers with or without power
+- [20 workers with power or 40 without power]{.correct data-explanation="The Code raised the earlier thresholds of 10 and 20."}
+:::
+
+---
+
+## Self-Check: Question 8 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 8
+
+Bagassosis is caused by inhalation of dust from
+
+- Cotton
+- [Sugarcane residue]{.correct data-explanation="Byssinosis is from cotton and farmer&#x27;s lung from mouldy hay."}
+- Silica
+- Mouldy hay
+:::
+
+---
+
+## Self-Check: Question 9 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 9
+
+Silicosis increases the risk of
+
+- [Tuberculosis]{.correct data-explanation="Silica impairs macrophage function, so silico-tuberculosis is common."}
+- Scrub typhus
+- Leptospirosis
+- Malaria
+:::
+
+---
+
+## Self-Check: Question 10 {background-color="#FDE8E8"}
+
+🧡 **QUESTION (select ALL that apply)**
+
+::: {.quiz-question .quiz-multiple}
+### Question 10
+
+Which are measures of engineering control in industrial hygiene?
+
+- [Local exhaust ventilation]{.correct data-explanation="Medical examination and education are medical and administrative measures."}
+- [Enclosure of the process]{.correct}
+- Periodic medical examination
+- [Substitution by a less harmful material]{.correct}
+- Health education
+:::
+
+---
+
+## Self-Check: Question 11 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 11
+
+**Assertion (A):** Personal protective equipment is considered the last line of defence.
+
+**Reason (R):** It depends on correct use by every worker and does not remove the hazard.
+
+- [Both A and R are true, and R is the correct explanation of A]{.correct data-explanation="Controls at the source are more reliable."}
+- Both A and R are true, but R is NOT the correct explanation of A
+- A is true, R is false
+- A is false, R is true
+:::
+
+---
+
+## Self-Check: Question 12 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 12
+
+The Bhopal disaster of 1984 was caused by leakage of
+
+- Ammonia
+- [Methyl isocyanate]{.correct data-explanation="It led to major changes in industrial safety law."}
+- Chlorine
+- Carbon monoxide
+:::
+
+---
+
+## Self-Check: Question 13 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 13
+
+Byssinosis is associated with exposure to
+
+- [Cotton dust]{.correct data-explanation="Symptoms are typically worse on the first day of the working week."}
+- Asbestos
+- Coal dust
+- Silica
+:::
+
+---
+
+## Self-Check: Question 14 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 14
+
+Mesothelioma is most strongly linked to exposure to
+
+- Benzene
+- Mercury
+- [Asbestos]{.correct data-explanation="It can appear decades after exposure."}
+- Lead
+:::
+
+---
+
+## Self-Check: Question 15 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 15
+
+Benzene exposure is associated with
+
+- Mesothelioma
+- Silicosis
+- Byssinosis
+- [Leukaemia]{.correct data-explanation="Benzene is toxic to the bone marrow."}
+:::
+
+---
+
+## Self-Check: Question 16 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 16
+
+A sign of chronic lead poisoning is
+
+- [Burtonian line on the gums]{.correct data-explanation="Basophilic stippling and wrist drop are other features."}
+- Bitot spots
+- Koplik spots
+- Trousseau sign
+:::
+
+---
+
+## Self-Check: Question 17 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 17
+
+Employees' State Insurance benefits are financed mainly by
+
+- Only general taxation
+- Voluntary donations
+- Only the employee
+- [Contributions from employers and employees]{.correct data-explanation="State governments share the cost of medical benefit."}
+:::
+
+---
+
+## Self-Check: Question 18 {background-color="#FDE8E8"}
+
+🧡 **QUESTION (select ALL that apply)**
+
+::: {.quiz-question .quiz-multiple}
+### Question 18
+
+Which are types of benefit under the ESI scheme?
+
+- Housing loan benefit
+- [Disablement and dependants' benefit]{.correct data-explanation="Maternity benefit and funeral expenses are also provided."}
+- [Sickness benefit]{.correct}
+- Free higher education for all workers
+- [Medical benefit]{.correct}
+:::
+
+---
+
+<!-- qb-new:end -->
+
 ## References {background-color="#FFF6DA"}
 
 1. International Labour Organization / World Health Organization.

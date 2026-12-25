@@ -1,0 +1,20 @@
+%out programs/tribal-health-question-bank.qmd
+%title Tribal Health in India (Chapter 15)
+%intro Companion to Chapter 15: tribal health determinants, sickle cell disease and health services.
+## Tribal health and sickle cell disease | programs/tribal-health.qmd | CM
+LE: Describe the health problems of tribal populations in India and measures to address them.
+SE: Describe the National Sickle Cell Anaemia Elimination Mission.
+SN: Particularly Vulnerable Tribal Groups
+SN: PM JANMAN
+R: Why do the usual population norms for health facilities differ in tribal and hilly areas?
+S: The National Sickle Cell Anaemia Elimination Mission, launched in 2023, aims to eliminate sickle cell disease as a public health problem by | 2047 | 2030 | 2035 | 2025 | It was launched in July 2023 in Shahdol, Madhya Pradesh.
+S: Under the national norms, the population covered by a Primary Health Centre in hilly and tribal areas is | 20,000 | 30,000 | 5000 | 120,000 | Plain areas have one PHC per 30,000; hilly and tribal areas one per 20,000.
+S: Sickle cell disease is inherited as | An autosomal recessive condition | An autosomal dominant condition | An X-linked recessive condition | A mitochondrial condition | A person with one abnormal gene has the trait and is usually well.
+M: Which statements about sickle cell trait are correct? | *The person usually has no symptoms | *Two carriers have a 25% risk of an affected child in each pregnancy | *Premarital screening and counselling are preventive tools | The trait turns into disease in adulthood | It spreads through blood contact | Carriers do not progress to disease, but can pass the gene on.
+S: The share of Scheduled Tribes in India's population in the 2011 Census was about | 8.6% | 2% | 16.6% | 25% | Scheduled Castes were 16.6%.
+S: The screening test commonly used for sickle cell disease in mass campaigns, followed by confirmation, is | The solubility test or a point-of-care rapid test | Widal test | Mantoux test | Bone marrow biopsy | Confirmation is by haemoglobin electrophoresis or HPLC.
+S: The drug used to reduce painful crises in sickle cell disease is | Hydroxyurea | Chloroquine | Isoniazid | Metformin | It raises fetal haemoglobin.
+S: The committee report "Tribal Health in India: Bridging the gap and a roadmap for the future" was submitted in | 2018 | 2005 | 1999 | 2023 | It was chaired by Dr Abhay Bang.
+S: Sickle cell crisis is precipitated by | Hypoxia, infection and dehydration | A high-protein diet | Vitamin C | Rest | These promote polymerisation of haemoglobin S.
+S: Integrated Tribal Development Project areas in India are planned mainly to | Focus development spending where tribal population is concentrated | Replace gram panchayats | Run medical colleges | Collect census data | They are part of the tribal sub-plan strategy.
+M: Which factors commonly limit access to health care in tribal areas? | *Difficult terrain | *Language and cultural barriers | *Vacant posts of health staff | High density of specialists | Very short travel time to hospitals | Remoteness and staff shortage are the usual barriers.

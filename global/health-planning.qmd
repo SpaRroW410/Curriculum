@@ -484,6 +484,233 @@ treatment-tracking system for tuberculosis under NTEP?
 
 ---
 
+<!-- qb-new:start -->
+
+## Self-Check: Question 7 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 7
+
+In a PERT/CPM network, the critical path is
+
+- The path with the most slack
+- The path with the lowest cost
+- The shortest path
+- [The longest path, which determines the minimum project duration]{.correct data-explanation="A delay in any activity on it delays the whole project; its slack is zero."}
+:::
+
+---
+
+## Self-Check: Question 8 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 8
+
+The committee that recommended the multipurpose worker scheme was the
+
+- Mudaliar Committee
+- Shrivastav Committee
+- [Kartar Singh Committee]{.correct data-explanation="Kartar Singh (1973) proposed multipurpose workers; Shrivastav (1975) proposed village health guides."}
+- Bhore Committee
+:::
+
+---
+
+## Self-Check: Question 9 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 9
+
+The Bhore Committee (1946) recommended
+
+- [Integration of preventive and curative services]{.correct data-explanation="It proposed primary health units as the basis of rural care."}
+- Abolition of medical colleges
+- A purely private system
+- Vertical programmes for every disease
+:::
+
+---
+
+## Self-Check: Question 10 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 10
+
+The analysis that compares costs in money with outcomes in natural units, such as deaths averted, is
+
+- Cost-utility analysis
+- [Cost-effectiveness analysis]{.correct data-explanation="Cost-benefit values outcomes in money and cost-utility in DALYs or QALYs."}
+- Cost-minimisation analysis
+- Cost-benefit analysis
+:::
+
+---
+
+## Self-Check: Question 11 {background-color="#FDE8E8"}
+
+🧡 **QUESTION (select ALL that apply)**
+
+::: {.quiz-question .quiz-multiple}
+### Question 11
+
+Which are among the WHO health system building blocks?
+
+- [Health information systems]{.correct data-explanation="The other two blocks are medical products and financing."}
+- [Health workforce]{.correct}
+- [Service delivery]{.correct}
+- [Leadership and governance]{.correct}
+- Weather forecasting
+:::
+
+---
+
+## Self-Check: Question 12 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 12
+
+The first step of the health planning cycle is
+
+- [Analysis of the health situation]{.correct data-explanation="It is followed by setting objectives and assessing resources."}
+- Writing the budget
+- Evaluation
+- Implementation
+:::
+
+---
+
+## Self-Check: Question 13 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 13
+
+The "O" in POSDCORB stands for
+
+- Optimising
+- Observing
+- Ordering
+- [Organising]{.correct data-explanation="Planning, organising, staffing, directing, coordinating, reporting and budgeting."}
+:::
+
+---
+
+## Self-Check: Question 14 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 14
+
+A Gantt chart mainly shows
+
+- Costs against benefits
+- The chain of command
+- [Activities against time]{.correct data-explanation="It is a simple bar chart of the schedule."}
+- Disease rates by age
+:::
+
+---
+
+## Self-Check: Question 15 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 15
+
+The Mudaliar Committee (1962) recommended that one PHC should serve not more than
+
+- 10,000 population
+- [40,000 population]{.correct data-explanation="It asked for consolidation before expansion."}
+- 5000 population
+- 1 lakh population
+:::
+
+---
+
+## Self-Check: Question 16 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 16
+
+The Jungalwalla Committee (1967) is known for recommending
+
+- Village health guides
+- Abolition of PHCs
+- Multipurpose workers
+- [Integrated health services]{.correct data-explanation="It defined integration with unified cadre and common seniority."}
+:::
+
+---
+
+## Self-Check: Question 17 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 17
+
+NITI Aayog replaced the Planning Commission in
+
+- 2005
+- 2019
+- [2015]{.correct data-explanation="The Twelfth Five-Year Plan (2012–17) was the last."}
+- 2010
+:::
+
+---
+
+## Self-Check: Question 18 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 18
+
+A system of budgeting that requires every item to be justified afresh each year is
+
+- [Zero-based budgeting]{.correct data-explanation="Nothing is carried forward automatically."}
+- Performance budgeting
+- Line-item budgeting
+- Incremental budgeting
+:::
+
+---
+
+## Self-Check: Question 19 {background-color="#FDE8E8"}
+
+🧡 **QUESTION (select ALL that apply)**
+
+::: {.quiz-question .quiz-multiple}
+### Question 19
+
+Which are quantitative management techniques?
+
+- Building staff morale by talking
+- [Cost-benefit analysis]{.correct data-explanation="The last two belong to behavioural sciences."}
+- Leadership style
+- [Network analysis]{.correct}
+- [Input–output analysis]{.correct}
+:::
+
+---
+
+<!-- qb-new:end -->
+
 ## References {background-color="#FFF6DA"}
 
 1. World Health Organization. *National Health Planning Tools* —

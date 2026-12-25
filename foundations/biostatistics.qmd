@@ -468,6 +468,303 @@ occurrence (yes/no) in a group of children calls for which test?
 
 ---
 
+<!-- qb-new:start -->
+
+## Self-Check: Question 6 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 6
+
+In a normal distribution, the proportion of observations within mean ± 2 standard deviations is about
+
+- [95%]{.correct data-explanation="Mean ± 1 SD covers about 68% and ± 3 SD about 99.7%."}
+- 99.7%
+- 68%
+- 50%
+:::
+
+---
+
+## Self-Check: Question 7 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 7
+
+A sample of 100 has a standard deviation of 20. The standard error of the mean is
+
+- 20
+- 200
+- [2]{.correct data-explanation="SE = SD divided by the square root of n = 20/10 = 2."}
+- 0.2
+:::
+
+---
+
+## Self-Check: Question 8 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 8
+
+The median of the values 3, 9, 4, 12, 6 is
+
+- 9
+- [6]{.correct data-explanation="Ordered values are 3, 4, 6, 9, 12; the middle one is 6."}
+- 4
+- 6.8
+:::
+
+---
+
+## Self-Check: Question 9 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 9
+
+A type I error is
+
+- Choosing the wrong test
+- A recording mistake
+- Accepting a null hypothesis that is false
+- [Rejecting a null hypothesis that is true]{.correct data-explanation="Its probability is alpha; a type II error has probability beta."}
+:::
+
+---
+
+## Self-Check: Question 10 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 10
+
+The appropriate test to compare mean blood pressure in the same patients before and after treatment is
+
+- Chi-square test
+- [Paired t-test]{.correct data-explanation="Each patient serves as their own control."}
+- Pearson correlation
+- Unpaired t-test
+:::
+
+---
+
+## Self-Check: Question 11 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 11
+
+The diagram best suited to show the frequency distribution of a continuous variable is a
+
+- [Histogram]{.correct data-explanation="Histogram bars touch because the variable is continuous."}
+- Simple bar chart
+- Pictogram
+- Pie chart
+:::
+
+---
+
+## Self-Check: Question 12 {background-color="#FDE8E8"}
+
+🧡 **QUESTION (select ALL that apply)**
+
+::: {.quiz-question .quiz-multiple}
+### Question 12
+
+Which are probability sampling methods?
+
+- [Simple random sampling]{.correct data-explanation="Convenience and quota samples are non-probability methods."}
+- [Systematic sampling]{.correct}
+- [Stratified sampling]{.correct}
+- [Cluster sampling]{.correct}
+- Convenience sampling
+:::
+
+---
+
+## Self-Check: Question 13 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 13
+
+**Assertion (A):** The chi-square test can be used to compare proportions between two groups.
+
+**Reason (R):** It compares observed frequencies with the frequencies expected under the null hypothesis.
+
+- [Both A and R are true, and R is the correct explanation of A]{.correct data-explanation="Large differences between observed and expected counts give a large chi-square."}
+- Both A and R are true, but R is NOT the correct explanation of A
+- A is true, R is false
+- A is false, R is true
+:::
+
+---
+
+## Self-Check: Question 14 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 14
+
+The most appropriate measure of central tendency for blood group data is the
+
+- Mean
+- Geometric mean
+- Median
+- [Mode]{.correct data-explanation="Nominal data allow only counting."}
+:::
+
+---
+
+## Self-Check: Question 15 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 15
+
+Which of the following is a continuous variable?
+
+- Number of children
+- Number of beds
+- [Height]{.correct data-explanation="Continuous variables can take any value in a range."}
+- Blood group
+:::
+
+---
+
+## Self-Check: Question 16 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 16
+
+The range of values of the correlation coefficient r is
+
+- -100 to +100
+- 0 to 100
+- [-1 to +1]{.correct data-explanation="Zero means no linear association."}
+- 0 to 1
+:::
+
+---
+
+## Self-Check: Question 17 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 17
+
+A p value of 0.03 at a significance level of 0.05 means that
+
+- The result is due to bias
+- [The null hypothesis is rejected]{.correct data-explanation="A p value below the chosen level is taken as statistically significant."}
+- The null hypothesis is proved true
+- The sample is too small
+:::
+
+---
+
+## Self-Check: Question 18 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 18
+
+The degrees of freedom for a chi-square test on a 2 × 2 table are
+
+- 3
+- 2
+- 4
+- [1]{.correct data-explanation="Degrees of freedom = (rows - 1) × (columns - 1)."}
+:::
+
+---
+
+## Self-Check: Question 19 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 19
+
+Increasing the sample size will ordinarily
+
+- [Reduce the standard error]{.correct data-explanation="Sample size reduces random error, not bias."}
+- Remove all bias
+- Increase the standard deviation of the population
+- Increase the standard error
+:::
+
+---
+
+## Self-Check: Question 20 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 20
+
+The sampling method in which villages are selected and then all households in them are studied is
+
+- Stratified sampling
+- Systematic sampling
+- Quota sampling
+- [Cluster sampling]{.correct data-explanation="It is convenient but has a design effect."}
+:::
+
+---
+
+## Self-Check: Question 21 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 21
+
+The coefficient of variation is
+
+- Mean divided by standard deviation
+- Range divided by two
+- [Standard deviation divided by mean, times 100]{.correct data-explanation="It compares variability of measures with different units."}
+- Variance times mean
+:::
+
+---
+
+## Self-Check: Question 22 {background-color="#FDE8E8"}
+
+🧡 **QUESTION (select ALL that apply)**
+
+::: {.quiz-question .quiz-multiple}
+### Question 22
+
+Which charts are used for qualitative or discrete data?
+
+- [Pictogram]{.correct data-explanation="Histograms and frequency polygons are for continuous data."}
+- Frequency polygon
+- [Bar chart]{.correct}
+- [Pie chart]{.correct}
+- Histogram
+:::
+
+---
+
+<!-- qb-new:end -->
+
 ## References {background-color="#FFF6DA"}
 
 1. Park, K. *Park's Textbook of Preventive and Social Medicine* —

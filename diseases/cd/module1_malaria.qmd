@@ -304,6 +304,44 @@ consciousness. This finding means the patient:
 
 ---
 
+<!-- qb-new:start -->
+
+## Self-Check: Question 5 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 5
+
+Annual parasite incidence (API) is calculated as
+
+- Malaria deaths per 1000 cases
+- [Confirmed malaria cases in a year per 1000 population under surveillance]{.correct data-explanation="Positive slides per 100 examined is the slide positivity rate."}
+- Positive slides per 100 slides examined
+- Vector mosquitoes per man-hour
+:::
+
+---
+
+## Self-Check: Question 6 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 6
+
+India's National Framework for Malaria Elimination aims to eliminate malaria by
+
+- 2035
+- 2027
+- [2030]{.correct data-explanation="The framework (2016–2030) targets zero indigenous cases by 2027 and elimination certification by 2030."}
+- 2025
+:::
+
+---
+
+<!-- qb-new:end -->
+
 ## References {background-color="#FFF6DA"}
 
 1. National Vector Borne Disease Control Programme (NVBDCP), Ministry of

@@ -312,6 +312,44 @@ treatment plan?
 
 ---
 
+<!-- qb-new:start -->
+
+## Self-Check: Question 5 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 5
+
+The total osmolarity of the WHO reduced-osmolarity oral rehydration solution is
+
+- [245 mOsm/L]{.correct data-explanation="The reduced-osmolarity formula contains 75 mEq/L sodium and 75 mmol/L glucose, total 245 mOsm/L."}
+- 311 mOsm/L
+- 290 mOsm/L
+- 200 mOsm/L
+:::
+
+---
+
+## Self-Check: Question 6 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 6
+
+Vomiting that begins 1 to 6 hours after a meal most strongly suggests
+
+- Hepatitis A
+- Salmonella infection
+- [Staphylococcal enterotoxin]{.correct data-explanation="A preformed toxin causes a very short incubation period."}
+- Vibrio cholerae
+:::
+
+---
+
+<!-- qb-new:end -->
+
 ## References {background-color="#FFF6DA"}
 
 1. World Health Organization / UNICEF. *Clinical Management of Acute

@@ -1,0 +1,202 @@
+---
+title: "Mental Health (Chapter 10) — Question Bank"
+format:
+  html:
+    include-after-body: ../assets/qb_test.html
+    toc: true
+    toc-depth: 2
+    page-layout: full
+---
+
+# Mental Health (Chapter 10): Question Bank
+
+Companion to Chapter 10: mental health, mental disorders, substance use, law and programmes.
+
+Descriptive questions are for written practice. MCQs are followed by a lettered
+answer key; try them before checking. The same 18 MCQs appear as interactive
+Self-Check slides in the deck(s).
+
+**Assertion–reason options:** a. Both A and R are true, and R is the correct
+explanation of A · b. Both A and R are true, but R is NOT the correct
+explanation of A · c. A is true, R is false · d. A is false, R is true.
+
+------------------------------------------------------------------------
+
+## Mental health and mental disorders
+
+*CM15 · slides and interactive versions: [open the deck](mental-health.qmd)*
+
+### Descriptive Questions
+
+**Long Essay**
+
+1. Describe the burden of mental disorders in India and the National and District Mental Health Programmes.
+
+**Short Essay**
+
+2. Describe the salient provisions of the Mental Healthcare Act, 2017.
+3. Apply the levels of prevention to alcohol dependence.
+
+**Short Notes**
+
+4. Warning signals of poor mental health
+5. Tele-MANAS
+6. Gatekeeper training for suicide prevention
+
+**Reasoning**
+
+7. Why is stigma called a barrier to the public health control of mental illness?
+
+**Case Scenario**
+
+8. A college student has stopped attending classes, sleeps poorly and speaks of life not being worth living. a. What will you do first? b. Which services can you refer to? c. How will you involve the family?
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. According to WHO, mental health is best described as:
+
+   a. The complete absence of any mental illness
+   b. A state of well-being enabling a person to cope with stress, realize their abilities, and contribute to their community
+   c. A fixed trait present from birth
+   d. Only relevant to people with a diagnosed disorder
+
+2. India's National Mental Health Programme was launched in:
+
+   a. 1946 (Bhore Committee)
+   b. 1975 (ICDS launch)
+   c. 1982
+   d. 2017 (Mental Healthcare Act)
+
+3. The District Mental Health Programme (DMHP) was first piloted in:
+
+   a. Delhi
+   b. Bellary district, Karnataka, by NIMHANS
+   c. Mumbai
+   d. Chennai
+
+4. Under Section 115 of the Mental Healthcare Act 2017, a person who
+   attempts suicide is:
+
+   a. Automatically prosecuted under the Indian Penal Code
+   b. Presumed to be under severe stress and entitled to care and rehabilitation rather than punishment
+   c. Required to pay a fine
+   d. Excluded from all future healthcare
+
+5. WHO's mhGAP addresses the global mental health treatment gap primarily
+   through:
+
+   a. Building more specialized psychiatric hospitals
+   b. Task-shifting — training non-specialist health workers to identify and manage common mental health conditions
+   c. Restricting access to mental healthcare to reduce costs
+   d. Replacing all community care with institutional care
+
+6. Under the Mental Healthcare Act, 2017, a person who attempts suicide is
+
+   a. Punishable with imprisonment
+   b. Compulsorily admitted for one year
+   c. Presumed to have severe stress and is not to be punished, and is to receive care
+   d. To be reported to a magistrate
+
+7. The toll-free number of Tele-MANAS is
+
+   a. 14416
+   b. 1075
+   c. 104
+   d. 1098
+
+8. The CAGE questionnaire is used to screen for
+
+   a. Dementia
+   b. Alcohol use problems
+   c. Depression
+   d. Anxiety
+
+9. According to the National Mental Health Survey 2015–16, the current prevalence of mental disorders among adults in India was about
+
+   a. 25%
+   b. 1%
+   c. 40%
+   d. 10.6%
+
+10. The first National Mental Health Programme of India was launched in
+
+    a. 1982
+    b. 1996
+    c. 1975
+    d. 2014
+
+11. The National Mental Health Policy of India was released in
+
+    a. 2022
+    b. 2002
+    c. 2014
+    d. 1987
+
+12. The Act that deals with the offence of possession and trafficking of narcotic drugs is the
+
+    a. Mental Healthcare Act, 2017
+    b. COTPA, 2003
+    c. Drugs and Cosmetics Act, 1940
+    d. NDPS Act, 1985
+
+13. The single most common mental disorder contributing to disability worldwide among the following is
+
+    a. Autism
+    b. Depression
+    c. Dementia
+    d. Schizophrenia
+
+14. A delusion is
+
+    a. A lack of motivation
+    b. A misinterpretation of a real stimulus
+    c. A fixed false belief not shared by the culture and not changed by evidence
+    d. A false perception without a stimulus
+
+15. The AUDIT questionnaire was developed by WHO to identify
+
+    a. Hazardous and harmful alcohol use
+    b. Cognitive impairment
+    c. Tobacco dependence
+    d. Postnatal depression
+
+**B. Multiple Correct Answer (MCMA) — select all that apply**
+
+16. Which are rights guaranteed under the Mental Healthcare Act, 2017?
+
+    a. Right to access mental healthcare
+    b. Right to be treated without consent in all cases
+    c. Right to have records published
+    d. Right to make an advance directive
+    e. Right to appoint a nominated representative
+
+17. Which are primary prevention measures in mental health?
+
+    a. Vocational rehabilitation
+    b. Life skills education in schools
+    c. Good antenatal and intranatal care
+    d. Long-term antipsychotic treatment
+    e. Iodisation of salt
+
+**C. Assertion–Reason (A-R)**
+
+18. **Assertion (A):** Task-sharing with trained non-specialists is recommended for common mental disorders. 
+    
+    **Reason (R):** There are too few psychiatrists to meet the need in most low- and middle-income countries.
+
+    a. Both A and R are true, and R is the correct explanation of A
+    b. Both A and R are true, but R is NOT the correct explanation of A
+    c. A is true, R is false
+    d. A is false, R is true
+
+### Answers
+
+**MCQs:** 1-b, 2-c, 3-b, 4-b, 5-b, 6-c, 7-a, 8-b, 9-d, 10-a, 11-c, 12-d, 13-b, 14-c, 15-a, 16-ade, 17-bce, 18-a
+
+<!-- qb-expl:start -->
+```{=html}
+<script type="application/json" id="qb-expl">{"accordingtowhomentalhealthisbestdescribedas":"WHO's definition is explicitly positive and functional, not just the absence of diagnosed illness — echoing the same logic as the WHO definition of health in Chapter 1.","indiasnationalmentalhealthprogrammewaslaunchedin":"The NMHP was officially launched in August 1982, making India one of the first major developing countries with a national-level mental health programme.","thedistrictmentalhealthprogrammedmhpwasfirstpilotedin":"The DMHP pilot ran in Bellary district, Karnataka (1985-1990), led by NIMHANS, before being formally added to the NMHP in 1996.","undersection115ofthementalhealthcareact2017apersonwhoattemptssuicideis":"Section 115 creates a legal presumption of severe stress, shifting the state's obligation from prosecution to providing care, treatment, and rehabilitation.","whosmhgapaddressestheglobalmentalhealthtreatmentgapprimarilythrough":"mhGAP's core strategy is task-shifting/sharing: equipping non-specialist health workers with standardized guides to deliver basic mental health care where psychiatrists are scarce.","underthementalhealthcareact2017apersonwhoattemptssuicideis":"Section 115 creates this presumption and places a duty on government to provide care and rehabilitation.","thetollfreenumberoftelemanasis":"Tele-MANAS, launched in October 2022, can be reached at 14416.","thecagequestionnaireisusedtoscreenfor":"CAGE asks about cutting down, annoyance, guilt and an eye-opener.","accordingtothenationalmentalhealthsurvey201516thecurrentprevalenceofmentaldisordersamongadultsinindiawasabout":"The survey found a current morbidity of 10.6% and a lifetime morbidity of 13.7% among adults.","thefirstnationalmentalhealthprogrammeofindiawaslaunchedin":"The District Mental Health Programme was added in 1996.","thenationalmentalhealthpolicyofindiawasreleasedin":"It was followed by the Mental Healthcare Act, 2017.","theactthatdealswiththeoffenceofpossessionandtraffickingofnarcoticdrugsisthe":"The Narcotic Drugs and Psychotropic Substances Act was passed in 1985.","thesinglemostcommonmentaldisordercontributingtodisabilityworldwideamongthefollowingis":"Depression is a leading cause of years lived with disability.","adelusionis":"A hallucination is a false perception without a stimulus; an illusion is a misinterpretation.","theauditquestionnairewasdevelopedbywhotoidentify":"AUDIT has ten items.","whicharerightsguaranteedunderthementalhealthcareact2017":"The Act is rights-based: access to care, advance directive, nominated representative and confidentiality.","whichareprimarypreventionmeasuresinmentalhealth":"Treatment is secondary and rehabilitation tertiary prevention.","assertionatasksharingwithtrainednonspecialistsisrecommendedforcommonmentaldisordersreasonrtherearetoofewpsychiatriststomeettheneedinmostlowandmiddleincomecountries":"WHO mhGAP is built on this reasoning."}</script>
+```
+<!-- qb-expl:end -->

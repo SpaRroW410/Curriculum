@@ -1,0 +1,237 @@
+---
+title: "Basic Biostatistics (Chapter 29) — Question Bank"
+format:
+  html:
+    include-after-body: ../assets/qb_test.html
+    toc: true
+    toc-depth: 2
+    page-layout: full
+---
+
+# Basic Biostatistics (Chapter 29): Question Bank
+
+Companion to Chapter 29: data, charts, central tendency, dispersion, sampling and tests of significance.
+
+Descriptive questions are for written practice. MCQs are followed by a lettered
+answer key; try them before checking. The same 22 MCQs appear as interactive
+Self-Check slides in the deck(s).
+
+**Assertion–reason options:** a. Both A and R are true, and R is the correct
+explanation of A · b. Both A and R are true, but R is NOT the correct
+explanation of A · c. A is true, R is false · d. A is false, R is true.
+
+------------------------------------------------------------------------
+
+## Biostatistics
+
+*CM6 · slides and interactive versions: [open the deck](biostatistics.qmd)*
+
+### Descriptive Questions
+
+**Long Essay**
+
+1. Describe the sampling methods used in health surveys with their merits and demerits.
+2. Explain tests of significance with the steps of hypothesis testing and one worked example.
+
+**Short Essay**
+
+3. Describe the normal distribution and its properties.
+4. Describe the measures of dispersion.
+
+**Short Notes**
+
+5. Standard error
+6. Confidence interval
+7. Correlation and regression
+8. Type I and type II errors
+
+**Reasoning**
+
+9. Why is the median preferred to the mean for skewed data?
+
+**Case Scenario**
+
+10. Haemoglobin in 100 women has a mean of 11 g/dL and standard deviation of 2 g/dL. a. Calculate the standard error. b. Give the 95% confidence interval of the mean. c. Which proportion lies between 7 and 15 g/dL if the distribution is normal?
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. A dataset of hospital length-of-stay (in days) contains a few very
+   long outlier admissions. Which measure of central tendency best
+   represents the "typical" stay?
+
+   a. Mean
+   b. Median
+   c. Mode
+   d. Range
+
+2. Under the 68-95-99.7 rule for a normally distributed variable,
+   approximately what proportion of values fall within ±2 standard
+   deviations of the mean?
+
+   a. 68%
+   b. 95%
+   c. 99.7%
+   d. 50%
+
+3. A researcher randomly selects entire villages for a study, including
+   every household within each selected village. This is an example of:
+
+   a. Simple random sampling
+   b. Stratified sampling
+   c. Cluster sampling
+   d. Convenience sampling
+
+4. Comparing mean fasting blood glucose in the same patients before and
+   after a 12-week diet intervention calls for which test?
+
+   a. Unpaired t-test
+   b. Paired t-test
+   c. Chi-square test
+   d. Correlation coefficient
+
+5. Testing whether vaccination status (yes/no) is associated with disease
+   occurrence (yes/no) in a group of children calls for which test?
+
+   a. Paired t-test
+   b. Chi-square test
+   c. Correlation coefficient
+   d. Standard error calculation
+
+6. In a normal distribution, the proportion of observations within mean ± 2 standard deviations is about
+
+   a. 95%
+   b. 99.7%
+   c. 68%
+   d. 50%
+
+7. A sample of 100 has a standard deviation of 20. The standard error of the mean is
+
+   a. 20
+   b. 200
+   c. 2
+   d. 0.2
+
+8. The median of the values 3, 9, 4, 12, 6 is
+
+   a. 9
+   b. 6
+   c. 4
+   d. 6.8
+
+9. A type I error is
+
+   a. Choosing the wrong test
+   b. A recording mistake
+   c. Accepting a null hypothesis that is false
+   d. Rejecting a null hypothesis that is true
+
+10. The appropriate test to compare mean blood pressure in the same patients before and after treatment is
+
+    a. Chi-square test
+    b. Paired t-test
+    c. Pearson correlation
+    d. Unpaired t-test
+
+11. The diagram best suited to show the frequency distribution of a continuous variable is a
+
+    a. Histogram
+    b. Simple bar chart
+    c. Pictogram
+    d. Pie chart
+
+12. The most appropriate measure of central tendency for blood group data is the
+
+    a. Mean
+    b. Geometric mean
+    c. Median
+    d. Mode
+
+13. Which of the following is a continuous variable?
+
+    a. Number of children
+    b. Number of beds
+    c. Height
+    d. Blood group
+
+14. The range of values of the correlation coefficient r is
+
+    a. -100 to +100
+    b. 0 to 100
+    c. -1 to +1
+    d. 0 to 1
+
+15. A p value of 0.03 at a significance level of 0.05 means that
+
+    a. The result is due to bias
+    b. The null hypothesis is rejected
+    c. The null hypothesis is proved true
+    d. The sample is too small
+
+16. The degrees of freedom for a chi-square test on a 2 × 2 table are
+
+    a. 3
+    b. 2
+    c. 4
+    d. 1
+
+17. Increasing the sample size will ordinarily
+
+    a. Reduce the standard error
+    b. Remove all bias
+    c. Increase the standard deviation of the population
+    d. Increase the standard error
+
+18. The sampling method in which villages are selected and then all households in them are studied is
+
+    a. Stratified sampling
+    b. Systematic sampling
+    c. Quota sampling
+    d. Cluster sampling
+
+19. The coefficient of variation is
+
+    a. Mean divided by standard deviation
+    b. Range divided by two
+    c. Standard deviation divided by mean, times 100
+    d. Variance times mean
+
+**B. Multiple Correct Answer (MCMA) — select all that apply**
+
+20. Which are probability sampling methods?
+
+    a. Simple random sampling
+    b. Systematic sampling
+    c. Stratified sampling
+    d. Cluster sampling
+    e. Convenience sampling
+
+21. Which charts are used for qualitative or discrete data?
+
+    a. Pictogram
+    b. Frequency polygon
+    c. Bar chart
+    d. Pie chart
+    e. Histogram
+
+**C. Assertion–Reason (A-R)**
+
+22. **Assertion (A):** The chi-square test can be used to compare proportions between two groups. 
+    
+    **Reason (R):** It compares observed frequencies with the frequencies expected under the null hypothesis.
+
+    a. Both A and R are true, and R is the correct explanation of A
+    b. Both A and R are true, but R is NOT the correct explanation of A
+    c. A is true, R is false
+    d. A is false, R is true
+
+### Answers
+
+**MCQs:** 1-b, 2-b, 3-c, 4-b, 5-b, 6-a, 7-c, 8-b, 9-d, 10-b, 11-a, 12-d, 13-c, 14-c, 15-b, 16-d, 17-a, 18-d, 19-c, 20-abcd, 21-acd, 22-a
+
+<!-- qb-expl:start -->
+```{=html}
+<script type="application/json" id="qb-expl">{"adatasetofhospitallengthofstayindayscontainsafewverylongoutlieradmissionswhichmeasureofcentraltendencybestrepresentsthetypicalstay":"The median is not affected by extreme outliers, making it the better choice for skewed data like length-of-stay, where a few very long admissions would pull the mean upward.","underthe6895997ruleforanormallydistributedvariableapproximatelywhatproportionofvaluesfallwithin2standarddeviationsofthemean":"Approximately 95% of values in a normal distribution fall within plus-or-minus 2 standard deviations of the mean, with 99.7% falling within plus-or-minus 3 SD.","aresearcherrandomlyselectsentirevillagesforastudyincludingeveryhouseholdwithineachselectedvillagethisisanexampleof":"Cluster sampling randomly selects naturally occurring groups (like villages) and includes every unit within each selected cluster, rather than sampling individuals directly from the whole population.","comparingmeanfastingbloodglucoseinthesamepatientsbeforeandaftera12weekdietinterventioncallsforwhichtest":"A paired t-test is used when the same subjects are measured twice (before and after), since it accounts for the natural correlation between each person's two measurements.","testingwhethervaccinationstatusyesnoisassociatedwithdiseaseoccurrenceyesnoinagroupofchildrencallsforwhichtest":"Chi-square is the appropriate test for categorical data such as vaccination status and disease occurrence, both expressed as counts/frequencies across categories rather than as a continuous measured scale.","inanormaldistributiontheproportionofobservationswithinmean2standarddeviationsisabout":"Mean ± 1 SD covers about 68% and ± 3 SD about 99.7%.","asampleof100hasastandarddeviationof20thestandarderrorofthemeanis":"SE = SD divided by the square root of n = 20/10 = 2.","themedianofthevalues394126is":"Ordered values are 3, 4, 6, 9, 12; the middle one is 6.","atypeierroris":"Its probability is alpha; a type II error has probability beta.","theappropriatetesttocomparemeanbloodpressureinthesamepatientsbeforeandaftertreatmentis":"Each patient serves as their own control.","thediagrambestsuitedtoshowthefrequencydistributionofacontinuousvariableisa":"Histogram bars touch because the variable is continuous.","themostappropriatemeasureofcentraltendencyforbloodgroupdataisthe":"Nominal data allow only counting.","whichofthefollowingisacontinuousvariable":"Continuous variables can take any value in a range.","therangeofvaluesofthecorrelationcoefficientris":"Zero means no linear association.","apvalueof003atasignificancelevelof005meansthat":"A p value below the chosen level is taken as statistically significant.","thedegreesoffreedomforachisquaretestona22tableare":"Degrees of freedom = (rows - 1) × (columns - 1).","increasingthesamplesizewillordinarily":"Sample size reduces random error, not bias.","thesamplingmethodinwhichvillagesareselectedandthenallhouseholdsinthemarestudiedis":"It is convenient but has a design effect.","thecoefficientofvariationis":"It compares variability of measures with different units.","whichareprobabilitysamplingmethods":"Convenience and quota samples are non-probability methods.","whichchartsareusedforqualitativeordiscretedata":"Histograms and frequency polygons are for continuous data.","assertionathechisquaretestcanbeusedtocompareproportionsbetweentwogroupsreasonritcomparesobservedfrequencieswiththefrequenciesexpectedunderthenullhypothesis":"Large differences between observed and expected counts give a large chi-square."}</script>
+```
+<!-- qb-expl:end -->

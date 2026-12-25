@@ -1,0 +1,192 @@
+---
+title: "Millennium and Sustainable Development Goals (Chapter 12) — Question Bank"
+format:
+  html:
+    include-after-body: ../assets/qb_test.html
+    toc: true
+    toc-depth: 2
+    page-layout: full
+---
+
+# Millennium and Sustainable Development Goals (Chapter 12): Question Bank
+
+Companion to Chapter 12: the MDGs, the SDGs and India's progress.
+
+Descriptive questions are for written practice. MCQs are followed by a lettered
+answer key; try them before checking. The same 18 MCQs appear as interactive
+Self-Check slides in the deck(s).
+
+**Assertion–reason options:** a. Both A and R are true, and R is the correct
+explanation of A · b. Both A and R are true, but R is NOT the correct
+explanation of A · c. A is true, R is false · d. A is false, R is true.
+
+------------------------------------------------------------------------
+
+## From MDGs to SDGs
+
+*CM1 / CM17 · slides and interactive versions: [open the deck](mdg-sdg.qmd)*
+
+### Descriptive Questions
+
+**Long Essay**
+
+1. Describe the Sustainable Development Goals with special reference to Goal 3 and its targets.
+
+**Short Essay**
+
+2. Compare the Millennium Development Goals with the Sustainable Development Goals.
+
+**Short Notes**
+
+3. Health-related SDG targets outside Goal 3
+4. NITI Aayog SDG India Index
+
+**Reasoning**
+
+5. Why are the SDGs described as universal and indivisible?
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. Which THREE of the eight MDGs were explicitly health-focused?
+
+   a. Goals 1, 2, 3
+   b. Goals 4, 5, 6
+   c. Goals 6, 7, 8
+   d. All eight goals equally
+
+2. The MDG target for child mortality (Goal 4) was to:
+
+   a. Eliminate all child deaths by 2015
+   b. Reduce the under-five mortality rate by two-thirds between 1990 and 2015
+   c. Halve maternal mortality
+   d. Achieve universal childhood vaccination
+
+3. Compared to the MDGs, the SDGs are distinguished by being:
+
+   a. Narrower and only for high-income countries
+   b. Broader in scope and universally applicable to all countries
+   c. Focused only on non-communicable disease
+   d. A replacement for the WHO Constitution
+
+4. Under SDG 3, the target for global maternal mortality ratio by 2030 is:
+
+   a. Below 200 per 100,000 live births
+   b. Below 70 per 100,000 live births
+   c. Below 12 per 100,000 live births
+   d. Zero maternal deaths worldwide
+
+5. A commonly cited criticism of the SDG framework, compared to the MDGs,
+   is that it:
+
+   a. Ignores non-communicable disease entirely
+   b. Is so broad (17 goals, 169 targets) that it risks being harder to focus on and measure
+   c. Applies only to developing countries
+   d. Was developed without any public consultation
+
+6. Which SDG most directly underlies the faeco-oral disease control
+   measures covered in the Communicable Diseases chapter?
+
+   a. SDG 4 (Quality Education)
+   b. SDG 6 (Clean Water and Sanitation)
+   c. SDG 13 (Climate Action)
+   d. SDG 1 (No Poverty)
+
+7. The SDG target for the global maternal mortality ratio by 2030 is less than
+
+   a. 70 per 100,000 live births
+   b. 100 per 100,000 live births
+   c. 140 per 100,000 live births
+   d. 25 per 100,000 live births
+
+8. The SDG target for neonatal mortality by 2030 is at least as low as
+
+   a. 5 per 1000 live births
+   b. 12 per 1000 live births
+   c. 25 per 1000 live births
+   d. 30 per 1000 live births
+
+9. India's maternal mortality ratio for 2022–24, as reported by the Sample Registration System, was
+
+   a. 45 per 100,000 live births
+   b. 130 per 100,000 live births
+   c. 167 per 100,000 live births
+   d. 87 per 100,000 live births
+
+10. The number of targets in the 2030 Agenda for Sustainable Development is
+
+    a. 232
+    b. 48
+    c. 169
+    d. 100
+
+11. The Millennium Development Goals were to be achieved by
+
+    a. 2020
+    b. 2015
+    c. 2000
+    d. 2030
+
+12. The Sustainable Development Goals came into effect on
+
+    a. 1 January 2016
+    b. 1 April 2020
+    c. 7 April 2015
+    d. 1 January 2000
+
+13. The SDG target date for ending the epidemics of AIDS, tuberculosis and malaria is
+
+    a. 2025
+    b. 2035
+    c. 2050
+    d. 2030
+
+14. Target 3.8 of the SDGs concerns
+
+    a. Tobacco control
+    b. Pollution deaths
+    c. Universal health coverage
+    d. Road traffic deaths
+
+15. Universal health coverage has how many dimensions in the WHO cube?
+
+    a. Three
+    b. Four
+    c. Six
+    d. Two
+
+16. Which SDG is about clean water and sanitation?
+
+    a. Goal 2
+    b. Goal 11
+    c. Goal 6
+    d. Goal 5
+
+**B. Multiple Correct Answer (MCMA) — select all that apply**
+
+17. Which of the following were Millennium Development Goals?
+
+    a. Combat HIV/AIDS, malaria and other diseases
+    b. Climate action
+    c. Reduce inequality within and among countries
+    d. Reduce child mortality
+    e. Improve maternal health
+
+18. Which are targets under SDG 3?
+
+    a. Protect life below water
+    b. Strengthen implementation of the WHO Framework Convention on Tobacco Control
+    c. Halve deaths and injuries from road traffic accidents
+    d. Ensure universal access to sexual and reproductive health care services
+    e. End poverty in all its forms everywhere
+
+### Answers
+
+**MCQs:** 1-b, 2-b, 3-b, 4-b, 5-b, 6-b, 7-a, 8-b, 9-d, 10-c, 11-b, 12-a, 13-d, 14-c, 15-a, 16-c, 17-ade, 18-bcd
+
+<!-- qb-expl:start -->
+```{=html}
+<script type="application/json" id="qb-expl">{"whichthreeoftheeightmdgswereexplicitlyhealthfocused":"Goal 4 (reduce child mortality), Goal 5 (improve maternal health), and Goal 6 (combat HIV/AIDS, malaria and other diseases) were the three explicitly health-focused MDGs.","themdgtargetforchildmortalitygoal4wasto":"MDG Target 4A specifically called for a two-thirds reduction in the under-five mortality rate, from a 1990 baseline, by 2015.","comparedtothemdgsthesdgsaredistinguishedbybeing":"The SDGs comprise 17 goals/169 targets and, unlike the MDGs, apply universally to all UN member states rather than primarily developing countries.","undersdg3thetargetforglobalmaternalmortalityratioby2030is":"SDG 3 targets reducing the global maternal mortality ratio to less than 70 per 100,000 live births by 2030.","acommonlycitedcriticismofthesdgframeworkcomparedtothemdgsisthatit":"The SDGs' comprehensiveness is frequently criticized as overreach, diffusing focus and measurability compared to the MDGs' narrower, more trackable set of goals.","whichsdgmostdirectlyunderliesthefaecooraldiseasecontrolmeasurescoveredinthecommunicablediseaseschapter":"Safe water and sanitation (SDG 6) are the structural basis for interrupting faeco-oral transmission, directly underlying disease-control measures covered for typhoid, cholera, and hepatitis A/E.","thesdgtargetfortheglobalmaternalmortalityratioby2030islessthan":"SDG 3.1.","thesdgtargetforneonatalmortalityby2030isatleastaslowas":"SDG 3.2 asks for neonatal mortality of 12 or lower and under-five mortality of 25 or lower.","indiasmaternalmortalityratiofor202224asreportedbythesampleregistrationsystemwas":"It fell from 88 in 2021–23; the SDG target of below 70 is not yet met.","thenumberoftargetsinthe2030agendaforsustainabledevelopmentis":"There are 17 goals and 169 targets; 232 was the original number of indicators.","themillenniumdevelopmentgoalsweretobeachievedby":"They were adopted in 2000 with 1990 as the baseline.","thesustainabledevelopmentgoalscameintoeffecton":"The UN General Assembly adopted the agenda in September 2015.","thesdgtargetdateforendingtheepidemicsofaidstuberculosisandmalariais":"This is target 3.3.","target38ofthesdgsconcerns":"Road traffic deaths are 3.6 and pollution 3.9.","universalhealthcoveragehashowmanydimensionsinthewhocube":"Population covered, services covered and the share of costs covered.","whichsdgisaboutcleanwaterandsanitation":"Goal 2 is zero hunger, 5 gender equality and 11 sustainable cities.","whichofthefollowingweremillenniumdevelopmentgoals":"The last two are SDGs 10 and 13.","whicharetargetsundersdg3":"The last two are Goals 1 and 14."}</script>
+```
+<!-- qb-expl:end -->

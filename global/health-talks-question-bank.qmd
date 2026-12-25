@@ -1,0 +1,158 @@
+---
+title: "Health Talks and Community IEC (Chapter 28) — Question Bank"
+format:
+  html:
+    include-after-body: ../assets/qb_test.html
+    toc: true
+    toc-depth: 2
+    page-layout: full
+---
+
+# Health Talks and Community IEC (Chapter 28): Question Bank
+
+Companion to Chapter 28: planning and delivering health talks, menstrual hygiene, stigma and referral.
+
+Descriptive questions are for written practice. MCQs are followed by a lettered
+answer key; try them before checking. The same 13 MCQs appear as interactive
+Self-Check slides in the deck(s).
+
+**Assertion–reason options:** a. Both A and R are true, and R is the correct
+explanation of A · b. Both A and R are true, but R is NOT the correct
+explanation of A · c. A is true, R is false · d. A is false, R is true.
+
+------------------------------------------------------------------------
+
+## Health talks and IEC
+
+*CM4 · slides and interactive versions: [open the deck](health-talks.qmd)*
+
+### Descriptive Questions
+
+**Long Essay**
+
+1. Plan a health talk for adolescent girls on menstrual hygiene, including objectives, content, aids and evaluation.
+
+**Short Essay**
+
+2. Describe the steps in planning a health talk.
+
+**Short Notes**
+
+3. IEC material design
+4. Menstrual Hygiene Scheme
+
+**Reasoning**
+
+5. Why should every health talk include warning signs and where to seek care?
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. When planning a health talk, why is "myth vs. fact" framing generally
+   more effective than simply stating correct information?
+
+   a. It takes less time to deliver
+   b. It directly addresses what the audience already (mis)believes, rather than assuming a blank slate
+   c. It avoids the need for visual aids
+   d. It requires no needs assessment beforehand
+
+2. Cloth rags are considered a higher-risk menstrual hygiene option
+   primarily because:
+
+   a. They are more expensive than sanitary pads
+   b. Damp, poorly dried cloth allows bacterial and fungal growth, raising infection risk
+   c. They cannot be reused
+   d. They are not available in rural areas
+
+3. Effective stigma reduction around a topic like menstrual hygiene
+   requires action at which level(s)?
+
+   a. Individual level only
+   b. Family level only
+   c. School/institutional level only
+   d. Individual, family, and institutional levels together
+
+4. A well-written learning objective for a health talk should be
+
+   a. The same for every audience
+   b. Specific, measurable and time-bound
+   c. Stated as what the speaker will say
+   d. Broad and open-ended
+
+5. The best first step before preparing a health talk is to
+
+   a. Book a hall
+   b. Write the full speech
+   c. Find out what the audience already knows and needs
+   d. Print posters
+
+6. A sanitary pad that is not changed should ordinarily be replaced at least every
+
+   a. 48 hours
+   b. Once a week
+   c. 24 hours
+   d. 4 to 6 hours
+
+7. A health talk for a village audience should ideally last about
+
+   a. 15 to 20 minutes
+   b. 1 minute
+   c. 2 hours
+   d. A full day
+
+8. The most suitable way to check whether a health talk was understood is
+
+   a. Noting the speaker's confidence
+   b. Asking participants to explain or demonstrate the message
+   c. Counting the chairs
+   d. Printing more copies
+
+9. Menarche in Indian girls usually occurs between
+
+   a. 5 and 7 years
+   b. 18 and 21 years
+   c. 25 and 30 years
+   d. 11 and 15 years
+
+10. Stigma around a disease is best reduced at community level by
+
+    a. Avoiding any discussion
+    b. Publishing their names
+    c. Accurate information, contact with affected persons and involving local leaders
+    d. Isolating the patients
+
+11. A poster is most effective when it
+
+    a. Carries one clear message readable at a glance
+    b. Has no pictures
+    c. Uses very small print
+    d. Contains long paragraphs
+
+**B. Multiple Correct Answer (MCMA) — select all that apply**
+
+12. Which are good practices in giving a health talk?
+
+    a. Avoid questions
+    b. Keep to two or three key messages
+    c. Use the local language
+    d. Use medical jargon to build credibility
+    e. Ask the audience to repeat the message back
+
+13. Which are warning signs related to menstruation that need referral?
+
+    a. Absence of periods by 16 years of age
+    b. A cycle of 28 days
+    c. Severe pain not relieved by usual measures
+    d. Very heavy bleeding causing weakness
+    e. Mild discomfort on the first day
+
+### Answers
+
+**MCQs:** 1-b, 2-b, 3-d, 4-b, 5-c, 6-d, 7-a, 8-b, 9-d, 10-c, 11-a, 12-bce, 13-acd
+
+<!-- qb-expl:start -->
+```{=html}
+<script type="application/json" id="qb-expl">{"whenplanningahealthtalkwhyismythvsfactframinggenerallymoreeffectivethansimplystatingcorrectinformation":"Myth-busting works because it engages with the audience's actual existing beliefs rather than presenting information as if the audience has no prior (possibly incorrect) ideas — this makes the correction more memorable and more likely to actually change behavior.","clothragsareconsideredahigherriskmenstrualhygieneoptionprimarilybecause":"The core safety concern with cloth rags is that inadequately dried cloth stays damp, allowing bacteria and fungi to multiply, which can cause infections including UTIs — this is a genuine hygiene/safety issue, not merely a preference.","effectivestigmareductionaroundatopiclikemenstrualhygienerequiresactionatwhichlevels":"Stigma reduction requires action at all three levels together — individual reassurance alone does little if institutional facilities are absent or family attitudes remain unchanged; the intervention must match wherever the actual barrier sits.","awellwrittenlearningobjectiveforahealthtalkshouldbe":"Objectives state what the audience will know or do by the end.","thebestfirststepbeforepreparingahealthtalkisto":"Needs assessment decides content, language and method.","asanitarypadthatisnotchangedshouldordinarilybereplacedatleastevery":"Regular changing reduces odour, irritation and infection.","ahealthtalkforavillageaudienceshouldideallylastabout":"Attention falls with long talks.","themostsuitablewaytocheckwhetherahealthtalkwasunderstoodis":"This is the teach-back method.","menarcheinindiangirlsusuallyoccursbetween":"Education should start before menarche.","stigmaaroundadiseaseisbestreducedatcommunitylevelby":"Contact and information together work best.","aposterismosteffectivewhenit":"Posters reinforce, they do not replace talks.","whicharegoodpracticesingivingahealthtalk":"Simple language, few messages and checking understanding improve recall.","whicharewarningsignsrelatedtomenstruationthatneedreferral":"These may indicate anaemia or other disorders."}</script>
+```
+<!-- qb-expl:end -->

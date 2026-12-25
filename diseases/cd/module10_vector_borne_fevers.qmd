@@ -285,6 +285,44 @@ which disease?
 
 ---
 
+<!-- qb-new:start -->
+
+## Self-Check: Question 6 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 6
+
+The Breteau index is the number of
+
+- [Containers positive for Aedes larvae per 100 houses inspected]{.correct data-explanation="The house index and container index measure the other two."}
+- Containers positive per 100 containers inspected
+- Houses positive per 100 houses inspected
+- Adult mosquitoes per house per hour
+:::
+
+---
+
+## Self-Check: Question 7 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 7
+
+Japanese encephalitis virus is maintained in nature mainly through a cycle involving
+
+- Sandflies and dogs
+- Ticks and monkeys
+- Aedes mosquitoes and humans only
+- [Culex mosquitoes, wading birds and pigs]{.correct data-explanation="Pigs are amplifying hosts and humans are dead-end hosts."}
+:::
+
+---
+
+<!-- qb-new:end -->
+
 ## References {background-color="#FFF6DA"}
 
 1. National Centre for Vector Borne Diseases Control (NCVBDC),

@@ -1,0 +1,61 @@
+%out diseases/cd-question-bank.qmd
+%title Selected Communicable Diseases (Chapter 6 modules)
+%intro Companion to the 13 disease modules of Chapter 6. General CM7 infectious disease epidemiology is in the Epidemiology bank.
+## Module 1: Malaria | diseases/cd/module1_malaria.qmd | CM8
+LE: Describe the epidemiology of malaria and the strategy for its elimination in India.
+SN: Annual parasite incidence
+S: Annual parasite incidence (API) is calculated as | Confirmed malaria cases in a year per 1000 population under surveillance | Positive slides per 100 slides examined | Malaria deaths per 1000 cases | Vector mosquitoes per man-hour | Positive slides per 100 examined is the slide positivity rate.
+S: India's National Framework for Malaria Elimination aims to eliminate malaria by | 2030 | 2025 | 2027 | 2035 | The framework (2016–2030) targets zero indigenous cases by 2027 and elimination certification by 2030.
+## Module 2: Typhoid and cholera | diseases/cd/module2_typhoid_cholera.qmd | CM8
+SE: Compare the control measures for typhoid fever and cholera.
+R: Why is mass chemoprophylaxis not recommended to control cholera?
+S: The most sensitive method to confirm typhoid fever in the first week of illness among the following is | Blood culture | Widal test | Stool culture | Urine culture | Blood culture yield is highest in the first week; stool and urine cultures become positive later.
+S: The single most important step in treating a patient with cholera is | Prompt replacement of fluid and electrolytes | Cholera vaccine | Antimotility drugs | Fasting until diarrhoea stops | Death is from dehydration, so rehydration comes first; antibiotics only shorten illness.
+## Module 3: Viral hepatitis | diseases/cd/module3_viral_hepatitis.qmd | CM8
+SN: National Viral Hepatitis Control Programme
+S: The birth dose of hepatitis B vaccine under the Universal Immunisation Programme should ideally be given within | 24 hours of birth | 7 days of birth | 6 weeks of birth | 14 weeks of birth | The birth dose prevents perinatal transmission and is most effective within 24 hours.
+S: Hepatitis E infection carries a particularly high case fatality in | Pregnant women in the third trimester | Young children | Adult men | Persons vaccinated against hepatitis A | Fulminant hepatic failure is much more frequent in late pregnancy.
+## Module 4: Poliomyelitis | diseases/cd/module4_poliomyelitis.qmd | CM8
+SN: Acute flaccid paralysis surveillance
+S: India was certified polio-free by the WHO South-East Asia Region in | 2014 | 2011 | 2012 | 2016 | The last wild poliovirus case was in January 2011 and the Region was certified in March 2014.
+S: Surveillance is considered adequately sensitive when the non-polio AFP rate is at least | 1 per 100,000 children under 15 years | 1 per 1000 children under 5 years | 1 per million population | 10 per 100,000 adults | The global minimum is 1 per 100,000 aged under 15; India and other countries aim higher, usually 2 or more.
+## Module 5: Food poisoning and diarrhoea | diseases/cd/module5_food_poisoning.qmd | CM8
+SE: How will you investigate an outbreak of food poisoning after a wedding feast?
+SN: Zinc in acute diarrhoea
+S: The total osmolarity of the WHO reduced-osmolarity oral rehydration solution is | 245 mOsm/L | 311 mOsm/L | 200 mOsm/L | 290 mOsm/L | The reduced-osmolarity formula contains 75 mEq/L sodium and 75 mmol/L glucose, total 245 mOsm/L.
+S: Vomiting that begins 1 to 6 hours after a meal most strongly suggests | Staphylococcal enterotoxin | Salmonella infection | Vibrio cholerae | Hepatitis A | A preformed toxin causes a very short incubation period.
+## Module 6: Hospital-acquired infections | diseases/cd/module6_hospital_acquired_infections.qmd | CM8
+SE: Describe the standard precautions and the role of the hospital infection control committee.
+SN: Five moments of hand hygiene
+S: The single most effective measure to prevent hospital-acquired infections is | Hand hygiene | Fumigation of wards | Prophylactic antibiotics for all patients | Daily swab cultures of staff | Hands of health workers are the commonest route of transmission.
+S: A needle-stick injury from an HIV-positive source requires post-exposure prophylaxis to be started preferably within | 2 hours and not later than 72 hours | 7 days | 15 days | 6 weeks | PEP is most effective when started early and is generally not recommended after 72 hours.
+## Module 7: Tuberculosis | diseases/cd/module7_tuberculosis.qmd | CM8
+LE: Describe the epidemiology of tuberculosis and the National TB Elimination Programme.
+SN: Nikshay Poshan Yojana
+S: The preferred initial diagnostic test for tuberculosis under the National TB Elimination Programme, where available, is | A rapid molecular (NAAT) test | Tuberculin skin test | Erythrocyte sedimentation rate | Serological antibody test | NAAT detects M. tuberculosis and rifampicin resistance; serological tests are banned for TB diagnosis in India.
+S: The daily regimen for new drug-sensitive pulmonary tuberculosis under the programme is | 2 months HRZE followed by 4 months HRE | 2 months HRZ followed by 4 months HR with streptomycin | 6 months of HZ | 3 months HRZE followed by 3 months HE | India continues ethambutol in the continuation phase.
+## Module 8: HIV/AIDS and STIs | diseases/cd/module8_hiv_stis.qmd | CM8
+SE: Describe the syndromic management of sexually transmitted infections.
+SN: 95-95-95 targets
+S: The "95-95-95" targets refer to the percentage of people who | Know their HIV status, are on antiretroviral therapy if diagnosed, and are virally suppressed if on therapy | Use condoms, are tested and are counselled | Are vaccinated, screened and treated | Are pregnant women, infants and partners tested | UNAIDS set 95-95-95 as the 2025 targets on the way to ending AIDS as a public health threat by 2030.
+S: In syndromic management in India, the yellow STI/RTI drug kit is mainly used for | Lower abdominal pain in women | Urethral discharge | Vaginal discharge due to vaginitis | Genital herpes | Kit 6 (yellow) is used for lower abdominal pain or pelvic inflammatory disease.
+## Module 9: Leprosy | diseases/cd/module9_leprosy.qmd | CM8
+SN: Post-exposure prophylaxis for leprosy contacts
+S: Under the current national guideline, post-exposure prophylaxis for eligible contacts of a leprosy patient is | A single dose of rifampicin | Daily dapsone for 6 months | BCG and clofazimine | Weekly ofloxacin | Single-dose rifampicin is given to eligible contacts after excluding leprosy and tuberculosis.
+S: Elimination of leprosy as a public health problem is defined as a prevalence of less than | 1 case per 10,000 population | 1 case per 1000 population | 1 case per 100,000 population | 5 cases per 10,000 population | India reached this level nationally in December 2005.
+## Module 10: Vector-borne viral fevers | diseases/cd/module10_vector_borne_fevers.qmd | CM8
+SN: Aedes larval indices
+S: The Breteau index is the number of | Containers positive for Aedes larvae per 100 houses inspected | Houses positive per 100 houses inspected | Adult mosquitoes per house per hour | Containers positive per 100 containers inspected | The house index and container index measure the other two.
+S: Japanese encephalitis virus is maintained in nature mainly through a cycle involving | Culex mosquitoes, wading birds and pigs | Aedes mosquitoes and humans only | Sandflies and dogs | Ticks and monkeys | Pigs are amplifying hosts and humans are dead-end hosts.
+## Module 11: Rabies and zoonoses | diseases/cd/module11_rabies_zoonoses.qmd | CM8
+SE: Describe the post-exposure management of an animal bite.
+S: The updated Thai Red Cross intradermal schedule for rabies post-exposure prophylaxis used in India is given on days | 0, 3, 7 and 28 | 0, 7 and 21 | 0, 3, 7, 14, 28 and 90 | 0, 14 and 28 | Two sites are injected with 0.1 mL on each of the four days.
+S: A single transdermal bite with bleeding from a dog is classified as exposure | Category III | Category I | Category II | Category IV | Category III needs wound washing, vaccine and rabies immunoglobulin.
+## Module 12: Filariasis and kala-azar | diseases/cd/module12_filaria_kalaazar.qmd | CM8
+SN: Mass drug administration with IDA
+S: The triple-drug regimen (IDA) for lymphatic filariasis consists of | Ivermectin, diethylcarbamazine and albendazole | Ivermectin, doxycycline and praziquantel | Itraconazole, DEC and albendazole | Ivermectin, dapsone and azithromycin | IDA clears microfilariae faster than the two-drug regimen.
+S: The vector of kala-azar in India is | Phlebotomus argentipes | Culex quinquefasciatus | Anopheles culicifacies | Aedes aegypti | The sandfly Phlebotomus argentipes breeds in cracks of mud walls and cattle sheds.
+## Module 13: Other vaccine-preventable infections | diseases/cd/module13_other_infections.qmd | CM8
+SN: Elimination of maternal and neonatal tetanus
+S: Under the Universal Immunisation Programme, the Td vaccine given to pregnant women protects against | Tetanus and diphtheria | Tetanus and typhoid | Diphtheria and tuberculosis | Tetanus and pertussis | Td replaced tetanus toxoid to maintain protection against diphtheria as well.
+S: A child with measles should receive, as part of case management, | Vitamin A supplementation | Aciclovir | Routine corticosteroids | Iron therapy during fever | Vitamin A reduces complications and deaths in measles.

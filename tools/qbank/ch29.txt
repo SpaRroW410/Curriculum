@@ -1,0 +1,31 @@
+%out foundations/biostatistics-question-bank.qmd
+%title Basic Biostatistics (Chapter 29)
+%intro Companion to Chapter 29: data, charts, central tendency, dispersion, sampling and tests of significance.
+## Biostatistics | foundations/biostatistics.qmd | CM6
+LE: Describe the sampling methods used in health surveys with their merits and demerits.
+LE: Explain tests of significance with the steps of hypothesis testing and one worked example.
+SE: Describe the normal distribution and its properties.
+SE: Describe the measures of dispersion.
+SN: Standard error
+SN: Confidence interval
+SN: Correlation and regression
+SN: Type I and type II errors
+R: Why is the median preferred to the mean for skewed data?
+CS: Haemoglobin in 100 women has a mean of 11 g/dL and standard deviation of 2 g/dL. a. Calculate the standard error. b. Give the 95% confidence interval of the mean. c. Which proportion lies between 7 and 15 g/dL if the distribution is normal?
+S: In a normal distribution, the proportion of observations within mean ± 2 standard deviations is about | 95% | 68% | 99.7% | 50% | Mean ± 1 SD covers about 68% and ± 3 SD about 99.7%.
+S: A sample of 100 has a standard deviation of 20. The standard error of the mean is | 2 | 0.2 | 20 | 200 | SE = SD divided by the square root of n = 20/10 = 2.
+S: The median of the values 3, 9, 4, 12, 6 is | 6 | 4 | 6.8 | 9 | Ordered values are 3, 4, 6, 9, 12; the middle one is 6.
+S: A type I error is | Rejecting a null hypothesis that is true | Accepting a null hypothesis that is false | Choosing the wrong test | A recording mistake | Its probability is alpha; a type II error has probability beta.
+S: The appropriate test to compare mean blood pressure in the same patients before and after treatment is | Paired t-test | Unpaired t-test | Chi-square test | Pearson correlation | Each patient serves as their own control.
+S: The diagram best suited to show the frequency distribution of a continuous variable is a | Histogram | Pie chart | Simple bar chart | Pictogram | Histogram bars touch because the variable is continuous.
+M: Which are probability sampling methods? | *Simple random sampling | *Systematic sampling | *Stratified sampling | *Cluster sampling | Convenience sampling | Convenience and quota samples are non-probability methods.
+A: The chi-square test can be used to compare proportions between two groups. | It compares observed frequencies with the frequencies expected under the null hypothesis. | a | Large differences between observed and expected counts give a large chi-square.
+S: The most appropriate measure of central tendency for blood group data is the | Mode | Mean | Median | Geometric mean | Nominal data allow only counting.
+S: Which of the following is a continuous variable? | Height | Number of children | Number of beds | Blood group | Continuous variables can take any value in a range.
+S: The range of values of the correlation coefficient r is | -1 to +1 | 0 to 1 | 0 to 100 | -100 to +100 | Zero means no linear association.
+S: A p value of 0.03 at a significance level of 0.05 means that | The null hypothesis is rejected | The null hypothesis is proved true | The result is due to bias | The sample is too small | A p value below the chosen level is taken as statistically significant.
+S: The degrees of freedom for a chi-square test on a 2 × 2 table are | 1 | 2 | 3 | 4 | Degrees of freedom = (rows - 1) × (columns - 1).
+S: Increasing the sample size will ordinarily | Reduce the standard error | Increase the standard error | Increase the standard deviation of the population | Remove all bias | Sample size reduces random error, not bias.
+S: The sampling method in which villages are selected and then all households in them are studied is | Cluster sampling | Stratified sampling | Systematic sampling | Quota sampling | It is convenient but has a design effect.
+S: The coefficient of variation is | Standard deviation divided by mean, times 100 | Mean divided by standard deviation | Variance times mean | Range divided by two | It compares variability of measures with different units.
+M: Which charts are used for qualitative or discrete data? | *Bar chart | *Pie chart | *Pictogram | Histogram | Frequency polygon | Histograms and frequency polygons are for continuous data.

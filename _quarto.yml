@@ -95,6 +95,8 @@ website:
                 href: diseases/cd/module13_other_infections.qmd
               - text: "Question Bank (Epidemiology)"
                 href: foundations/epidemiology-question-bank.qmd
+              - text: "Question Bank (Disease Modules)"
+                href: diseases/cd-question-bank.qmd
           - section: "7. Epidemiology of Chronic Non-Communicable Diseases (CM8)"
             href: diseases/ncd.qmd
             contents:
@@ -114,24 +116,50 @@ website:
                 href: diseases/ncd/module6_injuries.qmd
               - text: "Module 7: Other Significant NCDs"
                 href: diseases/ncd/module7_other_ncds.qmd
-          - text: "8. Essential Medicines and Counterfeit Medicines (CM19)"
+              - text: "Question Bank"
+                href: diseases/ncd-question-bank.qmd
+          - section: "8. Essential Medicines and Counterfeit Medicines (CM19)"
             href: diseases/essential-medicines.qmd
-          - text: "9. Nutrition and Health (CM5)"
+            contents:
+              - text: "Question Bank"
+                href: diseases/essential-medicines-question-bank.qmd
+          - section: "9. Nutrition and Health (CM5)"
             href: diseases/nutrition.qmd
-          - text: "10. Mental Health (CM15)"
+            contents:
+              - text: "Question Bank"
+                href: diseases/nutrition-question-bank.qmd
+          - section: "10. Mental Health (CM15)"
             href: diseases/mental-health.qmd
+            contents:
+              - text: "Question Bank"
+                href: diseases/mental-health-question-bank.qmd
       - section: "C. Health Programs & Populations"
         contents:
-          - text: "11. Health Programmes in India"
+          - section: "11. Health Programmes in India"
             href: programs/health-programmes.qmd
-          - text: "12. Millennium Development Goals to SDGs (CM1/CM17)"
+            contents:
+              - text: "Question Bank"
+                href: programs/health-programmes-question-bank.qmd
+          - section: "12. Millennium Development Goals to SDGs (CM1/CM17)"
             href: programs/mdg-sdg.qmd
-          - text: "13. Demography and Family Planning (CM9/CM10)"
+            contents:
+              - text: "Question Bank"
+                href: programs/mdg-sdg-question-bank.qmd
+          - section: "13. Demography and Family Planning (CM9/CM10)"
             href: programs/demography.qmd
-          - text: "14. Preventive Medicine in Obstetrics, Paediatrics and Geriatrics (CM10/CM12)"
+            contents:
+              - text: "Question Bank"
+                href: programs/demography-question-bank.qmd
+          - section: "14. Preventive Medicine in Obstetrics, Paediatrics and Geriatrics (CM10/CM12)"
             href: programs/preventive-medicine.qmd
-          - text: "15. Tribal Health in India"
+            contents:
+              - text: "Question Bank"
+                href: programs/preventive-medicine-question-bank.qmd
+          - section: "15. Tribal Health in India"
             href: programs/tribal-health.qmd
+            contents:
+              - text: "Question Bank"
+                href: programs/tribal-health-question-bank.qmd
       - section: "D. Environment, Systems & Emergencies"
         contents:
           - section: "16. Environment and Health (CM3)"
@@ -163,28 +191,60 @@ website:
                 href: environment/env_health/light_health.qmd
               - text: "Radiation and Noise"
                 href: environment/env_health/radiation_health.qmd
-          - text: "17. Hospital Waste Management (CM14)"
+              - text: "Question Bank"
+                href: environment/environment-question-bank.qmd
+          - section: "17. Hospital Waste Management (CM14)"
             href: environment/waste-management.qmd
-          - text: "18. Disaster Management (CM13)"
+            contents:
+              - text: "Question Bank"
+                href: environment/waste-management-question-bank.qmd
+          - section: "18. Disaster Management (CM13)"
             href: environment/disaster-management.qmd
-          - text: "19. Occupational Health (CM11)"
+            contents:
+              - text: "Question Bank"
+                href: environment/disaster-management-question-bank.qmd
+          - section: "19. Occupational Health (CM11)"
             href: environment/occupational-health.qmd
-          - text: "20. Genetics and Health (CM8)"
+            contents:
+              - text: "Question Bank"
+                href: environment/occupational-health-question-bank.qmd
+          - section: "20. Genetics and Health (CM8)"
             href: environment/genetics.qmd
+            contents:
+              - text: "Question Bank"
+                href: environment/genetics-question-bank.qmd
       - section: "E. Health Information, Education & Global Perspectives"
         contents:
-          - text: "21. Health Information and Basic Medical Statistics (CM9)"
+          - section: "21. Health Information and Basic Medical Statistics (CM9)"
             href: global/health-information.qmd
-          - text: "22. Communication for Health Education (CM4)"
+            contents:
+              - text: "Question Bank"
+                href: global/health-information-question-bank.qmd
+          - section: "22. Communication for Health Education (CM4)"
             href: global/health-education.qmd
-          - text: "23. Medicine and Social Sciences (CM2)"
+            contents:
+              - text: "Question Bank"
+                href: global/health-education-question-bank.qmd
+          - section: "23. Medicine and Social Sciences (CM2)"
             href: global/social-sciences.qmd
-          - text: "24. Health Planning and Management (CM16)"
+            contents:
+              - text: "Question Bank"
+                href: global/social-sciences-question-bank.qmd
+          - section: "24. Health Planning and Management (CM16)"
             href: global/health-planning.qmd
-          - text: "25. Health Care of the Community (CM17)"
+            contents:
+              - text: "Question Bank"
+                href: global/health-planning-question-bank.qmd
+          - section: "25. Health Care of the Community (CM17)"
             href: global/community-health.qmd
-          - text: "26. International Health (CM18)"
+            contents:
+              - text: "Question Bank"
+                href: global/community-health-question-bank.qmd
+          - section: "26. International Health (CM18)"
             href: global/international-health.qmd
+            contents:
+              - text: "Question Bank"
+                href: global/international-health-question-bank.qmd
       - section: "F. Professionalism & Communication"
         contents:
           - section: "27. AETCOM: Attitude, Ethics and Communication (CM20.4)"
@@ -192,12 +252,18 @@ website:
             contents:
               - text: "Question Bank"
                 href: global/aetcom-question-bank.qmd
-          - text: "28. Health Talks and Community IEC (CM4)"
+          - section: "28. Health Talks and Community IEC (CM4)"
             href: global/health-talks.qmd
+            contents:
+              - text: "Question Bank"
+                href: global/health-talks-question-bank.qmd
       - section: "G. Biostatistics"
         contents:
-          - text: "29. Basic Biostatistics (CM6)"
+          - section: "29. Basic Biostatistics (CM6)"
             href: foundations/biostatistics.qmd
+            contents:
+              - text: "Question Bank"
+                href: foundations/biostatistics-question-bank.qmd
       - section: "Post Graduate"
         contents:
           - text: "Guide for Dissertation"

@@ -339,6 +339,216 @@ injuries requiring immediate intervention is categorized as:
 
 ---
 
+<!-- qb-new:start -->
+
+## Self-Check: Question 6 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 6
+
+In the colour-coded triage used in India, the tag for a patient needing immediate life-saving care is
+
+- Yellow
+- Black
+- [Red]{.correct data-explanation="Yellow is delayed, green minor and black dead or expectant."}
+- Green
+:::
+
+---
+
+## Self-Check: Question 7 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 7
+
+The National Disaster Management Authority is chaired by the
+
+- Home Minister
+- President
+- Cabinet Secretary
+- [Prime Minister]{.correct data-explanation="The Prime Minister is the ex officio chairperson under the 2005 Act."}
+:::
+
+---
+
+## Self-Check: Question 8 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 8
+
+The Disaster Management (Amendment) Act, 2025 allows States to set up
+
+- Disaster courts
+- [Urban Disaster Management Authorities for large cities]{.correct data-explanation="These authorities cover State capitals and cities with municipal corporations, apart from Delhi and Chandigarh."}
+- A separate National Police force
+- District health insurance trusts
+:::
+
+---
+
+## Self-Check: Question 9 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 9
+
+The phase of the disaster cycle that includes building embankments and earthquake-resistant structures is
+
+- [Mitigation]{.correct data-explanation="Mitigation reduces the impact of future events."}
+- Relief
+- Response
+- Rehabilitation
+:::
+
+---
+
+## Self-Check: Question 10 {background-color="#FDE8E8"}
+
+🧡 **QUESTION (select ALL that apply)**
+
+::: {.quiz-question .quiz-multiple}
+### Question 10
+
+Which are part of the pre-disaster (risk reduction) phase?
+
+- [Mock drills]{.correct data-explanation="Prevention, mitigation and preparedness come before the event."}
+- [Early warning systems]{.correct}
+- Reconstruction of damaged houses
+- [Hazard mapping]{.correct}
+- Search and rescue after impact
+:::
+
+---
+
+## Self-Check: Question 11 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 11
+
+The Disaster Management Act was enacted in
+
+- 1999
+- 2001
+- [2005]{.correct data-explanation="It created NDMA, SDMAs and DDMAs."}
+- 2013
+:::
+
+---
+
+## Self-Check: Question 12 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 12
+
+The District Disaster Management Authority is chaired by the
+
+- Member of Parliament
+- Chief Medical Officer
+- Superintendent of Police
+- [District Magistrate or Collector]{.correct data-explanation="An elected local representative is co-chairperson."}
+:::
+
+---
+
+## Self-Check: Question 13 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 13
+
+The specialised force for disaster response in India is the
+
+- CRPF
+- [NDRF]{.correct data-explanation="The National Disaster Response Force was raised under the 2005 Act."}
+- CISF
+- BSF
+:::
+
+---
+
+## Self-Check: Question 14 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 14
+
+The most common health problem in the weeks after a flood is
+
+- [Water-borne and vector-borne disease]{.correct data-explanation="Water, sanitation and vector control are priorities."}
+- Genetic disorders
+- Cancer
+- Occupational lung disease
+:::
+
+---
+
+## Self-Check: Question 15 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 15
+
+The international framework for disaster risk reduction adopted for 2015–2030 is the
+
+- Hyogo Framework
+- [Sendai Framework]{.correct data-explanation="It succeeded the Hyogo Framework for Action."}
+- Paris Agreement
+- Kyoto Protocol
+:::
+
+---
+
+## Self-Check: Question 16 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 16
+
+Triage aims to
+
+- Treat the most senior person first
+- Treat only the dying
+- [Do the greatest good for the greatest number]{.correct data-explanation="Priority goes to those likely to benefit most from immediate care."}
+- Treat patients in order of arrival
+:::
+
+---
+
+## Self-Check: Question 17 {background-color="#FDE8E8"}
+
+🧡 **QUESTION (select ALL that apply)**
+
+::: {.quiz-question .quiz-multiple}
+### Question 17
+
+Which are examples of man-made disasters?
+
+- [Building fire]{.correct data-explanation="Earthquakes and cyclones are natural disasters."}
+- Earthquake
+- [Bioterrorism]{.correct}
+- [Industrial gas leak]{.correct}
+- Cyclone
+:::
+
+---
+
+<!-- qb-new:end -->
+
 ## References {background-color="#FFF6DA"}
 
 1. UCF Online. "The Disaster Management Cycle: 5 Key Stages."

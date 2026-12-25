@@ -529,6 +529,233 @@ support available, is termed:
 
 ---
 
+<!-- qb-new:start -->
+
+## Self-Check: Question 6 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 6
+
+The Declaration of Alma-Ata on primary health care was made in
+
+- 2000
+- [1978]{.correct data-explanation="It set the goal of Health for All; it was reaffirmed at Astana in 2018."}
+- 1986
+- 1948
+:::
+
+---
+
+## Self-Check: Question 7 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 7
+
+The population norm for one ASHA in rural plain areas is
+
+- 30,000
+- 5000
+- [1000]{.correct data-explanation="In tribal, hilly and desert areas the norm can be one per habitation."}
+- 300
+:::
+
+---
+
+## Self-Check: Question 8 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 8
+
+A Community Health Centre serves as a referral centre for how many Primary Health Centres?
+
+- Ten
+- Fifteen
+- One
+- [Four]{.correct data-explanation="A CHC covers about 120,000 people in plain areas and 80,000 in hilly and tribal areas."}
+:::
+
+---
+
+## Self-Check: Question 9 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 9
+
+Which of the following is a principle of primary health care?
+
+- [Equitable distribution]{.correct data-explanation="The principles are equity, community participation, intersectoral coordination and appropriate technology."}
+- Specialist-led delivery
+- Fee for every service
+- Hospital-centred care
+:::
+
+---
+
+## Self-Check: Question 10 {background-color="#FDE8E8"}
+
+🧡 **QUESTION (select ALL that apply)**
+
+::: {.quiz-question .quiz-multiple}
+### Question 10
+
+Which are elements of primary health care listed at Alma-Ata?
+
+- Organ transplantation
+- Cardiac surgery
+- [Adequate supply of safe water and basic sanitation]{.correct data-explanation="Alma-Ata listed eight essential components."}
+- [Immunisation against major infectious diseases]{.correct}
+- [Provision of essential drugs]{.correct}
+:::
+
+---
+
+## Self-Check: Question 11 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 11
+
+The population covered by one sub-centre in plain areas is
+
+- 1000
+- 30,000
+- [5000]{.correct data-explanation="In hilly and tribal areas it is 3000."}
+- 120,000
+:::
+
+---
+
+## Self-Check: Question 12 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 12
+
+The population covered by a Community Health Centre in plain areas is
+
+- [120,000]{.correct data-explanation="In hilly and tribal areas it is 80,000."}
+- 5000
+- 30,000
+- 500,000
+:::
+
+---
+
+## Self-Check: Question 13 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 13
+
+A referral from a PHC to a district hospital and back to the PHC for follow-up shows
+
+- Self-care
+- [A two-way referral system]{.correct data-explanation="Feedback to the referring unit completes it."}
+- Quaternary prevention
+- Vertical programming
+:::
+
+---
+
+## Self-Check: Question 14 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 14
+
+The levels of health care are
+
+- Public, private and voluntary
+- Primordial, primary and secondary
+- Preventive, curative and social
+- [Primary, secondary and tertiary]{.correct data-explanation="Levels of care differ from levels of prevention."}
+:::
+
+---
+
+## Self-Check: Question 15 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 15
+
+A temporary or permanent loss of function at the level of the organ is termed
+
+- [Impairment]{.correct data-explanation="Disability is restriction of activity; handicap is social disadvantage."}
+- Disease
+- Handicap
+- Disability
+:::
+
+---
+
+## Self-Check: Question 16 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 16
+
+The law on disability rights currently in force in India is the
+
+- National Trust Act only
+- [Rights of Persons with Disabilities Act, 2016]{.correct data-explanation="The 2016 Act lists 21 disabilities."}
+- Persons with Disabilities Act, 1995
+- Mental Health Act, 1987
+:::
+
+---
+
+## Self-Check: Question 17 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 17
+
+Which worker is in charge of a sub-centre level Ayushman Arogya Mandir?
+
+- Anganwadi helper
+- Block Development Officer
+- Gram Sevak
+- [Community Health Officer]{.correct data-explanation="CHOs lead the primary health care team there."}
+:::
+
+---
+
+## Self-Check: Question 18 {background-color="#FDE8E8"}
+
+🧡 **QUESTION (select ALL that apply)**
+
+::: {.quiz-question .quiz-multiple}
+### Question 18
+
+Which are types of rehabilitation?
+
+- [Medical]{.correct data-explanation="Psychological rehabilitation is another type."}
+- [Vocational]{.correct}
+- Surgical sterilisation
+- [Social]{.correct}
+- Census enumeration
+:::
+
+---
+
+<!-- qb-new:end -->
+
 ## References {background-color="#FFF6DA"}
 
 1. Physiopedia. "Levels of Healthcare."

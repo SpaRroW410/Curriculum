@@ -1,0 +1,190 @@
+---
+title: "Health Information and Basic Medical Statistics (Chapter 21) — Question Bank"
+format:
+  html:
+    include-after-body: ../assets/qb_test.html
+    toc: true
+    toc-depth: 2
+    page-layout: full
+---
+
+# Health Information and Basic Medical Statistics (Chapter 21): Question Bank
+
+Companion to Chapter 21: sources of health data, vital rates, mortality and summary measures.
+
+Descriptive questions are for written practice. MCQs are followed by a lettered
+answer key; try them before checking. The same 17 MCQs appear as interactive
+Self-Check slides in the deck(s).
+
+**Assertion–reason options:** a. Both A and R are true, and R is the correct
+explanation of A · b. Both A and R are true, but R is NOT the correct
+explanation of A · c. A is true, R is false · d. A is false, R is true.
+
+------------------------------------------------------------------------
+
+## Health information and indicators
+
+*CM9 · slides and interactive versions: [open the deck](health-information.qmd)*
+
+### Descriptive Questions
+
+**Long Essay**
+
+1. Describe the sources of health information in India with the merits and limitations of each.
+
+**Short Essay**
+
+2. Describe the Sample Registration System and compare it with the Civil Registration System.
+
+**Short Notes**
+
+3. Health Management Information System
+4. DALY and QALY
+5. National Family Health Survey
+
+**Reasoning**
+
+6. Why is the infant mortality rate considered a sensitive indicator of community health?
+
+**Case Scenario**
+
+7. A district reports 30,000 live births and 36 maternal deaths in a year. a. Calculate the maternal mortality ratio. b. Why is it called a ratio? c. Which delays will you examine in the death audit?
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. Unlike the Civil Registration System, India's Sample Registration System
+   (SRS) is designed to:
+
+   a. Legally register every birth and death nationwide
+   b. Estimate vital rates from a representative sample of units, not register individuals
+   c. Replace the Census entirely
+   d. Only record deaths, not births
+
+2. Maternal Mortality Ratio (MMR) is expressed per how many live births?
+
+   a. 1,000
+   b. 10,000
+   c. 100,000
+   d. 1,000,000
+
+3. In the DALY formula, YLD (Years Lived with Disability) is calculated
+   using incidence, duration, and:
+
+   a. Life expectancy at age of death
+   b. Disability weight
+   c. Total population size
+   d. Crude death rate
+
+4. Which statement correctly distinguishes DALYs from QALYs?
+
+   a. They are identical measures with different names
+   b. DALYs measure healthy years lost using standardized weights; QALYs measure years gained in good health using preference-based weights
+   c. QALYs are used only for infectious disease
+   d. DALYs cannot be used for non-fatal conditions
+
+5. Crude Birth Rate and Crude Death Rate are called "crude" because they:
+
+   a. Are calculated only from hospital records
+   b. Use the total population as the denominator, without adjusting for age structure
+   c. Are estimated rather than measured directly
+   d. Apply only to rural populations
+
+6. A district reports 30,000 live births and 36 maternal deaths in a year. The maternal mortality ratio per 100,000 live births is
+
+   a. 1200
+   b. 120
+   c. 36
+   d. 12
+
+7. The denominator of the infant mortality rate is
+
+   a. Live births in the same year
+   b. Mid-year population
+   c. Total deaths
+   d. All pregnancies
+
+8. The registration of births and deaths in India must ordinarily be done within
+
+   a. 7 days
+   b. 90 days
+   c. 21 days
+   d. 30 days
+
+9. In the DALY, one DALY represents
+
+   a. One year lived in full health
+   b. One death averted
+   c. One year of life gained
+   d. One lost year of healthy life
+
+10. The maternal mortality ratio and the maternal mortality rate differ in that the rate uses as denominator
+
+    a. All deaths
+    b. Live births
+    c. Women of reproductive age
+    d. Pregnant women only
+
+11. Life expectancy at birth is derived from
+
+    a. Hospital admissions
+    b. A life table
+    c. The crude birth rate
+    d. A census count alone
+
+12. The Sample Registration System is run by the
+
+    a. National Sample Survey Office
+    b. Central Bureau of Health Intelligence
+    c. Indian Council of Medical Research
+    d. Office of the Registrar General, India
+
+13. The annual publication "National Health Profile" is brought out by the
+
+    a. Central Bureau of Health Intelligence
+    b. NITI Aayog
+    c. UNICEF
+    d. Census Commissioner
+
+14. Neonatal mortality counts deaths in the first
+
+    a. Year of life
+    b. 7 days of life
+    c. 24 hours only
+    d. 28 days of life
+
+15. Which of the following is a positive health indicator?
+
+    a. Life expectancy
+    b. Crude death rate
+    c. Infant mortality rate
+    d. Case fatality rate
+
+**B. Multiple Correct Answer (MCMA) — select all that apply**
+
+16. Which are limitations of hospital records as a source of community health data?
+
+    a. They contain no diagnostic information
+    b. They are never kept in India
+    c. The population at risk is not clearly defined
+    d. Admission policies differ between hospitals
+    e. They miss people who do not attend
+
+17. Which data does the Sample Registration System yield?
+
+    a. Village-wise literacy
+    b. Birth rate
+    c. Death rate
+    d. Household caste composition
+    e. Infant mortality rate
+
+### Answers
+
+**MCQs:** 1-b, 2-c, 3-b, 4-b, 5-b, 6-b, 7-a, 8-c, 9-d, 10-c, 11-b, 12-d, 13-a, 14-d, 15-a, 16-cde, 17-bce
+
+<!-- qb-expl:start -->
+```{=html}
+<script type="application/json" id="qb-expl">{"unlikethecivilregistrationsystemindiassampleregistrationsystemsrsisdesignedto":"SRS is a sample-based statistical exercise for estimating rates, distinct from CRS's goal of universal legal registration of every individual event.","maternalmortalityratiommrisexpressedperhowmanylivebirths":"MMR uses a per-100,000-live-births denominator, distinct from IMR's per-1,000 scale — a frequently tested distinction.","inthedalyformulayldyearslivedwithdisabilityiscalculatedusingincidencedurationand":"YLD = incidence x disability weight x duration. Life expectancy at age of death is instead used in the YLL (fatal) component.","whichstatementcorrectlydistinguishesdalysfromqalys":"DALYs (burden, standardized disability weights) and QALYs (benefit gained, preference-based weights) are conceptual mirror images used for different purposes -- population burden vs. treatment cost-effectiveness.","crudebirthrateandcrudedeathratearecalledcrudebecausethey":"CBR and CDR divide by the total mid-year population without accounting for age distribution, so a population with more elderly people shows a higher CDR even with identical age-specific mortality -- which is why more specific indicators like IMR and age-specific rates are also needed.","adistrictreports30000livebirthsand36maternaldeathsinayearthematernalmortalityratioper100000livebirthsis":"36 divided by 30,000, multiplied by 100,000, equals 120.","thedenominatoroftheinfantmortalityrateis":"IMR is deaths under one year per 1000 live births.","theregistrationofbirthsanddeathsinindiamustordinarilybedonewithin":"The Registration of Births and Deaths Act, 1969 fixes 21 days.","inthedalyonedalyrepresents":"DALY = years of life lost plus years lived with disability.","thematernalmortalityratioandthematernalmortalityratedifferinthattherateusesasdenominator":"The ratio uses live births.","lifeexpectancyatbirthisderivedfrom":"It uses current age-specific death rates.","thesampleregistrationsystemisrunbythe":"It gives yearly birth and death rates.","theannualpublicationnationalhealthprofileisbroughtoutbythe":"CBHI is under the Directorate General of Health Services.","neonatalmortalitycountsdeathsinthefirst":"Early neonatal is the first 7 days.","whichofthefollowingisapositivehealthindicator":"The others count death.","whicharelimitationsofhospitalrecordsasasourceofcommunityhealthdata":"Hospital data suffer from selection and an unknown denominator.","whichdatadoesthesampleregistrationsystemyield":"Literacy and caste come from the census."}</script>
+```
+<!-- qb-expl:end -->

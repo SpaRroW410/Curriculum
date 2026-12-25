@@ -1,0 +1,178 @@
+---
+title: "Genetics and Health (Chapter 20) — Question Bank"
+format:
+  html:
+    include-after-body: ../assets/qb_test.html
+    toc: true
+    toc-depth: 2
+    page-layout: full
+---
+
+# Genetics and Health (Chapter 20): Question Bank
+
+Companion to Chapter 20: inheritance, genetic disorders, counselling and screening.
+
+Descriptive questions are for written practice. MCQs are followed by a lettered
+answer key; try them before checking. The same 15 MCQs appear as interactive
+Self-Check slides in the deck(s).
+
+**Assertion–reason options:** a. Both A and R are true, and R is the correct
+explanation of A · b. Both A and R are true, but R is NOT the correct
+explanation of A · c. A is true, R is false · d. A is false, R is true.
+
+------------------------------------------------------------------------
+
+## Genetics in public health
+
+*CM8 · slides and interactive versions: [open the deck](genetics.qmd)*
+
+### Descriptive Questions
+
+**Long Essay**
+
+1. Describe the preventive and social measures against genetic disorders.
+
+**Short Essay**
+
+2. Describe genetic counselling: types, steps and ethical issues.
+
+**Short Notes**
+
+3. Newborn screening
+4. Consanguinity
+5. Rh isoimmunisation and its prevention
+
+**Reasoning**
+
+6. Why is carrier screening important in thalassaemia control?
+
+**Case Scenario**
+
+7. A couple, both with beta-thalassaemia trait, seek advice in early pregnancy. a. What is the risk to the fetus? b. Which prenatal tests are available and when? c. What principles of counselling apply?
+
+### Multiple Choice Questions
+
+**A. Single Best Answer (SBA)**
+
+1. A disease requiring two copies of a variant gene — one from each
+   parent — to manifest follows which inheritance pattern?
+
+   a. Autosomal dominant
+   b. Autosomal recessive
+   c. X-linked dominant
+   d. X-linked recessive
+
+2. Why does consanguinity increase the risk of recessive genetic disorders
+   in offspring?
+
+   a. It increases mutation rates directly
+   b. It increases the chance both parents carry the same recessive gene variant, inherited from a common ancestor
+   c. It has no established effect on genetic disorder risk
+   d. It only affects X-linked conditions
+
+3. Approximately how many infants are born with homozygous β-thalassemia in
+   India each year?
+
+   a. 1,500
+   b. 15,000
+   c. 150,000
+   d. 1,500,000
+
+4. Genetic counseling's role in community medicine, beyond individual
+   family support, is best described as:
+
+   a. Diagnosing disease in symptomatic patients only
+   b. Contributing to reducing the genetic burden of disease across the community over time
+   c. Replacing the need for antenatal care
+   d. Eliminating all genetic disorders immediately
+
+5. When both parents carry an autosomal recessive gene, the chance that a given child is affected is
+
+   a. 25%
+   b. 100%
+   c. 50%
+   d. 75%
+
+6. Down syndrome is most commonly caused by
+
+   a. Deletion of the X chromosome
+   b. Trisomy 21 from meiotic non-disjunction
+   c. A single gene mutation
+   d. Balanced translocation in all cases
+
+7. Anti-D immunoglobulin is given to
+
+   a. Every Rh-positive mother
+   b. The Rh-positive newborn
+   c. An already sensitised Rh-negative mother
+   d. An Rh-negative mother who has not been sensitised, after delivery of an Rh-positive baby
+
+8. "Positive eugenics" means
+
+   a. Preventing reproduction by force
+   b. Treating genetic disease with drugs
+   c. Encouraging reproduction among those with desirable traits
+   d. Improving the environment of the child
+
+9. The pattern of inheritance in which an affected father passes the gene to all daughters but no sons is
+
+   a. Autosomal recessive
+   b. X-linked recessive
+   c. X-linked dominant
+   d. Autosomal dominant
+
+10. Klinefelter syndrome has the karyotype
+
+    a. 47,XXY
+    b. 45,X
+    c. 47,XY,+21
+    d. 47,XXX
+
+11. Phenylketonuria is detected early by
+
+    a. Urine sugar test at school age
+    b. Newborn screening of a heel-prick blood sample
+    c. Chest radiograph
+    d. Vision testing
+
+12. Chorionic villus sampling is usually done at
+
+    a. 4 to 6 weeks
+    b. 24 to 28 weeks
+    c. 34 to 36 weeks
+    d. 10 to 13 weeks of gestation
+
+13. The law that prohibits prenatal sex determination in India is the
+
+    a. Mental Healthcare Act, 2017
+    b. MTP Act, 1971
+    c. PC-PNDT Act, 1994
+    d. Clinical Establishments Act, 2010
+
+**B. Multiple Correct Answer (MCMA) — select all that apply**
+
+14. Which conditions are X-linked recessive?
+
+    a. Duchenne muscular dystrophy
+    b. Red–green colour blindness
+    c. Cystic fibrosis
+    d. Huntington disease
+    e. Haemophilia A
+
+15. Which measures reduce the burden of genetic disorders?
+
+    a. Discouraging consanguineous marriage where risk is high
+    b. Carrier screening in high-risk groups
+    c. Genetic counselling
+    d. Sex selection for all births
+    e. Routine radiation of parents
+
+### Answers
+
+**MCQs:** 1-b, 2-b, 3-b, 4-b, 5-a, 6-b, 7-d, 8-c, 9-c, 10-a, 11-b, 12-d, 13-c, 14-abe, 15-abc
+
+<!-- qb-expl:start -->
+```{=html}
+<script type="application/json" id="qb-expl">{"adiseaserequiringtwocopiesofavariantgeneonefromeachparenttomanifestfollowswhichinheritancepattern":"Autosomal recessive conditions, like sickle cell disease and thalassemia, require two copies of the variant gene, one inherited from each parent.","whydoesconsanguinityincreasetheriskofrecessivegeneticdisordersinoffspring":"Consanguineous couples share more genetic ancestry, raising the probability that both partners carry, and pass on, the same recessive allele.","approximatelyhowmanyinfantsarebornwithhomozygousthalassemiainindiaeachyear":"India records approximately 15,000 homozygous beta-thalassemia births per year -- about 10% of the global total.","geneticcounselingsroleincommunitymedicinebeyondindividualfamilysupportisbestdescribedas":"Genetic counseling is framed in community medicine as a population-level tool for reducing genetic disease burden, not solely an individual clinical service.","whenbothparentscarryanautosomalrecessivegenethechancethatagivenchildisaffectedis":"There is also a 50% chance of a carrier child and 25% of a normal non-carrier.","downsyndromeismostcommonlycausedby":"Risk rises with maternal age.","antidimmunoglobulinisgivento":"It should be given within 72 hours of delivery.","positiveeugenicsmeans":"Coercive eugenics is rejected on ethical grounds.","thepatternofinheritanceinwhichanaffectedfatherpassesthegenetoalldaughtersbutnosonsis":"Fathers pass their X chromosome only to daughters.","klinefeltersyndromehasthekaryotype":"Turner syndrome is 45,X.","phenylketonuriaisdetectedearlyby":"Early diet control prevents intellectual disability.","chorionicvillussamplingisusuallydoneat":"Amniocentesis is usually after 15 weeks.","thelawthatprohibitsprenatalsexdeterminationinindiaisthe":"It was amended in 2003 to include preconception techniques.","whichconditionsarexlinkedrecessive":"Huntington disease is autosomal dominant and cystic fibrosis autosomal recessive.","whichmeasuresreducetheburdenofgeneticdisorders":"These are preventive genetic measures."}</script>
+```
+<!-- qb-expl:end -->

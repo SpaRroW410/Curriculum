@@ -347,6 +347,44 @@ temperature above 40°C. This presentation is most consistent with:
 
 ---
 
+<!-- qb-new:start -->
+
+## Self-Check: Question 7 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 7
+
+Under India's National Air Quality Index, a value of 301 to 400 is categorised as
+
+- Poor
+- [Very poor]{.correct data-explanation="The six categories are good, satisfactory, moderate, poor, very poor and severe."}
+- Moderate
+- Severe
+:::
+
+---
+
+## Self-Check: Question 8 {background-color="#FDE8E8"}
+
+🧡 **QUESTION**
+
+::: {.quiz-question}
+### Question 8
+
+The pollutant particle size that reaches the alveoli most readily is
+
+- PM50
+- PM100
+- PM30
+- [PM2.5]{.correct data-explanation="Fine particles of 2.5 micrometres or less penetrate deep into the lung."}
+:::
+
+---
+
+<!-- qb-new:end -->
+
 ## References {background-color="#FFF6DA"}
 
 1. Park, K. *Park's Textbook of Preventive and Social Medicine* —
