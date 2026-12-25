@@ -13,7 +13,7 @@ format:
 Companion to Chapter 19: occupational hazards and diseases, prevention and law. Note: from 21 November 2025 the four Labour Codes replaced the Factories Act 1948 and merged earlier social security laws; older questions that name those Acts refer to the previous law.
 
 Descriptive questions are for written practice. MCQs are followed by a lettered
-answer key; try them before checking. The same 18 MCQs appear as interactive
+answer key; try them before checking. The same 24 MCQs appear as interactive
 Self-Check slides in the deck(s).
 
 **Assertion–reason options:** a. Both A and R are true, and R is the correct
@@ -36,21 +36,24 @@ explanation of A · c. A is true, R is false · d. A is false, R is true.
 **Short Essay**
 
 3. Describe the benefits under the Employees' State Insurance scheme.
-4. Describe the main health and safety provisions of the Occupational Safety, Health and Working Conditions Code, 2020.
+4. Trace the development of labour laws in India up to the four Labour Codes.
+5. Describe the main health and safety provisions of the Occupational Safety, Health and Working Conditions Code, 2020.
 
 **Short Notes**
 
-5. Lead poisoning
-6. Pre-placement examination
-7. Ergonomics
+6. Building and Other Construction Workers (BOCW) welfare
+7. Health hazards of construction workers
+8. Lead poisoning
+9. Pre-placement examination
+10. Ergonomics
 
 **Reasoning**
 
-8. Why does asbestos exposure call for life-long surveillance?
+11. Why does asbestos exposure call for life-long surveillance?
 
 **Case Scenario**
 
-9. A stone-quarry worker presents with cough and breathlessness after 12 years of work. a. What is the likely diagnosis? b. What will the chest radiograph show? c. Which preventive measures will you advise the employer?
+12. A stone-quarry worker presents with cough and breathlessness after 12 years of work. a. What is the likely diagnosis? b. What will the chest radiograph show? c. Which preventive measures will you advise the employer?
 
 ### Multiple Choice Questions
 
@@ -168,9 +171,44 @@ explanation of A · c. A is true, R is false · d. A is false, R is true.
     c. Only the employee
     d. Contributions from employers and employees
 
+16. The number of central labour laws consolidated into the four Labour Codes is
+
+    a. 13
+    b. 29
+    c. 9
+    d. 44
+
+17. The Building and Other Construction Workers' Welfare Cess Act, 1996 is now part of the
+
+    a. OSH and Working Conditions Code, 2020
+    b. Code on Wages, 2019
+    c. Code on Social Security, 2020
+    d. Industrial Relations Code, 2020
+
+18. Under the Code on Social Security, 2020, the cess for building workers' welfare is levied at
+
+    a. 5 to 10% of the cost of construction
+    b. 1 to 2% of the worker's wages
+    c. A flat fee per worker
+    d. 1 to 2% of the cost of construction
+
+19. To be registered as a beneficiary of a Building Workers' Welfare Board, a worker aged 18 to 60 must have worked in construction for at least
+
+    a. 90 days in the preceding 12 months
+    b. 240 days in the preceding 12 months
+    c. 30 days in the preceding 12 months
+    d. 5 years continuously
+
+20. Which of these remains a separate law outside the four Labour Codes?
+
+    a. Maternity Benefit Act, 1961
+    b. Factories Act, 1948
+    c. Child and Adolescent Labour (Prohibition and Regulation) Act, 1986
+    d. Industrial Disputes Act, 1947
+
 **B. Multiple Correct Answer (MCMA) — select all that apply**
 
-16. Which are measures of engineering control in industrial hygiene?
+21. Which are measures of engineering control in industrial hygiene?
 
     a. Local exhaust ventilation
     b. Enclosure of the process
@@ -178,7 +216,7 @@ explanation of A · c. A is true, R is false · d. A is false, R is true.
     d. Substitution by a less harmful material
     e. Health education
 
-17. Which are types of benefit under the ESI scheme?
+22. Which are types of benefit under the ESI scheme?
 
     a. Housing loan benefit
     b. Disablement and dependants' benefit
@@ -186,9 +224,17 @@ explanation of A · c. A is true, R is false · d. A is false, R is true.
     d. Free higher education for all workers
     e. Medical benefit
 
+23. Which Acts have been subsumed into the OSH and Working Conditions Code, 2020?
+
+    a. Contract Labour (Regulation and Abolition) Act, 1970
+    b. Factories Act, 1948
+    c. Mines Act, 1952
+    d. Employees' State Insurance Act, 1948
+    e. Minimum Wages Act, 1948
+
 **C. Assertion–Reason (A-R)**
 
-18. **Assertion (A):** Personal protective equipment is considered the last line of defence. 
+24. **Assertion (A):** Personal protective equipment is considered the last line of defence. 
     
     **Reason (R):** It depends on correct use by every worker and does not remove the hazard.
 
@@ -199,10 +245,10 @@ explanation of A · c. A is true, R is false · d. A is false, R is true.
 
 ### Answers
 
-**MCQs:** 1-b, 2-c, 3-c, 4-b, 5-b, 6-c, 7-d, 8-b, 9-a, 10-b, 11-a, 12-c, 13-d, 14-a, 15-d, 16-abd, 17-bce, 18-a
+**MCQs:** 1-b, 2-c, 3-c, 4-b, 5-b, 6-c, 7-d, 8-b, 9-a, 10-b, 11-a, 12-c, 13-d, 14-a, 15-d, 16-b, 17-c, 18-d, 19-a, 20-c, 21-abd, 22-bce, 23-abc, 24-a
 
 <!-- qb-expl:start -->
 ```{=html}
-<script type="application/json" id="qb-expl">{"the1950ilowhojointdefinitionofoccupationalhealthemphasizesadapting":"The definition explicitly includes 'the adaptation of work to man and of each man to his job' -- a two-way adaptation, not adaptation of the worker alone.","workplacebullyingandchronicworkrelatedstressareclassifiedaswhichtypeofoccupationalhazard":"Psychosocial hazards relate to how work is designed, organized, and managed, including stress, bullying, harassment, and burnout.","atextileworkerdevelopslungdiseasefromlongtermcottondustexposurethisis":"Byssinosis is the pneumoconiosis caused specifically by cotton dust exposure, common in the textile industry.","periodicchestxrayscreeningforworkersexposedtosilicadustaimedatdetectingsilicosisbeforeadvancedsymptomsdevelopisanexampleof":"Periodic screening to detect disease early, before it becomes clinically advanced, is secondary prevention -- distinct from primary prevention measures like ventilation or PPE.","correctfirstaidforasnakebiteincludesimmobilizingthebittenlimbbelowheartlevelandimmediatetransporttoafacilitywhichtraditionalpracticeshouldbeavoided":"Tourniquets, cutting, and suction are traditional but harmful practices that are not recommended and can worsen outcomes -- correct first aid is limb immobilization below heart level and rapid transport for ASV.","since21november2025thefactoriesact1948hasbeenreplacedbythe":"The OSH Code subsumed 13 labour laws including the Factories Act.","undertheoshcode2020amanufacturingpremisescountsasafactorywhenitemploysatleast":"The Code raised the earlier thresholds of 10 and 20.","bagassosisiscausedbyinhalationofdustfrom":"Byssinosis is from cotton and farmer's lung from mouldy hay.","silicosisincreasestheriskof":"Silica impairs macrophage function, so silico-tuberculosis is common.","thebhopaldisasterof1984wascausedbyleakageof":"It led to major changes in industrial safety law.","byssinosisisassociatedwithexposureto":"Symptoms are typically worse on the first day of the working week.","mesotheliomaismoststronglylinkedtoexposureto":"It can appear decades after exposure.","benzeneexposureisassociatedwith":"Benzene is toxic to the bone marrow.","asignofchronicleadpoisoningis":"Basophilic stippling and wrist drop are other features.","employeesstateinsurancebenefitsarefinancedmainlyby":"State governments share the cost of medical benefit.","whicharemeasuresofengineeringcontrolinindustrialhygiene":"Medical examination and education are medical and administrative measures.","whicharetypesofbenefitundertheesischeme":"Maternity benefit and funeral expenses are also provided.","assertionapersonalprotectiveequipmentisconsideredthelastlineofdefencereasonritdependsoncorrectusebyeveryworkeranddoesnotremovethehazard":"Controls at the source are more reliable."}</script>
+<script type="application/json" id="qb-expl">{"the1950ilowhojointdefinitionofoccupationalhealthemphasizesadapting":"The definition explicitly includes 'the adaptation of work to man and of each man to his job' -- a two-way adaptation, not adaptation of the worker alone.","workplacebullyingandchronicworkrelatedstressareclassifiedaswhichtypeofoccupationalhazard":"Psychosocial hazards relate to how work is designed, organized, and managed, including stress, bullying, harassment, and burnout.","atextileworkerdevelopslungdiseasefromlongtermcottondustexposurethisis":"Byssinosis is the pneumoconiosis caused specifically by cotton dust exposure, common in the textile industry.","periodicchestxrayscreeningforworkersexposedtosilicadustaimedatdetectingsilicosisbeforeadvancedsymptomsdevelopisanexampleof":"Periodic screening to detect disease early, before it becomes clinically advanced, is secondary prevention -- distinct from primary prevention measures like ventilation or PPE.","correctfirstaidforasnakebiteincludesimmobilizingthebittenlimbbelowheartlevelandimmediatetransporttoafacilitywhichtraditionalpracticeshouldbeavoided":"Tourniquets, cutting, and suction are traditional but harmful practices that are not recommended and can worsen outcomes -- correct first aid is limb immobilization below heart level and rapid transport for ASV.","since21november2025thefactoriesact1948hasbeenreplacedbythe":"The OSH Code subsumed 13 labour laws including the Factories Act.","undertheoshcode2020amanufacturingpremisescountsasafactorywhenitemploysatleast":"The Code raised the earlier thresholds of 10 and 20.","bagassosisiscausedbyinhalationofdustfrom":"Byssinosis is from cotton and farmer's lung from mouldy hay.","silicosisincreasestheriskof":"Silica impairs macrophage function, so silico-tuberculosis is common.","thebhopaldisasterof1984wascausedbyleakageof":"It led to major changes in industrial safety law.","byssinosisisassociatedwithexposureto":"Symptoms are typically worse on the first day of the working week.","mesotheliomaismoststronglylinkedtoexposureto":"It can appear decades after exposure.","benzeneexposureisassociatedwith":"Benzene is toxic to the bone marrow.","asignofchronicleadpoisoningis":"Basophilic stippling and wrist drop are other features.","employeesstateinsurancebenefitsarefinancedmainlyby":"State governments share the cost of medical benefit.","thenumberofcentrallabourlawsconsolidatedintothefourlabourcodesis":"Wages 4, Industrial Relations 3, Social Security 9 and OSH 13.","thebuildingandotherconstructionworkerswelfarecessact1996isnowpartofthe":"The cess and welfare boards are in the Social Security Code; the conditions-of-service Act is in the OSH Code.","underthecodeonsocialsecurity2020thecessforbuildingworkerswelfareisleviedat":"Section 100: not less than 1% and not more than 2%, excluding the cost of land.","toberegisteredasabeneficiaryofabuildingworkerswelfareboardaworkeraged18to60musthaveworkedinconstructionforatleast":"Section 106 of the Code on Social Security, 2020.","whichoftheseremainsaseparatelawoutsidethefourlabourcodes":"The other three have been subsumed into the Codes.","whicharemeasuresofengineeringcontrolinindustrialhygiene":"Medical examination and education are medical and administrative measures.","whicharetypesofbenefitundertheesischeme":"Maternity benefit and funeral expenses are also provided.","whichactshavebeensubsumedintotheoshandworkingconditionscode2020":"ESI is in the Social Security Code and minimum wages in the Code on Wages.","assertionapersonalprotectiveequipmentisconsideredthelastlineofdefencereasonritdependsoncorrectusebyeveryworkeranddoesnotremovethehazard":"Controls at the source are more reliable."}</script>
 ```
 <!-- qb-expl:end -->

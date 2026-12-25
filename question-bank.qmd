@@ -29,7 +29,7 @@ shuffled so you can test yourself, or you can read the bank as a document.
 | [Environment and Health](environment/environment-question-bank.qmd) | Chapter 16 | 146 |
 | [Hospital Waste Management](environment/waste-management-question-bank.qmd) | Chapter 17 | 18 |
 | [Disaster Management](environment/disaster-management-question-bank.qmd) | Chapter 18 | 17 |
-| [Occupational Health](environment/occupational-health-question-bank.qmd) | Chapter 19 | 18 |
+| [Occupational Health](environment/occupational-health-question-bank.qmd) | Chapter 19 | 24 |
 | [Genetics and Health](environment/genetics-question-bank.qmd) | Chapter 20 | 15 |
 | [Health Information and Basic Medical Statistics](global/health-information-question-bank.qmd) | Chapter 21 | 17 |
 | [Communication for Health Education](global/health-education-question-bank.qmd) | Chapter 22 | 17 |
@@ -41,7 +41,7 @@ shuffled so you can test yourself, or you can read the bank as a document.
 | [Health Talks and Community IEC](global/health-talks-question-bank.qmd) | Chapter 28 | 13 |
 | [Basic Biostatistics](foundations/biostatistics-question-bank.qmd) | Chapter 29 | 22 |
 
-Every chapter now has a bank: **1195 MCQs** in all. Banks for Chapters 7–26, 28
+Every chapter now has a bank: **1201 MCQs** in all. Banks for Chapters 7–26, 28
 and 29 are first editions, built from the deck questions and standard and
 official sources; more department questions will be added.
 
