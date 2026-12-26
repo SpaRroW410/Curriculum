@@ -341,6 +341,45 @@ local input.
 
 ---
 
+<!-- practice:start -->
+
+## Practice Questions: Descriptive {background-color="#FFF6DA"}
+
+**For written practice — work through these on paper; no auto-check for this slide.**
+
+**Long Essay**
+
+1. Describe the social determinants of health with examples from India.
+
+**Short Essay**
+
+2. Describe the types and functions of the family and its role in health and disease.
+3. Describe the scales used to measure socioeconomic status.
+
+**Short Notes**
+
+4. Sick role
+5. Culture and health-seeking behaviour
+6. Social security measures in India
+
+---
+
+## Practice Questions: Descriptive (part 2) {background-color="#FFF6DA"}
+
+**For written practice — work through these on paper; no auto-check for this slide.**
+
+**Reasoning**
+
+7. Why does social stratification produce health inequity?
+
+**Case Scenario**
+
+8. A mother delays taking her child with fever to the PHC and first visits a local healer. a. Which social and cultural factors may explain this? b. How will you assess them? c. How will you work with the community?
+
+---
+
+<!-- practice:end -->
+
 ## Self-Check: Question 1 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**

@@ -16,7 +16,8 @@ Each data file makes one bank page. Its format:
     A: assertion | reason | a-d | explanation
 
 The bank lists the deck's existing Self-Check MCQs first (read from the deck), then the new ones.
-New MCQs are also added to the deck as Self-Check slides, between qb-new markers (safe to re-run).
+New MCQs are also added to the deck as Self-Check slides, between qb-new markers, and the
+descriptive questions as practice slides without answers, between practice markers (safe to re-run).
 To add questions later, append lines to the data file and run again.
 """
 import glob, html, os, random, re, zlib
@@ -207,6 +208,50 @@ def update_deck(path, new):
     open(path, "w", encoding="utf-8").write(src)
 
 
+PSTART, PEND = "<!-- practice:start -->", "<!-- practice:end -->"
+MAX_WEIGHT = 9
+
+
+def practice_slides(sec):
+    """Descriptive questions as deck slides, with no answers; split so each slide fits."""
+    slides, cur, used, n, last = [], [], 0, 1, None
+    for key, label in DESC:
+        for t in sec["desc"].get(key, []):
+            w = 1 + len(t) // 95
+            head = 0 if key == last else 1
+            if cur and used + w + head > MAX_WEIGHT:
+                slides.append(cur)
+                cur, used, last, head = [], 0, None, 1
+            if key != last:
+                cur += ["", f"**{label}**", ""]
+                last = key
+            cur.append(numbered(n, t))
+            used += w + head
+            n += 1
+    if cur:
+        slides.append(cur)
+    out = []
+    for i, body in enumerate(slides):
+        title = "Practice Questions: Descriptive" + (f" (part {i + 1})" if i else "")
+        out.append("\n".join([f'## {title} {{background-color="#FFF6DA"}}', "",
+                              "**For written practice — work through these on paper; no auto-check for this slide.**"]
+                             + body + ["", "---", ""]))
+    return "\n".join(out)
+
+
+def update_practice(sec):
+    path = sec["deck"]
+    src = open(path, encoding="utf-8").read()
+    src = re.sub(re.escape(PSTART) + r".*?" + re.escape(PEND) + r"\n+", "", src, flags=re.S)
+    has_own = re.search(r"^## (Practice Questions|Long Answer|Short Answer)", src, flags=re.M)
+    if sec["desc"] and not has_own:
+        block = PSTART + "\n\n" + practice_slides(sec) + "\n" + PEND + "\n\n"
+        m = (re.search(r"^(?:<!-- qb-new:start -->\n\n)?## Self-Check", src, flags=re.M)
+             or re.search(r"^## (References|Thank You)\b", src, flags=re.M))
+        src = src[:m.start()] + block + src[m.start():] if m else src.rstrip("\n") + "\n\n---\n\n" + block
+    open(path, "w", encoding="utf-8").write(src)
+
+
 def build(datafile):
     bank = parse(datafile)
     balance(bank)
@@ -228,6 +273,7 @@ def build(datafile):
             seen.add(norm(q["stem"]))
             new.append(q)
         update_deck(sec["deck"], new)
+        update_practice(sec)
         qs += new
         link = os.path.relpath(sec["deck"], out_dir or ".")
         text, n = render_section(sec, qs, link)

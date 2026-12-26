@@ -379,6 +379,45 @@ upward simultaneously, not just one of the three.
 
 ---
 
+<!-- practice:start -->
+
+## Practice Questions: Descriptive {background-color="#FFF6DA"}
+
+**For written practice — work through these on paper; no auto-check for this slide.**
+
+**Long Essay**
+
+1. Describe the health planning cycle with an example.
+
+**Short Essay**
+
+2. Describe the network analysis techniques PERT and CPM.
+3. Describe the recommendations of the Bhore and Mudaliar committees.
+
+**Short Notes**
+
+4. Cost-effectiveness and cost-benefit analysis
+5. NITI Aayog
+6. Span of control
+
+---
+
+## Practice Questions: Descriptive (part 2) {background-color="#FFF6DA"}
+
+**For written practice — work through these on paper; no auto-check for this slide.**
+
+**Reasoning**
+
+7. Why is monitoring different from evaluation?
+
+**Case Scenario**
+
+8. A district wants to raise full immunisation from 70% to 90%. a. State the steps of planning. b. Write one SMART objective. c. How will you monitor and evaluate?
+
+---
+
+<!-- practice:end -->
+
 ## Self-Check: Question 1 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**

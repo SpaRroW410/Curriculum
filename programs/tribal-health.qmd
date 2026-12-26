@@ -217,6 +217,33 @@ than the general tribal-health framework.
 
 ---
 
+<!-- practice:start -->
+
+## Practice Questions: Descriptive {background-color="#FFF6DA"}
+
+**For written practice — work through these on paper; no auto-check for this slide.**
+
+**Long Essay**
+
+1. Describe the health problems of tribal populations in India and measures to address them.
+
+**Short Essay**
+
+2. Describe the National Sickle Cell Anaemia Elimination Mission.
+
+**Short Notes**
+
+3. Particularly Vulnerable Tribal Groups
+4. PM JANMAN
+
+**Reasoning**
+
+5. Why do the usual population norms for health facilities differ in tribal and hilly areas?
+
+---
+
+<!-- practice:end -->
+
 ## Self-Check: Question 1 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**

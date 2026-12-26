@@ -324,6 +324,44 @@ estimates that SRS and NFHS provide.
 
 ---
 
+<!-- practice:start -->
+
+## Practice Questions: Descriptive {background-color="#FFF6DA"}
+
+**For written practice — work through these on paper; no auto-check for this slide.**
+
+**Long Essay**
+
+1. Describe the sources of health information in India with the merits and limitations of each.
+
+**Short Essay**
+
+2. Describe the Sample Registration System and compare it with the Civil Registration System.
+
+**Short Notes**
+
+3. Health Management Information System
+4. DALY and QALY
+5. National Family Health Survey
+
+---
+
+## Practice Questions: Descriptive (part 2) {background-color="#FFF6DA"}
+
+**For written practice — work through these on paper; no auto-check for this slide.**
+
+**Reasoning**
+
+6. Why is the infant mortality rate considered a sensitive indicator of community health?
+
+**Case Scenario**
+
+7. A district reports 30,000 live births and 36 maternal deaths in a year. a. Calculate the maternal mortality ratio. b. Why is it called a ratio? c. Which delays will you examine in the death audit?
+
+---
+
+<!-- practice:end -->
+
 ## Self-Check: Question 1 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**

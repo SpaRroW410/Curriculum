@@ -294,6 +294,44 @@ questions that had previously been conflated under one confusing label.
 
 ---
 
+<!-- practice:start -->
+
+## Practice Questions: Descriptive {background-color="#FFF6DA"}
+
+**For written practice — work through these on paper; no auto-check for this slide.**
+
+**Long Essay**
+
+1. Define essential medicines. Describe the criteria for their selection and the measures to promote rational use of medicines.
+
+**Short Essay**
+
+2. Describe ABC and VED analysis and how they are combined.
+3. Explain the role of the Jan Aushadhi scheme in access to medicines.
+
+**Short Notes**
+
+4. Substandard and falsified medical products
+5. Drug Price Control Order
+
+---
+
+## Practice Questions: Descriptive (part 2) {background-color="#FFF6DA"}
+
+**For written practice — work through these on paper; no auto-check for this slide.**
+
+**Reasoning**
+
+6. Why does irrational use of antibiotics raise the cost of health care?
+
+**Case Scenario**
+
+7. A district hospital repeatedly runs out of life-saving drugs while expensive items expire on the shelf. a. Which inventory techniques will you apply? b. How will you classify items? c. What review system will you set up?
+
+---
+
+<!-- practice:end -->
+
 ## Self-Check: Question 1 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**

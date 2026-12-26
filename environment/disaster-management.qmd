@@ -250,6 +250,44 @@ treating them as fully separate cycle phases.
 
 ---
 
+<!-- practice:start -->
+
+## Practice Questions: Descriptive {background-color="#FFF6DA"}
+
+**For written practice — work through these on paper; no auto-check for this slide.**
+
+**Long Essay**
+
+1. Describe the disaster management cycle with the role of the health sector in each phase.
+
+**Short Essay**
+
+2. Describe triage in a mass-casualty incident.
+3. Describe the institutional framework under the Disaster Management Act, 2005 and the changes made in 2025.
+
+**Short Notes**
+
+4. Epidemic control after a flood
+5. Hospital disaster plan
+
+---
+
+## Practice Questions: Descriptive (part 2) {background-color="#FFF6DA"}
+
+**For written practice — work through these on paper; no auto-check for this slide.**
+
+**Reasoning**
+
+6. Why is mass vaccination against cholera or typhoid not routinely the first measure after a disaster?
+
+**Case Scenario**
+
+7. A bus falls into a gorge and 40 casualties reach a community health centre with 4 staff. a. How will you sort the patients? b. Which tag goes to a patient with tension pneumothorax? c. Whom will you inform?
+
+---
+
+<!-- practice:end -->
+
 ## Self-Check: Question 1 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**

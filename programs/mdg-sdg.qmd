@@ -203,6 +203,33 @@ report progress against the same global framework.
 
 ---
 
+<!-- practice:start -->
+
+## Practice Questions: Descriptive {background-color="#FFF6DA"}
+
+**For written practice — work through these on paper; no auto-check for this slide.**
+
+**Long Essay**
+
+1. Describe the Sustainable Development Goals with special reference to Goal 3 and its targets.
+
+**Short Essay**
+
+2. Compare the Millennium Development Goals with the Sustainable Development Goals.
+
+**Short Notes**
+
+3. Health-related SDG targets outside Goal 3
+4. NITI Aayog SDG India Index
+
+**Reasoning**
+
+5. Why are the SDGs described as universal and indivisible?
+
+---
+
+<!-- practice:end -->
+
 ## Self-Check: Question 1 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**

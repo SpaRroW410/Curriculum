@@ -221,6 +221,45 @@ infrastructure across states.
 
 ---
 
+<!-- practice:start -->
+
+## Practice Questions: Descriptive {background-color="#FFF6DA"}
+
+**For written practice — work through these on paper; no auto-check for this slide.**
+
+**Long Essay**
+
+1. Describe the National Health Mission: its goals, components and institutional mechanisms.
+
+**Short Essay**
+
+2. Describe the two pillars of Ayushman Bharat.
+3. Compare vertical and horizontal programme designs.
+
+**Short Notes**
+
+4. National Health Policy 2017 targets
+5. Village Health, Sanitation and Nutrition Committee
+6. Rogi Kalyan Samiti
+
+---
+
+## Practice Questions: Descriptive (part 2) {background-color="#FFF6DA"}
+
+**For written practice — work through these on paper; no auto-check for this slide.**
+
+**Reasoning**
+
+7. Why is public health expenditure linked to out-of-pocket spending?
+
+**Case Scenario**
+
+8. A family without any insurance spends heavily on a parent's cardiac surgery. a. Which scheme could have covered them and how is eligibility decided? b. What is the annual cover? c. Which services remain the responsibility of Ayushman Arogya Mandirs?
+
+---
+
+<!-- practice:end -->
+
 ## Self-Check: Question 1 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**

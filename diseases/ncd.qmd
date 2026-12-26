@@ -249,6 +249,44 @@ three.
 
 ---
 
+<!-- practice:start -->
+
+## Practice Questions: Descriptive {background-color="#FFF6DA"}
+
+**For written practice — work through these on paper; no auto-check for this slide.**
+
+**Long Essay**
+
+1. Describe the epidemiology of non-communicable diseases in India, their common risk factors and the national response.
+
+**Short Essay**
+
+2. Explain the population strategy and the high-risk strategy of NCD prevention with examples.
+3. Describe the WHO STEPS approach to NCD risk factor surveillance.
+
+**Short Notes**
+
+4. Double burden of disease
+5. Best buys for NCD prevention
+
+---
+
+## Practice Questions: Descriptive (part 2) {background-color="#FFF6DA"}
+
+**For written practice — work through these on paper; no auto-check for this slide.**
+
+**Reasoning**
+
+6. Why are the four behavioural risk factors targeted together rather than disease by disease?
+
+**Case Scenario**
+
+7. A PHC survey of adults aged 30 years and above finds that 28% have raised blood pressure and 40% use tobacco. a. How will you screen under NP-NCD? b. Which population-level actions will you propose? c. Which indicators will you monitor?
+
+---
+
+<!-- practice:end -->
+
 ## Self-Check: Question 1 {background-color="#FDE8E8"}
 
 🧡 **QUESTION**
