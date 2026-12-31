@@ -428,7 +428,7 @@ latest NITI Aayog SDG India Index report for the current edition.*
 | **Disease burden** | Dominated by non-communicable diseases (NCDs) — cardiovascular disease, cancer, diabetes | **Double burden**: persisting communicable diseases alongside a fast-rising NCD burden |
 | **Population structure** | Ageing population; low birth rates | Younger population; birth rate declining but still comparatively high |
 | **Health expenditure** | High, often >8–10% of GDP | Lower, India currently spends approximately 2% of GDP on health |
-| **Maternal and child health** | Low maternal/infant mortality | Higher, though rapidly improving (India's IMR has fallen from 129 in 1971 to 25 in 2023) |
+| **Maternal and child health** | Low maternal/infant mortality | Higher, though rapidly improving (India's IMR has fallen from 129 in 1971 to 24 in 2024) |
 | **Health infrastructure** | Dense, well-staffed, tertiary-care-heavy | Uneven, concentrated in urban centres, primary-care gaps in rural areas |
 
 Community Medicine in India must address *both* ends of this table at
@@ -441,13 +441,13 @@ once — a double burden of disease layered onto resource constraints.
 🟡 **SHOULD KNOW**
 
 India's health indicators consistently show a gap between urban and
-rural populations. India's **Infant Mortality Rate (IMR), 2023 SRS**:
+rural populations. India's **Infant Mortality Rate (IMR), 2024 SRS**:
 
 | Area | IMR (per 1,000 live births) |
 |---|---|
-| **National** | 25 |
-| **Rural** | 28 |
-| **Urban** | 18 |
+| **National** | 24 |
+| **Rural** | 27 |
+| **Urban** | 17 |
 
 **Why the gap persists:** lower density and reach of health facilities
 in rural areas, longer travel times to care, lower health-worker
