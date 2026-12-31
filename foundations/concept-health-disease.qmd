@@ -357,17 +357,20 @@ normalized sub-indices, each scaled 0–1 using (actual − minimum) /
 - **Education Index** — mean years of schooling + expected years of schooling
 - **Income Index** — log of GNI per capita (PPP US\$)
 
-**India's current standing** (UNDP *Human Development Report*, 2025
-edition, using 2023 data):
+**India's current standing** (UNDP *Human Development Report*, 2026
+edition, using 2025 data):
 
-- **HDI value: 0.685** — up from 0.676 the previous year
-- **Global rank: 130 of 193** countries — improved from rank 133
-- **Category:** Medium Human Development, approaching the High
-  Human Development threshold (HDI ≥ 0.700)
-- **Life expectancy at birth: 72.0 years** — highest ever recorded for India
-- Inequality reduces India's HDI by about **30.7%** when adjusted (the Inequality-adjusted HDI, IHDI)
+- **HDI value: 0.700** — up from 0.632 in 2015
+- **Category:** **High** Human Development (0.700–0.799), for the first
+  time
+- **Global rank: 127 of 193** countries
+- **Life expectancy at birth: 72.5 years** (69.3 years in 2015)
+- Inequality still lowers India's HDI by about **30%** (the
+  Inequality-adjusted HDI, IHDI)
 
-*Figures retrieved via web search this session; check the latest UNDP report for current numbers.*
+*Checked December 2026. HDI value, category and life expectancy are from
+Akashvani and DD News reports; rank and inequality loss are from other
+news reports. Check the UNDP report for later figures.*
 
 ---
 
@@ -824,11 +827,11 @@ The "level of living" index, as distinct from "standard of living," measures:
 ::: quiz-question
 ### Question 22
 
-According to the most recent UNDP Human Development Report, India's HDI places it in which category?
+According to UNDP's Human Development Report 2026, India's HDI places it in which category?
 
 - Low Human Development
-- [Medium Human Development, approaching the High-HD threshold]{.correct data-explanation="India's HDI value of 0.685 (2023 data) places it in the Medium Human Development category, just below the High threshold of 0.700."}
-- High Human Development
+- Medium Human Development
+- [High Human Development]{.correct data-explanation="India's HDI was 0.700 for 2025, which places it in the High Human Development category (0.700 to 0.799) for the first time."}
 - Very High Human Development
 :::
 
@@ -1619,7 +1622,7 @@ The "tip of the iceberg" in the iceberg phenomenon of disease refers to:
 ::: {.quiz-question}
 ### Question 8
 
-A person with hearing loss is unable to communicate effectively but can still perform most daily activities. This condition is best termed as:
+A person has a measured loss of hearing in one ear but still communicates and carries out daily activities normally. This condition is best termed as:
 
 - Disease
 - [Impairment]{.correct data-explanation="A loss or abnormality of structure/function (like hearing loss) that doesn't fully prevent daily activities is an impairment; disability describes a resulting restriction in performing tasks, and handicap describes the social disadvantage that follows."}
@@ -2681,7 +2684,8 @@ session — check the latest edition of each source for current numbers.*
     standard reference for concepts of health, determinants, indicators
     of health, PQLI, and right to health.
 13. United Nations Development Programme. *Human Development Report
-    2025* (data year 2023) — HDI methodology, India's current value/rank.
+    2026* (data year 2025) — HDI methodology, India's current value and
+    category; checked against Akashvani and DD News, December 2026.
 14. NITI Aayog, Government of India. *SDG India Index 2023–24* —
     overall and goal-wise scores.
 15. Government of India. Sample Registration System (SRS) *Statistical
