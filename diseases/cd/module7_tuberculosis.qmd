@@ -167,8 +167,9 @@ Programme (NTCP)** → **RNTCP** (Revised NTCP) → **NTEP** (National TB
 Elimination Programme), reflecting a shift from *control* to outright
 *elimination* as the stated goal.
 
-- **Target:** eliminate TB in India by **2025**, five years ahead of
-  the global SDG target of 2030
+- **Target:** India aimed to eliminate TB by **2025**, five years
+  ahead of the global SDG goal of 2030. The 2025 target was not met;
+  work continues
 - **Ni-kshay** — India's digital TB surveillance and case-management
   portal, tracking every notified patient from diagnosis through
   treatment completion
@@ -277,14 +278,13 @@ of which drugs, for how long?
 ::: {.quiz-question}
 ### Question 5
 
-India's target year for TB elimination under NTEP is:
+India set which target year for TB elimination under NTEP, ahead of the global SDG target of 2030?
 
 - 2030 (matching the global SDG target)
-- [2025]{.correct data-explanation="NTEP targets TB elimination in India by 2025, five years ahead of the global SDG target of 2030."}
+- [2025]{.correct data-explanation="NTEP aimed to eliminate TB by 2025, five years ahead of the global goal. The target was not met and the effort continues."}
 - 2035
 - 2047
 :::
-
 ---
 
 <!-- qb-new:start -->
@@ -296,12 +296,12 @@ India's target year for TB elimination under NTEP is:
 ::: {.quiz-question}
 ### Question 6
 
-The preferred initial diagnostic test for tuberculosis under the National TB Elimination Programme, where available, is
+Under the Universal Immunisation Programme, BCG vaccine is given
 
-- Tuberculin skin test
-- Serological antibody test
-- [A rapid molecular (NAAT) test]{.correct data-explanation="NAAT detects M. tuberculosis and rifampicin resistance; serological tests are banned for TB diagnosis in India."}
-- Erythrocyte sedimentation rate
+- At 6 weeks, intramuscularly
+- At 5 years, orally
+- [At birth, intradermally on the left upper arm]{.correct data-explanation="BCG mainly protects young children against severe forms such as TB meningitis and miliary TB."}
+- At 9 months, subcutaneously
 :::
 
 ---

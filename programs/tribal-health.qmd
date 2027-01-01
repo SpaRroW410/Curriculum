@@ -343,12 +343,12 @@ and is usually asymptomatic but can pass the gene to offspring, has:
 ::: {.quiz-question}
 ### Question 6
 
-The National Sickle Cell Anaemia Elimination Mission, launched in 2023, aims to eliminate sickle cell disease as a public health problem by
+Sickle cell disease is confirmed by
 
-- 2035
-- [2047]{.correct data-explanation="It was launched in July 2023 in Shahdol, Madhya Pradesh."}
-- 2030
-- 2025
+- A smear for malarial parasites
+- [Haemoglobin electrophoresis or HPLC]{.correct data-explanation="These tests tell disease from trait."}
+- The Widal test
+- Serum ferritin
 :::
 
 ---

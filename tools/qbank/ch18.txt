@@ -9,10 +9,10 @@ SN: Epidemic control after a flood
 SN: Hospital disaster plan
 R: Why is mass vaccination against cholera or typhoid not routinely the first measure after a disaster?
 CS: A bus falls into a gorge and 40 casualties reach a community health centre with 4 staff. a. How will you sort the patients? b. Which tag goes to a patient with tension pneumothorax? c. Whom will you inform?
-S: In the colour-coded triage used in India, the tag for a patient needing immediate life-saving care is | Red | Yellow | Green | Black | Yellow is delayed, green minor and black dead or expectant.
-S: The National Disaster Management Authority is chaired by the | Prime Minister | Home Minister | Cabinet Secretary | President | The Prime Minister is the ex officio chairperson under the 2005 Act.
+S: In triage, the black tag is given to | Those who are dead or unlikely to survive with the resources available | The walking wounded | Those needing urgent surgery | All pregnant women | Resources are directed to those who can be saved.
+S: The first priority immediately after a disaster strikes is | Search, rescue and first aid | Reconstruction of buildings | Long-term rehabilitation | Rewriting the disaster plan | Many preventable deaths occur in the first hours.
 S: The Disaster Management (Amendment) Act, 2025 allows States to set up | Urban Disaster Management Authorities for large cities | A separate National Police force | District health insurance trusts | Disaster courts | These authorities cover State capitals and cities with municipal corporations, apart from Delhi and Chandigarh.
-S: The phase of the disaster cycle that includes building embankments and earthquake-resistant structures is | Mitigation | Response | Rehabilitation | Relief | Mitigation reduces the impact of future events.
+S: Mock drills and stockpiling of supplies are part of | Preparedness | Response | Rehabilitation | Reconstruction | Preparedness makes the response quick and organised.
 M: Which are part of the pre-disaster (risk reduction) phase? | *Hazard mapping | *Mock drills | *Early warning systems | Search and rescue after impact | Reconstruction of damaged houses | Prevention, mitigation and preparedness come before the event.
 S: The Disaster Management Act was enacted in | 2005 | 1999 | 2001 | 2013 | It created NDMA, SDMAs and DDMAs.
 S: The District Disaster Management Authority is chaired by the | District Magistrate or Collector | Chief Medical Officer | Superintendent of Police | Member of Parliament | An elected local representative is co-chairperson.

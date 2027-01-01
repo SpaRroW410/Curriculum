@@ -281,12 +281,12 @@ The triple-drug regimen (IDA) for lymphatic filariasis consists of
 ::: {.quiz-question}
 ### Question 6
 
-The vector of kala-azar in India is
+Post-kala-azar dermal leishmaniasis matters for elimination mainly because
 
-- Anopheles culicifacies
-- Aedes aegypti
-- Culex quinquefasciatus
-- [Phlebotomus argentipes]{.correct data-explanation="The sandfly Phlebotomus argentipes breeds in cracks of mud walls and cattle sheds."}
+- It spreads by droplets
+- It gives the village herd immunity
+- It is rapidly fatal
+- [It can act as a reservoir of infection in the community]{.correct data-explanation="Parasites in the skin lesions can be picked up by sandflies."}
 :::
 
 ---

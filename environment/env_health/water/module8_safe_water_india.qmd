@@ -271,16 +271,17 @@ What is the drinking water standard for E. coli?
 
 **Rural Areas (70% of population):**
 
-- **94% have access to safe drinking water** (improved sources)
-  - Within premises: 46.6%
-  - Near premises: 35.8%
-  - Away from premises: 17.6%
+- **82.7% have access to safe drinking water** (tap, hand pump or
+  tube well)
 
 **Urban Areas (30% of population):**
 
-- **91% have access to safe drinking water**
+- **91.4% have access to safe drinking water**
   - Higher within-premises coverage
   - Better distribution infrastructure
+
+**All households:** 85.5% had safe water; the source was within
+premises for 46.6%, near for 35.8% and away for 17.6%
 
 ---
 
@@ -311,7 +312,7 @@ What is the drinking water standard for E. coli?
 
 **Achievements:**
 
-- 94% rural + 91% urban = High average (92-93%)
+- 82.7% rural and 91.4% urban: **85.5%** of all households
 - Indicates significant improvement post-independence
 - Shows commitment to water provision
 
@@ -979,7 +980,7 @@ What is the drinking water standard for E. coli?
 :::{.column width="50%"}
 **Current Status:**
 
-- 94% rural, 91% urban have access
+- 82.7% rural, 91.4% urban have access
 - BUT: Quality not always verified
 - 66M fluoride risk, 10M arsenic risk
 - Problem villages: Persistent challenge
@@ -1003,7 +1004,7 @@ What is the drinking water standard for E. coli?
 **Short Answer Questions**
 
 1. What are the 4 criteria defining a Problem Village? Provide one mitigation strategy for each.
-2. Explain the gap between Census 2011 "safe water access" (94%) and actual safe water provision in India
+2. Explain the gap between Census 2011 "safe water access" (85.5% of households) and actual safe water provision in India
 
 **Long Answer Question**
 
@@ -1067,7 +1068,7 @@ Which of the following qualify a village as a 'problem village'? (ANY ONE is eno
 ::: {.quiz-question}
 ### Self-Check: Question 5
 
-Census 2011 reported that about 94% of rural households had access to 'safe' drinking water. The main limitation of this figure is that it:
+Census 2011 reported that about 83% of rural households had access to 'safe' drinking water. The main limitation of this figure is that it:
 
 - [Counts improved sources and does not verify quality, continuity or quantity]{.correct data-explanation="&#x27;Improved source&#x27; is not the same as safe water. The census did not test quality, check whether supply was continuous, or measure litres per person."}
 - Included only urban households

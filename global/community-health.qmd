@@ -615,12 +615,12 @@ The population norm for one ASHA in rural plain areas is
 ::: {.quiz-question}
 ### Question 8
 
-A Community Health Centre serves as a referral centre for how many Primary Health Centres?
+A Community Health Centre ordinarily has
 
-- Ten
-- Fifteen
-- One
-- [Four]{.correct data-explanation="A CHC covers about 120,000 people in plain areas and 80,000 in hilly and tribal areas."}
+- 100 beds
+- 500 beds
+- 6 beds
+- [30 beds]{.correct data-explanation="It provides specialist care in medicine, surgery, obstetrics and paediatrics."}
 :::
 
 ---

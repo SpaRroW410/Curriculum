@@ -323,12 +323,12 @@ The birth dose of hepatitis B vaccine under the Universal Immunisation Programme
 ::: {.quiz-question}
 ### Question 6
 
-Hepatitis E infection carries a particularly high case fatality in
+The incubation period of hepatitis B is usually
 
-- Persons vaccinated against hepatitis A
-- [Pregnant women in the third trimester]{.correct data-explanation="Fulminant hepatic failure is much more frequent in late pregnancy."}
-- Young children
-- Adult men
+- 1 to 2 years
+- [45 to 180 days]{.correct data-explanation="Hepatitis A is shorter, usually 15 to 45 days."}
+- 1 to 3 days
+- 7 to 10 days
 :::
 
 ---

@@ -703,12 +703,12 @@ The Jungalwalla Committee (1967) is known for recommending
 ::: {.quiz-question}
 ### Question 17
 
-NITI Aayog replaced the Planning Commission in
+In planning, an objective differs from a goal in that an objective is
 
-- 2005
-- 2019
-- [2015]{.correct data-explanation="The Twelfth Five-Year Plan (2012–17) was the last."}
-- 2010
+- Broader and longer term
+- Unrelated to resources
+- [More specific and measurable]{.correct data-explanation="A goal states the direction; objectives state what will be achieved and by when."}
+- Never time-bound
 :::
 
 ---

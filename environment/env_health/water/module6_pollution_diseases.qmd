@@ -675,9 +675,9 @@ For emergency post-flood response, which filtration is better?
 
 **Chlorinated Compounds:**
 
-- Carbon tetrachloride: 2 μg/L
+- Carbon tetrachloride: 4 μg/L
 - Dichloromethane: 20 μg/L
-- Vinyl chloride: 5 μg/L
+- Vinyl chloride: 0.3 μg/L
 - 1,1-Dichloroethane: 30 μg/L
 - 1,2-Dichloroethene: 50 μg/L
 

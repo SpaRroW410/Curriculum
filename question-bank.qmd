@@ -26,7 +26,7 @@ shuffled so you can test yourself, or you can read the bank as a document.
 | [Demography and Family Planning](programs/demography-question-bank.qmd) | Chapter 13 | 22 |
 | [Preventive Medicine in Obstetrics, Paediatrics and Geriatrics](programs/preventive-medicine-question-bank.qmd) | Chapter 14 | 24 |
 | [Tribal Health in India](programs/tribal-health-question-bank.qmd) | Chapter 15 | 16 |
-| [Environment and Health](environment/environment-question-bank.qmd) | Chapter 16 | 146 |
+| [Environment and Health](environment/environment-question-bank.qmd) | Chapter 16 | 138 |
 | [Hospital Waste Management](environment/waste-management-question-bank.qmd) | Chapter 17 | 18 |
 | [Disaster Management](environment/disaster-management-question-bank.qmd) | Chapter 18 | 17 |
 | [Occupational Health](environment/occupational-health-question-bank.qmd) | Chapter 19 | 24 |
@@ -41,7 +41,7 @@ shuffled so you can test yourself, or you can read the bank as a document.
 | [Health Talks and Community IEC](global/health-talks-question-bank.qmd) | Chapter 28 | 13 |
 | [Basic Biostatistics](foundations/biostatistics-question-bank.qmd) | Chapter 29 | 22 |
 
-Every chapter now has a bank: **1201 MCQs** in all. Banks for Chapters 7–26, 28
+Every chapter now has a bank: **1193 MCQs** in all. Banks for Chapters 7–26, 28
 and 29 are first editions, built from the deck questions and standard and
 official sources; more department questions will be added.
 

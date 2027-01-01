@@ -9,10 +9,10 @@ SN: Double burden of disease
 SN: Best buys for NCD prevention
 R: Why are the four behavioural risk factors targeted together rather than disease by disease?
 CS: A PHC survey of adults aged 30 years and above finds that 28% have raised blood pressure and 40% use tobacco. a. How will you screen under NP-NCD? b. Which population-level actions will you propose? c. Which indicators will you monitor?
-S: The NCD target in Sustainable Development Goal 3.4 is, by 2030, to reduce premature NCD mortality by | One third | One half | One quarter | Two thirds | SDG 3.4 asks for a one-third reduction in premature mortality from NCDs through prevention and treatment and promotion of mental health.
+S: The leading cause of deaths from non-communicable diseases worldwide is | Cardiovascular diseases | Cancers | Chronic respiratory diseases | Diabetes mellitus | Cardiovascular diseases come first, followed by cancers, chronic respiratory diseases and diabetes.
 S: "Premature" NCD mortality in global monitoring refers to deaths between the ages of | 30 and 70 years | 15 and 49 years | 45 and 80 years | Birth and 60 years | The global monitoring framework measures the probability of dying between exact ages 30 and 70 from the four main NCDs.
-S: In the WHO STEPS approach, Step 3 consists of | Biochemical measurements | Questionnaire on risk behaviours | Physical measurements | Verbal autopsy | Step 1 is the questionnaire, Step 2 physical measurements and Step 3 biochemical measurements.
-M: Which of the following are among the four shared behavioural risk factors of major NCDs? | *Tobacco use | *Harmful use of alcohol | *Physical inactivity | *Unhealthy diet | Vector exposure | WHO groups the major NCDs around tobacco use, harmful alcohol use, unhealthy diet and physical inactivity.
+S: Under India's national NCD programme, population-based screening for common NCDs starts at the age of | 30 years | 18 years | 45 years | 60 years | A risk assessment checklist is filled before screening.
+M: Which of the following are metabolic (intermediate) risk factors for NCDs? | *Raised blood pressure | *Raised blood glucose | *Overweight and obesity | *Raised blood lipids | Tobacco use | Tobacco use is a behavioural risk factor.
 ## Module 1: Diabetes mellitus | diseases/ncd/module1_diabetes.qmd | CM8
 SE: Describe the diagnostic criteria for diabetes mellitus and the levels of prevention.
 SN: Gestational diabetes screening by DIPSI
@@ -30,7 +30,7 @@ S: "Tracking" of blood pressure means that | A person's blood pressure rank in c
 SN: BE-FAST warning signs of stroke
 R: Why is brain imaging essential before giving thrombolytic therapy?
 S: The most common type of stroke is | Ischaemic stroke | Intracerebral haemorrhage | Subarachnoid haemorrhage | Venous sinus thrombosis | Ischaemic strokes form the large majority of strokes worldwide and in India.
-S: The single most important modifiable risk factor for stroke is | Hypertension | Obesity | Hyperuricaemia | Short stature | Raised blood pressure carries the largest population attributable risk for both ischaemic and haemorrhagic stroke.
+S: A transient ischaemic attack is important for prevention because it | Warns of a high short-term risk of stroke | Always leaves permanent paralysis | Is caused by haemorrhage | Needs no treatment | Urgent assessment and treatment after a TIA lower the risk of a full stroke.
 ## Module 4: Cancer | diseases/ncd/module4_cancer.qmd | CM8
 SE: Describe the National Cancer Registry Programme and the types of cancer registry.
 SN: Screening for oral, breast and cervical cancer at the primary level
@@ -40,8 +40,8 @@ S: A hospital-based cancer registry is mainly useful for | Describing patient ca
 ## Module 5: Blindness | diseases/ncd/module5_blindness.qmd | CM8
 SN: Vision 2020 and the National Programme for Control of Blindness and Visual Impairment
 R: Why is cataract surgical coverage used to monitor blindness programmes?
-S: The leading cause of blindness in India is | Cataract | Glaucoma | Trachoma | Diabetic retinopathy | National surveys consistently find cataract to be the largest cause of blindness in people aged 50 years and above.
-S: Under the definition adopted by India's programme since 2017, a person is blind when presenting visual acuity in the better eye is | Less than 3/60 | Less than 6/60 | Less than 6/18 | Less than 6/12 | India aligned its definition with the WHO cut-off of less than 3/60 in the better eye.
+S: The leading infectious cause of blindness worldwide is | Trachoma | Leprosy | Measles | Toxoplasmosis | It is controlled by the SAFE strategy: surgery, antibiotics, facial cleanliness and environmental improvement.
+S: Ophthalmia neonatorum is prevented mainly by | Treating maternal infection and caring for the newborn's eyes | Giving vitamin D drops | Early cataract surgery | Avoiding breastfeeding | Gonococcal and chlamydial infection acquired at birth are important causes.
 ## Module 6: Injuries | diseases/ncd/module6_injuries.qmd | CM8
 SE: Apply the Haddon matrix to the prevention of road traffic injuries.
 SN: Golden hour

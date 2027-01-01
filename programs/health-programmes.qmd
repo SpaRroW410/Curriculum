@@ -360,12 +360,12 @@ expenditure to what share of GDP by 2025?
 ::: {.quiz-question}
 ### Question 6
 
-The National Health Policy 2017 aims to raise public health expenditure to
+Accredited Social Health Activists (ASHAs) were introduced under the
 
-- 5% of GDP by 2025
-- [2.5% of GDP by 2025]{.correct data-explanation="The policy set 2.5% of GDP in a time-bound manner by 2025."}
-- 6% of GDP by 2030
-- 1% of GDP by 2020
+- National Urban Health Mission
+- [National Rural Health Mission]{.correct data-explanation="ASHAs have been part of the NRHM since 2005."}
+- PM-JAY
+- Integrated Child Development Services
 :::
 
 ---
@@ -411,12 +411,12 @@ In 2024, PM-JAY was extended to all citizens aged
 ::: {.quiz-question}
 ### Question 9
 
-The National Urban Health Mission was made a sub-mission of the National Health Mission in
+Rogi Kalyan Samitis are
 
-- 2020
-- 2005
-- 2017
-- [2013]{.correct data-explanation="NRHM began in 2005; NUHM was approved in 2013 under the overarching NHM."}
+- Medical colleges
+- Disease surveillance units
+- Drug price regulators
+- [Patient welfare committees that help manage health facilities]{.correct data-explanation="They bring community participation into facility management."}
 :::
 
 ---

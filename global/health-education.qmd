@@ -478,12 +478,12 @@ Which are principles of health education?
 ::: {.quiz-question}
 ### Question 11
 
-The last step in the communication process that shows whether the message was understood is
+An aid that combines sound with moving pictures is
 
-- Source
-- Encoding
-- [Feedback]{.correct data-explanation="Without feedback communication is one-way."}
-- Channel
+- A poster
+- Radio
+- [Television]{.correct data-explanation="It appeals to hearing and sight together."}
+- A flip chart
 :::
 
 ---

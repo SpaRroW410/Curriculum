@@ -21,7 +21,7 @@ S: Silicosis increases the risk of | Tuberculosis | Malaria | Leptospirosis | Sc
 M: Which are measures of engineering control in industrial hygiene? | *Enclosure of the process | *Local exhaust ventilation | *Substitution by a less harmful material | Periodic medical examination | Health education | Medical examination and education are medical and administrative measures.
 A: Personal protective equipment is considered the last line of defence. | It depends on correct use by every worker and does not remove the hazard. | a | Controls at the source are more reliable.
 S: The Bhopal disaster of 1984 was caused by leakage of | Methyl isocyanate | Chlorine | Ammonia | Carbon monoxide | It led to major changes in industrial safety law.
-S: Byssinosis is associated with exposure to | Cotton dust | Silica | Asbestos | Coal dust | Symptoms are typically worse on the first day of the working week.
+S: Farmer's lung is caused by exposure to | Mouldy hay containing thermophilic actinomycetes | Silica | Asbestos | Sugarcane fibre | It is a form of hypersensitivity pneumonitis.
 S: Mesothelioma is most strongly linked to exposure to | Asbestos | Lead | Benzene | Mercury | It can appear decades after exposure.
 S: Benzene exposure is associated with | Leukaemia | Mesothelioma | Silicosis | Byssinosis | Benzene is toxic to the bone marrow.
 S: A sign of chronic lead poisoning is | Burtonian line on the gums | Koplik spots | Bitot spots | Trousseau sign | Basophilic stippling and wrist drop are other features.

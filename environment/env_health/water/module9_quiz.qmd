@@ -383,12 +383,11 @@ A contaminant has NOAEL = 0.5 mg/kg bw/day, UF = 100, P = 0.1, bw = 60 kg, C = 2
 
 Which organic contaminant has the LOWEST guideline value due to high carcinogenicity?
 
-- Benzene (10 µg/L)
-- Vinyl chloride (0.5 µg/L)
-- [Benzo[a]pyrene (0.7 µg/L)]{.correct data-explanation="Benzo[a]pyrene, a PAH, has guideline 0.7 µg/L due to potent carcinogenicity. It forms during incomplete combustion and was historically released from coal-tar pipe linings."}
-- Carbon tetrachloride (2 µg/L)
+- Benzene
+- [Vinyl chloride]{.correct data-explanation="Vinyl chloride has the lowest value of the four, 0.3 µg/L, because it causes liver angiosarcoma. Benzo[a]pyrene is 0.7, carbon tetrachloride 4 and benzene 10 µg/L."}
+- Benzo\[a\]pyrene
+- Carbon tetrachloride
 :::
-
 ---
 
 ::: {.quiz-question}
@@ -978,14 +977,13 @@ Watershed protection in surveillance activities involves:
 ::: {.quiz-question}
 ### Question 69
 
-According to Census 2011, what percentage of rural population in India has access to safe drinking water?
+According to Census 2011, what percentage of rural households in India had access to safe drinking water?
 
-- 74%
-- 85%
-- [94%]{.correct data-explanation="Census 2011 reported 94% of rural and 91% of urban population having access to 'safe drinking water.' However, this is misleading - it includes unprotected sources and doesn't account for seasonal availability or actual water quality. Many 'improved' sources are contaminated."}
-- 99%
+- 62%
+- 73%
+- [About 83%]{.correct data-explanation="Census 2011 reported 82.7% of rural and 91.4% of urban households with safe drinking water (tap, hand pump or tube well). The figure counts the type of source, not water quality or continuity."}
+- 94%
 :::
-
 ---
 
 ::: {.quiz-question}
@@ -995,11 +993,9 @@ A village meets the criteria for 'Problem Village' if it has all characteristics
 
 - No safe water source within 1.6 km distance
 - Water available at depth >15 meters
-- [Water source has excess iron content]{.correct data-explanation="Problem Village criteria - (1) No safe water within 1.6 km, (2) Water >15m depth, (3) Excess salinity/fluoride/other toxic elements, (4) Cholera risk. Excess iron is an acceptability aspect (taste, staining) but NOT a Problem Village criterion. It affects aesthetics but not health significantly at typical levels."}
+- [Village population above 5,000]{.correct data-explanation="The criteria are: no safe source within 1.6 km, water only deeper than 15 m, excess salinity, iron, fluoride or other toxic elements, or risk of cholera. Population size is not a criterion."}
 - Water exposed to risks of cholera outbreaks
 :::
-
-
 ---
 
 ## Next Steps

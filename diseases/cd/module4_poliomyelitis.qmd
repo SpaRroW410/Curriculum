@@ -309,12 +309,12 @@ India was certified polio-free by the WHO South-East Asia Region in
 ::: {.quiz-question}
 ### Question 6
 
-Surveillance is considered adequately sensitive when the non-polio AFP rate is at least
+For acute flaccid paralysis surveillance, adequate stool specimens are
 
-- [1 per 100,000 children under 15 years]{.correct data-explanation="The global minimum is 1 per 100,000 aged under 15; India and other countries aim higher, usually 2 or more."}
-- 1 per 1000 children under 5 years
-- 1 per million population
-- 10 per 100,000 adults
+- [Two samples at least 24 hours apart within 14 days of onset of paralysis]{.correct data-explanation="Early, repeated collection gives the best chance of isolating the virus."}
+- One sample at any time
+- Three samples collected after 30 days
+- Blood and CSF only
 :::
 
 ---

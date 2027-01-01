@@ -21,7 +21,7 @@ format:
     preview-links: true
     center: true
     zoom: true
-    footer: "[← Previous](module2_environment_health.html) | [Top](#home) | [Contents](../../../intro.html) | Module 3/8 | [Next →](module4_water_sources.html)"
+    footer: "[← Previous](../module2_environment_health.html) | [Top](#home) | [Contents](../../../intro.html) | Module 3/8 | [Next →](module4_water_sources.html)"
 revealjs-plugins:
   - parmsam/quiz
   - local/autosize
@@ -76,9 +76,8 @@ Which professional is NOT typically involved in modern environmental health prog
 - Epidemiologist
 - Public health engineer
 - Town planner
-- [Veterinary surgeon]{.correct data-explanation="While veterinarians are critical for One Health (Module 1), traditional environmental health teams include public health physicians, epidemiologists, engineers, town planners, sociologists, economists, and health inspectors. However, modern One Health approaches ARE integrating veterinarians into environmental health programs."}
+- [Corporate tax consultant]{.correct data-explanation="Environmental health teams include public health physicians, epidemiologists, engineers, town planners and health inspectors, and veterinarians under the One Health approach."}
 :::
-
 ---
 
 ## Review: Environment & Health, Question 3 {background-color="#FDE8E8"}
@@ -334,10 +333,10 @@ Arsenic is the #1 chemical contaminant of concern globally. Chronic exposure cau
 | Organic Compound | Guideline Value (µg/L) | Source | Health Effect |
 |------------------|----------------------|--------|---------------|
 | **Chlorinated Alkanes** |  |  |  |
-| Carbon tetrachloride | 2 | Industrial solvent, refrigerant | **Liver cancer, kidney damage** |
+| Carbon tetrachloride | 4 | Industrial solvent, refrigerant | **Liver cancer, kidney damage** |
 | Dichloromethane | 20 | Paint stripper, degreaser | **Carcinogenic (animal studies)** |
 | **Chlorinated Ethenes** |  |  |  |
-| Vinyl chloride | 0.5 | PVC manufacturing, landfill leachate | **Liver angiosarcoma (rare cancer)** |
+| Vinyl chloride | 0.3 | PVC manufacturing, landfill leachate | **Liver angiosarcoma (rare cancer)** |
 | 1,1-Dichloroethane | 30 | Industrial solvent | Liver, kidney toxicity |
 | 1,2-Dichloroethene | 50 | Chemical intermediate | Central nervous system depression |
 
@@ -374,7 +373,7 @@ Arsenic is the #1 chemical contaminant of concern globally. Chronic exposure cau
 - Enter water via industrial discharge, landfill leachate, gasoline spills
 
 ::: {.notes}
-Vinyl chloride (0.5 µg/L limit) is one of the strictest guidelines because it causes liver angiosarcoma even at very low doses. Benzene (10 µg/L) is a known human carcinogen causing leukemia. These compounds rarely occur naturally—their presence always indicates industrial contamination.
+Vinyl chloride (0.3 µg/L limit) is one of the strictest guidelines because it causes liver angiosarcoma even at very low doses. Benzene (10 µg/L) is a known human carcinogen causing leukemia. These compounds rarely occur naturally—their presence always indicates industrial contamination.
 :::
 
 ---
@@ -962,7 +961,7 @@ A contaminant has NOAEL = 0.5 mg/kg bw/day, UF = 100, P = 0.1, bw = 60 kg, C = 2
 
 **Next Module:** Water Sources & Characteristics
 
-[← Previous](module2_environment_health.html) | [Top](#home) | [Contents](../../../intro.html) | Module 3/8 | [Next →](module4_water_sources.html)
+[← Previous](../module2_environment_health.html) | [Top](#home) | [Contents](../../../intro.html) | Module 3/8 | [Next →](module4_water_sources.html)
 
 **Questions or feedback?** Contact your instructor.
 

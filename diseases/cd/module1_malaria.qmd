@@ -218,6 +218,9 @@ India's malaria programme has evolved considerably:
 
 `NMCP (1953) → NMEP (1958) → Modified Plan of Operation (1977) → National Anti-Malaria Programme (1999) → NVBDCP (2003–04) → National Framework for Malaria Elimination 2016–2030`
 
+The programme is now run by the **National Center for Vector Borne
+Diseases Control (NCVBDC)**.
+
 **Control strategy (three-pronged):** early diagnosis and complete
 treatment (passive + active surveillance) · integrated vector control
 (indoor residual spray, ITNs/LLINs, source reduction) · behaviour change

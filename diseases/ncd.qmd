@@ -408,12 +408,12 @@ to be experiencing:
 ::: {.quiz-question}
 ### Question 7
 
-The NCD target in Sustainable Development Goal 3.4 is, by 2030, to reduce premature NCD mortality by
+The leading cause of deaths from non-communicable diseases worldwide is
 
-- [One third]{.correct data-explanation="SDG 3.4 asks for a one-third reduction in premature mortality from NCDs through prevention and treatment and promotion of mental health."}
-- One half
-- One quarter
-- Two thirds
+- [Cardiovascular diseases]{.correct data-explanation="Cardiovascular diseases come first, followed by cancers, chronic respiratory diseases and diabetes."}
+- Cancers
+- Chronic respiratory diseases
+- Diabetes mellitus
 :::
 
 ---
@@ -442,12 +442,12 @@ The NCD target in Sustainable Development Goal 3.4 is, by 2030, to reduce premat
 ::: {.quiz-question}
 ### Question 9
 
-In the WHO STEPS approach, Step 3 consists of
+Under India's national NCD programme, population-based screening for common NCDs starts at the age of
 
-- Questionnaire on risk behaviours
-- Physical measurements
-- [Biochemical measurements]{.correct data-explanation="Step 1 is the questionnaire, Step 2 physical measurements and Step 3 biochemical measurements."}
-- Verbal autopsy
+- 18 years
+- 45 years
+- [30 years]{.correct data-explanation="A risk assessment checklist is filled before screening."}
+- 60 years
 :::
 
 ---
@@ -459,13 +459,13 @@ In the WHO STEPS approach, Step 3 consists of
 ::: {.quiz-question .quiz-multiple}
 ### Question 10
 
-Which of the following are among the four shared behavioural risk factors of major NCDs?
+Which of the following are metabolic (intermediate) risk factors for NCDs?
 
-- [Unhealthy diet]{.correct data-explanation="WHO groups the major NCDs around tobacco use, harmful alcohol use, unhealthy diet and physical inactivity."}
-- Vector exposure
-- [Harmful use of alcohol]{.correct}
-- [Tobacco use]{.correct}
-- [Physical inactivity]{.correct}
+- [Raised blood lipids]{.correct data-explanation="Tobacco use is a behavioural risk factor."}
+- Tobacco use
+- [Raised blood glucose]{.correct}
+- [Raised blood pressure]{.correct}
+- [Overweight and obesity]{.correct}
 :::
 
 ---

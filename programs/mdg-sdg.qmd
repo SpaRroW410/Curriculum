@@ -343,12 +343,12 @@ measures covered in the Communicable Diseases chapter?
 ::: {.quiz-question}
 ### Question 7
 
-The SDG target for the global maternal mortality ratio by 2030 is less than
+The baseline year for most Millennium Development Goal targets was
 
-- [70 per 100,000 live births]{.correct data-explanation="SDG 3.1."}
-- 100 per 100,000 live births
-- 140 per 100,000 live births
-- 25 per 100,000 live births
+- [1990]{.correct data-explanation="The goals were adopted in 2000 and measured against 1990."}
+- 2000
+- 2005
+- 2010
 :::
 
 ---
@@ -514,12 +514,12 @@ Universal health coverage has how many dimensions in the WHO cube?
 ::: {.quiz-question}
 ### Question 17
 
-Which SDG is about clean water and sanitation?
+Sustainable Development Goal 2 aims to
 
-- Goal 2
-- Goal 11
-- [Goal 6]{.correct data-explanation="Goal 2 is zero hunger, 5 gender equality and 11 sustainable cities."}
-- Goal 5
+- Ensure quality education
+- Reduce inequality
+- [End hunger and achieve food security and improved nutrition]{.correct data-explanation="Nutrition is central to health."}
+- Achieve gender equality
 :::
 
 ---

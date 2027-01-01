@@ -352,12 +352,12 @@ waste must be treated or disposed of within:
 ::: {.quiz-question}
 ### Question 7
 
-Under the Bio-Medical Waste Management Rules, 2016, used needles and scalpels are collected in
+Glass ampoules and vials not contaminated with cytotoxic drugs are discarded into the
 
-- Red non-chlorinated bags
-- Blue cardboard boxes
-- Yellow non-chlorinated bags
-- [White translucent puncture-proof containers]{.correct data-explanation="Sharps go into white containers; contaminated glassware goes into blue."}
+- Red category
+- White category
+- Yellow category
+- [Blue category]{.correct data-explanation="Blue-marked puncture-proof containers go for disinfection and recycling."}
 :::
 
 ---
@@ -386,12 +386,12 @@ Contaminated recyclable plastic such as IV tubing and catheters goes into the
 ::: {.quiz-question}
 ### Question 9
 
-Untreated human anatomical waste should not be stored beyond
+Under the 2016 Rules, chlorinated plastic bags used for biomedical waste are
 
-- 12 hours
-- [48 hours]{.correct data-explanation="The 2016 Rules limit untreated storage to 48 hours."}
-- 7 days
-- 30 days
+- Required for sharps
+- [To be phased out]{.correct data-explanation="Burning chlorinated plastic releases dioxins and furans."}
+- Preferred for yellow waste
+- Required before incineration
 :::
 
 ---
@@ -438,12 +438,12 @@ Which of these belong in the yellow category?
 ::: {.quiz-question}
 ### Question 12
 
-The approximate proportion of health-care waste that is hazardous, according to WHO, is
+Laboratory and microbiological waste is pre-treated before disposal by
 
-- [15%]{.correct data-explanation="About 85% is general non-hazardous waste."}
-- 50%
-- 100%
-- 85%
+- [Disinfection or sterilisation on site]{.correct data-explanation="The 2016 Rules require on-site pre-treatment."}
+- Open burning
+- Mixing with general waste
+- Burial in the hospital garden
 :::
 
 ---

@@ -72,10 +72,11 @@ hyperglycaemia from defective insulin secretion, action, or both,
 disturbing carbohydrate, fat, and protein metabolism — one of the four
 priority NCDs targeted globally.
 
-- **Global prevalence:** 8.5% (2014), projected to affect 6 in 10 people
-  by 2040; nearly half of people with diabetes are unaware they have it
-- **India:** second-largest diabetic population worldwide (~73 million,
-  2017); urban prevalence rose from ~2% (1970s) to over 20% today, with
+- **Global (2024):** 589 million adults aged 20–79 (**11.1%**),
+  projected to reach 853 million by 2050; about 252 million are
+  undiagnosed (IDF Diabetes Atlas, 11th ed.; checked January 2027)
+- **India:** second-largest diabetic population worldwide (**~90
+  million** adults, 2024); urban prevalence rose from ~2% (1970s) to over 20% today, with
   rural areas fast catching up
 
 ---

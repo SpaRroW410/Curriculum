@@ -96,12 +96,12 @@ explanation of A · c. A is true, R is false · d. A is false, R is true.
    c. 5%
    d. 10%
 
-6. The National Health Policy 2017 aims to raise public health expenditure to
+6. Accredited Social Health Activists (ASHAs) were introduced under the
 
-   a. 5% of GDP by 2025
-   b. 2.5% of GDP by 2025
-   c. 6% of GDP by 2030
-   d. 1% of GDP by 2020
+   a. National Urban Health Mission
+   b. National Rural Health Mission
+   c. PM-JAY
+   d. Integrated Child Development Services
 
 7. The annual health cover per family under Ayushman Bharat PM-JAY is
 
@@ -117,12 +117,12 @@ explanation of A · c. A is true, R is false · d. A is false, R is true.
    c. 70 years and above irrespective of income
    d. 60 years and above below the poverty line only
 
-9. The National Urban Health Mission was made a sub-mission of the National Health Mission in
+9. Rogi Kalyan Samitis are
 
-   a. 2020
-   b. 2005
-   c. 2017
-   d. 2013
+   a. Medical colleges
+   b. Disease surveillance units
+   c. Drug price regulators
+   d. Patient welfare committees that help manage health facilities
 
 10. The National Rural Health Mission was launched in
 
@@ -189,6 +189,6 @@ explanation of A · c. A is true, R is false · d. A is false, R is true.
 
 <!-- qb-expl:start -->
 ```{=html}
-<script type="application/json" id="qb-expl">{"thenationalhealthmissionnhmunifiedwhichtwosubmissionsin2013":"NHM brought the National Rural Health Mission (2005) and National Urban Health Mission together under one unified governance structure in 2013.","whichpillarofayushmanbharatprovidesfinancialprotectionforsecondaryandtertiaryhospitalization":"PM-JAY is the second pillar, providing hospitalization cost coverage; HWCs (the first pillar) deliver comprehensive primary care instead.","theainrmnchaspecificallyaddswhichlifestageasadistinctfocus":"The '+A' explicitly adds adolescence as its own distinct life stage within the reproductive-maternal-newborn-child continuum.","asingleprogrammedeliveringmaternalcarencdscreeningandnutritionsupportthroughthesameprimaryhealthworkerandfacilityisbestdescribedas":"Horizontal integration delivers multiple services through the same general health system infrastructure, as opposed to separate vertical, disease-specific programmes.","nationalhealthpolicy2017setatargetofraisingpublichealthexpendituretowhatshareofgdpby2025":"NHP 2017 targets raising public health expenditure to 2.5% of GDP by 2025, from a historically low base -- the financing goal behind the subsequent scale-up of NHM and Ayushman Bharat.","thenationalhealthpolicy2017aimstoraisepublichealthexpenditureto":"The policy set 2.5% of GDP in a time-bound manner by 2025.","theannualhealthcoverperfamilyunderayushmanbharatpmjayis":"PM-JAY covers secondary and tertiary hospitalisation up to Rs 5 lakh per family per year.","in2024pmjaywasextendedtoallcitizensaged":"The extension was approved in September 2024 and launched in October 2024.","thenationalurbanhealthmissionwasmadeasubmissionofthenationalhealthmissionin":"NRHM began in 2005; NUHM was approved in 2013 under the overarching NHM.","thenationalruralhealthmissionwaslaunchedin":"It was launched in April 2005.","thestrategicapproachsummedupasrmnchawasintroducedin":"The \"plus\" stresses adolescence and the continuum of care.","underjananishishusurakshakaryakramapregnantwomandeliveringinapublichealthfacilityisentitledto":"JSSK removes out-of-pocket expenditure for mothers and sick infants.","jananisurakshayojanaismainlya":"It was launched in 2005.","theambulancetollfreenumbercommonlyusedforemergencyresponseunderthenhmis":"102 is used mainly for maternal and child transport.","districthealthplanningunderthenhmisconsolidatedintothe":"States submit annual Programme Implementation Plans for approval.","whicharecomponentsoftheayushmanbharatprogramme":"ICDS and school meals are run by other ministries.","whicharefreeservicesunderrashtriyabalswasthyakaryakramscreening":"RBSK covers the 4 Ds: defects, deficiencies, diseases and developmental delays."}</script>
+<script type="application/json" id="qb-expl">{"thenationalhealthmissionnhmunifiedwhichtwosubmissionsin2013":"NHM brought the National Rural Health Mission (2005) and National Urban Health Mission together under one unified governance structure in 2013.","whichpillarofayushmanbharatprovidesfinancialprotectionforsecondaryandtertiaryhospitalization":"PM-JAY is the second pillar, providing hospitalization cost coverage; HWCs (the first pillar) deliver comprehensive primary care instead.","theainrmnchaspecificallyaddswhichlifestageasadistinctfocus":"The '+A' explicitly adds adolescence as its own distinct life stage within the reproductive-maternal-newborn-child continuum.","asingleprogrammedeliveringmaternalcarencdscreeningandnutritionsupportthroughthesameprimaryhealthworkerandfacilityisbestdescribedas":"Horizontal integration delivers multiple services through the same general health system infrastructure, as opposed to separate vertical, disease-specific programmes.","nationalhealthpolicy2017setatargetofraisingpublichealthexpendituretowhatshareofgdpby2025":"NHP 2017 targets raising public health expenditure to 2.5% of GDP by 2025, from a historically low base -- the financing goal behind the subsequent scale-up of NHM and Ayushman Bharat.","accreditedsocialhealthactivistsashaswereintroducedunderthe":"ASHAs have been part of the NRHM since 2005.","theannualhealthcoverperfamilyunderayushmanbharatpmjayis":"PM-JAY covers secondary and tertiary hospitalisation up to Rs 5 lakh per family per year.","in2024pmjaywasextendedtoallcitizensaged":"The extension was approved in September 2024 and launched in October 2024.","rogikalyansamitisare":"They bring community participation into facility management.","thenationalruralhealthmissionwaslaunchedin":"It was launched in April 2005.","thestrategicapproachsummedupasrmnchawasintroducedin":"The \"plus\" stresses adolescence and the continuum of care.","underjananishishusurakshakaryakramapregnantwomandeliveringinapublichealthfacilityisentitledto":"JSSK removes out-of-pocket expenditure for mothers and sick infants.","jananisurakshayojanaismainlya":"It was launched in 2005.","theambulancetollfreenumbercommonlyusedforemergencyresponseunderthenhmis":"102 is used mainly for maternal and child transport.","districthealthplanningunderthenhmisconsolidatedintothe":"States submit annual Programme Implementation Plans for approval.","whicharecomponentsoftheayushmanbharatprogramme":"ICDS and school meals are run by other ministries.","whicharefreeservicesunderrashtriyabalswasthyakaryakramscreening":"RBSK covers the 4 Ds: defects, deficiencies, diseases and developmental delays."}</script>
 ```
 <!-- qb-expl:end -->

@@ -386,12 +386,12 @@ injuries requiring immediate intervention is categorized as:
 ::: {.quiz-question}
 ### Question 6
 
-In the colour-coded triage used in India, the tag for a patient needing immediate life-saving care is
+In triage, the black tag is given to
 
-- Yellow
-- Black
-- [Red]{.correct data-explanation="Yellow is delayed, green minor and black dead or expectant."}
-- Green
+- The walking wounded
+- All pregnant women
+- [Those who are dead or unlikely to survive with the resources available]{.correct data-explanation="Resources are directed to those who can be saved."}
+- Those needing urgent surgery
 :::
 
 ---
@@ -403,12 +403,12 @@ In the colour-coded triage used in India, the tag for a patient needing immediat
 ::: {.quiz-question}
 ### Question 7
 
-The National Disaster Management Authority is chaired by the
+The first priority immediately after a disaster strikes is
 
-- Home Minister
-- President
-- Cabinet Secretary
-- [Prime Minister]{.correct data-explanation="The Prime Minister is the ex officio chairperson under the 2005 Act."}
+- Reconstruction of buildings
+- Rewriting the disaster plan
+- Long-term rehabilitation
+- [Search, rescue and first aid]{.correct data-explanation="Many preventable deaths occur in the first hours."}
 :::
 
 ---
@@ -437,10 +437,10 @@ The Disaster Management (Amendment) Act, 2025 allows States to set up
 ::: {.quiz-question}
 ### Question 9
 
-The phase of the disaster cycle that includes building embankments and earthquake-resistant structures is
+Mock drills and stockpiling of supplies are part of
 
-- [Mitigation]{.correct data-explanation="Mitigation reduces the impact of future events."}
-- Relief
+- [Preparedness]{.correct data-explanation="Preparedness makes the response quick and organised."}
+- Reconstruction
 - Response
 - Rehabilitation
 :::

@@ -13,7 +13,7 @@ R: Why is primary health care called the key to Health for All?
 CS: A sub-centre area of 5000 people has many home deliveries. a. Which workers are available? b. How will you make a community diagnosis? c. What actions will you plan?
 S: The Declaration of Alma-Ata on primary health care was made in | 1978 | 1948 | 1986 | 2000 | It set the goal of Health for All; it was reaffirmed at Astana in 2018.
 S: The population norm for one ASHA in rural plain areas is | 1000 | 300 | 5000 | 30,000 | In tribal, hilly and desert areas the norm can be one per habitation.
-S: A Community Health Centre serves as a referral centre for how many Primary Health Centres? | Four | One | Ten | Fifteen | A CHC covers about 120,000 people in plain areas and 80,000 in hilly and tribal areas.
+S: A Community Health Centre ordinarily has | 30 beds | 6 beds | 100 beds | 500 beds | It provides specialist care in medicine, surgery, obstetrics and paediatrics.
 S: Which of the following is a principle of primary health care? | Equitable distribution | Hospital-centred care | Fee for every service | Specialist-led delivery | The principles are equity, community participation, intersectoral coordination and appropriate technology.
 M: Which are elements of primary health care listed at Alma-Ata? | *Immunisation against major infectious diseases | *Adequate supply of safe water and basic sanitation | *Provision of essential drugs | Organ transplantation | Cardiac surgery | Alma-Ata listed eight essential components.
 S: The population covered by one sub-centre in plain areas is | 5000 | 1000 | 30,000 | 120,000 | In hilly and tribal areas it is 3000.

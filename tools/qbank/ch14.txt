@@ -12,7 +12,7 @@ SN: Pradhan Mantri Surakshit Matritva Abhiyan
 SN: Palliative care and the WHO analgesic ladder
 R: Why is exclusive breastfeeding recommended for six months?
 CS: A newborn weighs 1.8 kg at a PHC delivery. a. Classify the baby. b. What immediate care will you give? c. When will you refer?
-S: The recommended minimum number of antenatal contacts in the WHO 2016 model is | Eight | Four | Six | Twelve | WHO moved from the four-visit focused model to eight contacts.
+S: Breastfeeding should ideally be started | Within one hour of birth | After 24 hours | After the first bath on the third day | Only when mature milk appears | Early initiation gives colostrum and protects against infection.
 S: A newborn is of low birth weight if the weight at birth is less than | 2500 g | 2000 g | 1800 g | 3000 g | Less than 1500 g is very low and less than 1000 g extremely low birth weight.
 S: The open-vial policy of the Universal Immunisation Programme does NOT apply to | BCG and measles-rubella vaccines | Hepatitis B vaccine | Bivalent oral polio vaccine | Pentavalent vaccine | Reconstituted vaccines must be discarded after four hours or at the end of the session.
 S: The HPV vaccination campaign launched in India in February 2026 offers | A single dose to girls aged 14 years | Three doses to women aged 30 years | Two doses to boys and girls aged 5 years | A single dose to all adults | It is free and voluntary with parental consent, and moves to routine sessions after the campaign.
@@ -26,5 +26,5 @@ S: The vaccine given at birth under the Universal Immunisation Programme include
 S: The pentavalent vaccine protects against | Diphtheria, pertussis, tetanus, hepatitis B and Haemophilus influenzae type b | Diphtheria, pertussis, tetanus, polio and measles | Measles, mumps, rubella, typhoid and hepatitis A | Rotavirus, pneumococcus, polio, tetanus and rubella | It is given at 6, 10 and 14 weeks.
 S: Comprehensive abortion care, antenatal care and newborn care together across life stages is described as the | Continuum of care | Vertical approach | Referral chain | Risk approach | It links stages of life and levels of service.
 S: Complementary feeding should be started at | Completion of 6 months | 4 months | 9 months | 1 year | Breastfeeding continues up to 2 years or beyond.
-S: The WHO-UN Decade of Healthy Ageing runs from | 2021 to 2030 | 2015 to 2025 | 2000 to 2010 | 2030 to 2040 | It focuses on attitudes, environments, integrated care and long-term care.
+S: Under the Universal Immunisation Programme, the vaccine given at 10 and 16 years is | Td | BCG | Pentavalent | Rotavirus | It maintains protection against tetanus and diphtheria.
 M: Which make a pregnancy high risk? | *Severe anaemia | *Previous caesarean section | *Twin pregnancy | Age 25 years with a normal first pregnancy | Height of 160 cm | Such women need referral and care by a specialist.

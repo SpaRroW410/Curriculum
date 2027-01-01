@@ -284,12 +284,12 @@ The most common type of stroke is
 ::: {.quiz-question}
 ### Question 5
 
-The single most important modifiable risk factor for stroke is
+A transient ischaemic attack is important for prevention because it
 
-- [Hypertension]{.correct data-explanation="Raised blood pressure carries the largest population attributable risk for both ischaemic and haemorrhagic stroke."}
-- Short stature
-- Obesity
-- Hyperuricaemia
+- [Warns of a high short-term risk of stroke]{.correct data-explanation="Urgent assessment and treatment after a TIA lower the risk of a full stroke."}
+- Needs no treatment
+- Always leaves permanent paralysis
+- Is caused by haemorrhage
 :::
 
 ---

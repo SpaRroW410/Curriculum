@@ -93,19 +93,19 @@ explanation of A · c. A is true, R is false · d. A is false, R is true.
    c. Yellow
    d. Red
 
-6. In the colour-coded triage used in India, the tag for a patient needing immediate life-saving care is
+6. In triage, the black tag is given to
 
-   a. Yellow
-   b. Black
-   c. Red
-   d. Green
+   a. The walking wounded
+   b. All pregnant women
+   c. Those who are dead or unlikely to survive with the resources available
+   d. Those needing urgent surgery
 
-7. The National Disaster Management Authority is chaired by the
+7. The first priority immediately after a disaster strikes is
 
-   a. Home Minister
-   b. President
-   c. Cabinet Secretary
-   d. Prime Minister
+   a. Reconstruction of buildings
+   b. Rewriting the disaster plan
+   c. Long-term rehabilitation
+   d. Search, rescue and first aid
 
 8. The Disaster Management (Amendment) Act, 2025 allows States to set up
 
@@ -114,10 +114,10 @@ explanation of A · c. A is true, R is false · d. A is false, R is true.
    c. A separate National Police force
    d. District health insurance trusts
 
-9. The phase of the disaster cycle that includes building embankments and earthquake-resistant structures is
+9. Mock drills and stockpiling of supplies are part of
 
-   a. Mitigation
-   b. Relief
+   a. Preparedness
+   b. Reconstruction
    c. Response
    d. Rehabilitation
 
@@ -187,6 +187,6 @@ explanation of A · c. A is true, R is false · d. A is false, R is true.
 
 <!-- qb-expl:start -->
 ```{=html}
-<script type="application/json" id="qb-expl">{"anindustrialchemicalleakisclassifiedaswhichtypeofdisaster":"Man-made disasters are directly attributable to human action, including industrial/technological accidents like a chemical leak.","strengtheningbuildingcodesandinfrastructurebeforeanydisasteroccursisanexampleofwhichphaseofthedisastermanagementcycle":"Mitigation is the phase that reduces vulnerability before a disaster occurs, including building codes, zoning, and infrastructure strengthening.","underindiasdisastermanagementact2005thenationaldisastermanagementauthorityndmaisheadedby":"NDMA is headed by the Prime Minister of India, with up to nine other members.","whichdisastermanagementcyclephaseismostanalogoustotertiarypreventionchapter2":"Recovery, which restores and rebuilds function after a disaster, parallels tertiary prevention's focus on limiting long-term impact and disability once an event has already occurred.","inmasscasualtytriageapatientwithlifethreateningbutsurvivableinjuriesrequiringimmediateinterventioniscategorizedas":"Red (Immediate) marks patients with life-threatening but survivable injuries who need immediate intervention -- resources are directed here first in a mass-casualty setting.","inthecolourcodedtriageusedinindiathetagforapatientneedingimmediatelifesavingcareis":"Yellow is delayed, green minor and black dead or expectant.","thenationaldisastermanagementauthorityischairedbythe":"The Prime Minister is the ex officio chairperson under the 2005 Act.","thedisastermanagementamendmentact2025allowsstatestosetup":"These authorities cover State capitals and cities with municipal corporations, apart from Delhi and Chandigarh.","thephaseofthedisastercyclethatincludesbuildingembankmentsandearthquakeresistantstructuresis":"Mitigation reduces the impact of future events.","thedisastermanagementactwasenactedin":"It created NDMA, SDMAs and DDMAs.","thedistrictdisastermanagementauthorityischairedbythe":"An elected local representative is co-chairperson.","thespecialisedforcefordisasterresponseinindiaisthe":"The National Disaster Response Force was raised under the 2005 Act.","themostcommonhealthproblemintheweeksafterafloodis":"Water, sanitation and vector control are priorities.","theinternationalframeworkfordisasterriskreductionadoptedfor20152030isthe":"It succeeded the Hyogo Framework for Action.","triageaimsto":"Priority goes to those likely to benefit most from immediate care.","whicharepartofthepredisasterriskreductionphase":"Prevention, mitigation and preparedness come before the event.","whichareexamplesofmanmadedisasters":"Earthquakes and cyclones are natural disasters."}</script>
+<script type="application/json" id="qb-expl">{"anindustrialchemicalleakisclassifiedaswhichtypeofdisaster":"Man-made disasters are directly attributable to human action, including industrial/technological accidents like a chemical leak.","strengtheningbuildingcodesandinfrastructurebeforeanydisasteroccursisanexampleofwhichphaseofthedisastermanagementcycle":"Mitigation is the phase that reduces vulnerability before a disaster occurs, including building codes, zoning, and infrastructure strengthening.","underindiasdisastermanagementact2005thenationaldisastermanagementauthorityndmaisheadedby":"NDMA is headed by the Prime Minister of India, with up to nine other members.","whichdisastermanagementcyclephaseismostanalogoustotertiarypreventionchapter2":"Recovery, which restores and rebuilds function after a disaster, parallels tertiary prevention's focus on limiting long-term impact and disability once an event has already occurred.","inmasscasualtytriageapatientwithlifethreateningbutsurvivableinjuriesrequiringimmediateinterventioniscategorizedas":"Red (Immediate) marks patients with life-threatening but survivable injuries who need immediate intervention -- resources are directed here first in a mass-casualty setting.","intriagetheblacktagisgivento":"Resources are directed to those who can be saved.","thefirstpriorityimmediatelyafteradisasterstrikesis":"Many preventable deaths occur in the first hours.","thedisastermanagementamendmentact2025allowsstatestosetup":"These authorities cover State capitals and cities with municipal corporations, apart from Delhi and Chandigarh.","mockdrillsandstockpilingofsuppliesarepartof":"Preparedness makes the response quick and organised.","thedisastermanagementactwasenactedin":"It created NDMA, SDMAs and DDMAs.","thedistrictdisastermanagementauthorityischairedbythe":"An elected local representative is co-chairperson.","thespecialisedforcefordisasterresponseinindiaisthe":"The National Disaster Response Force was raised under the 2005 Act.","themostcommonhealthproblemintheweeksafterafloodis":"Water, sanitation and vector control are priorities.","theinternationalframeworkfordisasterriskreductionadoptedfor20152030isthe":"It succeeded the Hyogo Framework for Action.","triageaimsto":"Priority goes to those likely to benefit most from immediate care.","whicharepartofthepredisasterriskreductionphase":"Prevention, mitigation and preparedness come before the event.","whichareexamplesofmanmadedisasters":"Earthquakes and cyclones are natural disasters."}</script>
 ```
 <!-- qb-expl:end -->

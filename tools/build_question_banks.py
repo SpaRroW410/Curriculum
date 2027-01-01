@@ -20,7 +20,7 @@ New MCQs are also added to the deck as Self-Check slides, between qb-new markers
 descriptive questions as practice slides without answers, between practice markers (safe to re-run).
 To add questions later, append lines to the data file and run again.
 """
-import glob, html, os, random, re, zlib
+import difflib, glob, html, os, random, re, zlib
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 os.chdir(ROOT)
@@ -34,6 +34,17 @@ DESC = [("LE", "Long Essay"), ("SE", "Short Essay"), ("SN", "Short Notes"), ("R"
 
 def norm(t):
     return re.sub(r"[^a-z0-9]", "", re.sub(r"\*\*|\*|`|\\", "", t).lower())
+
+
+def repeats(q, listed):
+    """True if a near-identical question (same answer, almost the same wording) is already listed.
+
+    Revision quizzes restate earlier questions; the bank shows each once. Decks are not changed."""
+    def like(a, b):
+        return difflib.SequenceMatcher(None, a, b, autojunk=False).ratio()
+    key = lambda x: (norm(x["stem"]), "".join(sorted(norm(x["options"][i]) for i in x["correct"])))
+    stem, ans = key(q)
+    return any(like(stem, s2) >= 0.72 and like(ans, a2) >= 0.8 for s2, a2 in map(key, listed))
 
 
 def parse(path):
@@ -256,7 +267,7 @@ def build(datafile):
     bank = parse(datafile)
     balance(bank)
     out_dir = os.path.dirname(bank["out"])
-    seen, parts, total, added = set(), [], 0, 0
+    seen, parts, total, added, listed = set(), [], 0, 0, []
     for sec in bank["sections"]:
         old = deck_questions(open(sec["deck"], encoding="utf-8").read())
         qs = []
@@ -264,9 +275,10 @@ def build(datafile):
         fix = lambda t: re.sub(r"\]\((?!https?:|#|/)([^)\s]+\.(?:svg|png|jpe?g|webp))", lambda m: "](" + os.path.normpath(os.path.join(rel, m.group(1))), t)
         for q in old:
             q["stem"], q["options"] = fix(q["stem"]), [fix(o) for o in q["options"]]
-            if norm(q["stem"]) not in seen:
+            if norm(q["stem"]) not in seen and not repeats(q, listed):
                 seen.add(norm(q["stem"]))
                 qs.append(q)
+                listed.append(q)
         new = []
         for q in sec["new"]:
             assert norm(q["stem"]) not in seen, f"{datafile}: duplicate stem: {q['stem'][:60]}"

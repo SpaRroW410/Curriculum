@@ -184,15 +184,14 @@ India's Mental Healthcare Act (2017) shifted the legal framework toward a
 - The **right to access mental healthcare** as a legal entitlement
 - **Advance directives** — a person can specify, in advance, how they
   wish (or don't wish) to be treated during a future mental health crisis
-- **Section 115** — a person who attempts suicide is **presumed to be
-  under severe stress** unless proven otherwise, and shall not be tried
-  or punished under the Indian Penal Code's suicide-attempt provision;
-  the state instead has a duty to provide **care, treatment, and
-  rehabilitation**
+- **Section 115**: a person who attempts suicide is **presumed to be
+  under severe stress** unless proven otherwise and is not to be tried or
+  punished; the State must provide **care, treatment and rehabilitation**
 
-**Effect of Section 115:** it doesn't formally repeal the underlying
-IPC provision, but makes prosecution for a suicide attempt practically
-impossible, reframing it as a health issue rather than a crime.
+**Penal law now:** the **Bharatiya Nyaya Sanhita, 2023** (in force
+1 July 2024) replaced the IPC and has **no general offence of attempted
+suicide** (old IPC s.309). BNS s.226 covers only an attempt made to
+compel or restrain a public servant.
 
 ---
 
@@ -451,12 +450,12 @@ through:
 ::: {.quiz-question}
 ### Question 6
 
-Under the Mental Healthcare Act, 2017, a person who attempts suicide is
+Under the Mental Healthcare Act, 2017, electroconvulsive therapy is prohibited when given
 
-- Punishable with imprisonment
-- Compulsorily admitted for one year
-- [Presumed to have severe stress and is not to be punished, and is to receive care]{.correct data-explanation="Section 115 creates this presumption and places a duty on government to provide care and rehabilitation."}
-- To be reported to a magistrate
+- To any adult
+- After informed consent
+- [Without muscle relaxants and anaesthesia]{.correct data-explanation="For minors it also needs the guardian&#x27;s consent and prior approval of the Review Board."}
+- In a government hospital
 :::
 
 ---
@@ -556,12 +555,12 @@ Which are rights guaranteed under the Mental Healthcare Act, 2017?
 ::: {.quiz-question}
 ### Question 12
 
-The first National Mental Health Programme of India was launched in
+The District Mental Health Programme was added to the National Mental Health Programme in
 
-- [1982]{.correct data-explanation="The District Mental Health Programme was added in 1996."}
-- 1996
-- 1975
-- 2014
+- [1996]{.correct data-explanation="It built on the Bellary model."}
+- 2005
+- 1982
+- 2017
 :::
 
 ---

@@ -303,12 +303,12 @@ The updated Thai Red Cross intradermal schedule for rabies post-exposure prophyl
 ::: {.quiz-question}
 ### Question 6
 
-A single transdermal bite with bleeding from a dog is classified as exposure
+Under the WHO classification, a lick on intact skin from a suspected rabid animal is
 
-- Category IV
-- [Category III]{.correct data-explanation="Category III needs wound washing, vaccine and rabies immunoglobulin."}
-- Category II
-- Category I
+- Not an exposure that needs washing
+- [Category I, needing washing only]{.correct data-explanation="Category I exposures do not need vaccine if the history is reliable."}
+- Category III, needing immunoglobulin
+- Category II, needing vaccine
 :::
 
 ---

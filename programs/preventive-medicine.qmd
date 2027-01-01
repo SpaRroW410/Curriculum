@@ -806,12 +806,12 @@ Palliative care is best described as:
 ::: {.quiz-question}
 ### Question 9
 
-The recommended minimum number of antenatal contacts in the WHO 2016 model is
+Breastfeeding should ideally be started
 
-- Twelve
-- Four
-- Six
-- [Eight]{.correct data-explanation="WHO moved from the four-visit focused model to eight contacts."}
+- Only when mature milk appears
+- After 24 hours
+- After the first bath on the third day
+- [Within one hour of birth]{.correct data-explanation="Early initiation gives colostrum and protects against infection."}
 :::
 
 ---
@@ -1047,12 +1047,12 @@ Complementary feeding should be started at
 ::: {.quiz-question}
 ### Question 23
 
-The WHO-UN Decade of Healthy Ageing runs from
+Under the Universal Immunisation Programme, the vaccine given at 10 and 16 years is
 
-- [2021 to 2030]{.correct data-explanation="It focuses on attitudes, environments, integrated care and long-term care."}
-- 2015 to 2025
-- 2000 to 2010
-- 2030 to 2040
+- [Td]{.correct data-explanation="It maintains protection against tetanus and diphtheria."}
+- BCG
+- Pentavalent
+- Rotavirus
 :::
 
 ---

@@ -99,12 +99,12 @@ explanation of A · c. A is true, R is false · d. A is false, R is true.
    c. Correlation coefficient
    d. Standard error calculation
 
-6. In a normal distribution, the proportion of observations within mean ± 2 standard deviations is about
+6. In a positively skewed distribution
 
-   a. 95%
-   b. 99.7%
-   c. 68%
-   d. 50%
+   a. The mean is greater than the median
+   b. The mean is less than the mode
+   c. The mean equals the median
+   d. Mean, median and mode are equal
 
 7. A sample of 100 has a standard deviation of 20. The standard error of the mean is
 
@@ -127,12 +127,12 @@ explanation of A · c. A is true, R is false · d. A is false, R is true.
    c. Accepting a null hypothesis that is false
    d. Rejecting a null hypothesis that is true
 
-10. The appropriate test to compare mean blood pressure in the same patients before and after treatment is
+10. To compare the means of more than two independent groups, the appropriate test is
 
     a. Chi-square test
-    b. Paired t-test
-    c. Pearson correlation
-    d. Unpaired t-test
+    b. Analysis of variance
+    c. Spearman correlation
+    d. Paired t-test
 
 11. The diagram best suited to show the frequency distribution of a continuous variable is a
 
@@ -183,12 +183,12 @@ explanation of A · c. A is true, R is false · d. A is false, R is true.
     c. Increase the standard deviation of the population
     d. Increase the standard error
 
-18. The sampling method in which villages are selected and then all households in them are studied is
+18. Choosing every nth unit after a random start is
 
     a. Stratified sampling
-    b. Systematic sampling
-    c. Quota sampling
-    d. Cluster sampling
+    b. Cluster sampling
+    c. Snowball sampling
+    d. Systematic sampling
 
 19. The coefficient of variation is
 
@@ -232,6 +232,6 @@ explanation of A · c. A is true, R is false · d. A is false, R is true.
 
 <!-- qb-expl:start -->
 ```{=html}
-<script type="application/json" id="qb-expl">{"adatasetofhospitallengthofstayindayscontainsafewverylongoutlieradmissionswhichmeasureofcentraltendencybestrepresentsthetypicalstay":"The median is not affected by extreme outliers, making it the better choice for skewed data like length-of-stay, where a few very long admissions would pull the mean upward.","underthe6895997ruleforanormallydistributedvariableapproximatelywhatproportionofvaluesfallwithin2standarddeviationsofthemean":"Approximately 95% of values in a normal distribution fall within plus-or-minus 2 standard deviations of the mean, with 99.7% falling within plus-or-minus 3 SD.","aresearcherrandomlyselectsentirevillagesforastudyincludingeveryhouseholdwithineachselectedvillagethisisanexampleof":"Cluster sampling randomly selects naturally occurring groups (like villages) and includes every unit within each selected cluster, rather than sampling individuals directly from the whole population.","comparingmeanfastingbloodglucoseinthesamepatientsbeforeandaftera12weekdietinterventioncallsforwhichtest":"A paired t-test is used when the same subjects are measured twice (before and after), since it accounts for the natural correlation between each person's two measurements.","testingwhethervaccinationstatusyesnoisassociatedwithdiseaseoccurrenceyesnoinagroupofchildrencallsforwhichtest":"Chi-square is the appropriate test for categorical data such as vaccination status and disease occurrence, both expressed as counts/frequencies across categories rather than as a continuous measured scale.","inanormaldistributiontheproportionofobservationswithinmean2standarddeviationsisabout":"Mean ± 1 SD covers about 68% and ± 3 SD about 99.7%.","asampleof100hasastandarddeviationof20thestandarderrorofthemeanis":"SE = SD divided by the square root of n = 20/10 = 2.","themedianofthevalues394126is":"Ordered values are 3, 4, 6, 9, 12; the middle one is 6.","atypeierroris":"Its probability is alpha; a type II error has probability beta.","theappropriatetesttocomparemeanbloodpressureinthesamepatientsbeforeandaftertreatmentis":"Each patient serves as their own control.","thediagrambestsuitedtoshowthefrequencydistributionofacontinuousvariableisa":"Histogram bars touch because the variable is continuous.","themostappropriatemeasureofcentraltendencyforbloodgroupdataisthe":"Nominal data allow only counting.","whichofthefollowingisacontinuousvariable":"Continuous variables can take any value in a range.","therangeofvaluesofthecorrelationcoefficientris":"Zero means no linear association.","apvalueof003atasignificancelevelof005meansthat":"A p value below the chosen level is taken as statistically significant.","thedegreesoffreedomforachisquaretestona22tableare":"Degrees of freedom = (rows - 1) × (columns - 1).","increasingthesamplesizewillordinarily":"Sample size reduces random error, not bias.","thesamplingmethodinwhichvillagesareselectedandthenallhouseholdsinthemarestudiedis":"It is convenient but has a design effect.","thecoefficientofvariationis":"It compares variability of measures with different units.","whichareprobabilitysamplingmethods":"Convenience and quota samples are non-probability methods.","whichchartsareusedforqualitativeordiscretedata":"Histograms and frequency polygons are for continuous data.","assertionathechisquaretestcanbeusedtocompareproportionsbetweentwogroupsreasonritcomparesobservedfrequencieswiththefrequenciesexpectedunderthenullhypothesis":"Large differences between observed and expected counts give a large chi-square."}</script>
+<script type="application/json" id="qb-expl">{"adatasetofhospitallengthofstayindayscontainsafewverylongoutlieradmissionswhichmeasureofcentraltendencybestrepresentsthetypicalstay":"The median is not affected by extreme outliers, making it the better choice for skewed data like length-of-stay, where a few very long admissions would pull the mean upward.","underthe6895997ruleforanormallydistributedvariableapproximatelywhatproportionofvaluesfallwithin2standarddeviationsofthemean":"Approximately 95% of values in a normal distribution fall within plus-or-minus 2 standard deviations of the mean, with 99.7% falling within plus-or-minus 3 SD.","aresearcherrandomlyselectsentirevillagesforastudyincludingeveryhouseholdwithineachselectedvillagethisisanexampleof":"Cluster sampling randomly selects naturally occurring groups (like villages) and includes every unit within each selected cluster, rather than sampling individuals directly from the whole population.","comparingmeanfastingbloodglucoseinthesamepatientsbeforeandaftera12weekdietinterventioncallsforwhichtest":"A paired t-test is used when the same subjects are measured twice (before and after), since it accounts for the natural correlation between each person's two measurements.","testingwhethervaccinationstatusyesnoisassociatedwithdiseaseoccurrenceyesnoinagroupofchildrencallsforwhichtest":"Chi-square is the appropriate test for categorical data such as vaccination status and disease occurrence, both expressed as counts/frequencies across categories rather than as a continuous measured scale.","inapositivelyskeweddistribution":"A long right tail pulls the mean upwards.","asampleof100hasastandarddeviationof20thestandarderrorofthemeanis":"SE = SD divided by the square root of n = 20/10 = 2.","themedianofthevalues394126is":"Ordered values are 3, 4, 6, 9, 12; the middle one is 6.","atypeierroris":"Its probability is alpha; a type II error has probability beta.","tocomparethemeansofmorethantwoindependentgroupstheappropriatetestis":"It avoids running repeated t-tests.","thediagrambestsuitedtoshowthefrequencydistributionofacontinuousvariableisa":"Histogram bars touch because the variable is continuous.","themostappropriatemeasureofcentraltendencyforbloodgroupdataisthe":"Nominal data allow only counting.","whichofthefollowingisacontinuousvariable":"Continuous variables can take any value in a range.","therangeofvaluesofthecorrelationcoefficientris":"Zero means no linear association.","apvalueof003atasignificancelevelof005meansthat":"A p value below the chosen level is taken as statistically significant.","thedegreesoffreedomforachisquaretestona22tableare":"Degrees of freedom = (rows - 1) × (columns - 1).","increasingthesamplesizewillordinarily":"Sample size reduces random error, not bias.","choosingeverynthunitafterarandomstartis":"The interval is the population size divided by the sample size.","thecoefficientofvariationis":"It compares variability of measures with different units.","whichareprobabilitysamplingmethods":"Convenience and quota samples are non-probability methods.","whichchartsareusedforqualitativeordiscretedata":"Histograms and frequency polygons are for continuous data.","assertionathechisquaretestcanbeusedtocompareproportionsbetweentwogroupsreasonritcomparesobservedfrequencieswiththefrequenciesexpectedunderthenullhypothesis":"Large differences between observed and expected counts give a large chi-square."}</script>
 ```
 <!-- qb-expl:end -->

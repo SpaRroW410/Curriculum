@@ -718,11 +718,11 @@ The Bhopal disaster of 1984 was caused by leakage of
 ::: {.quiz-question}
 ### Question 13
 
-Byssinosis is associated with exposure to
+Farmer's lung is caused by exposure to
 
-- [Cotton dust]{.correct data-explanation="Symptoms are typically worse on the first day of the working week."}
+- [Mouldy hay containing thermophilic actinomycetes]{.correct data-explanation="It is a form of hypersensitivity pneumonitis."}
 - Asbestos
-- Coal dust
+- Sugarcane fibre
 - Silica
 :::
 

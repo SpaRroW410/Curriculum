@@ -521,12 +521,12 @@ occurrence (yes/no) in a group of children calls for which test?
 ::: {.quiz-question}
 ### Question 6
 
-In a normal distribution, the proportion of observations within mean ± 2 standard deviations is about
+In a positively skewed distribution
 
-- [95%]{.correct data-explanation="Mean ± 1 SD covers about 68% and ± 3 SD about 99.7%."}
-- 99.7%
-- 68%
-- 50%
+- [The mean is greater than the median]{.correct data-explanation="A long right tail pulls the mean upwards."}
+- The mean is less than the mode
+- The mean equals the median
+- Mean, median and mode are equal
 :::
 
 ---
@@ -589,12 +589,12 @@ A type I error is
 ::: {.quiz-question}
 ### Question 10
 
-The appropriate test to compare mean blood pressure in the same patients before and after treatment is
+To compare the means of more than two independent groups, the appropriate test is
 
 - Chi-square test
-- [Paired t-test]{.correct data-explanation="Each patient serves as their own control."}
-- Pearson correlation
-- Unpaired t-test
+- [Analysis of variance]{.correct data-explanation="It avoids running repeated t-tests."}
+- Spearman correlation
+- Paired t-test
 :::
 
 ---
@@ -762,12 +762,12 @@ Increasing the sample size will ordinarily
 ::: {.quiz-question}
 ### Question 20
 
-The sampling method in which villages are selected and then all households in them are studied is
+Choosing every nth unit after a random start is
 
 - Stratified sampling
-- Systematic sampling
-- Quota sampling
-- [Cluster sampling]{.correct data-explanation="It is convenient but has a design effect."}
+- Cluster sampling
+- Snowball sampling
+- [Systematic sampling]{.correct data-explanation="The interval is the population size divided by the sample size."}
 :::
 
 ---

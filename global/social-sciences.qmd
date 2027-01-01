@@ -532,12 +532,12 @@ The Modified Kuppuswamy scale measures socioeconomic status using
 ::: {.quiz-question}
 ### Question 9
 
-The B G Prasad classification is based on
+The B G Prasad scale is kept current by
 
-- Education of the head of family
-- Total family assets
-- Occupation of all members
-- [Per-capita monthly income]{.correct data-explanation="It is updated using the consumer price index."}
+- Changing the education categories every year
+- Using land holding
+- Recounting family members
+- [Revising its income limits with the consumer price index]{.correct data-explanation="Without revision, inflation would push families into higher classes."}
 :::
 
 ---

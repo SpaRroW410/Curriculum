@@ -87,10 +87,10 @@ stock, procure, and make affordable at every level of care.
 🟢 **MUST KNOW**
 
 India adapts the WHO model into its own **National List of Essential
-Medicines (NLEM)**, maintained under the **Central Drugs Standard Control
-Organisation (CDSCO)** — India's National Regulatory Authority.
+Medicines (NLEM)**, released by the **Ministry of Health and Family
+Welfare** and prepared by its Standing National Committee on Medicines.
 
-- First published 2011; most recently revised as **NLEM 2022**
+- First published 1996, revised 2003, 2011 and 2015; most recently revised as **NLEM 2022**
   (384 medicines across 27 therapeutic categories)
 - **Inclusion criteria:** approved/licensed in India, cost-effective, and
   stable under Indian storage conditions
@@ -357,15 +357,13 @@ prevalence, evidence of efficacy and safety, and:
 ::: {.quiz-question}
 ### Question 2
 
-In India, the National List of Essential Medicines (NLEM) is maintained
-by:
+In India, the National List of Essential Medicines (NLEM) is released by:
 
 - The Ministry of Finance
-- [The Central Drugs Standard Control Organisation (CDSCO)]{.correct data-explanation="CDSCO, under the Directorate General of Health Services, Ministry of Health & Family Welfare, is India's National Regulatory Authority and maintains the NLEM."}
+- [The Ministry of Health and Family Welfare]{.correct data-explanation="The Ministry of Health and Family Welfare releases the NLEM, prepared by its Standing National Committee on Medicines. The 2022 list has 384 medicines."}
 - The World Health Organization directly
 - State governments independently, with no central list
 :::
-
 ---
 
 ## Self-Check: Question 3 {background-color="#FDE8E8"}
@@ -519,12 +517,12 @@ In VED analysis, the letters stand for
 ::: {.quiz-question}
 ### Question 11
 
-The price ceiling of scheduled formulations in India is fixed by the
+In a combined ABC-VED matrix, the items needing the closest managerial control are
 
-- Indian Pharmacopoeia Commission
-- Indian Council of Medical Research
-- [National Pharmaceutical Pricing Authority]{.correct data-explanation="NPPA implements the Drugs (Prices Control) Order, 2013."}
-- Drugs Controller General of India
+- Desirable items only
+- Items with no recent use
+- [Category I: all vital items and all A items]{.correct data-explanation="Category I holds the AV, BV, CV, AE and AD items."}
+- C items only
 :::
 
 ---

@@ -56,12 +56,11 @@ This module evaluates different water sources for drinking water supply, their c
 
 Which organic contaminant has the LOWEST guideline value due to high carcinogenicity?
 
-- Benzene (10 µg/L)
-- Vinyl chloride (0.5 µg/L)
-- [Benzo\[a\]pyrene (0.7 µg/L)]{.correct data-explanation="Benzo[a]pyrene, a polynuclear aromatic hydrocarbon (PAH), has the strictest guideline (0.7 µg/L) due to its potent carcinogenicity. It forms during incomplete combustion and was historically released from coal-tar pipe linings."}
-- Carbon tetrachloride (2 µg/L)
+- Benzene
+- [Vinyl chloride]{.correct data-explanation="Vinyl chloride has the lowest value of the four, 0.3 µg/L, because it causes liver angiosarcoma. Benzo[a]pyrene is 0.7, carbon tetrachloride 4 and benzene 10 µg/L."}
+- Benzo\[a\]pyrene
+- Carbon tetrachloride
 :::
-
 ---
 
 ## Review: Water Quality Standards, Question 2 {background-color="#FDE8E8"}

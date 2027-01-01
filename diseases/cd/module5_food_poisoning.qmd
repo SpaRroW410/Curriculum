@@ -356,12 +356,12 @@ The total osmolarity of the WHO reduced-osmolarity oral rehydration solution is
 ::: {.quiz-question}
 ### Question 6
 
-Vomiting that begins 1 to 6 hours after a meal most strongly suggests
+The recommended dose of zinc for a child aged 6 months to 5 years with acute diarrhoea is
 
-- Hepatitis A
-- Salmonella infection
-- [Staphylococcal enterotoxin]{.correct data-explanation="A preformed toxin causes a very short incubation period."}
-- Vibrio cholerae
+- 40 mg daily for 30 days
+- 5 mg daily for 3 days
+- [20 mg daily for 14 days]{.correct data-explanation="Infants aged 2 to 6 months are given 10 mg daily for 14 days."}
+- 100 mg as a single dose
 :::
 
 ---
