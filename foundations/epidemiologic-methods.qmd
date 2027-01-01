@@ -1033,9 +1033,8 @@ A cohort study can be used to study all of the following, EXCEPT:
 - Risk markers
 - Risk factors
 - Prognostic factors
-- [Preventive factors]{.correct data-explanation="The textbook&#x27;s answer: preventive factors (interventions) are best evaluated by experimental studies. Note that observational cohorts can still show protective associations, such as physical activity and IHD."}
+- [The effect of a treatment allocated at random by the investigator]{.correct data-explanation="In a cohort study the investigator only observes. Random allocation of a treatment makes the study experimental. Cohort studies can study risk markers, risk factors, prognostic factors and protective factors."}
 :::
-
 ---
 
 ## Self-Check: Question 33 {background-color="#FDE8E8"}
@@ -1674,12 +1673,11 @@ Which is the ideal (most scientific) design for an epidemiological study?
 
 An experimental study can be used in all of the following settings, EXCEPT:
 
-- [Study of risk factors]{.correct data-explanation="It is unethical to deliberately expose people to a suspected risk factor, so risk factors are studied observationally. “Risk-factor trials” only test removing or reducing an existing risk factor."}
+- [Estimating the prevalence of a disease in a community]{.correct data-explanation="Prevalence is measured by a cross-sectional survey, not by an experiment. Experiments test preventive measures and treatments and evaluate health services."}
 - Efficacy of preventive procedures
 - Efficacy of treatment procedures
 - Evaluation of health services
 :::
-
 ---
 
 ## Self-Check: Question 57 {background-color="#FDE8E8"}
@@ -1689,14 +1687,13 @@ An experimental study can be used in all of the following settings, EXCEPT:
 ::: {.quiz-question}
 ### Question 57
 
-An experimental study cannot be used to study:
+For ethical reasons, an experimental study cannot deliberately assign participants to:
 
-- Risk factors for a disease
-- Prognostic factors for a disease
-- [Both of these]{.correct data-explanation="Neither a suspected harmful exposure nor an adverse prognostic factor can ethically be assigned to people. Both are studied with cohort or case-control designs."}
-- It can be used to study both
+- A suspected harmful exposure
+- An adverse prognostic factor
+- [Both of these]{.correct data-explanation="Neither a suspected harmful exposure nor an adverse prognostic factor can ethically be given to people. Risk-factor trials and cessation experiments reduce or remove an existing factor; they do not introduce it."}
+- Neither of these
 :::
-
 ---
 
 ## Self-Check: Question 58 {background-color="#FDE8E8"}
@@ -2581,14 +2578,13 @@ In women, body temperature taken immediately on waking is higher at the time of 
 ::: {.quiz-question}
 ### Question 96
 
-Standardization of instruments and measurement technique will ensure all of the following, EXCEPT:
+Standardization of instruments and measurement technique helps to reduce all of the following, EXCEPT:
 
-- Validity
-- [Intersubject variations]{.correct data-explanation="Standardization reduces measurement-related variation (observer, instrument, technique) and improves validity. Intersubject variation, the true difference between people, is what we want to measure, and standardization does not remove it."}
-- Intrasubject variations
-- Interobserver variations
+- Instrument-related error
+- [Biological differences between subjects]{.correct data-explanation="Standardization reduces error from instruments, observers and technique. True biological differences between people remain, and they are what the study measures."}
+- Technique-related variation
+- Interobserver variation
 :::
-
 ---
 
 ## Self-Check: Question 97 {background-color="#FDE8E8"}

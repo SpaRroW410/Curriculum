@@ -1718,14 +1718,13 @@ The Aarogya Setu app is concerned with:
 ::: {.quiz-question}
 ### Question 44
 
-The national helpline number launched around Republic Day 2021 is:
+The toll-free number of Tele-MANAS, India's national mental health helpline, which also takes suicide-related calls, is:
 
-- 102
-- 1075
-- 1078
-- [14567]{.correct data-explanation="The textbook&#x27;s answer is 14567 (Elderline, the national helpline for senior citizens). 102 is the ambulance service for pregnant women and infants, and 1075 the national COVID-19 helpline."}
+- 1098
+- 14567
+- 181
+- [14416]{.correct data-explanation="Tele-MANAS, launched in October 2022, is reached on 14416. 1098 is Childline, 14567 the Elderline for senior citizens and 181 the women&#x27;s helpline."}
 :::
-
 ---
 
 ## Self-Check: Question 45 {background-color="#FDE8E8"}
