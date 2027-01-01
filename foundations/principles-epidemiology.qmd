@@ -2490,14 +2490,13 @@ A study on children with acute glomerulonephritis found that 20% gave a history 
 ::: {.quiz-question}
 ### Question 81
 
-For establishing a cause-and-effect relationship, we need to undertake a:
+A hypothesis about a cause-and-effect relationship can be tested by:
 
 - Case-control study
 - Cohort study
 - Experimental study
-- [Any one of these]{.correct data-explanation="Any analytical or experimental design that compares groups can test a causal hypothesis. The strength of the evidence rises from case-control to cohort to experiment."}
+- [Any one of these]{.correct data-explanation="Case-control, cohort and experimental studies all compare groups, so each can test a causal hypothesis. The strength of the evidence rises from case-control to cohort to experiment."}
 :::
-
 ---
 
 ## Self-Check: Question 82 {background-color="#FDE8E8"}
