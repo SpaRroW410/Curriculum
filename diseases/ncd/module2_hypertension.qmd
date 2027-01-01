@@ -69,14 +69,16 @@ BP ≥140 mmHg and/or diastolic BP ≥90 mmHg.
 
 - **Global:** ~1.13 billion people affected, two-thirds in low- and
   middle-income countries; prevalence over 60% in people aged 60+
-- **India (NFHS 2015–16):** 15% of men, 11% of women hypertensive;
+- **India (NFHS-6, 2023–24, age 15+):** raised blood pressure or on
+  medicine in 22.1% of men and 19.4% of women;
   prevalence rises consistently with BMI
 - Called the **"silent killer"** — most affected people have no symptoms
   and are unaware of their status, which is why regular BP measurement
   matters more than symptom-based detection
 
-**Global NCD target:** reduce hypertension prevalence by 25% by 2025
-(2010 baseline).
+**Global NCD target:** 25% lower prevalence by 2025 (2010 baseline). The
+2025 UN declaration adds **150 million more** people with hypertension
+controlled by **2030**.
 
 ---
 

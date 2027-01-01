@@ -123,6 +123,11 @@ clinical NCD screening and management.
 - **SDG Target 3.4** — reduce premature NCD mortality by **one-third** by
   **2030** (relative to 2015), and promote mental health and well-being
 
+- **UN declaration on NCDs and mental health (December 2025)**, by
+  **2030**: 150 million fewer tobacco users, 150 million more with
+  hypertension controlled, 150 million more with access to mental health
+  care
+
 **"Premature" mortality** in both targets specifically means death in the
 30–69 age band — deaths that public health intervention can plausibly
 prevent.

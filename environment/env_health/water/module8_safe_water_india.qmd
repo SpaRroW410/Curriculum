@@ -232,7 +232,7 @@ What is the drinking water standard for E. coli?
 - Goal: **100% Functional Household Tap Connection (FHTC)**
 - Target: Every household gets piped water (Jal Jeevan = Water Life)
 - Implementation: Ministry of Jal Shakti
-- Timeline: 2024 completion target
+- Timeline: originally 2024; **extended to December 2028** (JJM 2.0)
 
 **Key Features:**
 
@@ -246,16 +246,16 @@ What is the drinking water standard for E. coli?
 
 ## Jal Jeevan Mission (contd.) {.smaller}
 
-**Progress (as of 2024):**
+**Progress (March 2026):**
 
-- ~190 million households covered (out of 300+ million)
-- ~60% coverage nationally
-- State variation: Kerala >90%, others lower
-- Acceleration ongoing
+- About **15.80 crore** of **19.36 crore** rural households had tap connections (**81.6%**)
+- Baseline in 2019: 3.23 crore households (**17%**)
+- Coverage varies between States
+- Focus now moving from building pipes to reliable, safe service
 
 **Challenges:**
 
-- Infrastructure cost (₹3.5 trillion estimated)
+- Cost: revised outlay about ₹8.69 lakh crore
 - Skilled workforce shortage
 - Maintenance sustainability
 - Water source availability in drought-prone areas
@@ -922,7 +922,7 @@ What is the drinking water standard for E. coli?
 
 **National Targets:**
 
-- Jal Jeevan Mission: 100% household tap connections by 2024
+- Jal Jeevan Mission: 100% rural household tap connections by December 2028
 - Water quality: All supplies meet IS 10500
 - Sustainability: 24/7 continuous supply
 - Equity: Reach poorest & most vulnerable

@@ -628,15 +628,17 @@ A district (mid-year population **2,00,000**) recorded **1,400 deaths** last yea
 
 🟡 **SHOULD KNOW**
 
-**Sample Registration System, Statistical Report 2023** (Office of the RGI, released Sept 2025):
+**Sample Registration System, Statistical Report 2024** (Office of the RGI):
 
-| Indicator | India, 2023 | Trend |
+| Indicator | India, 2024 | Trend |
 |---|---|---|
-| Crude birth rate | **18.4** per 1000 | 19.1 in 2022 |
-| Crude death rate | **6.4** per 1000 | 6.8 in 2022 |
-| Infant mortality rate | **25** per 1000 live births | 40 in 2013 |
+| Crude birth rate | **18.3** per 1000 | 18.4 in 2023 |
+| Crude death rate | **6.4** per 1000 | 6.4 in 2023 |
+| Infant mortality rate | **24** per 1000 live births | 25 in 2023 |
 
-*Retrieved 28 Oct 2026 from SRS 2023 summaries. Secondary sources differ slightly: some give CDR 6.3 and CBR 19.7. Check the official RGI report before an exam, and use the latest SRS bulletin.*
+*Checked December 2026. The infant mortality rate is confirmed by a DD News
+report; birth and death rates are from secondary summaries. Check the
+official RGI report before an exam, and use the latest SRS bulletin.*
 
 ---
 
@@ -3099,7 +3101,7 @@ Which of the following studies are used to identify whether a disease has a main
 2. Park, K. *Park's Textbook of Preventive and Social Medicine* (latest ed.): epidemiology, mortality and morbidity measures, standardization, sources of health information.
 3. *Community Medicine with Recent Advances* (9th ed.), Section 3 "Epidemiology", Chapters 9–14: review exercises adapted as Self-Check MCQs.
 4. Faculty question bank, Section V "Epidemiology", Chapter 19 *Principles and Practice of Epidemiology*: descriptive questions and MCQs.
-5. Office of the Registrar General, India. *SRS Statistical Report 2023* (released Sept 2025); MoHFW/IIPS, *NFHS-6 (2023–24) Fact Sheets* (May 2026). Retrieved 28 Oct 2026.
+5. Office of the Registrar General, India. *SRS Statistical Report 2024*; MoHFW/IIPS, *NFHS-6 (2023–24) Fact Sheets* (May 2026). Retrieved 28 Oct 2026.
 6. Centers for Disease Control and Prevention. *Principles of Epidemiology in Public Health Practice* (3rd ed.); Snow, J. (1855). *On the Mode of Communication of Cholera*.
 
 **Want to practice?** The [Epidemiology Question Bank](epidemiology-question-bank.qmd) has every question from this chapter with answer keys.
