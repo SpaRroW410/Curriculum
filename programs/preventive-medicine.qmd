@@ -328,6 +328,13 @@ along the mother-newborn continuum:
 | **Janani Suraksha Yojana (JSY)** | Cash incentive to promote institutional delivery among poor pregnant women |
 | **Janani Shishu Suraksha Karyakram (JSSK)** | Entitles pregnant women and sick newborns to **completely free** delivery (including caesarean) and free transport, drugs, diagnostics, and diet in public facilities — removing out-of-pocket cost as a barrier |
 | **Pradhan Mantri Surakshit Matritva Abhiyan (PMSMA)** | Fixed-day (9th of every month), assured, free antenatal check-up for all pregnant women in their 2nd/3rd trimester |
+
+---
+
+## RCH Schemes I: Maternal and Newborn Survival (contd.) {background-color="#FFF6DA"}
+
+| Scheme | Focus |
+|---|---|
 | **Surakshit Matritva Aashwasan (SUMAN)** | Guarantees zero-expense, dignified, quality care for every pregnant woman, mother, and newborn — including for stillbirths and miscarriages — with an assured grievance-redressal mechanism |
 | **LaQshya (Labour Room Quality Improvement Initiative)** | Improves quality of care **within** labour rooms and maternity operation theatres, to reduce preventable maternal/newborn mortality and improve patient experience |
 

@@ -644,7 +644,7 @@ WHO. Title \[Internet\]. Geneva: WHO; Year \[cited date\]. Available from: URL
 
 ------------------------------------------------------------------------
 
-## Key Success Tips 🎓
+## Key Success Tips 🎓 {.smaller}
 
 ::: incremental
 -   🎯 **Start Early:** Begin research proposal in first month of program

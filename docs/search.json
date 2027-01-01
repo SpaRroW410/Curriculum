@@ -388,7 +388,7 @@
     "href": "programs/preventive-medicine.html#rch-schemes-i-maternal-and-newborn-survival",
     "title": "Preventive Medicine in Obstetrics, Paediatrics and Geriatrics",
     "section": "RCH Schemes I: Maternal and Newborn Survival",
-    "text": "RCH Schemes I: Maternal and Newborn Survival\n🟡 SHOULD KNOW\nBeyond the WHO antenatal model and Essential Newborn Care bundle above, India runs a set of named, scheme-specific interventions under Reproductive and Child Health (RCH) — each targeting a distinct gap along the mother-newborn continuum:\n\n\n\n\n\n\n\nScheme\nFocus\n\n\n\n\nJanani Suraksha Yojana (JSY)\nCash incentive to promote institutional delivery among poor pregnant women\n\n\nJanani Shishu Suraksha Karyakram (JSSK)\nEntitles pregnant women and sick newborns to completely free delivery (including caesarean) and free transport, drugs, diagnostics, and diet in public facilities — removing out-of-pocket cost as a barrier\n\n\nPradhan Mantri Surakshit Matritva Abhiyan (PMSMA)\nFixed-day (9th of every month), assured, free antenatal check-up for all pregnant women in their 2nd/3rd trimester\n\n\nSurakshit Matritva Aashwasan (SUMAN)\nGuarantees zero-expense, dignified, quality care for every pregnant woman, mother, and newborn — including for stillbirths and miscarriages — with an assured grievance-redressal mechanism\n\n\nLaQshya (Labour Room Quality Improvement Initiative)\nImproves quality of care within labour rooms and maternity operation theatres, to reduce preventable maternal/newborn mortality and improve patient experience\n\n\n\nWhy these are taught as a set: each closes a different link in the same chain — JSY drives facility delivery, JSSK removes cost as a barrier once there, PMSMA and SUMAN assure care quality before and around delivery, and LaQshya assures quality inside the labour room itself.",
+    "text": "RCH Schemes I: Maternal and Newborn Survival\n🟡 SHOULD KNOW\nBeyond the WHO antenatal model and Essential Newborn Care bundle above, India runs a set of named, scheme-specific interventions under Reproductive and Child Health (RCH) — each targeting a distinct gap along the mother-newborn continuum:\n\n\n\n\n\n\n\nScheme\nFocus\n\n\n\n\nJanani Suraksha Yojana (JSY)\nCash incentive to promote institutional delivery among poor pregnant women\n\n\nJanani Shishu Suraksha Karyakram (JSSK)\nEntitles pregnant women and sick newborns to completely free delivery (including caesarean) and free transport, drugs, diagnostics, and diet in public facilities — removing out-of-pocket cost as a barrier\n\n\nPradhan Mantri Surakshit Matritva Abhiyan (PMSMA)\nFixed-day (9th of every month), assured, free antenatal check-up for all pregnant women in their 2nd/3rd trimester",
     "crumbs": [
       "**Community Medicine Lecture Series**",
       "C. Health Programs & Populations",
@@ -8947,7 +8947,7 @@
     "href": "diseases/cd/module13_other_infections.html#neglected-infections-a-reference-table",
     "title": "Module 13: Other Vaccine-Preventable and Miscellaneous Infections",
     "section": "Neglected Infections: A Reference Table",
-    "text": "Neglected Infections: A Reference Table\n🟡 SHOULD KNOW\nLower-burden today, but still named in India’s communicable disease surveillance and worth recognizing:\n\n\n\n\n\n\n\n\nDisease\nAgent/cause\nKey feature\n\n\n\n\nTrachoma\nChlamydia trachomatis\nChronic conjunctival infection; repeated infection can cause blindness — a preventable cause alongside those in the Blindness module\n\n\nYaws\nTreponema pallidum pertenue\nA skin treponematosis (non-venereal); India was certified yaws-free in 2016\n\n\nTaeniasis / hydatid disease\nTaenia spp. / Echinococcus\nAcquired via undercooked pork/beef (taeniasis) or contact with infected dogs (hydatid) — food/animal-hygiene diseases\n\n\nRickettsial disease (scrub typhus)\nOrientia tsutsugamushi\nTransmitted by chigger mite bites; classic eschar (a black, crusted skin lesion) at the bite site aids diagnosis\n\n\nHuman salmonellosis\nSalmonella spp. (non-typhoidal)\nFoodborne gastroenteritis from contaminated poultry/eggs/meat — distinct from typhoid fever, which is caused specifically by Salmonella Typhi and covered in the Typhoid/Cholera module\n\n\nLeptospirosis\nLeptospira spp.\nAcquired via contact with water/soil contaminated by infected animal (especially rat) urine — an occupational/flood-associated zoonosis\n\n\nBrucellosis\nBrucella spp.\nAcquired via contact with infected livestock or unpasteurized dairy — an occupational hazard for farmers, veterinarians, and abattoir workers\n\n\n\nWhy these still matter for an exam, if not for daily practice everywhere: each represents a distinct transmission principle (ocular contact, congenital/direct contact, foodborne parasite, mite-borne rickettsia) worth being able to name even where prevalence is now low.",
+    "text": "Neglected Infections: A Reference Table\n🟡 SHOULD KNOW\nLower-burden today, but still named in India’s communicable disease surveillance and worth recognizing:\n\n\n\n\n\n\n\n\nDisease\nAgent/cause\nKey feature\n\n\n\n\nTrachoma\nChlamydia trachomatis\nChronic conjunctival infection; repeated infection can cause blindness — a preventable cause alongside those in the Blindness module\n\n\nYaws\nTreponema pallidum pertenue\nA skin treponematosis (non-venereal); India was certified yaws-free in 2016\n\n\nTaeniasis / hydatid disease\nTaenia spp. / Echinococcus\nAcquired via undercooked pork/beef (taeniasis) or contact with infected dogs (hydatid) — food/animal-hygiene diseases\n\n\nRickettsial disease (scrub typhus)\nOrientia tsutsugamushi\nTransmitted by chigger mite bites; classic eschar (a black, crusted skin lesion) at the bite site aids diagnosis",
     "crumbs": [
       "**Community Medicine Lecture Series**",
       "B. Communicable & Non-Communicable Diseases",
@@ -39054,6 +39054,31 @@
       "**Community Medicine Lecture Series**",
       "C. Health Programs & Populations",
       "15. Tribal Health in India"
+    ]
+  },
+  {
+    "objectID": "diseases/cd/module13_other_infections.html#neglected-infections-a-reference-table-contd.",
+    "href": "diseases/cd/module13_other_infections.html#neglected-infections-a-reference-table-contd.",
+    "title": "Module 13: Other Vaccine-Preventable and Miscellaneous Infections",
+    "section": "Neglected Infections: A Reference Table (contd.)",
+    "text": "Neglected Infections: A Reference Table (contd.)\n\n\n\n\n\n\n\n\nDisease\nAgent/cause\nKey feature\n\n\n\n\nHuman salmonellosis\nSalmonella spp. (non-typhoidal)\nFoodborne gastroenteritis from contaminated poultry/eggs/meat — distinct from typhoid fever, which is caused specifically by Salmonella Typhi and covered in the Typhoid/Cholera module\n\n\nLeptospirosis\nLeptospira spp.\nAcquired via contact with water/soil contaminated by infected animal (especially rat) urine — an occupational/flood-associated zoonosis\n\n\nBrucellosis\nBrucella spp.\nAcquired via contact with infected livestock or unpasteurized dairy — an occupational hazard for farmers, veterinarians, and abattoir workers\n\n\n\nWhy these still matter for an exam, if not for daily practice everywhere: each represents a distinct transmission principle (ocular contact, congenital/direct contact, foodborne parasite, mite-borne rickettsia) worth being able to name even where prevalence is now low.",
+    "crumbs": [
+      "**Community Medicine Lecture Series**",
+      "B. Communicable & Non-Communicable Diseases",
+      "6. Epidemiology of Communicable Diseases (CM7–CM8)",
+      "Module 13: Other Vaccine-Preventable Infections"
+    ]
+  },
+  {
+    "objectID": "programs/preventive-medicine.html#rch-schemes-i-maternal-and-newborn-survival-contd.",
+    "href": "programs/preventive-medicine.html#rch-schemes-i-maternal-and-newborn-survival-contd.",
+    "title": "Preventive Medicine in Obstetrics, Paediatrics and Geriatrics",
+    "section": "RCH Schemes I: Maternal and Newborn Survival (contd.)",
+    "text": "RCH Schemes I: Maternal and Newborn Survival (contd.)\n\n\n\n\n\n\n\nScheme\nFocus\n\n\n\n\nSurakshit Matritva Aashwasan (SUMAN)\nGuarantees zero-expense, dignified, quality care for every pregnant woman, mother, and newborn — including for stillbirths and miscarriages — with an assured grievance-redressal mechanism\n\n\nLaQshya (Labour Room Quality Improvement Initiative)\nImproves quality of care within labour rooms and maternity operation theatres, to reduce preventable maternal/newborn mortality and improve patient experience\n\n\n\nWhy these are taught as a set: each closes a different link in the same chain — JSY drives facility delivery, JSSK removes cost as a barrier once there, PMSMA and SUMAN assure care quality before and around delivery, and LaQshya assures quality inside the labour room itself.",
+    "crumbs": [
+      "**Community Medicine Lecture Series**",
+      "C. Health Programs & Populations",
+      "14. Preventive Medicine in Obstetrics, Paediatrics and Geriatrics (CM10/CM12)"
     ]
   }
 ]
