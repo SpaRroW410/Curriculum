@@ -287,7 +287,7 @@ premises for 46.6%, near for 35.8% and away for 17.6%
 
 ## Census 2011 Water Access Data (contd.) {.smaller}
 
-**Improved Sources Definition:**
+**Improved sources (WHO/UNICEF definition, not the Census one):**
 
 - Piped water household connection
 - Public standpipe

@@ -4605,7 +4605,7 @@
     "href": "environment/env_health/water/module6_pollution_diseases.html#organic-chemical-contaminants",
     "title": "Water Pollution & Diseases",
     "section": "Organic Chemical Contaminants",
-    "text": "Organic Chemical Contaminants\nComplex Synthetic Compounds\nChlorinated Compounds:\n\nCarbon tetrachloride: 4 μg/L\nDichloromethane: 20 μg/L\nVinyl chloride: 0.3 μg/L\n1,1-Dichloroethane: 30 μg/L\n1,2-Dichloroethene: 50 μg/L",
+    "text": "Organic Chemical Contaminants\nComplex Synthetic Compounds\nChlorinated Compounds:\n\nCarbon tetrachloride: 4 μg/L\nDichloromethane: 20 μg/L\nVinyl chloride: 0.3 μg/L\n1,2-Dichloroethane: 30 μg/L\n1,2-Dichloroethene: 50 μg/L",
     "crumbs": [
       "**Community Medicine Lecture Series**",
       "D. Environment, Systems & Emergencies",
@@ -4618,7 +4618,7 @@
     "href": "environment/env_health/water/module6_pollution_diseases.html#pesticide-guideline-values",
     "title": "Water Pollution & Diseases",
     "section": "Pesticide Guideline Values",
-    "text": "Pesticide Guideline Values\nAgricultural Chemical Contamination\nOrganochlorine Pesticides:\n\nAldrin/Dieldrin: 0.03 μg/L\nChlordane: 0.2 μg/L\nDDT: 2 μg/L\nHeptachlor & heptachlor epoxide: 0.03 μg/L\nHexachlorobenzene: 1 μg/L\nLindane: 2 μg/L\nMethoxychlor: 20 μg/L\nPentachlorophenol: 9 μg/L",
+    "text": "Pesticide Guideline Values\nAgricultural Chemical Contamination\nOrganochlorine Pesticides:\n\nAldrin/Dieldrin: 0.03 μg/L\nChlordane: 0.2 μg/L\nDDT: 1 μg/L\nHeptachlor & heptachlor epoxide: 0.03 μg/L (health-based)\nHexachlorobenzene: 1 μg/L (health-based)\nLindane: 2 μg/L\nMethoxychlor: 20 μg/L\nPentachlorophenol: 9 μg/L",
     "crumbs": [
       "**Community Medicine Lecture Series**",
       "D. Environment, Systems & Emergencies",
@@ -12531,7 +12531,7 @@
     "href": "environment/env_health/water/module3_water_quality.html#iii.-chemical-aspects---inorganic-constituents",
     "title": "Module 3: Water Quality Standards & Criteria",
     "section": "III. Chemical Aspects - Inorganic Constituents",
-    "text": "III. Chemical Aspects - Inorganic Constituents\nHealth-Significant Inorganic Chemicals\nHeavy Metals and Toxic Elements:\n\n\n\n\n\n\n\n\n\nConstituent\nGuideline (mg/L)\nGuideline (µg/L)\nHealth Effect\n\n\n\n\nAntimony (Sb)\n0.02 (P)\n20\nGastrointestinal disorders\n\n\nArsenic (As)\n0.01 (P)\n10\nCancer (skin, lung, bladder), cardiovascular disease\n\n\nBarium (Ba)\n0.7\n700\nHypertension, cardiovascular effects\n\n\nBoron (B)\n2.4\n2400\nDevelopmental/reproductive toxicity\n\n\nCadmium (Cd)\n0.003\n3\nKidney damage, bone disease (itai-itai)\n\n\n\n(P) = Provisional guideline (higher uncertainty)",
+    "text": "III. Chemical Aspects - Inorganic Constituents\nHealth-Significant Inorganic Chemicals\nHeavy Metals and Toxic Elements:\n\n\n\n\n\n\n\n\n\nConstituent\nGuideline (mg/L)\nGuideline (µg/L)\nHealth Effect\n\n\n\n\nAntimony (Sb)\n0.02 (P)\n20\nGastrointestinal disorders\n\n\nArsenic (As)\n0.01 (P)\n10\nCancer (skin, lung, bladder), cardiovascular disease\n\n\nBarium (Ba)\n1.3\n1300\nHypertension, cardiovascular effects\n\n\nBoron (B)\n2.4\n2400\nDevelopmental/reproductive toxicity\n\n\nCadmium (Cd)\n0.003\n3\nKidney damage, bone disease (itai-itai)\n\n\n\n(P) = Provisional guideline (higher uncertainty)",
     "crumbs": [
       "**Community Medicine Lecture Series**",
       "D. Environment, Systems & Emergencies",
@@ -12544,7 +12544,7 @@
     "href": "environment/env_health/water/module3_water_quality.html#organic-constituents-of-health-concern",
     "title": "Module 3: Water Quality Standards & Criteria",
     "section": "Organic Constituents of Health Concern",
-    "text": "Organic Constituents of Health Concern\nChlorinated Alkanes and Ethenes\n\n\n\n\n\n\n\n\n\nOrganic Compound\nGuideline Value (µg/L)\nSource\nHealth Effect\n\n\n\n\nChlorinated Alkanes\n\n\n\n\n\nCarbon tetrachloride\n4\nIndustrial solvent, refrigerant\nLiver cancer, kidney damage\n\n\nDichloromethane\n20\nPaint stripper, degreaser\nCarcinogenic (animal studies)\n\n\nChlorinated Ethenes\n\n\n\n\n\nVinyl chloride\n0.3\nPVC manufacturing, landfill leachate\nLiver angiosarcoma (rare cancer)\n\n\n1,1-Dichloroethane\n30\nIndustrial solvent\nLiver, kidney toxicity\n\n\n1,2-Dichloroethene\n50\nChemical intermediate\nCentral nervous system depression",
+    "text": "Organic Constituents of Health Concern\nChlorinated Alkanes and Ethenes\n\n\n\n\n\n\n\n\n\nOrganic Compound\nGuideline Value (µg/L)\nSource\nHealth Effect\n\n\n\n\nChlorinated Alkanes\n\n\n\n\n\nCarbon tetrachloride\n4\nIndustrial solvent, refrigerant\nLiver cancer, kidney damage\n\n\nDichloromethane\n20\nPaint stripper, degreaser\nCarcinogenic (animal studies)\n\n\nChlorinated Ethenes\n\n\n\n\n\nVinyl chloride\n0.3\nPVC manufacturing, landfill leachate\nLiver angiosarcoma (rare cancer)\n\n\n1,2-Dichloroethane\n30\nIndustrial solvent\nLiver, kidney toxicity\n\n\n1,2-Dichloroethene\n50\nChemical intermediate\nCentral nervous system depression",
     "crumbs": [
       "**Community Medicine Lecture Series**",
       "D. Environment, Systems & Emergencies",
@@ -12557,7 +12557,7 @@
     "href": "environment/env_health/water/module3_water_quality.html#pesticides-in-drinking-water",
     "title": "Module 3: Water Quality Standards & Criteria",
     "section": "Pesticides in Drinking Water",
-    "text": "Pesticides in Drinking Water\nGuideline Values for Agricultural Contaminants\n\n\n\n\n\n\n\n\n\nPesticide\nGuideline (µg/L)\nType\nHealth Effect\n\n\n\n\nAldrin/Dieldrin\n0.03\nOrganochlorine insecticide (banned)\nCarcinogenic, endocrine disruptor\n\n\nChlordane\n0.2\nOrganochlorine insecticide (banned)\nLiver damage, carcinogenic\n\n\nDDT\n2\nOrganochlorine insecticide (banned in many countries)\nEndocrine disruptor, carcinogenic\n\n\n2,4-D\n30\nHerbicide (broadleaf weed killer)\nKidney, liver effects\n\n\nHeptachlor + heptachlor epoxide\n0.03\nOrganochlorine insecticide\nCarcinogenic, neurotoxic",
+    "text": "Pesticides in Drinking Water\nGuideline Values for Agricultural Contaminants\n\n\n\n\n\n\n\n\n\nPesticide\nGuideline (µg/L)\nType\nHealth Effect\n\n\n\n\nAldrin/Dieldrin\n0.03\nOrganochlorine insecticide (banned)\nCarcinogenic, endocrine disruptor\n\n\nChlordane\n0.2\nOrganochlorine insecticide (banned)\nLiver damage, carcinogenic\n\n\nDDT\n1\nOrganochlorine insecticide (banned in many countries)\nEndocrine disruptor, carcinogenic\n\n\n2,4-D\n30\nHerbicide (broadleaf weed killer)\nKidney, liver effects\n\n\nHeptachlor + heptachlor epoxide\n0.03*\nOrganochlorine insecticide\nCarcinogenic, neurotoxic",
     "crumbs": [
       "**Community Medicine Lecture Series**",
       "D. Environment, Systems & Emergencies",
@@ -30607,7 +30607,7 @@
     "href": "environment/env_health/water/module3_water_quality.html#pesticides-in-drinking-water-contd.",
     "title": "Module 3: Water Quality Standards & Criteria",
     "section": "Pesticides in Drinking Water (contd.)",
-    "text": "Pesticides in Drinking Water (contd.)\nGuideline Values for Agricultural Contaminants\n\n\n\n\n\n\n\n\n\nPesticide\nGuideline (µg/L)\nType\nHealth Effect\n\n\n\n\nHexachlorobenzene\n1\nFungicide (banned)\nLiver damage, porphyria cutanea tarda\n\n\nLindane (γ-HCH)\n2\nOrganochlorine insecticide\nNeurological effects, carcinogenic\n\n\nMethoxychlor\n20\nOrganochlorine insecticide\nEndocrine disruptor\n\n\nPentachlorophenol\n9\nWood preservative\nCarcinogenic, immunotoxic\n\n\n\nOrganophosphates (not listed but important):\n\nChlorpyrifos, Malathion, Parathion\nAcetylcholinesterase inhibitors (neurotoxic)\nGenerally less persistent than organochlorines\n\n\nMost organochlorine pesticides (DDT, Aldrin, Dieldrin, Chlordane) are banned or restricted due to persistence, bioaccumulation, and toxicity. However, they remain in soil and water decades after application. India banned DDT for agriculture (1989) but allowed it for malaria control until 2020. Monitoring is critical as old stocks may still contaminate water.",
+    "text": "Pesticides in Drinking Water (contd.)\nGuideline Values for Agricultural Contaminants\n\n\n\n\n\n\n\n\n\nPesticide\nGuideline (µg/L)\nType\nHealth Effect\n\n\n\n\nHexachlorobenzene\n1*\nFungicide (banned)\nLiver damage, porphyria cutanea tarda\n\n\nLindane (γ-HCH)\n2\nOrganochlorine insecticide\nNeurological effects, carcinogenic\n\n\nMethoxychlor\n20\nOrganochlorine insecticide\nEndocrine disruptor\n\n\nPentachlorophenol\n9\nWood preservative\nCarcinogenic, immunotoxic\n\n\n\n* Health-based value; WHO sets no formal guideline value.\nOrganophosphates (not listed but important):\n\nChlorpyrifos, Malathion, Parathion\nAcetylcholinesterase inhibitors (neurotoxic)\nGenerally less persistent than organochlorines\n\n\nMost organochlorine pesticides (DDT, Aldrin, Dieldrin, Chlordane) are banned or restricted due to persistence, bioaccumulation, and toxicity. However, they remain in soil and water decades after application. India banned DDT for agriculture (1989) but allowed it for malaria control until 2020. Monitoring is critical as old stocks may still contaminate water.",
     "crumbs": [
       "**Community Medicine Lecture Series**",
       "D. Environment, Systems & Emergencies",
@@ -30724,7 +30724,7 @@
     "href": "environment/env_health/water/module3_water_quality.html#iii.-chemical-aspects---inorganic-constituents-2-of-3",
     "title": "Module 3: Water Quality Standards & Criteria",
     "section": "III. Chemical Aspects - Inorganic Constituents (2 of 3)",
-    "text": "III. Chemical Aspects - Inorganic Constituents (2 of 3)\nHealth-Significant Inorganic Chemicals\n\n\n\n\n\n\n\n\n\nConstituent\nGuideline (mg/L)\nGuideline (µg/L)\nHealth Effect\n\n\n\n\nChromium (Cr)\n0.05 (P)\n50\nAllergic dermatitis, possibly carcinogenic\n\n\nCopper (Cu)\n2\n2000\nGastrointestinal distress, liver damage (Wilson’s disease)\n\n\nFluoride (F)\n1.5\n1500\nDental/skeletal fluorosis &gt;1.5; caries protection ~1.0\n\n\nLead (Pb)\n0.01\n10\nNeurotoxicity (children), developmental delays\n\n\nManganese (Mn)\n0.4 (P)\n400\nNeurotoxicity (Parkinson-like symptoms)\n\n\n\n(P) = Provisional guideline (higher uncertainty)",
+    "text": "III. Chemical Aspects - Inorganic Constituents (2 of 3)\nHealth-Significant Inorganic Chemicals\n\n\n\n\n\n\n\n\n\nConstituent\nGuideline (mg/L)\nGuideline (µg/L)\nHealth Effect\n\n\n\n\nChromium (Cr)\n0.05 (P)\n50\nAllergic dermatitis, possibly carcinogenic\n\n\nCopper (Cu)\n2\n2000\nGastrointestinal distress, liver damage (Wilson’s disease)\n\n\nFluoride (F)\n1.5\n1500\nDental/skeletal fluorosis &gt;1.5; caries protection ~1.0\n\n\nLead (Pb)\n0.01\n10\nNeurotoxicity (children), developmental delays\n\n\nManganese (Mn)\n0.08 (P)\n80\nNeurotoxicity (Parkinson-like symptoms)\n\n\n\n(P) = Provisional guideline (higher uncertainty)",
     "crumbs": [
       "**Community Medicine Lecture Series**",
       "D. Environment, Systems & Emergencies",
@@ -30737,7 +30737,7 @@
     "href": "environment/env_health/water/module3_water_quality.html#iii.-chemical-aspects---inorganic-constituents-3-of-3",
     "title": "Module 3: Water Quality Standards & Criteria",
     "section": "III. Chemical Aspects - Inorganic Constituents (3 of 3)",
-    "text": "III. Chemical Aspects - Inorganic Constituents (3 of 3)\nHealth-Significant Inorganic Chemicals\n\n\n\n\n\n\n\n\n\nConstituent\nGuideline (mg/L)\nGuideline (µg/L)\nHealth Effect\n\n\n\n\nMercury (Hg)\n0.006\n6\nNeurotoxicity, kidney damage\n\n\nMolybdenum (Mo)\n0.07\n70\nGout-like symptoms\n\n\nNickel (Ni)\n0.07\n70\nAllergic reactions, possible carcinogen\n\n\nNitrate (NO₃⁻)\n50\n50,000\nMethemoglobinemia (blue baby syndrome) in infants\n\n\nNitrite (NO₂⁻)\n3 (P)\n3000\nMore toxic than nitrate; same effect\n\n\nSelenium (Se)\n0.04\n40\nSelenosis (hair/nail loss), neurological effects\n\n\n\n(P) = Provisional guideline (higher uncertainty)\n\nArsenic is the #1 chemical contaminant of concern globally. Chronic exposure causes arsenicosis with skin lesions, hyperpigmentation, and cancers. Bangladesh and West Bengal face severe arsenic contamination. India’s permissible limit is 0.01 mg/L (WHO), but 0.05 mg/L in areas without alternatives (IS 10500).",
+    "text": "III. Chemical Aspects - Inorganic Constituents (3 of 3)\nHealth-Significant Inorganic Chemicals\n\n\n\n\n\n\n\n\n\nConstituent\nGuideline (mg/L)\nGuideline (µg/L)\nHealth Effect\n\n\n\n\nMercury (Hg)\n0.006\n6\nNeurotoxicity, kidney damage\n\n\nMolybdenum (Mo)\n0.07 (health-based)*\n70\nGout-like symptoms\n\n\nNickel (Ni)\n0.07\n70\nAllergic reactions, possible carcinogen\n\n\nNitrate (NO₃⁻)\n50\n50,000\nMethemoglobinemia (blue baby syndrome) in infants\n\n\nNitrite (NO₂⁻)\n3 (P)\n3000\nMore toxic than nitrate; same effect\n\n\nSelenium (Se)\n0.04\n40\nSelenosis (hair/nail loss), neurological effects\n\n\n\n* Health-based value; WHO sets no formal guideline value.\n(P) = Provisional guideline (higher uncertainty)\n\nArsenic is the #1 chemical contaminant of concern globally. Chronic exposure causes arsenicosis with skin lesions, hyperpigmentation, and cancers. Bangladesh and West Bengal face severe arsenic contamination. India’s permissible limit is 0.01 mg/L (WHO), but 0.05 mg/L in areas without alternatives (IS 10500).",
     "crumbs": [
       "**Community Medicine Lecture Series**",
       "D. Environment, Systems & Emergencies",
@@ -32415,7 +32415,7 @@
     "href": "environment/env_health/water/module8_safe_water_india.html#census-2011-water-access-data-contd.",
     "title": "Safe Water Provision in India",
     "section": "Census 2011 Water Access Data (contd.)",
-    "text": "Census 2011 Water Access Data (contd.)\nImproved Sources Definition:\n\nPiped water household connection\nPublic standpipe\nBorehole/tube well (protected)\nProtected dug-well\nProtected spring\nRainwater collection (covered tank)\n\nUnimproved Sources:\n\nUnprotected dug-well\nUnprotected spring\nSurface water (rivers, ponds, lakes)\nVendor-supplied water carts\nBottled water (quantity limitation)",
+    "text": "Census 2011 Water Access Data (contd.)\nImproved sources (WHO/UNICEF definition, not the Census one):\n\nPiped water household connection\nPublic standpipe\nBorehole/tube well (protected)\nProtected dug-well\nProtected spring\nRainwater collection (covered tank)\n\nUnimproved Sources:\n\nUnprotected dug-well\nUnprotected spring\nSurface water (rivers, ponds, lakes)\nVendor-supplied water carts\nBottled water (quantity limitation)",
     "crumbs": [
       "**Community Medicine Lecture Series**",
       "D. Environment, Systems & Emergencies",

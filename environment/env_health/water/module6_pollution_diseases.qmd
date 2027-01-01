@@ -678,7 +678,7 @@ For emergency post-flood response, which filtration is better?
 - Carbon tetrachloride: 4 μg/L
 - Dichloromethane: 20 μg/L
 - Vinyl chloride: 0.3 μg/L
-- 1,1-Dichloroethane: 30 μg/L
+- 1,2-Dichloroethane: 30 μg/L
 - 1,2-Dichloroethene: 50 μg/L
 
 ---
@@ -710,9 +710,9 @@ For emergency post-flood response, which filtration is better?
 
 - Aldrin/Dieldrin: 0.03 μg/L
 - Chlordane: 0.2 μg/L
-- DDT: 2 μg/L
-- Heptachlor & heptachlor epoxide: 0.03 μg/L
-- Hexachlorobenzene: 1 μg/L
+- DDT: 1 μg/L
+- Heptachlor & heptachlor epoxide: 0.03 μg/L (health-based)
+- Hexachlorobenzene: 1 μg/L (health-based)
 - Lindane: 2 μg/L
 - Methoxychlor: 20 μg/L
 - Pentachlorophenol: 9 μg/L

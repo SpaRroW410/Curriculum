@@ -280,7 +280,7 @@ The 1993 Milwaukee Cryptosporidium outbreak (400,000 ill, 100 deaths) occurred d
 |-------------|-----------------|-----------------|---------------|
 | **Antimony (Sb)** | 0.02 (P) | 20 | Gastrointestinal disorders |
 | **Arsenic (As)** | 0.01 (P) | 10 | **Cancer (skin, lung, bladder), cardiovascular disease** |
-| **Barium (Ba)** | 0.7 | 700 | Hypertension, cardiovascular effects |
+| **Barium (Ba)** | 1.3 | 1300 | Hypertension, cardiovascular effects |
 | **Boron (B)** | 2.4 | 2400 | Developmental/reproductive toxicity |
 | **Cadmium (Cd)** | 0.003 | 3 | **Kidney damage, bone disease (itai-itai)** |
 
@@ -298,7 +298,7 @@ The 1993 Milwaukee Cryptosporidium outbreak (400,000 ill, 100 deaths) occurred d
 | **Copper (Cu)** | 2 | 2000 | Gastrointestinal distress, liver damage (Wilson's disease) |
 | **Fluoride (F)** | 1.5 | 1500 | **Dental/skeletal fluorosis** >1.5; caries protection ~1.0 |
 | **Lead (Pb)** | 0.01 | 10 | **Neurotoxicity (children), developmental delays** |
-| **Manganese (Mn)** | 0.4 (P) | 400 | Neurotoxicity (Parkinson-like symptoms) |
+| **Manganese (Mn)** | 0.08 (P) | 80 | Neurotoxicity (Parkinson-like symptoms) |
 
 **(P) = Provisional guideline (higher uncertainty)**
 
@@ -311,11 +311,13 @@ The 1993 Milwaukee Cryptosporidium outbreak (400,000 ill, 100 deaths) occurred d
 | Constituent | Guideline (mg/L) | Guideline (µg/L) | Health Effect |
 |-------------|-----------------|-----------------|---------------|
 | **Mercury (Hg)** | 0.006 | 6 | **Neurotoxicity, kidney damage** |
-| **Molybdenum (Mo)** | 0.07 | 70 | Gout-like symptoms |
+| **Molybdenum (Mo)** | 0.07 (health-based)* | 70 | Gout-like symptoms |
 | **Nickel (Ni)** | 0.07 | 70 | Allergic reactions, possible carcinogen |
 | **Nitrate (NO₃⁻)** | 50 | 50,000 | **Methemoglobinemia (blue baby syndrome) in infants** |
 | **Nitrite (NO₂⁻)** | 3 (P) | 3000 | More toxic than nitrate; same effect |
 | **Selenium (Se)** | 0.04 | 40 | Selenosis (hair/nail loss), neurological effects |
+
+\* Health-based value; WHO sets no formal guideline value.
 
 **(P) = Provisional guideline (higher uncertainty)**
 
@@ -337,7 +339,7 @@ Arsenic is the #1 chemical contaminant of concern globally. Chronic exposure cau
 | Dichloromethane | 20 | Paint stripper, degreaser | **Carcinogenic (animal studies)** |
 | **Chlorinated Ethenes** |  |  |  |
 | Vinyl chloride | 0.3 | PVC manufacturing, landfill leachate | **Liver angiosarcoma (rare cancer)** |
-| 1,1-Dichloroethane | 30 | Industrial solvent | Liver, kidney toxicity |
+| 1,2-Dichloroethane | 30 | Industrial solvent | Liver, kidney toxicity |
 | 1,2-Dichloroethene | 50 | Chemical intermediate | Central nervous system depression |
 
 ---
@@ -386,9 +388,9 @@ Vinyl chloride (0.3 µg/L limit) is one of the strictest guidelines because it c
 |-----------|-----------------|------|---------------|
 | **Aldrin/Dieldrin** | 0.03 | Organochlorine insecticide (banned) | **Carcinogenic, endocrine disruptor** |
 | **Chlordane** | 0.2 | Organochlorine insecticide (banned) | Liver damage, carcinogenic |
-| **DDT** | 2 | Organochlorine insecticide (banned in many countries) | **Endocrine disruptor, carcinogenic** |
+| **DDT** | 1 | Organochlorine insecticide (banned in many countries) | **Endocrine disruptor, carcinogenic** |
 | **2,4-D** | 30 | Herbicide (broadleaf weed killer) | Kidney, liver effects |
-| **Heptachlor + heptachlor epoxide** | 0.03 | Organochlorine insecticide | **Carcinogenic, neurotoxic** |
+| **Heptachlor + heptachlor epoxide** | 0.03* | Organochlorine insecticide | **Carcinogenic, neurotoxic** |
 
 ---
 
@@ -398,10 +400,12 @@ Vinyl chloride (0.3 µg/L limit) is one of the strictest guidelines because it c
 
 | Pesticide | Guideline (µg/L) | Type | Health Effect |
 |-----------|-----------------|------|---------------|
-| **Hexachlorobenzene** | 1 | Fungicide (banned) | Liver damage, porphyria cutanea tarda |
+| **Hexachlorobenzene** | 1* | Fungicide (banned) | Liver damage, porphyria cutanea tarda |
 | **Lindane (γ-HCH)** | 2 | Organochlorine insecticide | Neurological effects, carcinogenic |
 | **Methoxychlor** | 20 | Organochlorine insecticide | Endocrine disruptor |
 | **Pentachlorophenol** | 9 | Wood preservative | Carcinogenic, immunotoxic |
+
+\* Health-based value; WHO sets no formal guideline value.
 
 **Organophosphates (not listed but important):**
 
